@@ -1,0 +1,2320 @@
+focus_tree = {
+	id = french_federation_tree_lber
+	
+	country = {
+		factor = 0
+		
+		modifier = {
+			add = 1000
+			tag = FPC
+		}
+	}
+	
+	continuous_focus_position = { x = 1 y = 1200 }
+	
+	
+	focus = {
+		id = FPC_declaration_to_the_french_people
+		available = {
+			has_global_flag = fra_french_revolution
+		}
+
+		bypass = {
+			NOT = {
+				has_global_flag = fra_french_revolution
+			}
+		}
+
+
+		icon = GFX_
+		x = 25
+		y = 0
+		cost = 1
+
+		search_filters = {  }
+		completion_reward = {
+			country_event = french_commune_events.1
+		}
+	}
+
+
+	focus = {
+		id = FPC_peoples_to_arms
+		prerequisite = { focus = FPC_declaration_to_the_french_people }
+		relative_position_id = FPC_declaration_to_the_french_people
+
+		available = {
+			has_global_flag = fra_french_revolution
+		}
+
+		bypass = {
+			NOT = {
+				has_global_flag = fra_french_revolution
+			}
+		}
+
+
+		icon = GFX_
+		x = -1
+		y = 1
+		cost = 2
+
+		search_filters = {}
+		completion_reward = {
+			
+		}
+	}
+	focus = {
+		id = FPC_the_call_of_duty
+		prerequisite = { focus = FPC_peoples_to_arms }
+		relative_position_id = FPC_peoples_to_arms
+
+		available = {
+			has_global_flag = fra_french_revolution
+		}
+
+		bypass = {
+			NOT = {
+				has_global_flag = fra_french_revolution
+			}
+		}
+
+
+		icon = GFX_
+		x = -1
+		y = 1
+		cost = 2
+
+		search_filters = {}
+		completion_reward = {
+			
+		}
+	}
+	focus = {
+		id = FPC_sabotage_from_behind
+		prerequisite = { focus = FPC_declaration_to_the_french_people }
+		relative_position_id = FPC_declaration_to_the_french_people
+
+		available = {
+			has_global_flag = fra_french_revolution
+		}
+
+		bypass = {
+			NOT = {
+				has_global_flag = fra_french_revolution
+			}
+		}
+
+
+		icon = GFX_
+		x = 1
+		y = 1
+		cost = 2
+
+		search_filters = {}
+		completion_reward = {
+			
+		}
+	}
+	focus = {
+		id = FPC_just_like_1789
+		prerequisite = { focus = FPC_sabotage_from_behind }
+		relative_position_id = FPC_sabotage_from_behind
+
+		available = {
+			has_global_flag = fra_french_revolution
+		}
+
+		bypass = {
+			NOT = {
+				has_global_flag = fra_french_revolution
+			}
+		}
+
+
+		icon = GFX_
+		x = 1
+		y = 1
+		cost = 2
+
+		search_filters = {}
+		completion_reward = {
+			
+		}
+	}
+	focus = {
+		id = FPC_vive_la_commune
+		prerequisite = { focus = FPC_sabotage_from_behind }
+		prerequisite = { focus = FPC_peoples_to_arms }
+		relative_position_id = FPC_peoples_to_arms
+
+		available = {
+			NOT = {
+				has_global_flag = fra_french_revolution
+			}
+			
+		}
+
+		bypass = {
+			
+		}
+
+
+		icon = GFX_
+		x = 1
+		y = 1
+		cost = 5
+
+		search_filters = {}
+		completion_reward = {
+			country_event = french_commune_events.2
+		}
+	}
+	focus = {
+		id = FPC_restore_order
+		prerequisite = { focus = FPC_vive_la_commune }
+		relative_position_id = FPC_vive_la_commune
+
+		available = {
+			
+		}
+
+		bypass = {
+			
+		}
+
+
+		icon = GFX_
+		x = -1
+		y = 1
+		cost = 8
+
+		search_filters = {}
+		completion_reward = {
+			
+		}
+	}
+	focus = {
+		id = FPC_boost_electoral_campaigns
+		prerequisite = { focus = FPC_vive_la_commune }
+		relative_position_id = FPC_vive_la_commune
+
+		available = {
+			
+		}
+
+		bypass = {
+			
+		}
+
+
+		icon = GFX_
+		x = 1
+		y = 1
+		cost = 5
+
+		search_filters = {}
+		completion_reward = {
+			country_event = french_commune_events.3
+		}
+	}
+	focus = {
+		id = FPC_federative_elections
+		prerequisite = { focus = FPC_restore_order }
+		prerequisite = { focus = FPC_boost_electoral_campaigns }
+		relative_position_id = FPC_boost_electoral_campaigns
+
+		available = {
+			
+		}
+
+		bypass = {
+			
+		}
+
+
+		icon = GFX_
+		x = -1
+		y = 1
+		cost = 10
+
+		search_filters = {}
+		completion_reward = {
+			country_event = french_commune_events.4
+			
+		}
+	}
+	focus = {
+		id = FPC_proudhonists_victory
+		prerequisite = { focus = FPC_federative_elections }
+		relative_position_id = FPC_federative_elections
+
+		available = {
+			has_country_flag = fra_proudhonists_win
+		}
+
+		bypass = {
+			
+		}
+
+
+		icon = GFX_
+		x = -12
+		y = 1
+		cost = 8
+
+		search_filters = {}
+		completion_reward = {
+			country_event = french_commune_events.5
+			custom_effect_tooltip = generic_skip_one_line_tt
+			set_party_name = {
+				ideology = communism
+				long_name = FPC_mouvement_ouvrier_francais_long
+				name = FPC_mouvement_ouvrier_francais
+			}
+			
+		}
+	}
+	focus = {
+		id = FPC_embrace_state_atheism
+		prerequisite = { focus = FPC_proudhonists_victory focus = FPC_internationale_victory focus = FPC_blanquists_victory }
+		relative_position_id = FPC_proudhonists_victory
+
+		available = {
+			
+		}
+
+		bypass = {
+			
+		}
+
+
+		icon = GFX_
+		x = 3
+		y = 1
+		cost = 8
+
+		search_filters = {}
+		completion_reward = {
+			
+		}
+	}
+	focus = {
+		id = FPC_following_the_steps_of_our_father
+		mutually_exclusive = {
+			focus = FPC_following_the_red_virgin
+		}
+		prerequisite = { focus = FPC_proudhonists_victory }
+		relative_position_id = FPC_proudhonists_victory
+
+		available = {
+			always = no
+		}
+
+		bypass = {
+			
+		}
+
+
+		icon = GFX_
+		x = -1
+		y = 1
+		cost = 8
+
+		search_filters = {}
+		completion_reward = {
+			hidden_effect = {
+				retire_country_leader = yes
+			}
+			promote_character = FPC_michel_bakounine
+		}
+	}
+	focus = {
+		id = FPC_following_the_red_virgin
+		mutually_exclusive = {
+			focus = FPC_following_the_steps_of_our_father
+		}
+		prerequisite = { focus = FPC_proudhonists_victory }
+		relative_position_id = FPC_proudhonists_victory
+
+		available = {
+			always = no
+			
+		}
+
+		bypass = {
+			
+		}
+
+
+		icon = GFX_
+		x = 1
+		y = 1
+		cost = 8
+
+		search_filters = {}
+		completion_reward = {
+			hidden_effect = {
+				retire_country_leader = yes
+			}
+			promote_character = FPC_louise_michel
+			
+		}
+	}
+	focus = {
+		id = FPC_liberate_the_belgian_people
+		prerequisite = { focus = FPC_following_the_steps_of_our_father focus = FPC_following_the_red_virgin }
+		relative_position_id = FPC_following_the_steps_of_our_father
+
+		available = {
+			
+		}
+
+		bypass = {
+			
+		}
+
+
+		icon = GFX_
+		x = -1
+		y = 1
+		cost = 8
+
+		search_filters = {}
+		completion_reward = {
+		}
+	}
+	focus = {
+		id = FPC_foment_italophobia
+		prerequisite = { focus = FPC_liberate_the_belgian_people }
+		relative_position_id = FPC_liberate_the_belgian_people
+
+		available = {
+			
+		}
+
+		bypass = {
+			
+		}
+
+
+		icon = GFX_
+		x = -1
+		y = 1
+		cost = 8
+
+		search_filters = {}
+		completion_reward = {
+		}
+	}
+	focus = {
+		id = FPC_social_specialization_reform
+		prerequisite = { focus = FPC_following_the_steps_of_our_father focus = FPC_following_the_red_virgin }
+		relative_position_id = FPC_following_the_steps_of_our_father
+
+		available = {
+			
+		}
+
+		bypass = {
+			
+		}
+
+
+		icon = GFX_
+		x = 1
+		y = 1
+		cost = 8
+
+		search_filters = {}
+		completion_reward = {
+		}
+	}
+	focus = {
+		id = FPC_vigilance_committee_of_women_citizens
+		prerequisite = { focus = FPC_following_the_red_virgin }
+		relative_position_id = FPC_following_the_red_virgin
+
+		available = {
+			
+		}
+
+		bypass = {
+			
+		}
+
+
+		icon = GFX_
+		x = 1
+		y = 1
+		cost = 8
+
+		search_filters = {}
+		completion_reward = {
+			FPC_louise_michel = {
+				swap_country_leader_traits = {
+					remove = lber_fra_the_red_virgin
+					add = lber_fra_the_red_virgin_2
+					ideology = social_anarchism
+				}
+			}
+		}
+	}
+	focus = {
+		id = FPC_cooperate_with_blanquists
+		prerequisite = { focus = FPC_vigilance_committee_of_women_citizens }
+		relative_position_id = FPC_vigilance_committee_of_women_citizens
+
+		available = {
+			
+		}
+
+		bypass = {
+			
+		}
+
+
+		icon = GFX_
+		x = 1
+		y = 1
+		cost = 8
+
+		search_filters = {}
+		completion_reward = {
+		}
+	}
+	focus = {
+		id = FPC_humanity_no_longer_wants_war
+		prerequisite = { focus = FPC_following_the_steps_of_our_father }
+		prerequisite = { focus = FPC_social_specialization_reform }
+		relative_position_id = FPC_social_specialization_reform
+
+		available = {
+			
+		}
+
+		bypass = {
+			
+		}
+
+
+		icon = GFX_
+		x = -1
+		y = 1
+		cost = 8
+
+		search_filters = {}
+		completion_reward = {
+			FPC_michel_bakounine = {
+				swap_country_leader_traits = {
+					remove = lber_fra_the_russian_proudhon
+					add = lber_fra_the_russian_proudhon_2
+					ideology = social_anarchism
+				}
+			}
+		}
+	}
+	focus = {
+		id = FPC_the_great_engine_of_civilization
+		prerequisite = { focus = FPC_vigilance_committee_of_women_citizens }
+		prerequisite = { focus = FPC_social_specialization_reform }
+		relative_position_id = FPC_social_specialization_reform
+
+		available = {
+			
+		}
+
+		bypass = {
+			
+		}
+
+
+		icon = GFX_
+		x = 1
+		y = 1
+		cost = 8
+
+		search_filters = {}
+		completion_reward = {
+			FPC_louise_michel = {
+				swap_country_leader_traits = {
+					remove = lber_fra_the_red_virgin_2
+					add = lber_fra_the_bloodthirsty_she_wolf
+					ideology = social_anarchism
+				}
+			}
+		}
+	}
+	focus = {
+		id = FPC_on_the_federal_principle
+		prerequisite = { focus = FPC_humanity_no_longer_wants_war focus = FPC_the_great_engine_of_civilization }
+		prerequisite = { focus = FPC_foment_italophobia focus = FPC_cooperate_with_blanquists }
+		relative_position_id = FPC_humanity_no_longer_wants_war
+
+		available = {
+			
+		}
+
+		bypass = {
+			
+		}
+
+
+		icon = GFX_
+		x = -1
+		y = 1
+		cost = 8
+
+		search_filters = {}
+		completion_reward = {
+		}
+	}
+	focus = {
+		id = FPC_reconstituting_the_party_of_the_revolution
+		prerequisite = { focus = FPC_humanity_no_longer_wants_war focus = FPC_the_great_engine_of_civilization }
+		prerequisite = { focus = FPC_foment_italophobia focus = FPC_cooperate_with_blanquists }
+		relative_position_id = FPC_humanity_no_longer_wants_war
+
+		available = {
+			
+		}
+
+		bypass = {
+			
+		}
+
+
+		icon = GFX_
+		x = 1
+		y = 1
+		cost = 8
+
+		search_filters = {}
+		completion_reward = {
+		}
+	}
+	focus = {
+		id = FPC_workers_democracy
+		prerequisite = { focus = FPC_humanity_no_longer_wants_war focus = FPC_the_great_engine_of_civilization }
+		prerequisite = { focus = FPC_foment_italophobia focus = FPC_cooperate_with_blanquists }
+		relative_position_id = FPC_humanity_no_longer_wants_war
+
+		available = {
+			
+		}
+
+		bypass = {
+			
+		}
+
+
+		icon = GFX_
+		x = 3
+		y = 1
+		cost = 8
+
+		search_filters = {}
+		completion_reward = {
+		}
+	}
+	focus = {
+		id = FPC_for_a_free_world_from_tyranny
+		prerequisite = { focus = FPC_on_the_federal_principle }
+		prerequisite = { focus = FPC_reconstituting_the_party_of_the_revolution }
+		prerequisite = { focus = FPC_workers_democracy }
+		relative_position_id = FPC_reconstituting_the_party_of_the_revolution
+
+		available = {
+			
+		}
+
+		bypass = {
+			
+		}
+
+
+		icon = GFX_
+		x = 1
+		y = 1
+		cost = 8
+
+		search_filters = {}
+		completion_reward = {
+		}
+	}
+	focus = {
+		id = FPC_libertarian_mutualism
+		prerequisite = { focus = FPC_on_the_federal_principle }
+		prerequisite = { focus = FPC_reconstituting_the_party_of_the_revolution }
+		prerequisite = { focus = FPC_workers_democracy }
+		relative_position_id = FPC_reconstituting_the_party_of_the_revolution
+
+		available = {
+			
+		}
+
+		bypass = {
+			
+		}
+
+
+		icon = GFX_
+		x = -1
+		y = 1
+		cost = 8
+
+		search_filters = {}
+		completion_reward = {
+			FPC_michel_bakounine = {
+				swap_country_leader_traits = {
+					remove = lber_fra_the_russian_proudhon_2
+					add = lber_fra_the_son_of_anarchism
+					ideology = social_anarchism
+				}
+			}
+		}
+	}
+	focus = {
+		id = FPC_liberte
+		prerequisite = { focus = FPC_libertarian_mutualism }
+		prerequisite = { focus = FPC_for_a_free_world_from_tyranny }
+		relative_position_id = FPC_for_a_free_world_from_tyranny
+
+		available = {
+			
+		}
+
+		bypass = {
+			
+		}
+
+
+		icon = GFX_
+		x = -1
+		y = 2
+		cost = 8
+
+		search_filters = {}
+		completion_reward = {
+		}
+	}
+	focus = {
+		id = FPC_collectivization_reform
+		prerequisite = { focus = FPC_internationale_victory focus = FPC_blanquists_victory }
+		relative_position_id = FPC_internationale_victory
+
+		available = {
+			
+		}
+
+		bypass = {
+			
+		}
+
+
+		icon = GFX_
+		x = -3
+		y = 1
+		cost = 8
+
+		search_filters = {}
+		completion_reward = {
+			
+		}
+	}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+	focus = {
+		id = FPC_internationale_victory
+		prerequisite = { focus = FPC_federative_elections }
+		relative_position_id = FPC_federative_elections
+
+		available = {
+			has_country_flag = fra_internationale_win
+		}
+
+		bypass = {
+			
+		}
+
+
+		icon = GFX_
+		x = 0
+		y = 1
+		cost = 8
+
+		search_filters = {}
+		completion_reward = {
+			
+		}
+	}
+	focus = {
+		id = FPC_tolain_is_not_fading_away
+		mutually_exclusive = {
+			focus = FPC_tolain_is_fading_away
+		}
+		prerequisite = { focus = FPC_internationale_victory }
+		relative_position_id = FPC_internationale_victory
+
+		available = {
+		}
+
+		bypass = {
+			
+		}
+
+
+		icon = GFX_
+		x = -1
+		y = 1
+		cost = 8
+
+		search_filters = {}
+		completion_reward = {
+			
+		}
+	}
+	focus = {
+		id = FPC_tolain_is_fading_away
+		mutually_exclusive = {
+			focus = FPC_tolain_is_not_fading_away
+		}
+		prerequisite = { focus = FPC_internationale_victory }
+		relative_position_id = FPC_internationale_victory
+
+		available = {
+		}
+
+		bypass = {
+			
+		}
+
+
+		icon = GFX_
+		x = 1
+		y = 1
+		cost = 8
+
+		search_filters = {}
+		completion_reward = {
+			
+		}
+	}
+	focus = {
+		id = FPC_secure_the_power_struggle
+		prerequisite = { focus = FPC_tolain_is_not_fading_away focus = FPC_tolain_is_fading_away }
+		relative_position_id = FPC_tolain_is_not_fading_away
+
+		available = {
+		}
+
+		bypass = {
+			
+		}
+
+
+		icon = GFX_
+		x = 1
+		y = 1
+		cost = 8
+
+		search_filters = {}
+		completion_reward = {
+			
+		}
+	}
+	focus = {
+		id = FPC_faith_to_the_revolution
+		prerequisite = { focus = FPC_secure_the_power_struggle }
+		relative_position_id = FPC_secure_the_power_struggle
+
+		available = {
+		}
+
+		bypass = {
+			
+		}
+
+
+		icon = GFX_
+		x = -1
+		y = 1
+		cost = 8
+
+		search_filters = {}
+		completion_reward = {
+			
+		}
+	}
+	focus = {
+		id = FPC_the_manifesto_of_the_sixty
+		prerequisite = { focus = FPC_faith_to_the_revolution }
+		relative_position_id = FPC_faith_to_the_revolution
+
+		available = {
+		}
+
+		bypass = {
+			
+		}
+
+
+		icon = GFX_
+		x = -1
+		y = 1
+		cost = 8
+
+		search_filters = {}
+		completion_reward = {
+			
+		}
+	}
+	focus = {
+		id = FPC_embrace_mutualism
+		prerequisite = { focus = FPC_the_manifesto_of_the_sixty }
+		relative_position_id = FPC_the_manifesto_of_the_sixty
+
+		available = {
+		}
+
+		bypass = {
+			
+		}
+
+
+		icon = GFX_
+		x = 0
+		y = 1
+		cost = 8
+
+		search_filters = {}
+		completion_reward = {
+			
+		}
+	}
+	focus = {
+		id = FPC_convene_the_first_internationale
+		prerequisite = { focus = FPC_secure_the_power_struggle }
+		relative_position_id = FPC_secure_the_power_struggle
+
+		available = {
+		}
+
+		bypass = {
+			
+		}
+
+
+		icon = GFX_
+		x = 1
+		y = 1
+		cost = 8
+
+		search_filters = {}
+		completion_reward = {
+			
+		}
+	}
+	focus = {
+		id = FPC_to_fight_against_authoritarianism
+		prerequisite = { focus = FPC_convene_the_first_internationale }
+		relative_position_id = FPC_convene_the_first_internationale
+
+		available = {
+		}
+
+		bypass = {
+			
+		}
+
+
+		icon = GFX_
+		x = 1
+		y = 1
+		cost = 8
+
+		search_filters = {}
+		completion_reward = {
+			
+		}
+	}
+	focus = {
+		id = FPC_grant_foreigners_citizenships
+		prerequisite = { focus = FPC_to_fight_against_authoritarianism }
+		relative_position_id = FPC_to_fight_against_authoritarianism
+
+		available = {
+		}
+
+		bypass = {
+			
+		}
+
+
+		icon = GFX_
+		x = 0
+		y = 1
+		cost = 8
+
+		search_filters = {}
+		completion_reward = {
+			
+		}
+	}
+	focus = {
+		id = FPC_the_socialist_revolution
+		prerequisite = { focus = FPC_faith_to_the_revolution focus = FPC_convene_the_first_internationale }
+		relative_position_id = FPC_convene_the_first_internationale
+
+		available = {
+		}
+
+		bypass = {
+			
+		}
+
+
+		icon = GFX_
+		x = -1
+		y = 1
+		cost = 8
+
+		search_filters = {}
+		completion_reward = {
+			
+		}
+	}
+	focus = {
+		id = FPC_emancipation_of_the_workers
+		prerequisite = { focus = FPC_the_socialist_revolution }
+		relative_position_id = FPC_the_socialist_revolution
+
+		available = {
+		}
+
+		bypass = {
+			
+		}
+
+
+		icon = GFX_
+		x = 0
+		y = 1
+		cost = 8
+
+		search_filters = {}
+		completion_reward = {
+			
+		}
+	}
+	focus = {
+		id = FPC_in_the_name_of_the_people
+		prerequisite = { focus = FPC_emancipation_of_the_workers }
+		prerequisite = { focus = FPC_embrace_mutualism focus = FPC_grant_foreigners_citizenships }
+		relative_position_id = FPC_emancipation_of_the_workers
+
+		available = {
+		}
+
+		bypass = {
+			
+		}
+
+
+		icon = GFX_
+		x = -1
+		y = 1
+		cost = 8
+
+		search_filters = {}
+		completion_reward = {
+			
+		}
+	}
+	focus = {
+		id = FPC_revilitalize_the_federative_army
+		prerequisite = { focus = FPC_emancipation_of_the_workers }
+		prerequisite = { focus = FPC_embrace_mutualism focus = FPC_grant_foreigners_citizenships }
+		relative_position_id = FPC_emancipation_of_the_workers
+
+		available = {
+		}
+
+		bypass = {
+			
+		}
+
+
+		icon = GFX_
+		x = 1
+		y = 1
+		cost = 8
+
+		search_filters = {}
+		completion_reward = {
+			
+		}
+	}
+	focus = {
+		id = FPC_egalite
+		prerequisite = { focus = FPC_revilitalize_the_federative_army }
+		prerequisite = { focus = FPC_in_the_name_of_the_people }
+		relative_position_id = FPC_revilitalize_the_federative_army
+
+		available = {
+		}
+
+		bypass = {
+			
+		}
+
+
+		icon = GFX_
+		x = -1
+		y = 1
+		cost = 8
+
+		search_filters = {}
+		completion_reward = {
+			
+		}
+	}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+	focus = {
+		id = FPC_jacobins_victory
+		prerequisite = { focus = FPC_federative_elections }
+		relative_position_id = FPC_federative_elections
+
+		available = {
+			has_country_flag = fra_jacobins_win
+		}
+
+		bypass = {
+			
+		}
+
+
+		icon = GFX_
+		x = -6
+		y = 1
+		cost = 8
+
+		search_filters = {}
+		completion_reward = {
+			
+		}
+	}
+	focus = {
+		id = FPC_reinstitute_the_montagnard_model
+		prerequisite = { focus = FPC_jacobins_victory }
+		relative_position_id = FPC_jacobins_victory
+
+		available = {
+		}
+
+		bypass = {
+			
+		}
+
+
+		icon = GFX_
+		x = -1
+		y = 1
+		cost = 8
+
+		search_filters = {}
+		completion_reward = {
+			
+		}
+	}
+	focus = {
+		id = FPC_cult_of_robespierre
+		prerequisite = { focus = FPC_jacobins_victory }
+		relative_position_id = FPC_jacobins_victory
+
+		available = {
+		}
+
+		bypass = {
+			
+		}
+
+
+		icon = GFX_
+		x = 1
+		y = 1
+		cost = 8
+
+		search_filters = {}
+		completion_reward = {
+			
+		}
+	}
+	focus = {
+		id = FPC_liquidation_des_factions
+		prerequisite = { focus = FPC_reinstitute_the_montagnard_model }
+		prerequisite = { focus = FPC_cult_of_robespierre }
+		relative_position_id = FPC_cult_of_robespierre
+
+		available = {
+		}
+
+		bypass = {
+			
+		}
+
+
+		icon = GFX_
+		x = -1
+		y = 1
+		cost = 8
+
+		search_filters = {}
+		completion_reward = {
+			
+		}
+	}
+	focus = {
+		id = FPC_revive_the_revolutionary_wars_spirit
+		prerequisite = { focus = FPC_liquidation_des_factions }
+		relative_position_id = FPC_liquidation_des_factions
+
+		available = {
+		}
+
+		bypass = {
+			
+		}
+
+
+		icon = GFX_
+		x = -1
+		y = 1
+		cost = 8
+
+		search_filters = {}
+		completion_reward = {
+			
+		}
+	}
+	focus = {
+		id = FPC_france_only_for_jacobins
+		prerequisite = { focus = FPC_liquidation_des_factions }
+		relative_position_id = FPC_liquidation_des_factions
+
+		available = {
+		}
+
+		bypass = {
+			
+		}
+
+
+		icon = GFX_
+		x = 1
+		y = 1
+		cost = 8
+
+		search_filters = {}
+		completion_reward = {
+			
+		}
+	}
+	focus = {
+		id = FPC_state_of_terror
+		prerequisite = { focus = FPC_france_only_for_jacobins }
+		prerequisite = { focus = FPC_revive_the_revolutionary_wars_spirit }
+		relative_position_id = FPC_france_only_for_jacobins
+
+		available = {
+		}
+
+		bypass = {
+			
+		}
+
+
+		icon = GFX_
+		x = 1
+		y = 1
+		cost = 8
+
+		search_filters = {}
+		completion_reward = {
+			
+		}
+	}
+	focus = {
+		id = FPC_warmonger_thought
+		prerequisite = { focus = FPC_france_only_for_jacobins }
+		prerequisite = { focus = FPC_revive_the_revolutionary_wars_spirit }
+		relative_position_id = FPC_france_only_for_jacobins
+
+		available = {
+		}
+
+		bypass = {
+			
+		}
+
+
+		icon = GFX_
+		x = -1
+		y = 1
+		cost = 8
+
+		search_filters = {}
+		completion_reward = {
+			
+		}
+	}
+	focus = {
+		id = FPC_ultra_militarist_policies
+		prerequisite = { focus = FPC_france_only_for_jacobins }
+		prerequisite = { focus = FPC_revive_the_revolutionary_wars_spirit }
+		relative_position_id = FPC_france_only_for_jacobins
+
+		available = {
+		}
+
+		bypass = {
+			
+		}
+
+
+		icon = GFX_
+		x = -3
+		y = 1
+		cost = 8
+
+		search_filters = {}
+		completion_reward = {
+			
+		}
+	}
+	focus = {
+		id = FPC_strengthen_the_cult_of_robespierre
+		prerequisite = { focus = FPC_ultra_militarist_policies }
+		prerequisite = { focus = FPC_warmonger_thought }
+		prerequisite = { focus = FPC_state_of_terror }
+		relative_position_id = FPC_ultra_militarist_policies
+
+		available = {
+		}
+
+		bypass = {
+			
+		}
+
+
+		icon = GFX_
+		x = 2
+		y = 1
+		cost = 8
+
+		search_filters = {}
+		completion_reward = {
+			
+		}
+	}
+	focus = {
+		id = FPC_reenact_the_levee_en_masse
+		prerequisite = { focus = FPC_strengthen_the_cult_of_robespierre }
+		relative_position_id = FPC_strengthen_the_cult_of_robespierre
+
+		available = {
+		}
+
+		bypass = {
+			
+		}
+
+
+		icon = GFX_
+		x = -1
+		y = 1
+		cost = 8
+
+		search_filters = {}
+		completion_reward = {
+			
+		}
+	}
+	focus = {
+		id = FPC_defenders_of_the_revolution
+		prerequisite = { focus = FPC_strengthen_the_cult_of_robespierre }
+		relative_position_id = FPC_strengthen_the_cult_of_robespierre
+
+		available = {
+		}
+
+		bypass = {
+			
+		}
+
+
+		icon = GFX_
+		x = 1
+		y = 1
+		cost = 8
+
+		search_filters = {}
+		completion_reward = {
+			
+		}
+	}
+	focus = {
+		id = FPC_everyone_hail_our_great_leader_delescluze
+		prerequisite = { focus = FPC_reenact_the_levee_en_masse }
+		prerequisite = { focus = FPC_defenders_of_the_revolution }
+		relative_position_id = FPC_defenders_of_the_revolution
+
+		available = {
+		}
+
+		bypass = {
+			
+		}
+
+
+		icon = GFX_
+		x = -1
+		y = 1
+		cost = 8
+
+		search_filters = {}
+		completion_reward = {
+			
+		}
+	}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+	focus = {
+		id = FPC_blanquists_victory
+		prerequisite = { focus = FPC_federative_elections }
+		relative_position_id = FPC_federative_elections
+
+		available = {
+			has_country_flag = fra_blanquists_win
+		}
+
+		bypass = {
+			
+		}
+
+
+		icon = GFX_
+		x = 5
+		y = 1
+		cost = 8
+
+		search_filters = {}
+		completion_reward = {
+			
+		}
+	}
+	focus = {
+		id = FPC_l_union_sacree
+		prerequisite = { focus = FPC_blanquists_victory focus = FPC_republican_socialists_victory }
+		relative_position_id = FPC_blanquists_victory
+
+		available = {
+		}
+
+		bypass = {
+			
+		}
+
+
+		icon = GFX_
+		x = 2
+		y = 1
+		cost = 8
+
+		search_filters = {}
+		completion_reward = {
+			
+		}
+	}
+	
+	focus = {
+		id = FPC_long_live_the_father_of_the_revolution
+		prerequisite = { focus = FPC_blanquists_victory }
+		relative_position_id = FPC_blanquists_victory
+
+		available = {
+		}
+
+		bypass = {
+			
+		}
+
+
+		icon = GFX_
+		x = 0
+		y = 1
+		cost = 8
+
+		search_filters = {}
+		completion_reward = {
+			
+		}
+	}
+	focus = {
+		id = FPC_the_new_socialist_order
+		prerequisite = { focus = FPC_long_live_the_father_of_the_revolution }
+		relative_position_id = FPC_long_live_the_father_of_the_revolution
+
+		available = {
+		}
+
+		bypass = {
+			
+		}
+
+
+		icon = GFX_
+		x = -1
+		y = 1
+		cost = 8
+
+		search_filters = {}
+		completion_reward = {
+			
+		}
+	}
+	focus = {
+		id = FPC_establish_the_new_socialist_republic
+		prerequisite = { focus = FPC_long_live_the_father_of_the_revolution }
+		prerequisite = { focus = FPC_l_union_sacree }
+		relative_position_id = FPC_long_live_the_father_of_the_revolution
+
+		available = {
+		}
+
+		bypass = {
+			
+		}
+
+
+		icon = GFX_
+		x = 1
+		y = 1
+		cost = 8
+
+		search_filters = {}
+		completion_reward = {
+			
+		}
+	}
+	focus = {
+		id = FPC_revolutionary_patriotism
+		prerequisite = { focus = FPC_establish_the_new_socialist_republic focus = FPC_a_light_shine_of_hope }
+		relative_position_id = FPC_establish_the_new_socialist_republic
+
+		available = {
+		}
+
+		bypass = {
+			
+		}
+
+
+		icon = GFX_
+		x = 1
+		y = 1
+		cost = 8
+
+		search_filters = {}
+		completion_reward = {
+			
+		}
+	}
+	focus = {
+		id = FPC_the_hebertist_thought
+		prerequisite = { focus = FPC_the_new_socialist_order }
+		prerequisite = { focus = FPC_establish_the_new_socialist_republic }
+		relative_position_id = FPC_establish_the_new_socialist_republic
+
+		available = {
+		}
+
+		bypass = {
+			
+		}
+
+
+		icon = GFX_
+		x = -1
+		y = 1
+		cost = 8
+
+		search_filters = {}
+		completion_reward = {
+			
+		}
+	}
+	focus = {
+		id = FPC_egalitarian_communism
+		prerequisite = { focus = FPC_the_hebertist_thought }
+		relative_position_id = FPC_the_hebertist_thought
+
+		available = {
+		}
+
+		bypass = {
+			
+		}
+
+
+		icon = GFX_
+		x = -1
+		y = 1
+		cost = 8
+
+		search_filters = {}
+		completion_reward = {
+			
+		}
+	}
+	focus = {
+		id = FPC_blanquist_doctrine_the_insurrection
+		prerequisite = { focus = FPC_revolutionary_patriotism }
+		prerequisite = { focus = FPC_the_hebertist_thought }
+		relative_position_id = FPC_the_hebertist_thought
+
+		available = {
+		}
+
+		bypass = {
+			
+		}
+
+
+		icon = GFX_
+		x = 1
+		y = 1
+		cost = 8
+
+		search_filters = {}
+		completion_reward = {
+			
+		}
+	}
+	focus = {
+		id = FPC_neither_gods_nor_masters
+		prerequisite = { focus = FPC_egalitarian_communism }
+		prerequisite = { focus = FPC_blanquist_doctrine_the_insurrection }
+		relative_position_id = FPC_blanquist_doctrine_the_insurrection
+
+		available = {
+		}
+
+		bypass = {
+			
+		}
+
+
+		icon = GFX_
+		x = -1
+		y = 1
+		cost = 8
+
+		search_filters = {}
+		completion_reward = {
+			
+		}
+	}
+	focus = {
+		id = FPC_emphasize_the_blanquist_revolutionary_spirit
+		prerequisite = { focus = FPC_neither_gods_nor_masters }
+		relative_position_id = FPC_neither_gods_nor_masters
+
+		available = {
+		}
+
+		bypass = {
+			
+		}
+
+
+		icon = GFX_
+		x = 1
+		y = 1
+		cost = 8
+
+		search_filters = {}
+		completion_reward = {
+			
+		}
+	}
+	focus = {
+		id = FPC_la_patrie_en_danger
+		prerequisite = { focus = FPC_revolutionary_patriotism }
+		relative_position_id = FPC_revolutionary_patriotism
+
+		available = {
+		}
+
+		bypass = {
+			
+		}
+
+
+		icon = GFX_
+		x = 1
+		y = 1
+		cost = 8
+
+		search_filters = {}
+		completion_reward = {
+			
+		}
+	}
+
+
+
+
+
+
+
+
+
+
+	focus = {
+		id = FPC_republican_socialists_victory
+		prerequisite = { focus = FPC_federative_elections }
+		relative_position_id = FPC_federative_elections
+
+		available = {
+			has_country_flag = fra_rep_socialists_win
+		}
+
+		bypass = {
+			
+		}
+
+
+		icon = GFX_
+		x = 10
+		y = 1
+		cost = 8
+
+		search_filters = {}
+		completion_reward = {
+			
+		}
+	}
+	focus = {
+		id = FPC_unholy_alliance
+		prerequisite = { focus = FPC_republican_socialists_victory }
+		relative_position_id = FPC_republican_socialists_victory
+
+		available = {
+		}
+
+		bypass = {
+			
+		}
+
+
+		icon = GFX_
+		x = -1
+		y = 1
+		cost = 8
+
+		search_filters = {}
+		completion_reward = {
+			
+		}
+	}
+	focus = {
+		id = FPC_secure_the_radical_party
+		prerequisite = { focus = FPC_republican_socialists_victory }
+		relative_position_id = FPC_republican_socialists_victory
+
+		available = {
+		}
+
+		bypass = {
+			
+		}
+
+
+		icon = GFX_
+		x = 1
+		y = 1
+		cost = 8
+
+		search_filters = {}
+		completion_reward = {
+			
+		}
+	}
+	focus = {
+		id = FPC_a_light_shine_of_hope
+		prerequisite = { focus = FPC_unholy_alliance }
+		prerequisite = { focus = FPC_l_union_sacree }
+		relative_position_id = FPC_unholy_alliance
+
+		available = {
+		}
+
+		bypass = {
+			
+		}
+
+
+		icon = GFX_
+		x = -1
+		y = 1
+		cost = 8
+
+		search_filters = {}
+		completion_reward = {
+			
+		}
+	}
+	focus = {
+		id = FPC_the_romanticist_secures_power
+		prerequisite = { focus = FPC_secure_the_radical_party }
+		prerequisite = { focus = FPC_unholy_alliance }
+		relative_position_id = FPC_secure_the_radical_party
+
+		available = {
+		}
+
+		bypass = {
+			
+		}
+
+
+		icon = GFX_
+		x = -1
+		y = 1
+		cost = 8
+
+		search_filters = {}
+		completion_reward = {
+			
+		}
+	}
+	focus = {
+		id = FPC_return_to_the_old_roots_with_new_ways
+		mutually_exclusive = {
+			focus = FPC_socialist_republic_constitution
+		}
+		prerequisite = { focus = FPC_the_romanticist_secures_power }
+		relative_position_id = FPC_the_romanticist_secures_power
+
+		available = {
+		}
+
+		bypass = {
+			
+		}
+
+
+		icon = GFX_
+		x = -1
+		y = 1
+		cost = 8
+
+		search_filters = {}
+		completion_reward = {
+			
+		}
+	}
+	focus = {
+		id = FPC_socialist_republic_constitution
+		mutually_exclusive = {
+			focus = FPC_return_to_the_old_roots_with_new_ways
+		}
+		prerequisite = { focus = FPC_the_romanticist_secures_power focus = FPC_blanc_secures_power }
+		relative_position_id = FPC_the_romanticist_secures_power
+
+		available = {
+		}
+
+		bypass = {
+			
+		}
+
+
+		icon = GFX_
+		x = 1
+		y = 1
+		cost = 8
+
+		search_filters = {}
+		completion_reward = {
+			
+		}
+	}
+	focus = {
+		id = FPC_the_fight_against_poverty
+		prerequisite = { focus = FPC_return_to_the_old_roots_with_new_ways focus = FPC_socialist_republic_constitution }
+		relative_position_id = FPC_socialist_republic_constitution
+
+		available = {
+			has_completed_focus = FPC_the_romanticist_secures_power
+		}
+
+		bypass = {
+			
+		}
+
+
+		icon = GFX_
+		x = -1
+		y = 1
+		cost = 8
+
+		search_filters = {}
+		completion_reward = {
+			
+		}
+	}
+	focus = {
+		id = FPC_grant_women_rights
+		prerequisite = { focus = FPC_the_fight_against_poverty }
+		relative_position_id = FPC_the_fight_against_poverty
+
+		available = {
+		}
+
+		bypass = {
+			
+		}
+
+
+		icon = GFX_
+		x = 0
+		y = 1
+		cost = 8
+
+		search_filters = {}
+		completion_reward = {
+			
+		}
+	}
+	focus = {
+		id = FPC_hugos_speech
+		prerequisite = { focus = FPC_the_fight_against_poverty }
+		relative_position_id = FPC_the_fight_against_poverty
+
+		available = {
+		}
+
+		bypass = {
+			
+		}
+
+
+		icon = GFX_
+		x = -2
+		y = 1
+		cost = 8
+
+		search_filters = {}
+		completion_reward = {
+			
+		}
+	}
+	focus = {
+		id = FPC_dreams_of_a_united_europe
+		prerequisite = { focus = FPC_hugos_speech }
+		prerequisite = { focus = FPC_grant_women_rights }
+		relative_position_id = FPC_hugos_speech
+
+		available = {
+		}
+
+		bypass = {
+			
+		}
+
+
+		icon = GFX_
+		x = 1
+		y = 1
+		cost = 8
+
+		search_filters = {}
+		completion_reward = {
+			
+		}
+	}
+	focus = {
+		id = FPC_blanc_secures_power
+		prerequisite = { focus = FPC_secure_the_radical_party }
+		relative_position_id = FPC_secure_the_radical_party
+
+		available = {
+		}
+
+		bypass = {
+			
+		}
+
+
+		icon = GFX_
+		x = 1
+		y = 1
+		cost = 8
+
+		search_filters = {}
+		completion_reward = {
+			
+		}
+	}
+	
+	focus = {
+		id = FPC_ateliers_sociaux_project
+		prerequisite = { focus = FPC_blanc_secures_power }
+		relative_position_id = FPC_blanc_secures_power
+
+		available = {
+		}
+
+		bypass = {
+			
+		}
+
+
+		icon = GFX_
+		x = 1
+		y = 1
+		cost = 8
+
+		search_filters = {}
+		completion_reward = {
+			
+		}
+	}
+	focus = {
+		id = FPC_work_morality_democracy
+		prerequisite = { focus = FPC_socialist_republic_constitution }
+		prerequisite = { focus = FPC_ateliers_sociaux_project }
+		relative_position_id = FPC_ateliers_sociaux_project
+
+		available = {
+		}
+
+		bypass = {
+			
+		}
+
+
+		icon = GFX_
+		x = -1
+		y = 1
+		cost = 8
+
+		search_filters = {}
+		completion_reward = {
+			
+		}
+	}
+	focus = {
+		id = FPC_the_laissez_faire_approach
+		prerequisite = { focus = FPC_socialist_republic_constitution }
+		prerequisite = { focus = FPC_ateliers_sociaux_project }
+		relative_position_id = FPC_ateliers_sociaux_project
+
+		available = {
+		}
+
+		bypass = {
+			
+		}
+
+
+		icon = GFX_
+		x = 1
+		y = 1
+		cost = 8
+
+		search_filters = {}
+		completion_reward = {
+			
+		}
+	}
+	focus = {
+		id = FPC_according_to_their_ability
+		prerequisite = { focus = FPC_work_morality_democracy }
+		prerequisite = { focus = FPC_the_laissez_faire_approach }
+		relative_position_id = FPC_the_laissez_faire_approach
+
+		available = {
+		}
+
+		bypass = {
+			
+		}
+
+
+		icon = GFX_
+		x = -2
+		y = 1
+		cost = 8
+
+		search_filters = {}
+		completion_reward = {
+			
+		}
+	}
+	focus = {
+		id = FPC_according_to_their_needs
+		prerequisite = { focus = FPC_work_morality_democracy }
+		prerequisite = { focus = FPC_the_laissez_faire_approach }
+		relative_position_id = FPC_the_laissez_faire_approach
+
+		available = {
+			has_completed_focus = FPC_according_to_their_ability
+		}
+
+		bypass = {
+			
+		}
+
+
+		icon = GFX_
+		x = 0
+		y = 1
+		cost = 8
+
+		search_filters = {}
+		completion_reward = {
+			
+		}
+	}
+	focus = {
+		id = FPC_the_moral_revolution
+		prerequisite = { focus = FPC_according_to_their_ability }
+		prerequisite = { focus = FPC_according_to_their_needs }
+		relative_position_id = FPC_according_to_their_needs
+
+		available = {
+			
+		}
+
+		bypass = {
+			
+		}
+
+
+		icon = GFX_
+		x = -1
+		y = 1
+		cost = 8
+
+		search_filters = {}
+		completion_reward = {
+			
+		}
+	}
+	focus = {
+		id = FPC_fraternite
+		prerequisite = { focus = FPC_emphasize_the_blanquist_revolutionary_spirit focus = FPC_dreams_of_a_united_europe focus = FPC_the_moral_revolution }
+		relative_position_id = FPC_emphasize_the_blanquist_revolutionary_spirit
+
+		available = {
+			
+		}
+
+		bypass = {
+			
+		}
+
+
+		icon = GFX_
+		x = 3
+		y = 1
+		cost = 8
+
+		search_filters = {}
+		completion_reward = {
+			
+		}
+	}
+	focus = {
+		id = FPC_spark_the_new_revolutionary_wars
+		prerequisite = { focus = FPC_liberte focus = FPC_everyone_hail_our_great_leader_delescluze focus = FPC_egalite focus = FPC_fraternite }
+		relative_position_id = FPC_egalite
+
+		available = {
+			
+		}
+
+		bypass = {
+			
+		}
+
+
+		icon = GFX_
+		x = 0
+		y = 1
+		cost = 8
+
+		search_filters = {}
+		completion_reward = {
+			
+		}
+	}
+	focus = {
+		id = FPC_liberators_of_the_workers
+		prerequisite = { focus = FPC_spark_the_new_revolutionary_wars }
+		relative_position_id = FPC_spark_the_new_revolutionary_wars
+
+		available = {
+			
+		}
+
+		bypass = {
+			
+		}
+
+
+		icon = GFX_
+		x = 0
+		y = 1
+		cost = 8
+
+		search_filters = {}
+		completion_reward = {
+			
+		}
+	}
+	focus = {
+		id = FPC_fundings_to_revolutionary_movements
+		prerequisite = { focus = FPC_liberators_of_the_workers }
+		relative_position_id = FPC_liberators_of_the_workers
+
+		available = {
+			
+		}
+
+		bypass = {
+			
+		}
+
+
+		icon = GFX_
+		x = -1
+		y = 1
+		cost = 8
+
+		search_filters = {}
+		completion_reward = {
+			
+		}
+	}
+	focus = {
+		id = FPC_propagandize_in_oppresive_countries
+		prerequisite = { focus = FPC_liberators_of_the_workers }
+		relative_position_id = FPC_liberators_of_the_workers
+
+		available = {
+			
+		}
+
+		bypass = {
+			
+		}
+
+
+		icon = GFX_
+		x = 1
+		y = 1
+		cost = 8
+
+		search_filters = {}
+		completion_reward = {
+			
+		}
+	}
+	focus = {
+		id = FPC_une_derniere_fois_pour_noutre_revolution
+		prerequisite = { focus = FPC_fundings_to_revolutionary_movements }
+		prerequisite = { focus = FPC_propagandize_in_oppresive_countries }
+		relative_position_id = FPC_propagandize_in_oppresive_countries
+
+		available = {
+			
+		}
+
+		bypass = {
+			
+		}
+
+
+		icon = GFX_
+		x = -1
+		y = 1
+		cost = 8
+
+		search_filters = {}
+		completion_reward = {
+			
+		}
+	}
+}
