@@ -5273,6 +5273,43 @@ FRA_france_debug_stuff_cat = {
 			clr_country_flag = fra_opposition_fights_military_reforms
 		} 
 	}
+	FRA_debug_make_france_commune = {
+
+		icon = GFX_decision_gre_paying_ifc_debt
+	
+		allowed = {
+			tag = FRA
+		}
+
+		available = {
+			#has_completed_focus = SPA_preparatives_for_new_offensives
+			
+		} 
+
+		visible = { 
+			has_debug = yes
+			#has_completed_focus = SPA_preparatives_for_new_offensives
+			
+		}
+
+		fire_only_once = no
+		
+		complete_effect = {
+			FPC = {
+				annex_country = {
+					target = FRA
+					transfer_troops = yes
+				}
+			}
+			every_core_state = {
+				limit = {
+					is_core_of = FRA
+				}
+				add_core_of = FPC
+			}
+			FPC = { change_tag_from = FRA }
+		} 
+	}
 }
 FRA_bop_blue_bonapartistes_category = {
 
