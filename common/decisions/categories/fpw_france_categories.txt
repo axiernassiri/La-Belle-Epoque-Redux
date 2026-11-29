@@ -110,16 +110,25 @@ FRA_france_debug_stuff_cat = {
 	}
 }
 
-FRA_bop_blue_bonapartistes_category = {
+FPC_restoring_the_order_cat = {
 
 	icon = GFX_decision_category_gre_paying_ifc_debt
 	priority = 1500
 	allowed = {
-		tag = FRA
+		tag = FPC
 	}
 	visible = {
-		has_completed_focus = FRA_rally_of_the_blue_bonapartistes
-		NOT = { has_global_flag = fra_french_revolution }
-		NOT = { has_global_flag = fra_french_revolution_over }
+		has_completed_focus = FPC_restore_order
+	}
+}
+FPC_economic_recovery_cat = {
+
+	icon = GFX_decision_category_gre_paying_ifc_debt
+	priority = 1500
+	allowed = {
+		tag = FPC
+	}
+	visible = {
+		has_completed_focus = FPC_vive_la_commune
 	}
 }

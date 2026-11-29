@@ -1,0 +1,75 @@
+fleet = {
+    name = "Marine impériale - Escadre de la Méditerranée"
+    # Replace with the land province ID of Toulon in your map.
+    naval_base = 735
+
+    task_force = {
+        name = "Division cuirassée - Toulon"
+        # Replace with a sea province adjacent to Toulon.
+        location = 1
+
+        # First ironclad frigates and ram ships.
+        ship = {
+            name = "Gloire"
+            definition = battleship
+            equipment = { amount = 1 owner = FRA }
+        }
+        ship = {
+            name = "Invincible"
+            definition = battleship
+            equipment = { amount = 1 owner = FRA }
+        }
+        ship = {
+            name = "Couronne"
+            definition = battleship
+            equipment = { amount = 1 owner = FRA }
+        }
+        ship = {
+            name = "Normandie"
+            definition = battleship
+            equipment = { amount = 1 owner = FRA }
+        }
+        ship = {
+            name = "Magenta"
+            definition = battleship
+            equipment = { amount = 1 owner = FRA }
+        }
+        ship = {
+            name = "Solferino"
+            definition = battleship
+            equipment = { amount = 1 owner = FRA }
+        }
+    }
+
+    task_force = {
+        name = "Division cuirassée - Réserve"
+        # Replace with a sea province adjacent to Toulon.
+        location = 1
+
+        ship = {
+            name = "Provence"
+            definition = battleship
+            equipment = { amount = 1 owner = FRA }
+        }
+        ship = {
+            name = "Flandre"
+            definition = battleship
+            equipment = { amount = 1 owner = FRA }
+        }
+        ship = {
+            name = "Savoie"
+            definition = battleship
+            equipment = { amount = 1 owner = FRA }
+        }
+        ship = {
+            name = "Magnanime"
+            definition = battleship
+            equipment = { amount = 1 owner = FRA }
+        }
+        ship = {
+            name = "Héroïne"
+            definition = battleship
+            equipment = { amount = 1 owner = FRA }
+        }
+    }
+}

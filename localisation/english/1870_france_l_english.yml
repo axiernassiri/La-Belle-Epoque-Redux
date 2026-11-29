@@ -672,7 +672,7 @@ fra_supply_polish_kingdom_tt: "When we enter at war with the [SOV.GetFlag]§YRus
 FRA_european_threat: "European Threat"
 FRA_reestablished_the_continental_system: "Reestablished the Continental System"
 
-
+FPC_restore_order_in_the_state: "Restore Order in [From.GetName]"
 
 # TECH STUFF LOC
 

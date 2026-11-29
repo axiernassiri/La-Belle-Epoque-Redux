@@ -5570,3 +5570,109 @@ FRA_bop_blue_bonapartistes_category = {
 		}
 	}
 }
+
+
+
+
+
+
+
+
+FPC_economic_recovery_cat = {
+
+	FPC_ = {
+
+		icon = GFX_decision_gre_paying_ifc_debt
+	
+		allowed = {
+			tag = FPC
+		}
+
+		available = {
+			#has_completed_focus = SPA_preparatives_for_new_offensives
+			
+		} 
+
+		visible = { 
+			#has_completed_focus = SPA_preparatives_for_new_offensives
+			
+		}
+
+		fire_only_once = yes
+
+		cost = 35
+		
+		complete_effect = {
+		}
+	}
+}
+
+
+
+
+
+
+
+
+
+
+
+
+FPC_restoring_the_order_cat = {
+
+	
+FPC_restore_order_in_the_state = {
+
+		icon = generic_civil_support
+
+		available = {
+			FROM = {
+				compliance > 30
+			}
+			has_equipment = {
+			    infantry_equipment > 1200
+			}
+		}
+
+		state_target = yes
+
+		targets = { 14 30 15 24 23 33 25 19 806 31 26 22 20 27 785 974 29 18 972 971 975 976 28 17 32 735 851 21 1 973 }
+
+		target_trigger = {
+			has_completed_focus = FPC_restore_order
+			FROM = {
+				is_owned_by = ROOT
+				NOT = {
+					is_core_of = ROOT
+				}
+			}
+		}
+
+		cost = 40
+
+		fire_only_once = yes
+
+		days_remove = 60
+
+		modifier = {
+			weekly_manpower = -300
+		}
+
+		visible = {
+			has_completed_focus = FPC_restore_order
+		}
+
+		complete_effect = {
+			add_equipment_to_stockpile = {
+			    type = infantry_equipment
+			    amount = -1200
+			}
+		}
+
+		remove_effect = {
+			FROM = {
+				add_core_of = ROOT
+			}
+		}
+	}
+}

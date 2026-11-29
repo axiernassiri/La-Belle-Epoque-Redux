@@ -1,5 +1,6 @@
 capital = 16
 oob = "FRA_1866"
+set_naval_oob = "FRA_1866_naval"
 
 set_country_flag = fra_opposition_fights_military_reforms
 
