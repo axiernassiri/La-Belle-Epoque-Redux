@@ -587,7 +587,7 @@
  
  AUS_galician_name_text: "Galicians"
  AUS_galician_attitude_tt: "[AUS_get_galician_attitude_tt]"
- AUS-galicia_attitude_germanified_tt: "§YGermanified Galicia§! \nConsumer Goods Factories Factor: §Y-20.0%§! \nStability: §G+20.00%§! \nConstruction Speed: §G+25.00%§!"
+ AUS_galicia_attitude_germanified_tt: "§YGermanified Galicia§! \nConsumer Goods Factories Factor: §Y-20.0%§! \nStability: §G+20.00%§! \nConstruction Speed: §G+25.00%§!"
  AUS_galicia_attitude_loyal_tt: "§YLoyal Galicia§! \nConsumer Goods Factories Factor: §Y-10.0%§! \nStability: §G+10.00%§! \nConstruction Speed: §G+15.00%§!"
  AUS_galicia_attitude_friendly_tt: "§YFriendly Galicia§! \nConsumer Goods Factories Factor: §Y5.0%§! \nStability: §G+5.00%§! \nConstruction Speed: §G+5.00%§!"
  AUS_galicia_attitude_neutral_tt: "§YNeutral Galicia§! \nConsumer Goods Factories Factor: §Y10.0%§! \nStability: §R-5.00%§! \nConstruction Speed: §R-10.00%§!"
@@ -757,8 +757,12 @@
  fpw_austria.42.t: "Russia Surrenders"
  fpw_austria.42.d: "The Tsar has asked for peace. Volhynia and Podolia are now part of the Empire, Ukraine has been freed under our protection, and the peoples of the Caucasus have their independence. Russia's ambitions in Europe are finished."
  fpw_austria.42.a: "The giant has fallen."
+ fpw_austria.43.t: "Rhine in Chaos"
+ fpw_austria.43.d: ""
+ fpw_austria.43.a: "All is failing."
 
 #trigger tooltips (Germanification)
+ AUS_all_illyria_cored_tt: "Every §YIllyrian§! state we own is an §YAustrian core§!."
  AUS_all_hungary_cored_tt: "Every §YHungarian§! state we own is an §YAustrian core§!."
  AUS_all_balkans_cored_tt: "Every §YBalkan§! state (Serbian, Bulgarian, Croatian, Bosnian, Greek, Albanian and Romanian cores) is an §YAustrian core§!."
 
@@ -783,3 +787,14 @@
  AUS_rebellous_people_of_the_caucasus_summary_tt: "§YWe arm the peoples of the Caucasus.§!\nThey will rise up against Russia as soon as our war starts."
  AUS_slay_the_orthodox_giant_summary_tt: "§RWe go to war with Russia.§!\nOur allies join us, and when the Tsar capitulates, a scripted peace frees Ukraine and the Caucasus."
  AUS_victory_over_russia_summary_tt: "§YRussia has been defeated.§!\nWe gain the §YThe Giant Slain§! national spirit, political power and army experience."
+
+
+ # modifier tooltips
+ aus_ethnicities_question_tt: "This spirit will be removed when the matter of ethnicities is resolved."
+
+#Italian war capture focus triggers
+ AUS_capture_of_genoa_trigger_tt: "Completes automatically when we §Ycontrol Genova§! during the war with [ITA.GetNameDef]."
+ AUS_capture_of_naples_trigger_tt: "Completes automatically when we §Ycontrol Napoli§! during the war with [ITA.GetNameDef]."
+ AUS_capture_of_sardinia_trigger_tt: "Completes automatically when we §Ycontrol Cagliari§! during the war with [ITA.GetNameDef]."
+ AUS_capture_of_sicily_trigger_tt: "Completes automatically when we §Ycontrol Palermo§! during the war with [ITA.GetNameDef]."
+ AUS_capture_of_florence_trigger_tt: "Completes automatically when we §Ycontrol Firenze§! during the war with [ITA.GetNameDef]."

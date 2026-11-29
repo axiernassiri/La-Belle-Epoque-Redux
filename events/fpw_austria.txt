@@ -1220,3 +1220,33 @@ country_event = {
 		complete_national_focus = AUS_victory_over_russia
 	}
 }
+
+### Rhineland Demobilization, strikes in the rhineland caused by austrian instigation
+country_event = {
+	id = fpw_austria.43
+	title = fpw_austria.43.t
+	desc = fpw_austria.43.d
+	picture = GFX_report_event_gathering_protest
+	is_triggered_only = yes
+	fire_only_once = yes
+
+	option = {
+		name = fpw_austria.43.a
+		ai_chance = { factor = 100 }
+		42 = {
+				set_demilitarized_zone = yes
+		}
+		1963 = {
+			set_demilitarized_zone = yes
+		}
+		51 = {
+			set_demilitarized_zone = yes
+		}
+		981 = {
+			set_demilitarized_zone = yes
+		}
+		57 = {
+			set_demilitarized_zone = yes
+		}
+	}
+}

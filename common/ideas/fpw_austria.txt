@@ -230,6 +230,14 @@ ideas = {
 				political_power_factor = 0.10
             }
 		}
+		AUS_ethnicities_question = {
+			#picture = AUS_empire_restored
+			modifier = {
+				custom_modifier_tooltip = aus_ethnicities_question_tt
+				political_power_factor = 0.25
+				stability_factor = -0.10
+            }
+		}
 	}
 
 	hidden_ideas = {
