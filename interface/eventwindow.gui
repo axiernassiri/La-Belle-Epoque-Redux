@@ -46,7 +46,7 @@ guiTypes = {
 
 			buttonType = {
 				name = "btn_minimize"
-				position = {x=16 y=48}
+				position = {x=10 y=45}
 				spriteType = "GFX_event_button_minimize"
 				clicksound = click_default
 				pdx_tooltip = "MINIMIZE_EVENT"
@@ -107,7 +107,7 @@ guiTypes = {
 			iconType = {
 				name ="event_pic_clip"
 				spriteType = "GFX_event_pic_clip"
-				position = { x = 0 y = 161 }
+				position = { x = -3 y = 35 }
 				Orientation = "UPPER_LEFT"
 			}
 
@@ -368,7 +368,7 @@ guiTypes = {
 
 			buttonType = {
 				name = "btn_minimize"
-				position = {x=16 y=48}
+				position = {x=10 y=45}
 				spriteType = "GFX_event_button_minimize"
 				clicksound = click_default
 			}
@@ -529,11 +529,11 @@ guiTypes = {
 			instantTextBoxType = {
 				name = "Description"
 				scrollbarType = standardtext_slider
-				position = { x = 57 y = 170 }
+				position = { x = 39 y = 170 }
 				font = "hoi4_typewriter16"
 				borderSize = {x = 0 y = 0}
 				text = "Long text here!"
-				maxWidth = 400
+				maxWidth = 460
 				maxHeight = 230
 				format = left
 			}
@@ -570,9 +570,9 @@ guiTypes = {
 
 		instantTextBoxType = {
 			name = "Name"
-			position = { x = 26 y = 2 }
-			font = "hoi_18mbs"
-			maxWidth = 298
+			position = { x = 5 y = 0 }
+			font = "hoi_20bs"
+			maxWidth = 340
 			maxHeight = 40
 			format = center
 			vertical_alignment = center
