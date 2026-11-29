@@ -2126,7 +2126,7 @@ FRA_preparatives_for_the_revolution_cat = {
 							producer = FRA
 						}
 						add_equipment_to_stockpile = {
-							type = fpw_cannon_artillery
+							type = fpw_cannon_artillery_equipment
 							amount = 550
 							producer = FRA
 						}
@@ -2419,7 +2419,7 @@ FRA_preparatives_for_the_revolution_cat = {
 						producer = FRA
 					}
 					add_equipment_to_stockpile = {
-						type = fpw_cannon_artillery
+						type = fpw_cannon_artillery_equipment
 						amount = 550
 						producer = FRA
 					}

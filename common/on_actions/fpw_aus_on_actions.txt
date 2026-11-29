@@ -134,4 +134,55 @@ on_actions = {
 			}
 		}
 	}
+
+	### alt-history Italian war: capturing the key cities completes the capture focuses
+	on_daily_AUS = {
+		effect = {
+			if = {
+				limit = {
+					has_completed_focus = AUS_to_secure_italy
+					NOT = { has_completed_focus = AUS_capture_of_genoa }
+					has_war_with = ITA
+					controls_province = 6788
+				}
+				complete_national_focus = AUS_capture_of_genoa
+			}
+			if = {
+				limit = {
+					has_completed_focus = AUS_to_secure_italy
+					NOT = { has_completed_focus = AUS_capture_of_naples }
+					has_war_with = ITA
+					controls_province = 819
+				}
+				complete_national_focus = AUS_capture_of_naples
+			}
+			if = {
+				limit = {
+					has_completed_focus = AUS_to_secure_italy
+					NOT = { has_completed_focus = AUS_capture_of_sardinia }
+					has_war_with = ITA
+					controls_province = 11773
+				}
+				complete_national_focus = AUS_capture_of_sardinia
+			}
+			if = {
+				limit = {
+					has_completed_focus = AUS_to_secure_italy
+					NOT = { has_completed_focus = AUS_capture_of_sicily }
+					has_war_with = ITA
+					controls_province = 10074
+				}
+				complete_national_focus = AUS_capture_of_sicily
+			}
+			if = {
+				limit = {
+					has_completed_focus = AUS_to_secure_italy
+					NOT = { has_completed_focus = AUS_capture_of_florence }
+					has_war_with = ITA
+					controls_province = 9907
+				}
+				complete_national_focus = AUS_capture_of_florence
+			}
+		}
+	}
 }

@@ -1437,7 +1437,7 @@
 		}
 		completion_reward = {
 			add_ideas = fpw_austria_reigns_supreme
-			if {
+			if = {
 				limit = {
 					has_completed_focus = AUS_pursue_lost_italian_ambitions
 				}
@@ -1446,7 +1446,7 @@
 					type = annex_everything
 				}
 			}
-			if {
+			if = {
 				limit = {
 					has_completed_focus = AUS_avenge_the_bruderkrieg
 				}
@@ -2248,7 +2248,10 @@
 		relative_position_id = AUS_great_humiliation
 		cost = 5
 		available = {
-			has_completed_focus = AUS_reform_the_army
+			OR = {
+				has_completed_focus = AUS_victory_over_prussia
+				has_completed_focus = AUS_reform_the_army
+			}
 		}
 		completion_reward = {
 			army_experience = 25
@@ -2539,7 +2542,11 @@
 		relative_position_id = AUS_army_reforms_begin
 		cost = 5
 		available = {
-			has_completed_focus = AUS_push_for_reforms
+			OR = {
+				has_completed_focus = AUS_push_for_reforms
+				has_completed_focus = AUS_victory_over_prussia
+			}
+			
 		}
 		completion_reward = {
 			add_political_power = 25
@@ -3001,20 +3008,8 @@
 		}
 		completion_reward = {
 			### demilitarizes rhineland states
-			42 = {
-				set_demilitarized_zone = yes
-			}
-			1963 = {
-				set_demilitarized_zone = yes
-			}
-			51 = {
-				set_demilitarized_zone = yes
-			}
-			981 = {
-				set_demilitarized_zone = yes
-			}
-			57 = {
-				set_demilitarized_zone = yes
+			PRS = {
+				country_event = fpw_austria.43
 			}
 		}
 	}
@@ -3951,7 +3946,7 @@
 		id = AUS_to_secure_italy
 		#icon = GFX_focus_generic_coal_mining
 		x = 0
-		y = 3
+		y = 4
 		relative_position_id = AUS_riches_of_venice
 		cost = 1
 		prerequisite = { focus = AUS_raid_border_states }
@@ -3991,13 +3986,16 @@
 		id = AUS_capture_of_genoa
 		#icon = GFX_focus_generic_coal_mining
 		x = -4
-		y = 4
-		relative_position_id = AUS_riches_of_venice
+		y = 1
+		relative_position_id = AUS_to_secure_italy
 		cost = 1
 		prerequisite = { focus = AUS_to_secure_italy }
 		available = {
-			### triggers when you capture the city
-			always = no
+			### triggers when you capture the city (on_daily_AUS in fpw_aus_on_actions.txt)
+			custom_trigger_tooltip = {
+				tooltip = AUS_capture_of_genoa_trigger_tt
+				always = no
+			}
 		}
 		completion_reward = {
 			### gives an idea that gives you buffs for the duration of the war and will buff the italy secured national spirit 
@@ -4029,13 +4027,16 @@
 		id = AUS_capture_of_naples
 		#icon = GFX_focus_generic_coal_mining
 		x = -2
-		y = 4
-		relative_position_id = AUS_riches_of_venice
+		y = 1
+		relative_position_id = AUS_to_secure_italy
 		cost = 1
 		prerequisite = { focus = AUS_to_secure_italy }
 		available = {
-			### triggers when you capture the city
-			always = no
+			### triggers when you capture the city (on_daily_AUS in fpw_aus_on_actions.txt)
+			custom_trigger_tooltip = {
+				tooltip = AUS_capture_of_naples_trigger_tt
+				always = no
+			}
 		}
 		completion_reward = {
 			### gives an idea that gives you buffs for the duration of the war and will buff the italy secured national spirit 
@@ -4067,13 +4068,16 @@
 		id = AUS_capture_of_sardinia
 		#icon = GFX_focus_generic_coal_mining
 		x = 0
-		y = 4
-		relative_position_id = AUS_riches_of_venice
+		y = 1
+		relative_position_id = AUS_to_secure_italy
 		cost = 1
 		prerequisite = { focus = AUS_to_secure_italy }
 		available = {
-			### triggers when you capture the city
-			always = no
+			### triggers when you capture the city (on_daily_AUS in fpw_aus_on_actions.txt)
+			custom_trigger_tooltip = {
+				tooltip = AUS_capture_of_sardinia_trigger_tt
+				always = no
+			}
 		}
 		completion_reward = {
 			### gives an idea that gives you buffs for the duration of the war and will buff the italy secured national spirit 
@@ -4105,13 +4109,16 @@
 		id = AUS_capture_of_sicily
 		#icon = GFX_focus_generic_coal_mining
 		x = 2
-		y = 4
-		relative_position_id = AUS_riches_of_venice
+		y = 1
+		relative_position_id = AUS_to_secure_italy
 		cost = 1
 		prerequisite = { focus = AUS_to_secure_italy }
 		available = {
-			### triggers when you capture the city
-			always = no
+			### triggers when you capture the city (on_daily_AUS in fpw_aus_on_actions.txt)
+			custom_trigger_tooltip = {
+				tooltip = AUS_capture_of_sicily_trigger_tt
+				always = no
+			}
 		}
 		completion_reward = {
 			### gives an idea that gives you buffs for the duration of the war and will buff the italy secured national spirit 
@@ -4143,13 +4150,16 @@
 		id = AUS_capture_of_florence
 		#icon = GFX_focus_generic_coal_mining
 		x = 4
-		y = 4
-		relative_position_id = AUS_riches_of_venice
+		y = 1
+		relative_position_id = AUS_to_secure_italy
 		cost = 1
 		prerequisite = { focus = AUS_to_secure_italy }
 		available = {
-			### triggers when you capture the city
-			always = no
+			### triggers when you capture the city (on_daily_AUS in fpw_aus_on_actions.txt)
+			custom_trigger_tooltip = {
+				tooltip = AUS_capture_of_florence_trigger_tt
+				always = no
+			}
 		}
 		completion_reward = {
 			### gives an idea that gives you buffs for the duration of the war and will buff the italy secured national spirit 
@@ -4181,8 +4191,8 @@
 		id = AUS_italian_interest_secured
 		#icon = GFX_focus_generic_coal_mining
 		x = 0
-		y = 5
-		relative_position_id = AUS_riches_of_venice
+		y = 2
+		relative_position_id = AUS_to_secure_italy
 		cost = 1
 		prerequisite = { 
 			focus = AUS_capture_of_florence 
@@ -4219,6 +4229,7 @@
 		}
 		completion_reward = {
 			### gains political power but reduces attitude
+			add_ideas = AUS_ethnicities_question
 			add_political_power = 200
 			AUS_decrese_illyrian_attitude_effect = yes
 			AUS_decrese_galician_attitude_effect = yes
@@ -4432,28 +4443,22 @@
 		x = -1
 		y = 1
 		relative_position_id = AUS_criminilize_culture
-		cost = 1
-		prerequisite = { focus = AUS_criminilize_culture }
-		prerequisite = { focus = AUS_resource_extraction }
-		available = {
-			### requires all illyrian states to be cored
-			always = no
-		}
-		completion_reward = {
-			###  add illyrians germanified
-		}
-	}
-
-	focus = {
-		id = AUS_illyrians_pacified
-		#icon = GFX_focus_generic_coal_mining
-		x = -1
-		y = 1
-		relative_position_id = AUS_criminilize_culture
 		cost = 5
 		prerequisite = { focus = AUS_criminilize_culture }
 		prerequisite = { focus = AUS_resource_extraction }
 		available = {
+			custom_trigger_tooltip = {
+				tooltip = AUS_all_illyria_cored_tt
+				all_owned_state = {
+					OR = {
+						AND = {
+							NOT = { is_core_of = CRO }
+							NOT = { is_core_of = SLV }
+						}
+						is_core_of = AUS
+					}
+				}
+			}
 			### requires all illyrian states to be cored
 		}
 		completion_reward = {
@@ -4484,6 +4489,9 @@
 		}
 		completion_reward = {
 			add_ideas = AUS_austrian_culture_triumphant
+			hidden_effect = {
+				remove_ideas = AUS_ethnicities_question
+			}
 		}
 	}
 

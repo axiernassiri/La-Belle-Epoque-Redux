@@ -452,8 +452,10 @@ austrian_surrender = {
 				remove_core_of = AUS
 			}
 			FRA = {
-				country_event = fpw_austria.21
-				days = 50
+				country_event = {
+					id = fpw_austria.21
+					days = 50
+				}
 			}
 
 		}

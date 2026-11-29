@@ -110,7 +110,7 @@ units = {
 instant_effect = {
 	add_equipment_production = {
 		equipment = {
-			type = infantry_equipment_0
+			type = fpw_infantry_equipment_0
 			creator = "WRT"
 		}
 		requested_factories = 2
@@ -128,7 +128,7 @@ instant_effect = {
 	}
 	add_equipment_production = {
 		equipment = {
-			type = fpw_cannon_artillery_equipment
+			type = fpw_cannon_artillery_equipment_1
 			creator = "WRT"
 		}
 		requested_factories = 2

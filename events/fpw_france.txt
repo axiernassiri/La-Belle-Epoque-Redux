@@ -512,7 +512,7 @@ country_event = { # End of the Loire coal basin strikes
 		remove_ideas = FRA_loire_coal_basin_strike_2
 		hidden_effect = {
 			country_event = {
-				french_empire_events.29
+				id = french_empire_events.29
 				days = 170
 			}
 		}
