@@ -16,7 +16,7 @@ division_template = {
 
 division_template = {
 	name = "Kavallerietruppendivision"
-	division_names_group = AUS_KAV_01
+	division_names_group = AUS_CAV_01
 	is_locked = no
 
 	regiments = {
@@ -556,7 +556,7 @@ units = {
 instant_effect = {
 	add_equipment_production = {
 		equipment = {
-			type = infantry_equipment
+			type = fpw_infantry_equipment_0
 			creator	= "AUS"
 		}
 		requested_factories = 4
@@ -574,7 +574,7 @@ instant_effect = {
 	}
 	add_equipment_production = {
 		equipment = {
-			type = fpw_cannon_artillery_equipment
+			type = fpw_cannon_artillery_equipment_1
 			creator = "AUS"
 		}
 		requested_factories = 2

@@ -211,12 +211,7 @@ fpw_german_unification_category = {
 		icon = GFX_decision_side_with_prussia
 
 		allowed = {
-			NOT = {
-				has_country_flag = fwp_austro_prussian_war_sided
-			}
-			PRS = {
-				has_war_with = AUS
-			}
+			always = yes
 		}
 
 		cost = 0
@@ -458,9 +453,7 @@ fpw_annex_holstein = {
 							has_completed_focus = PRS_propose_federal_reform
 						}
 						all_country = {
-							limit = {
-								is_german = yes
-							}
+							is_german = yes
 							any_owned_state = {
 								OR = {
 									has_state_flag = influenced_by_AUS
@@ -474,7 +467,7 @@ fpw_annex_holstein = {
 			NOT = {
 				has_completed_focus = PRS_annex_holstein
 			}
-			date >= 1866.6.11
+			NOT = { date < 1866.6.11 }
 			date < 1866.6.12
 		}
 	}

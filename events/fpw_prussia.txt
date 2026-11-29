@@ -1600,7 +1600,7 @@ country_event = {
 			transfer_state = 743
 			country_event = prussia_fpw.49
 		}
-		ai_chance = 4000
+		ai_chance = { base = 4000 }
 		
 	}
 	option = {
@@ -1609,7 +1609,7 @@ country_event = {
 			country_event = prussia_fpw.50
 		}
 		
-		ai_chance = 0
+		ai_chance = { base = 0 }
 	}
 }	
 

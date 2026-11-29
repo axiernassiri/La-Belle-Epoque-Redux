@@ -328,7 +328,7 @@ news_event = {
 					producer = FRA
 				}
 				add_equipment_to_stockpile = {
-					type = fpw_cannon_artillery
+					type = fpw_cannon_artillery_equipment
 					amount = 2500
 					producer = FRA
 				}
@@ -363,7 +363,7 @@ news_event = {
 					producer = PRS
 				}
 				add_equipment_to_stockpile = {
-					type = fpw_cannon_artillery
+					type = fpw_cannon_artillery_equipment
 					amount = 3500
 					producer = PRS
 				}

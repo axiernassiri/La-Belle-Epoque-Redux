@@ -1437,7 +1437,7 @@
 		}
 		completion_reward = {
 			add_ideas = fpw_austria_reigns_supreme
-			if {
+			if = {
 				limit = {
 					has_completed_focus = AUS_pursue_lost_italian_ambitions
 				}
@@ -1446,7 +1446,7 @@
 					type = annex_everything
 				}
 			}
-			if {
+			if = {
 				limit = {
 					has_completed_focus = AUS_avenge_the_bruderkrieg
 				}

@@ -22,46 +22,44 @@ colonize_state = {
 	#    value = 9
 	#}
 
+	# best researched tech only; THIS is the state, so check techs on ROOT
 	if = {
 		limit = {
-			has_tech = fpw_anti_malaria_one
-		}
-		multiply_variable = {
-			var = ROOT.colonial_time
-			value = 7
-		}
-	} 
-	if = {
-		limit = {
-			has_tech = fpw_anti_malaria_two
-		}
-		multiply_variable = {
-			var = ROOT.colonial_time
-			value = 5
-		}
-	}
-	if = {
-		limit = {
-			has_tech = fpw_anti_malaria_three
-		}
-		multiply_variable = {
-			var = ROOT.colonial_time
-			value = 2
-		}
-	}
-	if = {
-		limit = {
-			has_tech = fpw_anti_malaria_four
+			ROOT = { has_tech = fpw_anti_malaria_four }
 		}
 		multiply_variable = {
 			var = ROOT.colonial_time
 			value = 1
 		}
 	}
-	if = {
+	else_if = {
 		limit = {
-			NOT = { has_tech = fpw_anti_malaria_one }
+			ROOT = { has_tech = fpw_anti_malaria_three }
 		}
+		multiply_variable = {
+			var = ROOT.colonial_time
+			value = 2
+		}
+	}
+	else_if = {
+		limit = {
+			ROOT = { has_tech = fpw_anti_malaria_two }
+		}
+		multiply_variable = {
+			var = ROOT.colonial_time
+			value = 5
+		}
+	}
+	else_if = {
+		limit = {
+			ROOT = { has_tech = fpw_anti_malaria_one }
+		}
+		multiply_variable = {
+			var = ROOT.colonial_time
+			value = 7
+		}
+	}
+	else = {
 		multiply_variable = {
 			var = ROOT.colonial_time
 			value = 9
