@@ -449,9 +449,9 @@ guiTypes = {
 			name = "our_discord"
 			position = { x = 16 y = 178 }
 			quadTextureSprite ="GFX_main_lobby_button"
-			buttonText = "LBE's Discord"
+			buttonText = "LBER Discord"
 			buttonFont = "hoi_24header"
-			web_link = "https://discord.gg/ZsBy7f3whD"
+			web_link = "https://discord.gg/QPWC6AMHU5"
 			pdx_tooltip = "fpw_discord_tooltip"
 		}
 

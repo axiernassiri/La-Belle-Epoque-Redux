@@ -32,7 +32,7 @@ replace_path="history/states"
 replace_path="localisation/english/doctrines_l_english"
 replace_path="map"
 replace_path="map/strategicregions"
-version="1.0"
+version="1.20.1"
 picture="thumbnail.png"
 tags={
 	"Alternative History"
@@ -44,4 +44,4 @@ tags={
 	"Gameplay"
 }
 name="La Belle Epoque Redux"
-supported_version="1.19.2.0"
+supported_version="1.20.*"

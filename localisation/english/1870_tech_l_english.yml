@@ -284,6 +284,8 @@
  fpw_support_folder_desc:0 ""
  fpw_industry_folder:0 "Industry"
  fpw_industry_folder_desc:0 ""
+ fpw_electronics_folder:0 "Electronics"
+ fpw_electronics_folder_desc:0 ""
  fpw_naval_folder:0 "Navy"
  fpw_naval_folder_desc:0 ""
  fpw_colonist_folder:0 "Colonial"

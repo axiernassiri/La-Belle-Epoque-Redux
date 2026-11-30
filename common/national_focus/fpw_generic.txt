@@ -42,7 +42,7 @@ focus_tree = {
 		available_if_capitulated = yes
 
 		completion_reward = {
-			army_experience = 20
+			army_experience = 25
 		}
 	}
 
@@ -62,8 +62,8 @@ focus_tree = {
 		completion_reward = {
 			add_tech_bonus = {
 				name = infantry_artillery_bonus
-				bonus = 0.75
-				uses = 2
+				bonus = 1.0
+				uses = 1
 				category = infantry_weapons
 			}
 		}
@@ -105,7 +105,7 @@ focus_tree = {
 		available_if_capitulated = yes
 
 		completion_reward = {
-			army_experience = 15
+			army_experience = 20
 			add_doctrine_cost_reduction = {
 				name = land_doc_bonus
 				cost_reduction = 0.25
@@ -153,13 +153,13 @@ focus_tree = {
 		completion_reward = {
 			add_tech_bonus = {
 				name = train
-				bonus = 0.25
-				uses = 2
+				bonus = 0.50
+				uses = 1
 				category = train_tech
 			}
 			add_tech_bonus = {
 				name = support_equipment
-				bonus = 0.50
+				bonus = 0.75
 				uses = 1
 				category = support_tech
 			}
@@ -1408,11 +1408,11 @@ focus_tree = {
 		completion_reward = {
 			add_popularity = {
 				ideology = neutrality
-				popularity = 0.05
+				popularity = 0.03
 			}
 			add_popularity = {
 				ideology = democratic
-				popularity = 0.075
+				popularity = 0.05
 			}
 		}
 	}
@@ -1494,12 +1494,15 @@ focus_tree = {
 					limit = {
 						communism > 0.30
 					}
+					custom_effect_tooltip = generic_communist_revolution_tt
+					custom_effect_tooltip = generic_skip_one_line_tt
 					start_civil_war = {
 						ideology = communism
 						size = 0.45
-						keep_political_leader = yes
+						keep_political_leader = no
 					}
 				}
+				custom_effect_tooltip = generic_skip_one_line_tt
 				add_political_power = 100
 				add_war_support = 0.05
 				custom_effect_tooltip = generic_skip_one_line_tt
@@ -1510,6 +1513,7 @@ focus_tree = {
 					has_government = communism
 				}
 				custom_effect_tooltip = generic_authoritarian_revolution_tt
+				custom_effect_tooltip = generic_skip_one_line_tt
 				if = {
 					limit = {
 						neutrality > 0.30
@@ -1517,7 +1521,7 @@ focus_tree = {
 					start_civil_war = {
 						ideology = neutrality
 						size = 0.55
-						keep_political_leader = yes
+						keep_political_leader = no
 						change_tag_from = ROOT
 
 						add_ideas = {
@@ -1940,12 +1944,15 @@ focus_tree = {
 					limit = {
 						neutrality > 0.30
 					}
+					custom_effect_tooltip = generic_authoritarian_revolution_tt
+					custom_effect_tooltip = generic_skip_one_line_tt
 					start_civil_war = {
 						ideology = neutrality
 						size = 0.40
-						keep_political_leader = yes
+						keep_political_leader = no
 					}
 				}
+				custom_effect_tooltip = generic_skip_one_line_tt
 				add_political_power = 100
 				add_war_support = 0.05
 				custom_effect_tooltip = generic_skip_one_line_tt
@@ -1956,14 +1963,15 @@ focus_tree = {
 					has_government = neutrality
 				}
 				custom_effect_tooltip = generic_communist_revolution_tt
+				custom_effect_tooltip = generic_skip_one_line_tt
 				if = {
 					limit = {
 						communism > 0.30
 					}
 					start_civil_war = {
-						ideology = neutrality
+						ideology = communism
 						size = 0.45
-						keep_political_leader = yes
+						keep_political_leader = no
 						change_tag_from = ROOT
 
 						add_ideas = {
@@ -2072,7 +2080,7 @@ focus_tree = {
 		x = -4
 		y = 1
 		relative_position_id = our_place_in_the_world
-		cost = 5
+		cost = 10
 	
 		available_if_capitulated = yes
 
@@ -2242,6 +2250,8 @@ focus_tree = {
 		available_if_capitulated = yes
 
 		completion_reward = {
+			add_stability = 0.05
+			custom_effect_tooltip = generic_skip_one_line_tt
 			add_ideas = {
 				neutrality_idea
 			}
@@ -2390,7 +2400,7 @@ focus_tree = {
 		x = 4
 		y = 1
 		relative_position_id = our_place_in_the_world
-		cost = 5
+		cost = 10
 	
 		available_if_capitulated = yes
 
@@ -2582,7 +2592,7 @@ focus_tree = {
 		x = 0
 		y = 1
 		relative_position_id = our_place_in_the_world
-		cost = 5
+		cost = 10
 	
 		available_if_capitulated = yes
 

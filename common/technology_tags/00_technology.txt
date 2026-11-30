@@ -159,10 +159,12 @@ technology_folders = {
 	fpw_industry_folder = {
 		ledger = civilian
 	}
+	fpw_electronics_folder = {
+		ledger = civilian
+	}
 	fpw_colonist_folder = {
 		ledger = civilian
 	}
-
 	fpw_land_doctrine_folder = {
 		ledger = army
 		doctrine = yes
@@ -172,7 +174,7 @@ technology_folders = {
 		doctrine = yes
 	}
 	fpw_special_forces_doctrine_folder = {
-		ledger = hidden #For now
+		ledger = army
 		doctrine = yes
 	}
 
@@ -272,13 +274,6 @@ technology_folders = {
 		}
 		ledger = hidden #For now
 		doctrine = yes
-	}
-	#IDK
-	electronics_folder = {
-		available = {
-			always = no
-		}
-		ledger = civilian
 	}
 	#secret_weapons_folder
 }
