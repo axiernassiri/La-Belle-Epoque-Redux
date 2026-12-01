@@ -28,6 +28,18 @@ spriteTypes = {
 		name = "GFX_focus_generic_wip"
 		texturefile = "gfx/interface/goals/focus_generic_wip.dds"
 	}
+	spriteType = {
+		name = "GFX_focus_attack_germany"
+		texturefile = "gfx/interface/goals/focus_attack_germany.dds"
+	}
+	spriteType = {
+		name = "GFX_focus_chi_mission_to_germany"
+		texturefile = "gfx/interface/goals/focus_chi_mission_to_germany.dds"
+	}
+	spriteType = {
+		name = "GFX_focus_france_is_cool"
+		texturefile = "gfx/interface/goals/france_is_cool.png"
+	}
 }
 # SPAIN #
 spriteTypes = {
@@ -88,5 +100,13 @@ spriteTypes = {
 	spriteType = {
 		name = "GFX_focus_afg_fight_illiteracy"
 		texturefile = "gfx/interface/goals/AFG/no_illiteracy.dds"
+	}
+}
+
+#PAPAL
+spriteTypes = {
+	spriteType = {
+		name = "GFX_focus_PAP_catholic_hegemon"
+		texturefile = "gfx/interface/goals/PAP_catholic_hegemon.png"
 	}
 }
