@@ -1642,10 +1642,6 @@ focus_tree = {
 						tooltip = army_attack_factor_tt
 					}
 					add_to_variable = { 
-						FRA_army_army_defence_factor = -0.15
-						tooltip = army_defence_factor_tt
-					}
-					add_to_variable = { 
 						FRA_army_cavalry_attack_factor = 0.05
 						tooltip = cavalry_attack_factor_tt
 					}
@@ -1667,10 +1663,6 @@ focus_tree = {
 					add_to_variable = { 
 						FRA_army_army_attack_factor = 0.05
 						tooltip = army_attack_factor_tt
-					}
-					add_to_variable = { 
-						FRA_army_army_defence_factor = -0.15
-						tooltip = army_defence_factor_tt
 					}
 					add_to_variable = { 
 						FRA_army_army_artillery_attack_factor = 0.1
@@ -1696,10 +1688,6 @@ focus_tree = {
 						tooltip = army_attack_factor_tt
 					}
 					add_to_variable = { 
-						FRA_army_army_defence_factor = -0.15
-						tooltip = army_defence_factor_tt
-					}
-					add_to_variable = { 
 						FRA_army_cavalry_attack_factor = 0.05
 						tooltip = cavalry_attack_factor_tt
 					}
@@ -1720,10 +1708,6 @@ focus_tree = {
 					add_to_variable = { 
 						FRA_army_army_attack_factor = 0.05
 						tooltip = army_attack_factor_tt
-					}
-					add_to_variable = { 
-						FRA_army_army_defence_factor = -0.15
-						tooltip = army_defence_factor_tt
 					}
 					add_to_variable = { 
 						FRA_army_army_artillery_attack_factor = 0.1
@@ -5009,7 +4993,7 @@ focus_tree = {
 		relative_position_id = FRA_for_our_forefathers
 
 		available = {
-			
+			is_in_faction = no
 		}
 
 		bypass = {
@@ -5063,7 +5047,7 @@ focus_tree = {
 		relative_position_id = FRA_to_revive_a_glory
 
 		available = {
-			
+			is_faction_leader = yes
 		}
 
 		bypass = {
@@ -5093,7 +5077,9 @@ focus_tree = {
 		relative_position_id = FRA_to_revive_a_glory
 
 		available = {
-			
+			NOT = {
+				is_in_faction_with = ENG
+			}
 		}
 
 		bypass = {
@@ -5150,7 +5136,7 @@ focus_tree = {
 		relative_position_id = FRA_our_eyes_on_the_prussian
 
 		available = {
-			
+			is_faction_leader = yes
 		}
 
 		bypass = {
@@ -5181,9 +5167,6 @@ focus_tree = {
 		relative_position_id = FRA_revive_the_anglophobia
 
 		available = {
-			NOT = {
-				has_war_with = PRS
-			}
 		}
 
 		bypass = {
@@ -5224,7 +5207,7 @@ focus_tree = {
 		relative_position_id = FRA_to_revive_a_glory
 
 		available = {
-			
+			is_faction_leader = yes
 		}
 
 		bypass = {
@@ -5257,6 +5240,12 @@ focus_tree = {
 
 		available = {
 			
+			NOT = {
+				is_in_faction_with = POR
+			}
+			NOT = {
+				is_in_faction_with = SPR
+			}
 		}
 
 		bypass = {
@@ -5492,13 +5481,15 @@ focus_tree = {
 	}
 	focus = {
 		id = FRA_fund_independentist_movements
-		prerequisite = { focus = FRA_reinforce_the_latin_monetary_union }
-		prerequisite = { focus = FRA_secure_austrian_cooperation }
+		prerequisite = { focus = FRA_reinforce_the_latin_monetary_union focus = FRA_secure_austrian_cooperation }
 		prerequisite = { focus = FRA_la_grande_armee }
 		relative_position_id = FRA_secure_austrian_cooperation
 
 		available = {
 			
+			NOT = {
+				is_in_faction_with = SOV
+			}
 		}
 
 		bypass = {
@@ -5525,6 +5516,9 @@ focus_tree = {
 
 		available = {
 			
+			NOT = {
+				is_in_faction_with = SOV
+			}
 		}
 
 		bypass = {
@@ -5576,6 +5570,9 @@ focus_tree = {
 
 		available = {
 			
+			NOT = {
+				is_in_faction_with = SOV
+			}
 		}
 
 		bypass = {
@@ -5600,7 +5597,9 @@ focus_tree = {
 		relative_position_id = FRA_improve_winter_trainings
 
 		available = {
-			
+			NOT = {
+				is_in_faction_with = SOV
+			}
 		}
 
 		bypass = {

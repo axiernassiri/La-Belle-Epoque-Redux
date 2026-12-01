@@ -11,6 +11,14 @@ FRA_european_coalition: "European Coalition"
 # Country loc
 FPC_french_federation: "French Federation"
 FPC_french_federation_DEF: "The Communard Federation of France"
+FRA_french_republic: "French Republic"
+FRA_french_republic_DEF: "The Third French Republic"
+FPC_french_revolutionary_state: "French Revolutionary State"
+FPC_french_revolutionary_state_DEF: "The French National Revolutionary State"
+
+FRA_RHI_confederation_of_the_rhine: "Confederation of the Rhine"
+FRA_RHI_confederation_of_the_rhine_DEF: "The Confederated States of the Rhine"
+
 
 # Parties
 FRA_communism_party_long: "Association Internationale des Travailleurs\n\n§8International Workingmen's Association§!\n\n§LW.I.P§!\n\n"

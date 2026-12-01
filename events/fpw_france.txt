@@ -1864,6 +1864,33 @@ country_event = { # should we tell the old liberal reforms to fuck off or no
 			}
 	}
 }
+country_event = { # reorganizing iberia
+	id = french_empire_events.73
+	title = french_empire_events.73.title
+	desc = french_empire_events.73.desc
+	picture = GFX_report_event_tank_factory
+
+	fire_only_once = yes
+
+	is_triggered_only = yes
+
+	option = { # portugal spain as they are
+		name = french_empire_events.73.a
+		
+	}
+	option = { # dismantle spain but just aragon
+		name = french_empire_events.73.b
+		
+	}
+	option = { # dismantle spain but just navarra
+		name = french_empire_events.73.c
+		
+	}
+	option = { # dismantle spain completely
+		name = french_empire_events.73.d
+		
+	}
+}
 
 
 
