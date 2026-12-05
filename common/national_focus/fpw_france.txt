@@ -74,7 +74,7 @@ focus_tree = {
 		}
 
 
-		icon = GFX_
+		icon = GFX_focus_FRA_imperial_army_reforms
 		x = 3
 		y = 0
 		cost = 3
@@ -2888,7 +2888,7 @@ focus_tree = {
 		}
 
 
-		icon = GFX_
+		icon = GFX_focus_FRA_napoleonic_social_policy
 		x = 1
 		y = 1
 		cost = 5
@@ -3006,7 +3006,7 @@ focus_tree = {
 		}
 
 
-		icon = GFX_
+		icon = GFX_focus_FRA_latin_monetary_union
 		x = 3
 		y = 1
 		cost = 5
@@ -3107,7 +3107,7 @@ focus_tree = {
 		}
 
 
-		icon = GFX_
+		icon = GFX_focus_FRA_franco_austrian_treaty
 		x = -1
 		y = 1
 		cost = 5
@@ -3143,7 +3143,7 @@ focus_tree = {
 		}
 
 
-		icon = GFX_
+		icon = GFX_focus_FRA_renovation_of_paris
 		x = -1
 		y = 1
 		cost = 2
@@ -4418,7 +4418,7 @@ focus_tree = {
 		}
 
 
-		icon = GFX_
+		icon = GFX_focus_FRA_blue_bonapartistes
 		x = 0
 		y = 1
 		cost = 5
