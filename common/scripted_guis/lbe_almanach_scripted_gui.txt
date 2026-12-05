@@ -1,0 +1,58 @@
+# Almanach of the Powers: the startup window. Layout in interface/lbe_almanach.gui, text in
+# common/scripted_localisation/lbe_almanach_scripted_loc.txt. Opened once per campaign by
+# common/on_actions/lbe_almanach_on_actions.txt, reopened from the topbar button.
+# The briefing text follows the tab through scripted loc (lbe_almanach_h1..t3); only the underlines use triggers.
+# Tabs: lbe_almanach_tab = 0 Your Nation, 1 The World, 2 Mod Features, 3 Credits.
+scripted_gui = {
+	lbe_almanach = {
+		context_type = player_context
+		window_name = "lbe_almanach_window"
+
+		visible = {
+			is_ai = no
+			has_country_flag = lbe_almanach_open
+		}
+
+		properties = {
+			lbe_almanach_portrait = { image = "[lbe_almanach_portrait]" }
+			lbe_almanach_flag = { image = "[Root.GetFlag]" }
+		}
+
+		effects = {
+			lbe_almanach_close_click = { clr_country_flag = lbe_almanach_open }
+			lbe_almanach_begin_click = { clr_country_flag = lbe_almanach_open }
+			lbe_almanach_tab_nation_btn_click = { set_variable = { lbe_almanach_tab = 0 } }
+			lbe_almanach_tab_world_btn_click = { set_variable = { lbe_almanach_tab = 1 } }
+			lbe_almanach_tab_features_btn_click = { set_variable = { lbe_almanach_tab = 2 } }
+			lbe_almanach_tab_credits_btn_click = { set_variable = { lbe_almanach_tab = 3 } }
+		}
+
+		triggers = {
+			lbe_almanach_tab_nation_on_visible = { NOT = { check_variable = { lbe_almanach_tab > 0 } } }
+			lbe_almanach_tab_world_on_visible = { check_variable = { lbe_almanach_tab = 1 } }
+			lbe_almanach_tab_features_on_visible = { check_variable = { lbe_almanach_tab = 2 } }
+			lbe_almanach_tab_credits_on_visible = { check_variable = { lbe_almanach_tab = 3 } }
+		}
+
+		ai_enabled = { always = no }
+	}
+
+	lbe_almanach_reopen = {
+		context_type = player_context
+		window_name = "lbe_almanach_reopen_container"
+
+		visible = { is_ai = no }
+
+		effects = {
+			lbe_almanach_reopen_click = {
+				if = {
+					limit = { has_country_flag = lbe_almanach_open }
+					clr_country_flag = lbe_almanach_open
+				}
+				else = { set_country_flag = lbe_almanach_open }
+			}
+		}
+
+		ai_enabled = { always = no }
+	}
+}

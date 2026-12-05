@@ -1,0 +1,170 @@
+# Almanach of the Powers: the startup window (common/scripted_guis/lbe_almanach_scripted_gui.txt).
+# All positions match the painted background gfx/interface/lbe_almanach/lbe_almanach_bg.dds (1000x610).
+guiTypes = {
+	containerWindowType = {
+		name = "lbe_almanach_window"
+		position = { x = -500 y = -305 }
+		size = { width = 1000 height = 610 }
+		orientation = center
+		moveable = yes
+
+		# the painting is the window background, so the window can be grabbed anywhere that is not a button
+		background = { name = "lbe_almanach_bg" spriteType = "GFX_lbe_almanach_bg" }
+
+		# --- header plate ---
+		instantTextBoxType = {
+			name = "lbe_almanach_title"
+			position = { x = 150 y = 16 }
+			font = "hoi_36header"
+			text = "LBE_ALMANACH_TITLE"
+			maxWidth = 700
+			maxHeight = 36
+			format = centre
+		}
+		instantTextBoxType = {
+			name = "lbe_almanach_subtitle"
+			position = { x = 150 y = 54 }
+			font = "hoi_16mbs"
+			text = "LBE_ALMANACH_SUBTITLE"
+			maxWidth = 700
+			maxHeight = 20
+			format = centre
+		}
+		buttonType = {
+			name = "lbe_almanach_close"
+			position = { x = 958 y = 12 }
+			quadTextureSprite = "GFX_closebutton"
+			shortcut = "ESCAPE"
+			clicksound = click_close
+		}
+
+		# --- the almanach page: the player's country, always shown ---
+		instantTextBoxType = {
+			name = "lbe_almanach_entry"
+			position = { x = 40 y = 114 }
+			font = "hoi_18"
+			text = "[lbe_almanach_entry]"
+			text_color_code = "b"
+			maxWidth = 376
+			maxHeight = 18
+			format = centre
+		}
+		instantTextBoxType = {
+			name = "lbe_almanach_country"
+			position = { x = 40 y = 132 }
+			font = "hoi_24header"
+			text = "[Root.GetName]"
+			text_color_code = "b"
+			maxWidth = 376
+			maxHeight = 28
+			format = centre
+			fixedsize = yes
+		}
+		instantTextBoxType = {
+			name = "lbe_almanach_party"
+			position = { x = 40 y = 154 }
+			font = "hoi_18"
+			text = "[Root.GetRulingPartyLong]"
+			text_color_code = "b"
+			maxWidth = 376
+			maxHeight = 18
+			format = centre
+			fixedsize = yes
+		}
+		iconType = {
+			name = "lbe_almanach_portrait"
+			spriteType = "GFX_portrait_unknown"
+			position = { x = 40 y = 180 }
+		}
+		iconType = {
+			name = "lbe_almanach_portrait_frame"
+			spriteType = "GFX_lbe_almanach_portrait_frame"
+			position = { x = 34 y = 174 }
+			alwaystransparent = yes
+		}
+		instantTextBoxType = {
+			name = "lbe_almanach_leader_label"
+			position = { x = 212 y = 206 }
+			font = "hoi_18"
+			text = "LBE_ALMANACH_HEAD_OF_STATE"
+			text_color_code = "b"
+			maxWidth = 204
+			maxHeight = 18
+		}
+		instantTextBoxType = {
+			name = "lbe_almanach_leader"
+			position = { x = 212 y = 226 }
+			font = "hoi_20b"
+			text = "[Root.GetLeader]"
+			text_color_code = "b"
+			maxWidth = 204
+			maxHeight = 48
+		}
+		buttonType = {
+			name = "lbe_almanach_flag"
+			position = { x = 212 y = 280 }
+			quadTextureSprite = "GFX_flag_large"
+		}
+
+		instantTextBoxType = { name = "lbe_almanach_capital_label" position = { x = 40 y = 413 } font = "hoi_18" text = "LBE_ALMANACH_CAPITAL" text_color_code = "b" maxWidth = 145 maxHeight = 18 }
+		instantTextBoxType = { name = "lbe_almanach_capital" position = { x = 190 y = 413 } font = "hoi_18" text = "[Root.Capital.GetName]" text_color_code = "b" maxWidth = 226 maxHeight = 18 fixedsize = yes }
+		instantTextBoxType = { name = "lbe_almanach_govt_label" position = { x = 40 y = 441 } font = "hoi_18" text = "LBE_ALMANACH_GOVERNMENT" text_color_code = "b" maxWidth = 145 maxHeight = 18 }
+		instantTextBoxType = { name = "lbe_almanach_govt" position = { x = 190 y = 441 } font = "hoi_18" text = "[Root.GetRulingIdeology]" text_color_code = "b" maxWidth = 226 maxHeight = 18 fixedsize = yes }
+		instantTextBoxType = { name = "lbe_almanach_rank_label" position = { x = 40 y = 469 } font = "hoi_18" text = "LBE_ALMANACH_RANK" text_color_code = "b" maxWidth = 145 maxHeight = 18 }
+		instantTextBoxType = { name = "lbe_almanach_rank" position = { x = 190 y = 469 } font = "hoi_18" text = "[lbe_almanach_rank]" text_color_code = "b" maxWidth = 226 maxHeight = 18 fixedsize = yes }
+		instantTextBoxType = { name = "lbe_almanach_faction_label" position = { x = 40 y = 497 } font = "hoi_18" text = "LBE_ALMANACH_ALLIANCE" text_color_code = "b" maxWidth = 145 maxHeight = 18 }
+		instantTextBoxType = { name = "lbe_almanach_faction" position = { x = 190 y = 497 } font = "hoi_18" text = "[lbe_almanach_faction]" text_color_code = "b" maxWidth = 226 maxHeight = 18 fixedsize = yes }
+
+		# --- briefing pane: the tab's heading over one scrolling article (scripted loc, follows the selected tab) ---
+		instantTextBoxType = { name = "lbe_almanach_heading" position = { x = 474 y = 116 } font = "hoi_18mbs" text = "[lbe_almanach_heading]" maxWidth = 488 maxHeight = 20 fixedsize = yes }
+		instantTextBoxType = {
+			name = "lbe_almanach_article"
+			position = { x = 474 y = 146 }
+			font = "hoi_16mbs"
+			text = "[lbe_almanach_article]"
+			maxWidth = 490
+			maxHeight = 392
+			fixedsize = yes
+			scrollbarType = standardtext_slider
+		}
+
+		# --- footer: tabs and Begin ---
+		buttonType = { name = "lbe_almanach_tab_nation_btn" position = { x = 18 y = 562 } spriteType = "GFX_lbe_almanach_tab" text = "LBE_ALMANACH_TAB_NATION" buttonFont = "hoi_16mbs" }
+		buttonType = { name = "lbe_almanach_tab_world_btn" position = { x = 176 y = 562 } spriteType = "GFX_lbe_almanach_tab" text = "LBE_ALMANACH_TAB_WORLD" buttonFont = "hoi_16mbs" }
+		buttonType = { name = "lbe_almanach_tab_features_btn" position = { x = 334 y = 562 } spriteType = "GFX_lbe_almanach_tab" text = "LBE_ALMANACH_TAB_FEATURES" buttonFont = "hoi_16mbs" }
+		buttonType = { name = "lbe_almanach_tab_credits_btn" position = { x = 492 y = 562 } spriteType = "GFX_lbe_almanach_tab" text = "LBE_ALMANACH_TAB_CREDITS" buttonFont = "hoi_16mbs" }
+		iconType = { name = "lbe_almanach_tab_nation_on" spriteType = "GFX_lbe_almanach_tab_on" position = { x = 18 y = 598 } alwaystransparent = yes }
+		iconType = { name = "lbe_almanach_tab_world_on" spriteType = "GFX_lbe_almanach_tab_on" position = { x = 176 y = 598 } alwaystransparent = yes }
+		iconType = { name = "lbe_almanach_tab_features_on" spriteType = "GFX_lbe_almanach_tab_on" position = { x = 334 y = 598 } alwaystransparent = yes }
+		iconType = { name = "lbe_almanach_tab_credits_on" spriteType = "GFX_lbe_almanach_tab_on" position = { x = 492 y = 598 } alwaystransparent = yes }
+
+		# community links: web_link opens the address in the player's browser
+		buttonType = { name = "lbe_almanach_link_discord" position = { x = 662 y = 565 } spriteType = "GFX_lbe_almanach_link_discord" web_link = "https://discord.gg/QPWC6AMHU5" pdx_tooltip = "LBE_ALMANACH_LINK_DISCORD_TT" }
+		buttonType = { name = "lbe_almanach_link_youtube" position = { x = 710 y = 565 } spriteType = "GFX_lbe_almanach_link_youtube" web_link = "https://www.youtube.com/channel/UC0Evm4sBZKvo1SXqsclAWyg" pdx_tooltip = "LBE_ALMANACH_LINK_YOUTUBE_TT" }
+		buttonType = { name = "lbe_almanach_link_tiktok" position = { x = 758 y = 565 } spriteType = "GFX_lbe_almanach_link_tiktok" web_link = "https://www.tiktok.com/@lbe_redux" pdx_tooltip = "LBE_ALMANACH_LINK_TIKTOK_TT" }
+
+		buttonType = {
+			name = "lbe_almanach_begin"
+			position = { x = 812 y = 560 }
+			spriteType = "GFX_lbe_almanach_begin"
+			text = "LBE_ALMANACH_BEGIN"
+			buttonFont = "hoi_20b"
+			clicksound = click_close
+		}
+	}
+
+	# Button that reopens the window, left of the map-mode column in the lower right
+	# (vanilla MapmodesInterface_Ingame sits at lower_right -631,-244 with its column at x 549).
+	containerWindowType = {
+		name = "lbe_almanach_reopen_container"
+		position = { x = -118 y = -240 }
+		size = { width = 28 height = 28 }
+		orientation = lower_right
+		buttonType = {
+			name = "lbe_almanach_reopen"
+			position = { x = 0 y = 0 }
+			spriteType = "GFX_lbe_almanach_button"
+			pdx_tooltip = "LBE_ALMANACH_REOPEN_TT"
+		}
+	}
+}

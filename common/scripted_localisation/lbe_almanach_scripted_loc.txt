@@ -1,0 +1,599 @@
+# Almanach of the Powers text (common/scripted_guis/lbe_almanach_scripted_gui.txt).
+# ROOT is the player country. Tabs: lbe_almanach_tab 0 nation, 1 world, 2 features, 3 credits.
+
+defined_text = {
+	name = lbe_almanach_heading
+	text = {
+		trigger = { NOT = { check_variable = { lbe_almanach_tab > 0 } } }
+		localization_key = LBE_ALMANACH_HEAD_NATION
+	}
+	text = {
+		trigger = { check_variable = { lbe_almanach_tab = 1 } }
+		localization_key = LBE_ALMANACH_HEAD_WORLD
+	}
+	text = {
+		trigger = { check_variable = { lbe_almanach_tab = 3 } }
+		localization_key = LBE_ALMANACH_HEAD_CREDITS
+	}
+	text = { localization_key = LBE_ALMANACH_HEAD_FEATURES }
+}
+
+defined_text = {
+	name = lbe_almanach_article
+	text = {
+		trigger = { NOT = { check_variable = { lbe_almanach_tab > 0 } } }
+		localization_key = LBE_ALMANACH_ARTICLE_NATION
+	}
+	text = {
+		trigger = { check_variable = { lbe_almanach_tab = 1 } has_global_flag = lbe_almanach_1870 }
+		localization_key = LBE_ALMANACH_ARTICLE_WORLD_1870
+	}
+	text = {
+		trigger = { check_variable = { lbe_almanach_tab = 1 } }
+		localization_key = LBE_ALMANACH_ARTICLE_WORLD_1866
+	}
+	text = {
+		trigger = { check_variable = { lbe_almanach_tab = 3 } }
+		localization_key = LBE_ALMANACH_ARTICLE_CREDITS
+	}
+	text = { localization_key = LBE_ALMANACH_ARTICLE_FEATURES }
+}
+
+defined_text = {
+	name = lbe_almanach_situation
+	text = {
+		trigger = { original_tag = PRS has_global_flag = lbe_almanach_1870 }
+		localization_key = LBE_ALMANACH_SITU_PRS_1870
+	}
+	text = {
+		trigger = { original_tag = AUS has_global_flag = lbe_almanach_1870 }
+		localization_key = LBE_ALMANACH_SITU_AUS_1870
+	}
+	text = {
+		trigger = { original_tag = FRA has_global_flag = lbe_almanach_1870 }
+		localization_key = LBE_ALMANACH_SITU_FRA_1870
+	}
+	text = {
+		trigger = { original_tag = ITA has_global_flag = lbe_almanach_1870 }
+		localization_key = LBE_ALMANACH_SITU_ITA_1870
+	}
+	text = {
+		trigger = { original_tag = PRS NOT = { has_global_flag = lbe_almanach_1870 } }
+		localization_key = LBE_ALMANACH_SITU_PRS_1866
+	}
+	text = {
+		trigger = { original_tag = AUS NOT = { has_global_flag = lbe_almanach_1870 } }
+		localization_key = LBE_ALMANACH_SITU_AUS_1866
+	}
+	text = {
+		trigger = { original_tag = FRA NOT = { has_global_flag = lbe_almanach_1870 } }
+		localization_key = LBE_ALMANACH_SITU_FRA_1866
+	}
+	text = {
+		trigger = { original_tag = ENG NOT = { has_global_flag = lbe_almanach_1870 } }
+		localization_key = LBE_ALMANACH_SITU_ENG_1866
+	}
+	text = {
+		trigger = { original_tag = SOV NOT = { has_global_flag = lbe_almanach_1870 } }
+		localization_key = LBE_ALMANACH_SITU_SOV_1866
+	}
+	text = {
+		trigger = { original_tag = TUR NOT = { has_global_flag = lbe_almanach_1870 } }
+		localization_key = LBE_ALMANACH_SITU_TUR_1866
+	}
+	text = {
+		trigger = { original_tag = ITA NOT = { has_global_flag = lbe_almanach_1870 } }
+		localization_key = LBE_ALMANACH_SITU_ITA_1866
+	}
+	text = {
+		trigger = { original_tag = JAP NOT = { has_global_flag = lbe_almanach_1870 } }
+		localization_key = LBE_ALMANACH_SITU_JAP_1866
+	}
+	text = {
+		trigger = { original_tag = PAP NOT = { has_global_flag = lbe_almanach_1870 } }
+		localization_key = LBE_ALMANACH_SITU_PAP_1866
+	}
+	text = {
+		trigger = { original_tag = AFG NOT = { has_global_flag = lbe_almanach_1870 } }
+		localization_key = LBE_ALMANACH_SITU_AFG_1866
+	}
+	text = {
+		trigger = { original_tag = CHI NOT = { has_global_flag = lbe_almanach_1870 } }
+		localization_key = LBE_ALMANACH_SITU_CHI_1866
+	}
+	text = {
+		trigger = { original_tag = USA NOT = { has_global_flag = lbe_almanach_1870 } }
+		localization_key = LBE_ALMANACH_SITU_USA_1866
+	}
+	text = { localization_key = LBE_ALMANACH_SITU_GENERIC }
+}
+
+defined_text = {
+	name = lbe_almanach_paths
+	text = {
+		trigger = { original_tag = PRS }
+		localization_key = LBE_ALMANACH_PATHS_PRS
+	}
+	text = {
+		trigger = { original_tag = AUS }
+		localization_key = LBE_ALMANACH_PATHS_AUS
+	}
+	text = {
+		trigger = { original_tag = FRA }
+		localization_key = LBE_ALMANACH_PATHS_FRA
+	}
+	text = {
+		trigger = { original_tag = ENG }
+		localization_key = LBE_ALMANACH_PATHS_ENG
+	}
+	text = {
+		trigger = { original_tag = SOV }
+		localization_key = LBE_ALMANACH_PATHS_SOV
+	}
+	text = {
+		trigger = { original_tag = TUR }
+		localization_key = LBE_ALMANACH_PATHS_TUR
+	}
+	text = {
+		trigger = { original_tag = JAP }
+		localization_key = LBE_ALMANACH_PATHS_JAP
+	}
+	text = {
+		trigger = { original_tag = PAP }
+		localization_key = LBE_ALMANACH_PATHS_PAP
+	}
+	text = {
+		trigger = { original_tag = ITA }
+		localization_key = LBE_ALMANACH_PATHS_ITA
+	}
+	text = {
+		trigger = { original_tag = AFG }
+		localization_key = LBE_ALMANACH_PATHS_AFG
+	}
+	text = { localization_key = LBE_ALMANACH_PATHS_GENERIC }
+}
+
+defined_text = {
+	name = lbe_almanach_entry
+	text = {
+		trigger = { OR = { AND = { check_variable = { prestige_position > 0 } check_variable = { prestige_position < 8 } } AND = { NOT = { check_variable = { prestige_position > 0 } } is_major = yes } } }
+		localization_key = LBE_ALMANACH_ENTRY_GREAT
+	}
+	text = { localization_key = LBE_ALMANACH_ENTRY_LESSER }
+}
+
+defined_text = {
+	name = lbe_almanach_rank
+	text = {
+		trigger = { check_variable = { prestige_position > 0 } check_variable = { prestige_position < 8 } }
+		localization_key = LBE_ALMANACH_RANK_GREAT
+	}
+	text = {
+		trigger = { check_variable = { prestige_position > 7 } }
+		localization_key = LBE_ALMANACH_RANK_LESSER
+	}
+	text = {
+		trigger = { is_major = yes }
+		localization_key = LBE_ALMANACH_RANK_MAJOR
+	}
+	text = { localization_key = LBE_ALMANACH_RANK_NONE }
+}
+
+defined_text = {
+	name = lbe_almanach_faction
+	text = {
+		trigger = { is_in_faction = yes }
+		localization_key = LBE_ALMANACH_FACTION_IN
+	}
+	text = { localization_key = LBE_ALMANACH_FACTION_NONE }
+}
+
+# Generated from common/characters by the Almanach build script: rerun it when leaders are added.
+defined_text = {
+	name = lbe_almanach_portrait
+	text = {
+		trigger = { has_country_leader = { ruling_only = yes character = AFG_sher_ali_khan } }
+		localization_key = "GFX_lbe_almanach_portrait_AFG_sher_ali_khan"
+	}
+	text = {
+		trigger = { has_country_leader = { ruling_only = yes character = AFG_mahmud_tarzi } }
+		localization_key = "GFX_lbe_almanach_portrait_AFG_mahmud_tarzi"
+	}
+	text = {
+		trigger = { has_country_leader = { ruling_only = yes character = AFZ_mohammad_afzal_khan } }
+		localization_key = "GFX_lbe_almanach_portrait_AFZ_mohammad_afzal_khan"
+	}
+	text = {
+		trigger = { has_country_leader = { ruling_only = yes character = ARG_bartolome_mitre } }
+		localization_key = "GFX_portrait_ARG_bartoleme_mitre"
+	}
+	text = {
+		trigger = { has_country_leader = { ruling_only = yes character = AUS_franz_joseph_I } }
+		localization_key = "GFX_Portrait_AUS_franz_joseph"
+	}
+	text = {
+		trigger = { has_country_leader = { ruling_only = yes character = BAV_ludwig_ii } }
+		localization_key = "GFX_portrait_BAV_ludwig_ii"
+	}
+	text = {
+		trigger = { has_country_leader = { ruling_only = yes character = BAV_ludwig_von_der_pfordten } }
+		localization_key = "GFX_portrait_BAV_ludwig_von_der_pfordten"
+	}
+	text = {
+		trigger = { has_country_leader = { ruling_only = yes character = BAV_chlodwig } }
+		localization_key = "GFX_portrait_BAV_chlodwig"
+	}
+	text = {
+		trigger = { has_country_leader = { ruling_only = yes character = BEL_charles_rogier } }
+		localization_key = "GFX_portrait_BEL_victor_de_tornaco"
+	}
+	text = {
+		trigger = { has_country_leader = { ruling_only = yes character = BRA_dom_pedro_ii } }
+		localization_key = "GFX_portrait_BRA_dom_pedro_ii"
+	}
+	text = {
+		trigger = { has_country_leader = { ruling_only = yes character = CHI_tongzhi } }
+		localization_key = "GFX_portrait_CHI_tongzhi"
+	}
+	text = {
+		trigger = { has_country_leader = { ruling_only = yes character = CHI_cixi } }
+		localization_key = "GFX_portrait_CHI_cixi"
+	}
+	text = {
+		trigger = { has_country_leader = { ruling_only = yes character = CHL_jose_joaquin_perez } }
+		localization_key = "GFX_portrait_CHL_jose_joaquin_perez"
+	}
+	text = {
+		trigger = { has_country_leader = { ruling_only = yes character = DEN_christian_emil } }
+		localization_key = "GFX_portrait_DEN_christian_emil"
+	}
+	text = {
+		trigger = { has_country_leader = { ruling_only = yes character = EGY_ismail_pasha } }
+		localization_key = "GFX_portrait_EGY_ismail_pasha"
+	}
+	text = {
+		trigger = { has_country_leader = { ruling_only = yes character = ENG_victoria } }
+		localization_key = "GFX_portrait_ENG_victoria"
+	}
+	text = {
+		trigger = { has_country_leader = { ruling_only = yes character = ENG_george_odger } }
+		localization_key = "GFX_portrait_ENG_george_odger"
+	}
+	text = {
+		trigger = { has_country_leader = { ruling_only = yes character = ENG_karl_marx } }
+		localization_key = "GFX_portrait_ENG_karl_marx"
+	}
+	text = {
+		trigger = { has_country_leader = { ruling_only = yes character = ENG_john_russell } }
+		localization_key = "GFX_lbe_almanach_portrait_ENG_john_russell"
+	}
+	text = {
+		trigger = { has_country_leader = { ruling_only = yes character = stanley } }
+		localization_key = "GFX_portrait_ENG_edward_smith-stanley"
+	}
+	text = {
+		trigger = { has_country_leader = { ruling_only = yes character = ENG_william_gladstone } }
+		localization_key = "GFX_portrait_ENG_william_gladstone"
+	}
+	text = {
+		trigger = { has_country_leader = { ruling_only = yes character = EZO_enomoto_takeaki } }
+		localization_key = "GFX_Portrait_EZO_enomoto_takeaki"
+	}
+	text = {
+		trigger = { has_country_leader = { ruling_only = yes character = FPC_french_communes } }
+		localization_key = "GFX_portrait_FRA_paris_commune"
+	}
+	text = {
+		trigger = { has_country_leader = { ruling_only = yes character = FPC_louise_michel } }
+		localization_key = "GFX_lbe_almanach_portrait_FPC_louise_michel"
+	}
+	text = {
+		trigger = { has_country_leader = { ruling_only = yes character = FPC_michel_bakounine } }
+		localization_key = "GFX_lbe_almanach_portrait_FPC_michel_bakounine"
+	}
+	text = {
+		trigger = { has_country_leader = { ruling_only = yes character = FRA_napoleon_iii } }
+		localization_key = "GFX_lbe_almanach_portrait_FRA_napoleon_iii"
+	}
+	text = {
+		trigger = { has_country_leader = { ruling_only = yes character = FRA_henri_tolain } }
+		localization_key = "GFX_lbe_almanach_portrait_FRA_henri_tolain"
+	}
+	text = {
+		trigger = { has_country_leader = { ruling_only = yes character = FRA_leon_gambetta } }
+		localization_key = "GFX_lbe_almanach_portrait_FRA_leon_gambetta"
+	}
+	text = {
+		trigger = { has_country_leader = { ruling_only = yes character = FRA_adolphe_thiers } }
+		localization_key = "GFX_lbe_almanach_portrait_FRA_adolphe_thiers"
+	}
+	text = {
+		trigger = { has_country_leader = { ruling_only = yes character = FRA_napoleon_jerome_bonaparte } }
+		localization_key = "GFX_lbe_almanach_portrait_FRA_napoleon_jerome_bonaparte"
+	}
+	text = {
+		trigger = { has_country_leader = { ruling_only = yes character = HOL_johan_r_thorbecke } }
+		localization_key = "GFX_portrait_HOL_johan_r_thorbecke"
+	}
+	text = {
+		trigger = { has_country_leader = { ruling_only = yes character = ITA_Alfonso_Ferrero } }
+		localization_key = "GFX_portrait_ITA_alfonso_ferrero"
+	}
+	text = {
+		trigger = { has_country_leader = { ruling_only = yes character = ITA_bettino_ricasoli } }
+		localization_key = "GFX_portrait_ITA_bettino_ricasoli"
+	}
+	text = {
+		trigger = { has_country_leader = { ruling_only = yes character = ITA_vittorio_emanuele_ii } }
+		localization_key = "GFX_portrait_ITA_vittorio_emanuele_III"
+	}
+	text = {
+		trigger = { has_country_leader = { ruling_only = yes character = ITA_giuseppe_mazzini } }
+		localization_key = "GFX_portrait_ITA_giuseppe_mazzini"
+	}
+	text = {
+		trigger = { has_country_leader = { ruling_only = yes character = fpw_tokugawa_iemochi } }
+		localization_key = "GFX_Portrait_JAP_tokugawa_iemochi"
+	}
+	text = {
+		trigger = { has_country_leader = { ruling_only = yes character = fpw_komei } }
+		localization_key = "GFX_Portrait_JAP_komei"
+	}
+	text = {
+		trigger = { has_country_leader = { ruling_only = yes character = fpw_meiji } }
+		localization_key = "GFX_Portrait_JAP_meiji"
+	}
+	text = {
+		trigger = { has_country_leader = { ruling_only = yes character = fpw_heungseon_daewongun } }
+		localization_key = "GFX_Portrait_KOR_heungseon_daewongun"
+	}
+	text = {
+		trigger = { has_country_leader = { ruling_only = yes character = fpw_gojong_older } }
+		localization_key = "GFX_Portrait_KOR_gojong_older"
+	}
+	text = {
+		trigger = { has_country_leader = { ruling_only = yes character = LAN_liu_asheng } }
+		localization_key = "GFX_Portrait_LAN_liu_asheng"
+	}
+	text = {
+		trigger = { has_country_leader = { ruling_only = yes character = NIA_wenguang } }
+		localization_key = "GFX_portrait_NIA_wenguang"
+	}
+	text = {
+		trigger = { has_country_leader = { ruling_only = yes character = PAP_pope } }
+		localization_key = "GFX_portrait_PAP_pope"
+	}
+	text = {
+		trigger = { has_country_leader = { ruling_only = yes character = PAR_solano_lopez } }
+		localization_key = "GFX_portrait_PAR_solano"
+	}
+	text = {
+		trigger = { has_country_leader = { ruling_only = yes character = POL_wladyslaw_czartoryski } }
+		localization_key = "GFX_portrait_POL_wladyslaw_czartoryski"
+	}
+	text = {
+		trigger = { has_country_leader = { ruling_only = yes character = PRS_wilhelm_i } }
+		localization_key = "GFX_portrait_PRS_Wilhelm_I"
+	}
+	text = {
+		trigger = { has_country_leader = { ruling_only = yes character = PRS_otto_von_bismarck } }
+		localization_key = "GFX_portrait_PRS_Otto_von_Bismarck"
+	}
+	text = {
+		trigger = { has_country_leader = { ruling_only = yes character = PRS_rudolf_von_bennigsen } }
+		localization_key = "GFX_portrait_PRS_Rudolf_von_Bennigsen"
+	}
+	text = {
+		trigger = { has_country_leader = { ruling_only = yes character = PRS_heinrich_von_treitschke } }
+		localization_key = "GFX_portrait_PRS_Heinrich_von_Treitschke"
+	}
+	text = {
+		trigger = { has_country_leader = { ruling_only = yes character = PRS_august_bebel } }
+		localization_key = "GFX_portrait_PRS_August_Bebel"
+	}
+	text = {
+		trigger = { has_country_leader = { ruling_only = yes character = ROM_alexandru } }
+		localization_key = "GFX_Portrait_ROM_alexandru"
+	}
+	text = {
+		trigger = { has_country_leader = { ruling_only = yes character = RYU_king_sho_tai } }
+		localization_key = "GFX_Portrait_RYU_king_sho_tai"
+	}
+	text = {
+		trigger = { has_country_leader = { ruling_only = yes character = SOV_alexander_ii } }
+		localization_key = "GFX_lbe_almanach_portrait_SOV_alexander_ii"
+	}
+	text = {
+		trigger = { has_country_leader = { ruling_only = yes character = SOV_nikolai_adlerberg } }
+		localization_key = "GFX_portrait_SOV_nikolai_adlerberg"
+	}
+	text = {
+		trigger = { has_country_leader = { ruling_only = yes character = SOV_friedrich_von_berg } }
+		localization_key = "GFX_portrait_SOV_friedrich_von_berg"
+	}
+	text = {
+		trigger = { has_country_leader = { ruling_only = yes character = SOV_pavel_gagarin } }
+		localization_key = "GFX_portrait_SOV_pavel_gagarin"
+	}
+	text = {
+		trigger = { has_country_leader = { ruling_only = yes character = SOV_pyotr_valuyev } }
+		localization_key = "GFX_portrait_SOV_pyotr_valuev"
+	}
+	text = {
+		trigger = { has_country_leader = { ruling_only = yes character = SOV_sergei_zarudny } }
+		localization_key = "GFX_portrait_SOV_sergei_zarudny"
+	}
+	text = {
+		trigger = { has_country_leader = { ruling_only = yes character = SOV_pyotr_lavrov } }
+		localization_key = "GFX_portrait_SOV_pyotr_lavrov"
+	}
+	text = {
+		trigger = { has_country_leader = { ruling_only = yes character = SPR_isabella_ii } }
+		localization_key = "GFX_portrait_SPR_isabella"
+	}
+	text = {
+		trigger = { has_country_leader = { ruling_only = yes character = SPR_leopoldo_o_donnell } }
+		localization_key = "GFX_lbe_almanach_portrait_SPR_leopoldo_o_donnell"
+	}
+	text = {
+		trigger = { has_country_leader = { ruling_only = yes character = SPR_juan_prim } }
+		localization_key = "GFX_lbe_almanach_portrait_SPR_juan_prim"
+	}
+	text = {
+		trigger = { has_country_leader = { ruling_only = yes character = SPR_ramon_maria_narvaez } }
+		localization_key = "GFX_lbe_almanach_portrait_SPR_ramon_maria_narvaez"
+	}
+	text = {
+		trigger = { has_country_leader = { ruling_only = yes character = SPR_francisco_navarro_villoslada } }
+		localization_key = "GFX_lbe_almanach_portrait_SPR_francisco_navarro_villoslada"
+	}
+	text = {
+		trigger = { has_country_leader = { ruling_only = yes character = SPR_juan_iii } }
+		localization_key = "GFX_lbe_almanach_portrait_SPR_juan_iii"
+	}
+	text = {
+		trigger = { has_country_leader = { ruling_only = yes character = SPR_carlos_vii } }
+		localization_key = "GFX_lbe_almanach_portrait_SPR_carlos_vii"
+	}
+	text = {
+		trigger = { has_country_leader = { ruling_only = yes character = SPR_amadeo_i } }
+		localization_key = "GFX_portrait_SPR_amadeo"
+	}
+	text = {
+		trigger = { has_country_leader = { ruling_only = yes character = SPR_leopold } }
+		localization_key = "GFX_portrait_SPR_leopold"
+	}
+	text = {
+		trigger = { has_country_leader = { ruling_only = yes character = SPR_napoleon_iv } }
+		localization_key = "GFX_portrait_SPR_napoleon"
+	}
+	text = {
+		trigger = { has_country_leader = { ruling_only = yes character = SPR_victoria_mary_louisa } }
+		localization_key = "GFX_portrait_SPR_victoria"
+	}
+	text = {
+		trigger = { has_country_leader = { ruling_only = yes character = SPR_prov_gov } }
+		localization_key = "GFX_portrait_SPR_prov_gov"
+	}
+	text = {
+		trigger = { has_country_leader = { ruling_only = yes character = TRB_local_tribes } }
+		localization_key = "GFX_portrait_TRB"
+	}
+	text = {
+		trigger = { has_country_leader = { ruling_only = yes character = TUR_murad_v } }
+		localization_key = "GFX_portrait_TUR_murad_v"
+	}
+	text = {
+		trigger = { has_country_leader = { ruling_only = yes character = TUR_abdulaziz } }
+		localization_key = "GFX_portrait_TUR_abdulaziz"
+	}
+	text = {
+		trigger = { has_country_leader = { ruling_only = yes character = USA_andrew_johnson } }
+		localization_key = "GFX_portrait_USA_andrew_johnson"
+	}
+	text = {
+		trigger = { has_country_leader = { ruling_only = yes character = USA_ulysses_s_grant } }
+		localization_key = "GFX_portrait_USA_ulysses_s_grant"
+	}
+	text = {
+		trigger = { has_country_leader = { ruling_only = yes character = USA_jefferson_columbus_davis } }
+		localization_key = "GFX_portrait_USA_jefferson_columbus_davis"
+	}
+	text = {
+		trigger = { has_country_leader = { ruling_only = yes character = ANH_leopold_iv } }
+		localization_key = "GFX_portrait_ANH_leopold_iv"
+	}
+	text = {
+		trigger = { has_country_leader = { ruling_only = yes character = BAD_frederick_i } }
+		localization_key = "GFX_portrait_BAD_frederick_i"
+	}
+	text = {
+		trigger = { has_country_leader = { ruling_only = yes character = BRU_william } }
+		localization_key = "GFX_portrait_BRU_william"
+	}
+	text = {
+		trigger = { has_country_leader = { ruling_only = yes character = LIP_leopold_iii } }
+		localization_key = "GFX_portrait_LIP_leopold_iii"
+	}
+	text = {
+		trigger = { has_country_leader = { ruling_only = yes character = HES_louis_iii } }
+		localization_key = "GFX_portrait_HES_louis_iii"
+	}
+	text = {
+		trigger = { has_country_leader = { ruling_only = yes character = HNV_george_v } }
+		localization_key = "GFX_portrait_HNV_george_v"
+	}
+	text = {
+		trigger = { has_country_leader = { ruling_only = yes character = MCK_frederick_francis_ii } }
+		localization_key = "GFX_portrait_MCK_frederick_francis_ii"
+	}
+	text = {
+		trigger = { has_country_leader = { ruling_only = yes character = SCG_leopold } }
+		localization_key = "GFX_portrait_SCG_leopold"
+	}
+	text = {
+		trigger = { has_country_leader = { ruling_only = yes character = SXM_bernhard_ii } }
+		localization_key = "GFX_portrait_SXM_bernhard_ii"
+	}
+	text = {
+		trigger = { has_country_leader = { ruling_only = yes character = SXW_charles_alexander } }
+		localization_key = "GFX_portrait_SXW_charles_alexander"
+	}
+	text = {
+		trigger = { has_country_leader = { ruling_only = yes character = SXY_john_i } }
+		localization_key = "GFX_portrait_SXY_john_i"
+	}
+	text = {
+		trigger = { has_country_leader = { ruling_only = yes character = SBG_friedrich_guenther } }
+		localization_key = "GFX_portrait_SBG_friedrich_guenther"
+	}
+	text = {
+		trigger = { has_country_leader = { ruling_only = yes character = WLD_goerge_victor } }
+		localization_key = "GFX_portrait_WLD_george_victor"
+	}
+	text = {
+		trigger = { has_country_leader = { ruling_only = yes character = OLD_peter_ii } }
+		localization_key = "GFX_portrait_OLD_peter_ii"
+	}
+	text = {
+		trigger = { has_country_leader = { ruling_only = yes character = SBL_adolf_i } }
+		localization_key = "GFX_portrait_SBL_adolf_i"
+	}
+	text = {
+		trigger = { has_country_leader = { ruling_only = yes character = MKS_frederick_william } }
+		localization_key = "GFX_portrait_MKS_frederick_william"
+	}
+	text = {
+		trigger = { has_country_leader = { ruling_only = yes character = WRT_karl_friedrich_august } }
+		localization_key = "GFX_portrait_WRT_karl_friedrich_august"
+	}
+	text = {
+		trigger = { has_country_leader = { ruling_only = yes character = HEK_friedrich_wilhelm } }
+		localization_key = "GFX_portrait_HEK_friedrich_wilhelm"
+	}
+	text = {
+		trigger = { has_country_leader = { ruling_only = yes character = BRE_arnold_duckwitz } }
+		localization_key = "GFX_portrait_BRE_arnold_duckwitz"
+	}
+	text = {
+		trigger = { has_country_leader = { ruling_only = yes character = FRK_karl_konstanz_viktor_fellner } }
+		localization_key = "GFX_portrait_FRK_karl_fellner"
+	}
+	text = {
+		trigger = { has_country_leader = { ruling_only = yes character = HAM_senate } }
+		localization_key = "GFX_portrait_HAM_senate"
+	}
+	text = {
+		trigger = { has_country_leader = { ruling_only = yes character = NAS_august_ludwig } }
+		localization_key = "GFX_portrait_NAS_august_ludwig"
+	}
+	text = {
+		trigger = { has_country_leader = { ruling_only = yes character = LUE_heinrich_brehmer } }
+		localization_key = "GFX_portrait_LUE_heinrich_brehmer"
+	}
+	text = {
+		trigger = { has_country_leader = { ruling_only = yes character = LUX_victor_de_tornaco } }
+		localization_key = "GFX_portrait_LUX_victor_de_tornaco"
+	}
+	text = { localization_key = "GFX_portrait_unknown" }
+}
