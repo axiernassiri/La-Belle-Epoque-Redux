@@ -766,7 +766,7 @@ focus_tree = {
 						}
 					}
 					HNV = {
-						create_faction = north_german_faction
+						create_faction_from_template = faction_template_lbe_north_german_faction
 					}
 					every_country = { 
 						limit = { 								
@@ -1696,7 +1696,7 @@ focus_tree = {
 					is_faction_leader = yes
 				}
 				set_faction_name = fpw_league_of_three_emeperors
-			} else = { create_faction = fpw_league_of_three_emeperors }
+			} else = { create_faction_from_template = faction_template_lbe_fpw_league_of_three_emeperors }
 			every_country = {
 				limit = {
 					OR = {
@@ -1776,7 +1776,7 @@ focus_tree = {
 					is_faction_leader = yes
 				}
 				set_faction_name = fpw_central_powers
-			} else = { create_faction = fpw_central_powers }
+			} else = { create_faction_from_template = faction_template_lbe_fpw_central_powers }
 			every_country = {
 				limit = {
 					OR = {
@@ -2421,7 +2421,7 @@ focus_tree = {
 					is_faction_leader = yes
 				}
 				set_faction_name = fpw_british_prussian
-			} else = { create_faction = fpw_british_prussian }
+			} else = { create_faction_from_template = faction_template_lbe_fpw_british_prussian }
 			ENG = { 
 				country_event = {
 					id = fpw_generic.2
@@ -2459,7 +2459,7 @@ focus_tree = {
 					is_faction_leader = yes
 				}
 				set_faction_name = fpw_italo_prussian
-			} else = { create_faction = fpw_italo_prussian }
+			} else = { create_faction_from_template = faction_template_lbe_fpw_italo_prussian }
 			ITA = { 
 				country_event = {
 					id = fpw_generic.2
@@ -2544,7 +2544,7 @@ focus_tree = {
 						}
 					}
 					HNV = {
-						create_faction = north_german_faction
+						create_faction_from_template = faction_template_lbe_north_german_faction
 					}
 					every_country = { 
 						limit = { 								

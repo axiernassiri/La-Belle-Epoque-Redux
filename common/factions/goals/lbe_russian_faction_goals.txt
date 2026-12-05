@@ -1,0 +1,252 @@
+#####################################################################
+# Russkaya Imperiya (faction_template_lbe_russian_empire)
+# Only one goal per category is active at a time (NFactions MAX_NUM_*_GOALS = 1).
+# Scopes: visible/available ROOT = leader, FROM = member; completed/effects = leader.
+#####################################################################
+
+#############
+# SHORT TERM
+#############
+
+# Get past the first stage of the Crimean War penalty (SOV_recovering_from_the_cimean_war)
+faction_goal_lbe_sov_heal_crimea = {
+	name = faction_goal_lbe_sov_heal_crimea_name
+	description = faction_goal_lbe_sov_heal_crimea_desc
+	category = short_term
+	group = FOCUS_FILTER_INTERNAL_AFFAIRS
+	visible = {
+		FROM = { has_faction_template = faction_template_lbe_russian_empire }
+	}
+	completed = {
+		NOT = { has_idea = fpw_SOV_losers_of_the_crimean_war_1 }
+		has_war = no
+	}
+	complete_effect = {
+		add_faction_power_projection = 50
+		custom_effect_tooltip = THE_FACTION_LEADER
+		add_faction_initiative = 1
+		add_war_support = 0.05
+	}
+	ai_will_do = {
+		base = 20
+	}
+}
+
+# Settle the Finnish question either way, with the Grand Duchy still in the faction
+faction_goal_lbe_sov_grand_duchy = {
+	name = faction_goal_lbe_sov_grand_duchy_name
+	description = faction_goal_lbe_sov_grand_duchy_desc
+	category = short_term
+	group = FOCUS_FILTER_CONSOLIDATION
+	visible = {
+		FROM = { has_faction_template = faction_template_lbe_russian_empire }
+	}
+	available = {
+		FIN = { lbe_country_in_root_bloc = yes }
+	}
+	cancel = {
+		NOT = { FIN = { lbe_country_in_root_bloc = yes } }
+	}
+	completed = {
+		OR = {
+			has_completed_focus = SOV_finnish_autonomy
+			has_completed_focus = SOV_finnish_integration
+		}
+		FIN = { lbe_country_in_root_bloc = yes }
+	}
+	complete_effect = {
+		add_faction_power_projection = 50
+		custom_effect_tooltip = THE_FACTION_LEADER
+		add_faction_initiative = 1
+		add_stability = 0.05
+	}
+	ai_will_do = {
+		base = 15
+	}
+}
+
+# Settle the Polish question, by the knout or by amnesty
+faction_goal_lbe_sov_polish_question = {
+	name = faction_goal_lbe_sov_polish_question_name
+	description = faction_goal_lbe_sov_polish_question_desc
+	category = short_term
+	group = FOCUS_FILTER_CONSOLIDATION
+	visible = {
+		FROM = { has_faction_template = faction_template_lbe_russian_empire }
+	}
+	completed = {
+		OR = {
+			has_completed_focus = SOV_crush_polish_resistance_remnants
+			has_completed_focus = SOV_amnesty_for_polish_resistance
+		}
+	}
+	complete_effect = {
+		add_faction_power_projection = 50
+		custom_effect_tooltip = THE_FACTION_LEADER
+		add_faction_initiative = 1
+		add_political_power = 50
+	}
+	ai_will_do = {
+		base = 10
+	}
+}
+
+##############
+# MEDIUM TERM
+##############
+
+# Bring Bukhara, Khiva and the steppe under Russian control (SOV_consolidate_central_asia claims)
+faction_goal_lbe_sov_turkestan = {
+	name = faction_goal_lbe_sov_turkestan_name
+	description = faction_goal_lbe_sov_turkestan_desc
+	category = medium_term
+	group = FOCUS_FILTER_ANNEXATION
+	visible = {
+		FROM = { has_faction_template = faction_template_lbe_russian_empire }
+	}
+	completed = {
+		405 = { lbe_state_held_by_root_bloc = yes } # Atyrau
+		830 = { lbe_state_held_by_root_bloc = yes } # Bukhara
+		831 = { lbe_state_held_by_root_bloc = yes } # Khiva
+		823 = { lbe_state_held_by_root_bloc = yes } # Karakalpakstan
+		832 = { lbe_state_held_by_root_bloc = yes } # Dashhowuz
+		584 = { lbe_state_held_by_root_bloc = yes } # Turkmenistan
+	}
+	complete_effect = {
+		add_faction_power_projection = 100
+		custom_effect_tooltip = THE_FACTION_LEADER
+		add_faction_initiative = 1
+		army_experience = 25
+		add_political_power = 75
+	}
+	ai_will_do = {
+		base = 15
+	}
+}
+
+# A free Bulgaria and Serbia standing with Russia
+faction_goal_lbe_sov_southern_slavs = {
+	name = faction_goal_lbe_sov_southern_slavs_name
+	description = faction_goal_lbe_sov_southern_slavs_desc
+	category = medium_term
+	group = FOCUS_FILTER_POLITICAL
+	visible = {
+		FROM = { has_faction_template = faction_template_lbe_russian_empire }
+	}
+	completed = {
+		BUL = { lbe_country_in_root_bloc = yes }
+		SER = {
+			exists = yes
+			NOT = { is_subject_of = TUR }
+		}
+		48 = { NOT = { is_owned_by = TUR } }  # Bulgaria
+		212 = { NOT = { is_owned_by = TUR } } # Plovdiv
+	}
+	complete_effect = {
+		add_faction_power_projection = 100
+		custom_effect_tooltip = THE_FACTION_LEADER
+		add_faction_initiative = 1
+		add_stability = 0.05
+		add_war_support = 0.05
+	}
+	ai_will_do = {
+		base = 10
+	}
+}
+
+# Undo the losses of 1856: Southern Bessarabia back, and Kars taken
+faction_goal_lbe_sov_revise_paris = {
+	name = faction_goal_lbe_sov_revise_paris_name
+	description = faction_goal_lbe_sov_revise_paris_desc
+	category = medium_term
+	group = FOCUS_FILTER_WAR_SUPPORT
+	visible = {
+		FROM = { has_faction_template = faction_template_lbe_russian_empire }
+	}
+	completed = {
+		766 = { lbe_state_held_by_root_bloc = yes } # Southern Bessarabia
+		984 = { lbe_state_held_by_root_bloc = yes } # Kars
+	}
+	complete_effect = {
+		add_faction_power_projection = 100
+		custom_effect_tooltip = THE_FACTION_LEADER
+		add_faction_initiative = 1
+		add_war_support = 0.1
+		if = {
+			limit = { has_idea = fpw_SOV_losers_of_the_crimean_war_2 }
+			remove_ideas = fpw_SOV_losers_of_the_crimean_war_2
+		}
+		if = {
+			limit = { has_idea = fpw_SOV_losers_of_the_crimean_war_3 }
+			remove_ideas = fpw_SOV_losers_of_the_crimean_war_3
+		}
+	}
+	ai_will_do = {
+		base = 10
+	}
+}
+
+############
+# LONG TERM
+############
+
+# The old dream: the cross back on the Hagia Sophia
+faction_goal_lbe_sov_tsargrad = {
+	name = faction_goal_lbe_sov_tsargrad_name
+	description = faction_goal_lbe_sov_tsargrad_desc
+	category = long_term
+	group = FOCUS_FILTER_ANNEXATION
+	visible = {
+		FROM = { has_faction_template = faction_template_lbe_russian_empire }
+	}
+	completed = {
+		797 = { lbe_state_held_by_root_bloc = yes } # Istanbul
+	}
+	complete_effect = {
+		add_faction_power_projection = 200
+		custom_effect_tooltip = THE_FACTION_LEADER
+		add_faction_initiative = 2
+		add_stability = 0.1
+		add_war_support = 0.1
+		custom_effect_tooltip = generic_skip_one_line_tt
+		every_collection_element = {
+			input = {
+				input = game:scope
+				operators = { faction_members }
+				name = ALL_FACTION_MEMBERS
+			}
+			custom_effect_tooltip = ALL_FACTION_MEMBERS
+			army_experience = 25
+			navy_experience = 25
+		}
+	}
+	ai_will_do = {
+		base = 5
+	}
+}
+
+# Win the Great Game: Turkestan held and Afghanistan in Russia's orbit
+faction_goal_lbe_sov_great_game = {
+	name = faction_goal_lbe_sov_great_game_name
+	description = faction_goal_lbe_sov_great_game_desc
+	category = long_term
+	group = FOCUS_FILTER_ANNEXATION
+	visible = {
+		FROM = { has_faction_template = faction_template_lbe_russian_empire }
+	}
+	completed = {
+		830 = { lbe_state_held_by_root_bloc = yes } # Bukhara
+		831 = { lbe_state_held_by_root_bloc = yes } # Khiva
+		AFG = { lbe_country_in_root_bloc = yes }
+	}
+	complete_effect = {
+		add_faction_power_projection = 200
+		custom_effect_tooltip = THE_FACTION_LEADER
+		add_faction_initiative = 2
+		add_political_power = 150
+		army_experience = 50
+	}
+	ai_will_do = {
+		base = 5
+	}
+}

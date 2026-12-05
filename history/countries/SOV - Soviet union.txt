@@ -115,7 +115,7 @@ set_autonomy = {
 	freedom_level = 0.5
 }
 
-create_faction = fpw_russian_empire_faction
+create_faction_from_template = faction_template_lbe_russian_empire
 add_to_faction = SOV
 add_to_faction = FIN
 

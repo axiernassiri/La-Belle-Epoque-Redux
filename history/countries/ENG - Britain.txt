@@ -152,7 +152,7 @@ if = {
 	}
 }
 
-create_faction = fpw_british_empire_faction
+create_faction_from_template = faction_template_lbe_british_empire
 add_to_faction = ENG
 add_to_faction = RAJ
 add_to_faction = CAN

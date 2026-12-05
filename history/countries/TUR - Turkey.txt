@@ -115,7 +115,7 @@ if = {
 	}
 }
 
-create_faction = fpw_ottoman_empire_faction
+create_faction_from_template = faction_template_lbe_ottoman_empire
 add_to_faction = TUR
 add_to_faction = SER
 add_to_faction = ROM

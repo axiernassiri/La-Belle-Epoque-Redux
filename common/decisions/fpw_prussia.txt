@@ -40,7 +40,7 @@ fpw_launch_unification_germany_cat = {
 				}
 			}
 			BAV = {
-				create_faction = fpw_GERMAN_LEAGUE
+				create_faction_from_template = faction_template_lbe_fpw_german_league
 			}
 			every_country = { 
 				limit = { 

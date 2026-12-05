@@ -1932,7 +1932,7 @@ country_event = {
 	option = {
 		name = russia_fpw.30.a
 		
-		create_faction = SOV_ANTI_HABSBURG_ALLIENCE
+		create_faction_from_template = faction_template_lbe_sov_anti_habsburg_allience
 		add_to_faction = PRS
 		
 	}
@@ -1955,7 +1955,7 @@ country_event = {
 		
 		add_political_power = -10
 		
-		create_faction = SOV_ANTI_HABSBURG_ALLIENCE
+		create_faction_from_template = faction_template_lbe_sov_anti_habsburg_allience
 		
 	}
 	

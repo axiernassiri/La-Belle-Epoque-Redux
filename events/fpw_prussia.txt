@@ -101,7 +101,7 @@ country_event = {
 				}
 			}
 			PRS = {
-				create_faction = nordachse_faction
+				create_faction_from_template = faction_template_lbe_nordachse_faction
 				add_to_faction = PREV
 				if = {
 					limit = {
@@ -131,7 +131,7 @@ country_event = {
 				}
 			}
 			AUS = {
-				create_faction = sudachse_faction
+				create_faction_from_template = faction_template_lbe_sudachse_faction
 				add_to_faction = PREV
 				if = {
 					limit = {
@@ -815,7 +815,7 @@ country_event = {
 		}
 		else = {
 			ROOT = {
-				create_faction = FRA_SOV_faction
+				create_faction_from_template = faction_template_lbe_fra_sov_faction
 				add_to_faction = SOV
 			}
 		}
@@ -887,7 +887,7 @@ country_event = {
 		}
 		else = {
 			ROOT = {
-				create_faction = PRS_SOV_faction
+				create_faction_from_template = faction_template_lbe_prs_sov_faction
 				add_to_faction = SOV
 			}
 		}

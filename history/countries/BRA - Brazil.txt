@@ -110,7 +110,7 @@ set_popularities = {
 	
  }
  
-create_faction = fpw_triplice_alliance
+create_faction_from_template = faction_template_lbe_triple_alliance
 add_to_faction = BRA
 add_to_faction = URG
 add_to_faction = ARG

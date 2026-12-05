@@ -814,7 +814,7 @@
 		available_if_capitulated = yes
 
 		completion_reward = {
-			create_faction = PAP_faction
+			create_faction_from_template = faction_template_lbe_pap_faction
 		}
 	}
 	focus = {
@@ -895,7 +895,7 @@
 
 		completion_reward = {
 			add_ideas = PAP_catholic_hegemon
-			create_faction = PAP_faction
+			create_faction_from_template = faction_template_lbe_pap_faction
 		}
 	}
 	focus = {

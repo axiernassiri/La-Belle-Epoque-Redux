@@ -29,7 +29,7 @@ PAP_diplomatic_authority_of_the_holy_see_category = {
 
 		remove_effect = {
 			remove_ideas = PAP_creating_alliance
-			create_faction = PAP_faction
+			create_faction_from_template = faction_template_lbe_pap_faction
 			every_country = {
 				limit = {
 					is_catholic = yes

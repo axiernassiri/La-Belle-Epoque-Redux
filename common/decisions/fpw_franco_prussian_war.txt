@@ -103,7 +103,7 @@ fpw_franco_prussian_war_category = {
 					}
 				}
 				PRS = {
-					create_faction = prussian_faction
+					create_faction_from_template = faction_template_lbe_prussian_faction
 				}
 			}
 			# created faction if not already
@@ -206,7 +206,7 @@ fpw_franco_prussian_war_category = {
 					}
 				}
 				FRA = {
-					create_faction = french_faction
+					create_faction_from_template = faction_template_lbe_french_faction
 				}
 			}
 			if = {

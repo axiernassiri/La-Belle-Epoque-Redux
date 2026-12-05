@@ -621,7 +621,7 @@
  autonomy_austrian_personal_union: "Habsburg Personal Union"
 
 #Faction names
- AUS_anti_german_alliance: "Anti-[PRS.GetNameDef] Entente."
+ AUS_anti_german_alliance: "Anti-[PRS.GetNameDef] Entente"
  AUS_central_powers: "Central Powers"
 
 #Austria alt-history: the Eastern Question (Ottoman and Russian wars)

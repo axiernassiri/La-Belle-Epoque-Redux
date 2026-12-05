@@ -1,0 +1,210 @@
+# Factions created from focuses, events and decisions (formerly create_faction = <name>).
+# Rules copy faction_template_generic so behaviour is unchanged; no icon = random from the icon pool, as before.
+# shortcut: manifest is a vanilla placeholder and there are no goals yet, add per faction later
+
+faction_template_lbe_anti_austria_alliance = {
+	name = anti_austria_alliance
+	manifest = faction_manifest_strength_in_unity
+	can_leader_join_other_factions = yes
+	visible = { always = no }
+	goals = {}
+	default_rules = { change_leader_rule_influence }
+}
+
+faction_template_lbe_aus_anti_german_alliance = {
+	name = AUS_anti_german_alliance
+	manifest = faction_manifest_strength_in_unity
+	can_leader_join_other_factions = yes
+	visible = { always = no }
+	goals = {}
+	default_rules = { change_leader_rule_influence }
+}
+
+faction_template_lbe_aus_brothers_alliance_faction = {
+	name = AUS_brothers_alliance_faction
+	manifest = faction_manifest_strength_in_unity
+	can_leader_join_other_factions = yes
+	visible = { always = no }
+	goals = {}
+	default_rules = { change_leader_rule_influence }
+}
+
+faction_template_lbe_aus_congress_of_berlin = {
+	name = AUS_congress_of_berlin
+	manifest = faction_manifest_strength_in_unity
+	can_leader_join_other_factions = yes
+	visible = { always = no }
+	goals = {}
+	default_rules = { change_leader_rule_influence }
+}
+
+faction_template_lbe_aus_habsburg_coalition = {
+	name = AUS_habsburg_coalition
+	manifest = faction_manifest_strength_in_unity
+	can_leader_join_other_factions = yes
+	visible = { always = no }
+	goals = {}
+	default_rules = { change_leader_rule_influence }
+}
+
+faction_template_lbe_austrian_faction = {
+	name = austrian_faction
+	manifest = faction_manifest_strength_in_unity
+	can_leader_join_other_factions = yes
+	visible = { always = no }
+	goals = {}
+	default_rules = { change_leader_rule_influence }
+}
+
+faction_template_lbe_fpw_british_prussian = {
+	name = fpw_british_prussian
+	manifest = faction_manifest_strength_in_unity
+	can_leader_join_other_factions = yes
+	visible = { always = no }
+	goals = {}
+	default_rules = { change_leader_rule_influence }
+}
+
+faction_template_lbe_fpw_central_powers = {
+	name = fpw_central_powers
+	manifest = faction_manifest_strength_in_unity
+	can_leader_join_other_factions = yes
+	visible = { always = no }
+	goals = {}
+	default_rules = { change_leader_rule_influence }
+}
+
+faction_template_lbe_fpw_crisis_initiator_faction = {
+	name = fpw_crisis_initiator_faction
+	manifest = faction_manifest_strength_in_unity
+	can_leader_join_other_factions = yes
+	visible = { always = no }
+	goals = {}
+	default_rules = { change_leader_rule_influence }
+}
+
+faction_template_lbe_fpw_crisis_target_faction = {
+	name = fpw_crisis_target_faction
+	manifest = faction_manifest_strength_in_unity
+	can_leader_join_other_factions = yes
+	visible = { always = no }
+	goals = {}
+	default_rules = { change_leader_rule_influence }
+}
+
+faction_template_lbe_fpw_german_league = {
+	name = fpw_GERMAN_LEAGUE
+	manifest = faction_manifest_strength_in_unity
+	can_leader_join_other_factions = yes
+	visible = { always = no }
+	goals = {}
+	default_rules = { change_leader_rule_influence }
+}
+
+faction_template_lbe_fpw_italo_prussian = {
+	name = fpw_italo_prussian
+	manifest = faction_manifest_strength_in_unity
+	can_leader_join_other_factions = yes
+	visible = { always = no }
+	goals = {}
+	default_rules = { change_leader_rule_influence }
+}
+
+faction_template_lbe_fpw_league_of_three_emeperors = {
+	name = fpw_league_of_three_emeperors
+	manifest = faction_manifest_strength_in_unity
+	can_leader_join_other_factions = yes
+	visible = { always = no }
+	goals = {}
+	default_rules = { change_leader_rule_influence }
+}
+
+faction_template_lbe_fra_sov_faction = {
+	name = FRA_SOV_faction
+	manifest = faction_manifest_strength_in_unity
+	can_leader_join_other_factions = yes
+	visible = { always = no }
+	goals = {}
+	default_rules = { change_leader_rule_influence }
+}
+
+faction_template_lbe_french_faction = {
+	name = french_faction
+	manifest = faction_manifest_strength_in_unity
+	can_leader_join_other_factions = yes
+	visible = { always = no }
+	goals = {}
+	default_rules = { change_leader_rule_influence }
+}
+
+faction_template_lbe_iron_triangle = {
+	name = iron_triangle
+	manifest = faction_manifest_strength_in_unity
+	can_leader_join_other_factions = yes
+	visible = { always = no }
+	goals = {}
+	default_rules = { change_leader_rule_influence }
+}
+
+faction_template_lbe_nordachse_faction = {
+	name = nordachse_faction
+	manifest = faction_manifest_strength_in_unity
+	can_leader_join_other_factions = yes
+	visible = { always = no }
+	goals = {}
+	default_rules = { change_leader_rule_influence }
+}
+
+faction_template_lbe_north_german_faction = {
+	name = north_german_faction
+	manifest = faction_manifest_strength_in_unity
+	can_leader_join_other_factions = yes
+	visible = { always = no }
+	goals = {}
+	default_rules = { change_leader_rule_influence }
+}
+
+faction_template_lbe_pap_faction = {
+	name = PAP_faction
+	manifest = faction_manifest_strength_in_unity
+	can_leader_join_other_factions = yes
+	visible = { always = no }
+	goals = {}
+	default_rules = { change_leader_rule_influence }
+}
+
+faction_template_lbe_prs_sov_faction = {
+	name = PRS_SOV_faction
+	manifest = faction_manifest_strength_in_unity
+	can_leader_join_other_factions = yes
+	visible = { always = no }
+	goals = {}
+	default_rules = { change_leader_rule_influence }
+}
+
+faction_template_lbe_prussian_faction = {
+	name = prussian_faction
+	manifest = faction_manifest_strength_in_unity
+	can_leader_join_other_factions = yes
+	visible = { always = no }
+	goals = {}
+	default_rules = { change_leader_rule_influence }
+}
+
+faction_template_lbe_sov_anti_habsburg_allience = {
+	name = SOV_ANTI_HABSBURG_ALLIENCE
+	manifest = faction_manifest_strength_in_unity
+	can_leader_join_other_factions = yes
+	visible = { always = no }
+	goals = {}
+	default_rules = { change_leader_rule_influence }
+}
+
+faction_template_lbe_sudachse_faction = {
+	name = sudachse_faction
+	manifest = faction_manifest_strength_in_unity
+	can_leader_join_other_factions = yes
+	visible = { always = no }
+	goals = {}
+	default_rules = { change_leader_rule_influence }
+}

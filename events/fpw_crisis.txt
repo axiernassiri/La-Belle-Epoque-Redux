@@ -391,10 +391,10 @@ country_event = {
 							is_faction_leader = no
 						}
 						leave_faction = yes
-						create_faction = "fpw_crisis_target_faction"
+						create_faction_from_template = faction_template_lbe_fpw_crisis_target_faction
 					}
 					else = {
-						create_faction = "fpw_crisis_target_faction"
+						create_faction_from_template = faction_template_lbe_fpw_crisis_target_faction
 					}
 				}
 			}
@@ -415,10 +415,10 @@ country_event = {
 						is_faction_leader = no
 					}
 					leave_faction = yes
-					create_faction = "fpw_crisis_initiator_faction"
+					create_faction_from_template = faction_template_lbe_fpw_crisis_initiator_faction
 				}
 				else = {
-					create_faction = "fpw_crisis_initiator_faction"
+					create_faction_from_template = faction_template_lbe_fpw_crisis_initiator_faction
 				}
 			}
 			every_country = {

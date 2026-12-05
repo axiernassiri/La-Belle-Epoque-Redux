@@ -3419,7 +3419,7 @@
 			### invites greece, persia if you completed , and the arabs
 			if = {
 				limit = { is_in_faction = no }
-				create_faction = AUS_habsburg_coalition
+				create_faction_from_template = faction_template_lbe_aus_habsburg_coalition
 			}
 			if = {
 				limit = {
@@ -3476,7 +3476,7 @@
 			### war with the ottomans
 			if = {
 				limit = { is_in_faction = no }
-				create_faction = AUS_habsburg_coalition
+				create_faction_from_template = faction_template_lbe_aus_habsburg_coalition
 			}
 			declare_war_on = {
 				target = TUR
@@ -3684,7 +3684,7 @@
 			### event that starts war with russia and triggers all the things that were set up
 			if = {
 				limit = { is_in_faction = no }
-				create_faction = AUS_habsburg_coalition
+				create_faction_from_template = faction_template_lbe_aus_habsburg_coalition
 			}
 			declare_war_on = {
 				target = SOV

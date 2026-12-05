@@ -2235,7 +2235,7 @@
 		available_if_capitulated = yes
 
 		completion_reward = {
-			create_faction = french_faction
+			create_faction_from_template = faction_template_lbe_french_faction
 		}
 	}
 	

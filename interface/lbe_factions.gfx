@@ -1,0 +1,50 @@
+spriteTypes = {
+	# Start-faction icons: 2 frames (normal, selected)
+	spriteType = {
+		name = "GFX_faction_logo_lbe_british_empire"
+		texturefile = "gfx/interface/factions/faction_logos/lbe_british_empire.dds"
+		noOfFrames = 2
+	}
+	spriteType = {
+		name = "GFX_faction_logo_lbe_russian_empire"
+		texturefile = "gfx/interface/factions/faction_logos/lbe_russian_empire.dds"
+		noOfFrames = 2
+	}
+	spriteType = {
+		name = "GFX_faction_logo_lbe_ottoman_empire"
+		texturefile = "gfx/interface/factions/faction_logos/lbe_ottoman_empire.dds"
+		noOfFrames = 2
+	}
+	spriteType = {
+		name = "GFX_faction_logo_lbe_qing_tributary"
+		texturefile = "gfx/interface/factions/faction_logos/lbe_qing_tributary.dds"
+		noOfFrames = 2
+	}
+	spriteType = {
+		name = "GFX_faction_logo_lbe_triple_alliance"
+		texturefile = "gfx/interface/factions/faction_logos/lbe_triple_alliance.dds"
+		noOfFrames = 2
+	}
+
+	# 32x32 versions; the game uses <icon>_miniature in the faction list
+	spriteType = {
+		name = "GFX_faction_logo_lbe_british_empire_miniature"
+		texturefile = "gfx/interface/factions/faction_logos/lbe_british_empire_miniature.dds"
+	}
+	spriteType = {
+		name = "GFX_faction_logo_lbe_russian_empire_miniature"
+		texturefile = "gfx/interface/factions/faction_logos/lbe_russian_empire_miniature.dds"
+	}
+	spriteType = {
+		name = "GFX_faction_logo_lbe_ottoman_empire_miniature"
+		texturefile = "gfx/interface/factions/faction_logos/lbe_ottoman_empire_miniature.dds"
+	}
+	spriteType = {
+		name = "GFX_faction_logo_lbe_qing_tributary_miniature"
+		texturefile = "gfx/interface/factions/faction_logos/lbe_qing_tributary_miniature.dds"
+	}
+	spriteType = {
+		name = "GFX_faction_logo_lbe_triple_alliance_miniature"
+		texturefile = "gfx/interface/factions/faction_logos/lbe_triple_alliance_miniature.dds"
+	}
+}
