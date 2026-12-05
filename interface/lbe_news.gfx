@@ -1,0 +1,5 @@
+# Period newspaper news-event window (interface/eventwindow.gui, EventWindow_News).
+spriteTypes = {
+	spriteType = { name = "GFX_lbe_news_bg" texturefile = "gfx/interface/lbe_news/lbe_news_bg.dds" }
+	spriteType = { name = "GFX_lbe_news_pic_tint" texturefile = "gfx/interface/lbe_news/lbe_news_pic_tint.dds" }
+}
