@@ -64,3 +64,51 @@ country_event = {
 		
 	}
 }
+
+
+##select an heir
+country_event = {
+	id = fpw_ottoman.4
+	title = ottoman_fpw.4.t
+	desc = ottoman_fpw.4.d
+	
+	is_triggered_only = yes
+
+	fire_only_once=yes
+
+	option = {
+		name = fpw_ottoman.4.a
+		ai_chance =  {factor = 100}
+		add_stability = -0.05
+		add_political_power = 10
+		add_war_support = 0.10
+		complete_national_focus = TUR_sehzade_mehmed
+	}
+	option = {
+		name = fpw_ottoman.4.b
+		ai_chance =  {factor = 100}
+		add_stability = 0.05
+		add_political_power = 70
+		complete_national_focus = TUR_sehzade_murad
+	}
+}
+
+###yusuf exile
+country_event = {
+	id = fpw_ottoman.5
+	title = ottoman_fpw.5.t
+	desc = ottoman_fpw.5.d
+	
+	is_triggered_only = yes
+
+	fire_only_once=yes
+
+	option = {
+		name = fpw_ottoman.5.a
+		ai_chance =  {factor = 100}
+		add_stability = 0.06
+		add_political_power = 60
+		
+	}
+	
+}
