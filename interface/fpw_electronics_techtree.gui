@@ -1,5 +1,6 @@
+guiTypes = {
 	containerWindowType = {
-		name = "techtree_electronics_folder_item"
+		name = "techtree_fpw_electronics_folder_item"
 		position = { x=0 y=5 }
 		size = { width = 204 height = 72 }
 		clipping = no
@@ -45,3 +46,4 @@
 			spriteType = "GFX_design_team_icon"
 		}
 	}
+}

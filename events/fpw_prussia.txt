@@ -944,7 +944,7 @@ news_event = {
 
 	option = {
 		name = prussia_fpw_news.1.a
-		events = fpw_disagree_with_bismarck_absolute
+		custom_effect_tooltip = fpw_disagree_with_bismarck_absolute
 	}
 }
 
@@ -1639,7 +1639,7 @@ country_event = {
 
 	option = {
 		name = "How dare they, go get the other great powers."
-		declare_war_on = CHI
+		declare_war_on = { target = CHI type = take_state_focus generator = { 743 } }
 		ENG = {
 			country_event = prussia_fpw.51
 		}
@@ -1663,7 +1663,7 @@ country_event = {
 
 	option = {
 		name = "We Shall Help Them"
-		declare_war_on = CHI
+		declare_war_on = { target = CHI type = take_state_focus generator = { 743 } }
 	}
 }	
 	
