@@ -8,7 +8,7 @@ characters={
 			}
 		}
 		country_leader={
-			ideology=aboslute_monarchy
+			ideology=liberal_constitutional_monarchism
 			expire="1956.01.01.01"
 			id=-1
 		}
@@ -23,6 +23,35 @@ characters={
 		}
 		country_leader={
 			ideology=aboslute_monarchy
+			expire="1956.01.01.01"
+			id=-1
+		}
+		
+	}
+
+	TUR_mehmed_resad={
+		name="Mehmed Reşad"
+		portraits={
+			civilian={
+				large=GFX_portrait_TUR_mehmed_reshad
+			}
+		}
+		country_leader={
+			ideology=liberal_constitutional_monarchism
+			expire="1956.01.01.01"
+			id=-1
+		}
+	}
+
+	TUR_midhat_pasha={
+		name="Midhat Paşa"
+		portraits={
+			civilian={
+				large=GFX_portrait_TUR_midhat_pasha
+			}
+		}
+		country_leader={
+			ideology=liberal_constitutional_monarchism
 			expire="1956.01.01.01"
 			id=-1
 		}
