@@ -12,10 +12,10 @@ set_convoys = 5
 
 
 set_politics = {
-	ruling_party = democratic
+	ruling_party = neutrality
 	last_election = "1936.1.1"
 	election_frequency = 48
-	elections_allowed = yes
+	elections_allowed = no
 }
 set_popularities = {
 	democratic = 51
@@ -24,13 +24,34 @@ set_popularities = {
 	neutrality = 47
 }
 
-#create_country_leader = {
-#	
-#	name = "Jonas Lote"
-#	picture = "gfx//leaders//Africa//Portrait_Africa_Generic_2.dds"
-#	expire = "1965.1.1"
-#	ideology = centrism
-#	traits = {
-#		#
-#	}
-#}
+characters = {
+    QAT_mohammed_bin_thani = {
+        name = "Mohammed bin Thani"
+        portraits = {
+            civilian = {
+                large = "gfx/leaders/QAT/Portrait_QAT_mohammed_bin_thani.dds"
+            }
+        }
+        country_leader = {
+            ideology = monarchism
+            expire = "1956.1.1"
+        }
+    }
+}
+
+
+
+
+
+
+
+create_country_leader = {
+	
+	name = "Mohamad bin Thani"
+	picture = "gfx//leaders//Africa//Portrait_Africa_Generic_2.dds"
+    expire = "1965.1.1"
+	ideology = centrism
+	traits = {
+		
+	}
+}
