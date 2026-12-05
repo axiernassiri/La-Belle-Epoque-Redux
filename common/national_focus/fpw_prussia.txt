@@ -217,6 +217,52 @@ focus_tree = {
 	}
 
 	focus = {
+		id = PRS_austro_prussian_victory
+		icon = GFX_focus_ger_revive_kaiserreich
+
+		search_filters = { FOCUS_FILTER_HISTORICAL }
+		prerequisite = { focus = PRS_annex_holstein }
+		mutually_exclusive = { focus = PRS_bruderkrieg_ending }
+		relative_position_id = PRS_annex_holstein
+
+		allow_branch = {
+			NOT = {
+				has_completed_focus = PRS_bruderkrieg_ending
+				has_completed_focus = PRS_greater_german_solution
+			}
+		}
+
+		offset = {
+			x = -4
+			y = 0
+			trigger = {
+				has_completed_focus = PRS_austro_prussian_victory
+			}
+		}
+
+		x = 4
+		y = 1
+
+		cost = 10
+
+		ai_will_do = {
+			factor = 10
+		}
+
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = fpw_focus_autocomplete_brotherwar_tt
+				always = no
+			}
+		}
+
+		completion_reward = {
+			mark_focus_tree_layout_dirty = yes
+			custom_effect_tooltip = fpw_focus_prussian_victory_tt
+		}
+	}
+
+	focus = {
 		id = PRS_integrate_minor_austrian_lands
 		icon = GFX_goal_generic_demand_territory
 		prerequisite = { focus = PRS_austro_prussian_victory }
@@ -660,52 +706,6 @@ focus_tree = {
 				type = topple_government
 				target = AUS
 			}
-		}
-	}
-
-	focus = {
-		id = PRS_austro_prussian_victory
-		icon = GFX_focus_ger_revive_kaiserreich
-
-		search_filters = { FOCUS_FILTER_HISTORICAL }
-		prerequisite = { focus = PRS_annex_holstein }
-		mutually_exclusive = { focus = PRS_bruderkrieg_ending }
-		relative_position_id = PRS_annex_holstein
-
-		allow_branch = {
-			NOT = {
-				has_completed_focus = PRS_bruderkrieg_ending
-				has_completed_focus = PRS_greater_german_solution
-			}
-		}
-
-		offset = {
-			x = -4
-			y = 0
-			trigger = {
-				has_completed_focus = PRS_austro_prussian_victory
-			}
-		}
-
-		x = 4
-		y = 1
-
-		cost = 10
-
-		ai_will_do = {
-			factor = 10
-		}
-
-		available = {
-			custom_trigger_tooltip = {
-				tooltip = fpw_focus_autocomplete_brotherwar_tt
-				always = no
-			}
-		}
-
-		completion_reward = {
-			mark_focus_tree_layout_dirty = yes
-			custom_effect_tooltip = fpw_focus_prussian_victory_tt
 		}
 	}
 
@@ -5854,7 +5854,7 @@ focus = {
 				retire_country_leader = yes
 				create_country_leader = {
 					name = "Otto zu Stolberg-Wernigerode"
-					picture = GFX_portrait_PRS_otto_zu
+					picture = GFX_portrait_PRS_Otto_Zu
 					expire = "1965.1.1"
 					ideology = conservative_semi_constitutional_monarchism
 					traits = {

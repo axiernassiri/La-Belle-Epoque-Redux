@@ -1,3 +1,7 @@
+# NOT YET TRIGGERED by any focus, decision, event or on_action (kept for the team to hook up):
+#   prussia_fpw.10 Spanish Glorious Revolution, prussia_fpw.11 Modified Ems-Dispatch, prussia_fpw.15 German Unification,
+#   prussia_fpw.23 German North Unifies!, prussia_fpw.33 [FROM] declines ultimatum!, prussia_fpw.41 Liberal Front Prevails
+
 add_namespace = prussia_fpw
 add_namespace = prussia_fpw_news
 
