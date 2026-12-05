@@ -547,7 +547,8 @@ news_event = {
 	id = news_fpw.18
 	title = news_fpw.18.t
 	desc = news_fpw.18.d
-	picture = GFX_news_event_001
+	picture = GFX_news_event_hindenburg_intact
+	major = yes
 
 	trigger = {
 		date > 1866.01.11
@@ -559,10 +560,6 @@ news_event = {
 	option = {
 		name = news_fpw.18.a
 	}
-
-	option = {
-		name = news_fpw.18.b
-	}
 }
 
 # 19 – A Woman Enters the Dental Profession
@@ -570,7 +567,8 @@ news_event = {
 	id = news_fpw.19
 	title = news_fpw.19.t
 	desc = news_fpw.19.d
-	picture = GFX_news_event_001
+	picture = GFX_news_event_election_vote
+	major = yes
 
 	trigger = {
 		date > 1866.02.20
@@ -581,40 +579,6 @@ news_event = {
 
 	option = {
 		name = news_fpw.19.a
-
-		if = {
-			limit = {
-				original_tag = USA
-			}
-			add_political_power = 25
-			add_stability = -0.025
-		}
-		if = {
-			limit = {
-				NOT = { original_tag = USA }
-			}
-			add_political_power = 10
-			add_stability = -0.01
-		}
-	}
-
-	option = {
-		name = news_fpw.19.b
-
-		if = {
-			limit = {
-				original_tag = USA
-			}
-			add_political_power = -25
-			add_stability = 0.025
-		}
-		if = {
-			limit = {
-				NOT = { original_tag = USA }
-			}
-			add_political_power = -10
-			add_stability = 0.01
-		}
 	}
 }
 
@@ -623,7 +587,8 @@ news_event = {
 	id = news_fpw.20
 	title = news_fpw.20.t
 	desc = news_fpw.20.d
-	picture = GFX_news_event_001
+	picture = GFX_news_event_royal_visit
+	major = yes
 
 	trigger = {
 		date > 1866.04.09
@@ -635,10 +600,6 @@ news_event = {
 	option = {
 		name = news_fpw.20.a
 	}
-
-	option = {
-		name = news_fpw.20.b
-	}
 }
 
 # 21 – The Death of John McDouall Stuart
@@ -646,7 +607,8 @@ news_event = {
 	id = news_fpw.21
 	title = news_fpw.21.t
 	desc = news_fpw.21.d
-	picture = GFX_news_event_001
+	picture = GFX_news_event_NOR_queen_maud_funeral
+	major = yes
 
 	trigger = {
 		date > 1866.06.04
@@ -658,10 +620,6 @@ news_event = {
 	option = {
 		name = news_fpw.21.a
 	}
-
-	option = {
-		name = news_fpw.21.b
-	}
 }
 
 # 22 – A Cable Across the Atlantic
@@ -669,7 +627,8 @@ news_event = {
 	id = news_fpw.22
 	title = news_fpw.22.t
 	desc = news_fpw.22.d
-	picture = GFX_news_event_001
+	picture = GFX_news_event_FIN_continuation_uusima_ship
+	major = yes
 
 	trigger = {
 		date > 1866.07.26
@@ -681,10 +640,6 @@ news_event = {
 	option = {
 		name = news_fpw.22.a
 	}
-
-	option = {
-		name = news_fpw.22.b
-	}
 }
 
 # 23 – A Great Fire in Quebec
@@ -692,7 +647,8 @@ news_event = {
 	id = news_fpw.23
 	title = news_fpw.23.t
 	desc = news_fpw.23.d
-	picture = GFX_news_event_001
+	picture = GFX_news_event_kiev_ruins
+	major = yes
 
 	trigger = {
 		date > 1866.10.13
@@ -703,24 +659,6 @@ news_event = {
 
 	option = {
 		name = news_fpw.23.a
-
-		if = {
-			limit = {
-				original_tag = CAN
-			}
-			add_stability = -0.02
-		}
-	}
-
-	option = {
-		name = news_fpw.23.b
-
-		if = {
-			limit = {
-				original_tag = CAN
-			}
-			add_stability = -0.02
-		}
 	}
 }
 
@@ -729,7 +667,8 @@ news_event = {
 	id = news_fpw.24
 	title = news_fpw.24.t
 	desc = news_fpw.24.d
-	picture = GFX_news_event_001
+	picture = GFX_news_event_generic_ruins
+	major = yes
 
 	trigger = {
 		date > 1866.12.11
@@ -740,28 +679,6 @@ news_event = {
 
 	option = {
 		name = news_fpw.24.a
-
-		if = {
-			limit = {
-				original_tag = ENG
-			}
-			add_stability = -0.02
-		}
-	}
-
-	option = {
-		name = news_fpw.24.b
-
-		if = {
-			limit = {
-				original_tag = ENG
-			}
-			add_stability = -0.02
-			add_popularity = {
-				ideology = communism
-				popularity = 0.025
-			}
-		}
 	}
 }
 
@@ -770,7 +687,8 @@ news_event = {
 	id = news_fpw.25
 	title = news_fpw.25.t
 	desc = news_fpw.25.d
-	picture = GFX_news_event_001
+	picture = GFX_news_event_002
+	major = yes
 
 	trigger = {
 		date > 1866.12.31
@@ -782,10 +700,6 @@ news_event = {
 	option = {
 		name = news_fpw.25.a
 	}
-
-	option = {
-		name = news_fpw.25.b
-	}
 }
 
 # 26 – The Blue Danube Makes Its Debut
@@ -793,7 +707,8 @@ news_event = {
 	id = news_fpw.26
 	title = news_fpw.26.t
 	desc = news_fpw.26.d
-	picture = GFX_news_event_001
+	picture = GFX_news_event_generic_parliament
+	major = yes
 
 	trigger = {
 		date > 1867.02.14
@@ -805,10 +720,6 @@ news_event = {
 	option = {
 		name = news_fpw.26.a
 	}
-
-	option = {
-		name = news_fpw.26.b
-	}
 }
 
 # 27 – A New Approach to Surgery
@@ -816,7 +727,8 @@ news_event = {
 	id = news_fpw.27
 	title = news_fpw.27.t
 	desc = news_fpw.27.d
-	picture = GFX_news_event_001
+	picture = GFX_news_event_generic_research_lab
+	major = yes
 
 	trigger = {
 		date > 1867.03.15
@@ -828,10 +740,6 @@ news_event = {
 	option = {
 		name = news_fpw.27.a
 	}
-
-	option = {
-		name = news_fpw.27.b
-	}
 }
 
 # 28 – The Great Exhibition of Paris
@@ -839,7 +747,8 @@ news_event = {
 	id = news_fpw.28
 	title = news_fpw.28.t
 	desc = news_fpw.28.d
-	picture = GFX_news_event_001
+	picture = GFX_news_event_069
+	major = yes
 
 	trigger = {
 		date > 1867.03.31
@@ -851,10 +760,6 @@ news_event = {
 	option = {
 		name = news_fpw.28.a
 	}
-
-	option = {
-		name = news_fpw.28.b
-	}
 }
 
 # 29 – A New Explosive Enters the Market
@@ -862,7 +767,8 @@ news_event = {
 	id = news_fpw.29
 	title = news_fpw.29.t
 	desc = news_fpw.29.d
-	picture = GFX_news_event_001
+	picture = GFX_news_event_generic_factory
+	major = yes
 
 	trigger = {
 		date > 1867.05.06
@@ -874,10 +780,6 @@ news_event = {
 	option = {
 		name = news_fpw.29.a
 	}
-
-	option = {
-		name = news_fpw.29.b
-	}
 }
 
 # 30 – A Railway Disaster at Bray Head
@@ -885,7 +787,8 @@ news_event = {
 	id = news_fpw.30
 	title = news_fpw.30.t
 	desc = news_fpw.30.d
-	picture = GFX_news_event_001
+	picture = GFX_news_event_052
+	major = yes
 
 	trigger = {
 		date > 1867.08.08
@@ -897,10 +800,6 @@ news_event = {
 	option = {
 		name = news_fpw.30.a
 	}
-
-	option = {
-		name = news_fpw.30.b
-	}
 }
 
 # 31 – A New Work of Political Economy
@@ -908,7 +807,8 @@ news_event = {
 	id = news_fpw.31
 	title = news_fpw.31.t
 	desc = news_fpw.31.d
-	picture = GFX_news_event_001
+	picture = GFX_news_event_generic_read_write
+	major = yes
 
 	trigger = {
 		date > 1867.09.13
@@ -920,10 +820,6 @@ news_event = {
 	option = {
 		name = news_fpw.31.a
 	}
-
-	option = {
-		name = news_fpw.31.b
-	}
 }
 
 # 32 – The End of Transportation to Australia
@@ -931,7 +827,8 @@ news_event = {
 	id = news_fpw.32
 	title = news_fpw.32.t
 	desc = news_fpw.32.d
-	picture = GFX_news_event_001
+	picture = GFX_news_event_ast_troops_landing
+	major = yes
 
 	trigger = {
 		date > 1867.10.11
@@ -943,8 +840,911 @@ news_event = {
 	option = {
 		name = news_fpw.32.a
 	}
+}
+
+### 1866-67 world news, part 2
+# 33 – A Lunar Eclipse Observed
+news_event = {
+	id = news_fpw.33
+	title = news_fpw.33.t
+	desc = news_fpw.33.d
+	picture = GFX_news_event_montreux_convention_war
+	major = yes
+
+	trigger = {
+		date > 1866.03.30
+	}
+
+	is_triggered_only = yes
+	fire_only_once = yes
 
 	option = {
-		name = news_fpw.32.b
+		name = news_fpw.33.a
+	}
+}
+
+# 34 – A New Czech Opera
+news_event = {
+	id = news_fpw.34
+	title = news_fpw.34.t
+	desc = news_fpw.34.d
+	picture = GFX_news_event_romania_parliament
+	major = yes
+
+	trigger = {
+		date > 1866.05.29
+	}
+
+	is_triggered_only = yes
+	fire_only_once = yes
+
+	option = {
+		name = news_fpw.34.a
+	}
+}
+
+# 35 – New Zealand Connected by Telegraph
+news_event = {
+	id = news_fpw.35
+	title = news_fpw.35.t
+	desc = news_fpw.35.d
+	picture = GFX_news_event_hol_polderen
+	major = yes
+
+	trigger = {
+		date > 1866.08.25
+	}
+
+	is_triggered_only = yes
+	fire_only_once = yes
+
+	option = {
+		name = news_fpw.35.a
+	}
+}
+
+# 36 – A New Daily Newspaper in Hawaii
+news_event = {
+	id = news_fpw.36
+	title = news_fpw.36.t
+	desc = news_fpw.36.d
+	picture = GFX_news_event_024
+	major = yes
+
+	trigger = {
+		date > 1866.09.03
+	}
+
+	is_triggered_only = yes
+	fire_only_once = yes
+
+	option = {
+		name = news_fpw.36.a
+	}
+}
+
+# 37 – A New Development in Cycling
+news_event = {
+	id = news_fpw.37
+	title = news_fpw.37.t
+	desc = news_fpw.37.d
+	picture = GFX_news_event_002
+	major = yes
+
+	trigger = {
+		date > 1866.11.19
+	}
+
+	is_triggered_only = yes
+	fire_only_once = yes
+
+	option = {
+		name = news_fpw.37.a
+	}
+}
+
+# 38 – A New Sporting Tradition in America
+news_event = {
+	id = news_fpw.38
+	title = news_fpw.38.t
+	desc = news_fpw.38.d
+	picture = GFX_news_event_006
+	major = yes
+
+	trigger = {
+		date > 1867.06.18
+	}
+
+	is_triggered_only = yes
+	fire_only_once = yes
+
+	option = {
+		name = news_fpw.38.a
+	}
+}
+
+# 39 – The Formation of a Scottish Football Club
+news_event = {
+	id = news_fpw.39
+	title = news_fpw.39.t
+	desc = news_fpw.39.d
+	picture = GFX_news_event_olympics_1940
+	major = yes
+
+	trigger = {
+		date > 1867.07.08
+	}
+
+	is_triggered_only = yes
+	fire_only_once = yes
+
+	option = {
+		name = news_fpw.39.a
+	}
+}
+
+# 40 – A New Magazine for Women
+news_event = {
+	id = news_fpw.40
+	title = news_fpw.40.t
+	desc = news_fpw.40.d
+	picture = GFX_news_event_journalists_speech
+	major = yes
+
+	trigger = {
+		date > 1867.11.01
+	}
+
+	is_triggered_only = yes
+	fire_only_once = yes
+
+	option = {
+		name = news_fpw.40.a
+	}
+}
+
+# 41 – Charles Dickens Arrives on the American Stage
+news_event = {
+	id = news_fpw.41
+	title = news_fpw.41.t
+	desc = news_fpw.41.d
+	picture = GFX_news_event_generic_rally_3
+	major = yes
+
+	trigger = {
+		date > 1867.12.01
+	}
+
+	is_triggered_only = yes
+	fire_only_once = yes
+
+	option = {
+		name = news_fpw.41.a
+	}
+}
+
+
+### 1868 world news
+# 42 – A New Work from Charles Darwin
+news_event = {
+	id = news_fpw.42
+	title = news_fpw.42.t
+	desc = news_fpw.42.d
+	picture = GFX_news_event_generic_research_lab
+	major = yes
+
+	trigger = {
+		date > 1868.01.29
+	}
+
+	is_triggered_only = yes
+	fire_only_once = yes
+
+	option = {
+		name = news_fpw.42.a
+	}
+}
+
+# 43 – The Birth of a Future Scholar
+news_event = {
+	id = news_fpw.43
+	title = news_fpw.43.t
+	desc = news_fpw.43.d
+	picture = GFX_news_event_016
+	major = yes
+
+	trigger = {
+		date > 1868.02.22
+	}
+
+	is_triggered_only = yes
+	fire_only_once = yes
+
+	option = {
+		name = news_fpw.43.a
+	}
+}
+
+# 44 – A New University for California
+news_event = {
+	id = news_fpw.44
+	title = news_fpw.44.t
+	desc = news_fpw.44.d
+	picture = GFX_news_event_generic_sign_treaty1
+	major = yes
+
+	trigger = {
+		date > 1868.03.22
+	}
+
+	is_triggered_only = yes
+	fire_only_once = yes
+
+	option = {
+		name = news_fpw.44.a
+	}
+}
+
+# 45 – The Cro-Magnon Discoveries Presented to the Scientific World
+news_event = {
+	id = news_fpw.45
+	title = news_fpw.45.t
+	desc = news_fpw.45.d
+	picture = GFX_news_event_CHL_chillan_earthquake
+	major = yes
+
+	trigger = {
+		date > 1868.04.15
+	}
+
+	is_triggered_only = yes
+	fire_only_once = yes
+
+	option = {
+		name = news_fpw.45.a
+	}
+}
+
+# 46 – The Death of Julius Plücker
+news_event = {
+	id = news_fpw.46
+	title = news_fpw.46.t
+	desc = news_fpw.46.d
+	picture = GFX_news_event_generic_funeral
+	major = yes
+
+	trigger = {
+		date > 1868.05.21
+	}
+
+	is_triggered_only = yes
+	fire_only_once = yes
+
+	option = {
+		name = news_fpw.46.a
+	}
+}
+
+# 47 – A New Step Towards the Typewriter
+news_event = {
+	id = news_fpw.47
+	title = news_fpw.47.t
+	desc = news_fpw.47.d
+	picture = GFX_news_event_generic_sign_treaty2
+	major = yes
+
+	trigger = {
+		date > 1868.06.22
+	}
+
+	is_triggered_only = yes
+	fire_only_once = yes
+
+	option = {
+		name = news_fpw.47.a
+	}
+}
+
+# 48 – The Birth of Gertrude Bell
+news_event = {
+	id = news_fpw.48
+	title = news_fpw.48.t
+	desc = news_fpw.48.d
+	picture = GFX_news_event_tsar_ferdinand_of_bulgaria
+	major = yes
+
+	trigger = {
+		date > 1868.07.13
+	}
+
+	is_triggered_only = yes
+	fire_only_once = yes
+
+	option = {
+		name = news_fpw.48.a
+	}
+}
+
+# 49 – A Devastating Earthquake Strikes Arica
+news_event = {
+	id = news_fpw.49
+	title = news_fpw.49.t
+	desc = news_fpw.49.d
+	picture = GFX_news_event_panay_incident
+	major = yes
+
+	trigger = {
+		date > 1868.08.12
+	}
+
+	is_triggered_only = yes
+	fire_only_once = yes
+
+	option = {
+		name = news_fpw.49.a
+	}
+}
+
+# 50 – A New Story for Young Readers
+news_event = {
+	id = news_fpw.50
+	title = news_fpw.50.t
+	desc = news_fpw.50.d
+	picture = GFX_news_event_generic_read_write
+	major = yes
+
+	trigger = {
+		date > 1868.09.29
+	}
+
+	is_triggered_only = yes
+	fire_only_once = yes
+
+	option = {
+		name = news_fpw.50.a
+	}
+}
+
+# 51 – A Powerful Earthquake in California
+news_event = {
+	id = news_fpw.51
+	title = news_fpw.51.t
+	desc = news_fpw.51.d
+	picture = GFX_news_event_vrancea_earthquake
+	major = yes
+
+	trigger = {
+		date > 1868.10.20
+	}
+
+	is_triggered_only = yes
+	fire_only_once = yes
+
+	option = {
+		name = news_fpw.51.a
+	}
+}
+
+# 52 – The Passing of Gioachino Rossini
+news_event = {
+	id = news_fpw.52
+	title = news_fpw.52.t
+	desc = news_fpw.52.d
+	picture = GFX_news_event_banovina_croatia
+	major = yes
+
+	trigger = {
+		date > 1868.11.12
+	}
+
+	is_triggered_only = yes
+	fire_only_once = yes
+
+	option = {
+		name = news_fpw.52.a
+	}
+}
+
+# 53 – A New Signal for London’s Streets
+news_event = {
+	id = news_fpw.53
+	title = news_fpw.53.t
+	desc = news_fpw.53.d
+	picture = GFX_news_event_royal_visit
+	major = yes
+
+	trigger = {
+		date > 1868.12.08
+	}
+
+	is_triggered_only = yes
+	fire_only_once = yes
+
+	option = {
+		name = news_fpw.53.a
+	}
+}
+
+
+### 1869 world news
+# 54 – A New Football Club in Scotland
+news_event = {
+	id = news_fpw.54
+	title = news_fpw.54.t
+	desc = news_fpw.54.d
+	picture = GFX_news_event_olympics_1940
+	major = yes
+
+	trigger = {
+		date > 1869.01.04
+	}
+
+	is_triggered_only = yes
+	fire_only_once = yes
+
+	option = {
+		name = news_fpw.54.a
+	}
+}
+
+# 55 – The Discovery of the Welcome Stranger
+news_event = {
+	id = news_fpw.55
+	title = news_fpw.55.t
+	desc = news_fpw.55.d
+	picture = GFX_news_event_BRA_cangaco
+	major = yes
+
+	trigger = {
+		date > 1869.02.04
+	}
+
+	is_triggered_only = yes
+	fire_only_once = yes
+
+	option = {
+		name = news_fpw.55.a
+	}
+}
+
+# 56 – The Periodic Table of the Elements
+news_event = {
+	id = news_fpw.56
+	title = news_fpw.56.t
+	desc = news_fpw.56.d
+	picture = GFX_news_event_HUN_gyor_program_announcement
+	major = yes
+
+	trigger = {
+		date > 1869.03.17
+	}
+
+	is_triggered_only = yes
+	fire_only_once = yes
+
+	option = {
+		name = news_fpw.56.a
+	}
+}
+
+# 57 – A Museum for the Natural World
+news_event = {
+	id = news_fpw.57
+	title = news_fpw.57.t
+	desc = news_fpw.57.d
+	picture = GFX_news_event_eng_imperial_conference
+	major = yes
+
+	trigger = {
+		date > 1869.04.05
+	}
+
+	is_triggered_only = yes
+	fire_only_once = yes
+
+	option = {
+		name = news_fpw.57.a
+	}
+}
+
+# 58 – A Railway Joins Two Oceans
+news_event = {
+	id = news_fpw.58
+	title = news_fpw.58.t
+	desc = news_fpw.58.d
+	picture = GFX_news_event_generic_handshake
+	major = yes
+
+	trigger = {
+		date > 1869.05.09
+	}
+
+	is_triggered_only = yes
+	fire_only_once = yes
+
+	option = {
+		name = news_fpw.58.a
+	}
+}
+
+# 59 – Thomas Edison Patents an Electric Vote Recorder
+news_event = {
+	id = news_fpw.59
+	title = news_fpw.59.t
+	desc = news_fpw.59.d
+	picture = GFX_news_event_ITA_grand_council
+	major = yes
+
+	trigger = {
+		date > 1869.05.31
+	}
+
+	is_triggered_only = yes
+	fire_only_once = yes
+
+	option = {
+		name = news_fpw.59.a
+	}
+}
+
+# 60 – A New Substitute for Butter
+news_event = {
+	id = news_fpw.60
+	title = news_fpw.60.t
+	desc = news_fpw.60.d
+	picture = GFX_news_event_generic_factory
+	major = yes
+
+	trigger = {
+		date > 1869.07.14
+	}
+
+	is_triggered_only = yes
+	fire_only_once = yes
+
+	option = {
+		name = news_fpw.60.a
+	}
+}
+
+# 61 – An International Boat Race on the Thames
+news_event = {
+	id = news_fpw.61
+	title = news_fpw.61.t
+	desc = news_fpw.61.d
+	picture = GFX_news_event_hol_polderen
+	major = yes
+
+	trigger = {
+		date > 1869.08.26
+	}
+
+	is_triggered_only = yes
+	fire_only_once = yes
+
+	option = {
+		name = news_fpw.61.a
+	}
+}
+
+# 62 – The Premiere of Das Rheingold
+news_event = {
+	id = news_fpw.62
+	title = news_fpw.62.t
+	desc = news_fpw.62.d
+	picture = GFX_news_event_generic_parliament
+	major = yes
+
+	trigger = {
+		date > 1869.09.21
+	}
+
+	is_triggered_only = yes
+	fire_only_once = yes
+
+	option = {
+		name = news_fpw.62.a
+	}
+}
+
+# 63 – The First Postcards Enter Circulation
+news_event = {
+	id = news_fpw.63
+	title = news_fpw.63.t
+	desc = news_fpw.63.d
+	picture = GFX_news_event_canada_treaty
+	major = yes
+
+	trigger = {
+		date > 1869.09.30
+	}
+
+	is_triggered_only = yes
+	fire_only_once = yes
+
+	option = {
+		name = news_fpw.63.a
+	}
+}
+
+# 64 – A New Journal for Scientific Discovery
+news_event = {
+	id = news_fpw.64
+	title = news_fpw.64.t
+	desc = news_fpw.64.d
+	picture = GFX_news_event_024
+	major = yes
+
+	trigger = {
+		date > 1869.11.03
+	}
+
+	is_triggered_only = yes
+	fire_only_once = yes
+
+	option = {
+		name = news_fpw.64.a
+	}
+}
+
+# 65 – A Patent for Chewing Gum
+news_event = {
+	id = news_fpw.65
+	title = news_fpw.65.t
+	desc = news_fpw.65.d
+	picture = GFX_news_event_generic_sign_treaty3
+	major = yes
+
+	trigger = {
+		date > 1869.12.27
+	}
+
+	is_triggered_only = yes
+	fire_only_once = yes
+
+	option = {
+		name = news_fpw.65.a
+	}
+}
+
+
+### 1870 world news
+# 66 – A New Temple of Music Opens in Vienna
+news_event = {
+	id = news_fpw.66
+	title = news_fpw.66.t
+	desc = news_fpw.66.d
+	picture = GFX_news_event_banovina_croatia
+	major = yes
+
+	trigger = {
+		date > 1870.01.05
+	}
+
+	is_triggered_only = yes
+	fire_only_once = yes
+
+	option = {
+		name = news_fpw.66.a
+	}
+}
+
+# 67 – A National Weather Service Is Established
+news_event = {
+	id = news_fpw.67
+	title = news_fpw.67.t
+	desc = news_fpw.67.d
+	picture = GFX_news_event_generic_usa_treaty
+	major = yes
+
+	trigger = {
+		date > 1870.02.08
+	}
+
+	is_triggered_only = yes
+	fire_only_once = yes
+
+	option = {
+		name = news_fpw.67.a
+	}
+}
+
+# 68 – Moving Photographs Captivate an Audience
+news_event = {
+	id = news_fpw.68
+	title = news_fpw.68.t
+	desc = news_fpw.68.d
+	picture = GFX_news_event_019
+	major = yes
+
+	trigger = {
+		date > 1870.03.15
+	}
+
+	is_triggered_only = yes
+	fire_only_once = yes
+
+	option = {
+		name = news_fpw.68.a
+	}
+}
+
+# 69 – A Great Museum Is Founded in New York
+news_event = {
+	id = news_fpw.69
+	title = news_fpw.69.t
+	desc = news_fpw.69.d
+	picture = GFX_news_event_ast_parliament_house
+	major = yes
+
+	trigger = {
+		date > 1870.04.12
+	}
+
+	is_triggered_only = yes
+	fire_only_once = yes
+
+	option = {
+		name = news_fpw.69.a
+	}
+}
+
+# 70 – A Giant Caisson Reaches the Brooklyn Bridge Site
+news_event = {
+	id = news_fpw.70
+	title = news_fpw.70.t
+	desc = news_fpw.70.d
+	picture = GFX_news_event_generic_naval_treaty
+	major = yes
+
+	trigger = {
+		date > 1870.05.01
+	}
+
+	is_triggered_only = yes
+	fire_only_once = yes
+
+	option = {
+		name = news_fpw.70.a
+	}
+}
+
+# 71 – The Literary World Mourns Charles Dickens
+news_event = {
+	id = news_fpw.71
+	title = news_fpw.71.t
+	desc = news_fpw.71.d
+	picture = GFX_news_event_NOR_queen_maud_funeral
+	major = yes
+
+	trigger = {
+		date > 1870.06.08
+	}
+
+	is_triggered_only = yes
+	fire_only_once = yes
+
+	option = {
+		name = news_fpw.71.a
+	}
+}
+
+# 72 – A New Convenience for the Postal Service
+news_event = {
+	id = news_fpw.72
+	title = news_fpw.72.t
+	desc = news_fpw.72.d
+	picture = GFX_news_event_canada_patriation
+	major = yes
+
+	trigger = {
+		date > 1870.07.07
+	}
+
+	is_triggered_only = yes
+	fire_only_once = yes
+
+	option = {
+		name = news_fpw.72.a
+	}
+}
+
+# 73 – A Railway Passes Beneath the Thames
+news_event = {
+	id = news_fpw.73
+	title = news_fpw.73.t
+	desc = news_fpw.73.d
+	picture = GFX_news_event_hol_polderen
+	major = yes
+
+	trigger = {
+		date > 1870.08.01
+	}
+
+	is_triggered_only = yes
+	fire_only_once = yes
+
+	option = {
+		name = news_fpw.73.a
+	}
+}
+
+# 74 – A Woman Casts Her Vote in Wyoming
+news_event = {
+	id = news_fpw.74
+	title = news_fpw.74.t
+	desc = news_fpw.74.d
+	picture = GFX_news_event_election_vote
+	major = yes
+
+	trigger = {
+		date > 1870.09.05
+	}
+
+	is_triggered_only = yes
+	fire_only_once = yes
+
+	option = {
+		name = news_fpw.74.a
+	}
+}
+
+# 75 – Britain Introduces the Postal Card
+news_event = {
+	id = news_fpw.75
+	title = news_fpw.75.t
+	desc = news_fpw.75.d
+	picture = GFX_news_event_canada_treaty
+	major = yes
+
+	trigger = {
+		date > 1870.09.30
+	}
+
+	is_triggered_only = yes
+	fire_only_once = yes
+
+	option = {
+		name = news_fpw.75.a
+	}
+}
+
+# 76 – Weather Reports Travel by Telegraph
+news_event = {
+	id = news_fpw.76
+	title = news_fpw.76.t
+	desc = news_fpw.76.d
+	picture = GFX_news_event_military_planning
+	major = yes
+
+	trigger = {
+		date > 1870.10.31
+	}
+
+	is_triggered_only = yes
+	fire_only_once = yes
+
+	option = {
+		name = news_fpw.76.a
+	}
+}
+
+# 77 – Fire in the Brooklyn Bridge Caisson
+news_event = {
+	id = news_fpw.77
+	title = news_fpw.77.t
+	desc = news_fpw.77.d
+	picture = GFX_news_event_french_fleet_scuttled
+	major = yes
+
+	trigger = {
+		date > 1870.12.01
+	}
+
+	is_triggered_only = yes
+	fire_only_once = yes
+
+	option = {
+		name = news_fpw.77.a
 	}
 }

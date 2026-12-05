@@ -61,80 +61,245 @@
   news_fpw.18.t:0 "The Age of Flight"
   news_fpw.18.d:0 "The Aeronautical Society of Great Britain has been established in London, bringing together a number of gentlemen interested in the advancement of human flight. Though the prospect of heavier-than-air machines carrying passengers remains distant, the society intends to encourage scientific investigation into the principles of aeronautics. Its formation has been welcomed by enthusiasts who believe that the conquest of the skies may one day become a reality."
   news_fpw.18.a:0 "An interesting undertaking."
-  news_fpw.18.b:0 "A foolish pursuit of impossible dreams."
 
   news_fpw.19.t:0 "A Woman Enters the Dental Profession"
   news_fpw.19.d:0 "Lucy Hobbs Taylor has graduated from the Ohio College of Dental Surgery, becoming the first woman in the United States to receive a Doctor of Dental Surgery degree. Her achievement marks a remarkable development in the medical profession, where women have long faced considerable obstacles to formal education. Her accomplishment has attracted attention among advocates of greater opportunities for women in the learned professions."
   news_fpw.19.a:0 "A remarkable achievement."
-  news_fpw.19.b:0 "Such matters ought to remain unchanged."
 
 
   news_fpw.20.t:0 "A New Society for the Protection of Animals"
   news_fpw.20.d:0 "A new organisation dedicated to the prevention of cruelty towards animals has been established in New York City. Founded by Henry Bergh, the American Society for the Prevention of Cruelty to Animals intends to combat the mistreatment of domestic animals and promote more humane practices. The organisation hopes to bring greater public attention to a cause which has received comparatively little formal consideration."
   news_fpw.20.a:0 "A worthy cause."
-  news_fpw.20.b:0 "Surely there are greater concerns."
 
 
   news_fpw.21.t:0 "The Death of John McDouall Stuart"
-  news_fpw.21.d:0 "John McDouall Stuart, one of the most celebrated explorers of the Australian continent, has died in London at the age of fifty. Stuart is remembered for his remarkable expeditions across the Australian interior, most notably his successful journey from south to north in 1862. His explorations greatly expanded European geographical knowledge of the continent, and his achievements will be remembered by generations of explorers."
+  news_fpw.21.d:0 "John McDouall Stuart, one of the most celebrated explorers of the Australian continent, has died in London at the age of fifty. Stuart is remembered for his remarkable expeditions across the Australian interior, most notably his successful journey from south to north in 1862. His explorations greatly expanded European geographical knowledge of the continent, and his achievements are honoured by explorers and geographers alike."
   news_fpw.21.a:0 "His achievements shall be remembered."
-  news_fpw.21.b:0 "Another explorer lost to the wilderness."
 
   news_fpw.22.t:0 "A Cable Across the Atlantic"
   news_fpw.22.d:0 "After years of unsuccessful attempts and considerable technical difficulties, a transatlantic telegraph cable has finally been successfully laid between Europe and North America. The enormous undertaking, carried out by the steamship Great Eastern, promises to transform international communications by allowing messages to cross the Atlantic in minutes rather than weeks. The achievement is being celebrated as one of the greatest engineering accomplishments of the age."
   news_fpw.22.a:0 "The world grows smaller."
-  news_fpw.22.b:0 "An expensive undertaking with uncertain benefits."
 
 
 
   news_fpw.23.t:0 "A Great Fire in Quebec"
   news_fpw.23.d:0 "A devastating fire has swept through the city of Quebec, destroying more than twelve hundred houses in the districts of Saint-Roch and Saint-Sauveur. The flames have spread rapidly through densely populated neighbourhoods, leaving thousands of inhabitants without shelter. Emergency efforts have struggled to contain the disaster, while local authorities face the enormous task of providing assistance to those affected and rebuilding the damaged districts."
   news_fpw.23.a:0 "A terrible tragedy."
-  news_fpw.23.b:0 "A dreadful reminder of the dangers of urban life."
 
 
   news_fpw.24.t:0 "Disaster at the Oaks Colliery"
-  news_fpw.24.d:0 "A catastrophic explosion has ripped through the Oaks Colliery near Barnsley, England, trapping hundreds of miners beneath the ground. The blast has devastated the underground workings and destroyed much of the mine's infrastructure, while rescue parties have struggled to reach those still trapped. Further explosions on the following day have claimed the lives of rescuers as well. With 361 lives ultimately lost, the disaster stands among the deadliest mining catastrophes in British history."
+  news_fpw.24.d:0 "A catastrophic explosion has ripped through the Oaks Colliery near Barnsley, England, trapping hundreds of miners beneath the ground. The blast has devastated the underground workings and destroyed much of the mine's infrastructure, while rescue parties have struggled to reach those still trapped. The number of dead is feared to run into the hundreds, which would make the disaster one of the deadliest in the history of British mining."
   news_fpw.24.a:0 "A dreadful loss of life."
-  news_fpw.24.b:0 "The price of industrial progress is becoming unbearable."
 
   news_fpw.25.t:0 "The World's Longest Suspension Bridge"
   news_fpw.25.d:0 "A remarkable feat of engineering has been completed in the United States, as the new suspension bridge spanning the Ohio River between Cincinnati and Covington officially opens to public traffic. Designed by the engineer John A. Roebling, the enormous structure boasts a central span of over one thousand feet, making it the longest suspension bridge in the world. Its completion represents a significant achievement in modern engineering and promises to improve transportation and commerce between the two communities."
   news_fpw.25.a:0 "An extraordinary feat of engineering."
-  news_fpw.25.b:0 "An expensive bridge is hardly a wonder."
 
   news_fpw.26.t:0 "The Blue Danube Makes Its Debut"
   news_fpw.26.d:0 "A new waltz composed by the Austrian musician Johann Strauss II has been performed for the first time in Vienna. Entitled An der schönen blauen Donau, or The Blue Danube, the composition has been introduced before an audience of music enthusiasts and members of Viennese society. Although its initial reception has been somewhat mixed, the work possesses a distinctive melody and may yet find its way into the finest ballrooms and concert halls of Europe."
   news_fpw.26.a:0 "A beautiful addition to European music."
-  news_fpw.26.b:0 "Another forgettable ballroom composition."
 
   news_fpw.27.t:0 "A New Approach to Surgery"
   news_fpw.27.d:0 "An important medical paper by the British surgeon Joseph Lister has appeared in the prestigious medical journal The Lancet. Entitled \"On the Antiseptic Principle in the Practice of Surgery\", the publication describes his methods of using carbolic acid to prevent infection in surgical wounds. Lister's work challenges established medical practices, which have long struggled with the dangers of postoperative infections. If his methods prove successful, they may fundamentally transform the practice of surgery."
   news_fpw.27.a:0 "A promising advancement in medicine."
-  news_fpw.27.b:0 "An unnecessary complication of established medical practice."
 
   news_fpw.28.t:0 "The Great Exhibition of Paris"
   news_fpw.28.d:0 "The International Exposition has officially opened in Paris, bringing together an extraordinary collection of industrial inventions, artistic creations and technological achievements from across the world. Occupying an enormous exhibition complex on the Champ de Mars, the event showcases the latest developments in machinery, transportation, architecture and the decorative arts. Thousands of exhibitors have assembled to demonstrate the achievements of their respective nations, while visitors from across Europe and beyond are expected to attend in great numbers."
   news_fpw.28.a:0 "A magnificent celebration of human achievement."
-  news_fpw.28.b:0 "A costly spectacle of vanity and extravagance."
 
   news_fpw.29.t:0 "A New Explosive Enters the Market"
   news_fpw.29.d:0 "The Swedish inventor Alfred Nobel has secured a British patent for a new explosive substance known as dynamite. Developed through experiments involving nitroglycerin and a porous siliceous material, the invention offers a more manageable means of handling an otherwise highly dangerous explosive. Its potential applications in mining, construction and large-scale engineering have attracted considerable interest among industrialists. The discovery may prove invaluable to the expansion of modern industry, although concerns regarding its destructive capabilities are already being raised."
   news_fpw.29.a:0 "A tremendous opportunity for industry."
-  news_fpw.29.b:0 "Humanity has little need for more explosives."
 
   news_fpw.30.t:0 "A Railway Disaster at Bray Head"
   news_fpw.30.d:0 "A tragic railway accident has occurred along the coast of County Wicklow in Ireland, when a passenger train travelling from Enniscorthy towards Dublin derailed while crossing a viaduct near Bray Head. The locomotive and several carriages plunged into a ravine, resulting in the deaths of two passengers and injuries to many others. The incident has raised serious concerns regarding the safety of railway infrastructure, particularly along difficult coastal routes where engineering challenges remain considerable."
   news_fpw.30.a:0 "A terrible tragedy for the passengers."
-  news_fpw.30.b:0 "The railways must answer for their negligence."
 
   news_fpw.31.t:0 "A New Work of Political Economy"
   news_fpw.31.d:0 "A substantial new work by the German philosopher and economist Karl Marx has been published in Hamburg. Entitled Das Kapital, the first volume examines the workings of capitalist production, the accumulation of wealth and the relationship between labour and capital. The publication has already attracted attention among intellectual circles and is expected to provoke considerable discussion among economists, philosophers and social commentators throughout Europe."
   news_fpw.31.a:0 "An important contribution to economic thought."
-  news_fpw.31.b:0 "Another radical theory with little practical value."
 
   news_fpw.32.t:0 "The End of Transportation to Australia"
   news_fpw.32.d:0 "The final convict ship to depart from Britain for Western Australia has set sail from Portsmouth. The vessel, Hougoumont, carries a number of prisoners, including several Irish political offenders, on what is expected to be an approximately three-month voyage. Its departure marks the conclusion of the long-established British practice of transporting convicted criminals to Australia, a system that has shaped the development of several Australian settlements for generations."
   news_fpw.32.a:0 "An important chapter of history comes to an end."
-  news_fpw.32.b:0 "Britain has merely abandoned an effective punishment."
+
+  news_fpw.33.t:0 "A Lunar Eclipse Observed"
+  news_fpw.33.d:0 "Astronomers and curious observers across the world have turned their attention towards the heavens as a total lunar eclipse takes place. During the phenomenon, the Moon has gradually disappeared into the Earth's shadow, taking on a striking reddish appearance. Such celestial occurrences continue to provide opportunities for scientific observation and public fascination with the natural world."
+  news_fpw.33.a:0 "The wonders of the heavens."
+
+  news_fpw.34.t:0 "A New Czech Opera"
+  news_fpw.34.d:0 "A new comic opera by the Czech composer Bedřich Smetana has premiered at the Provisional Theatre in Prague. Entitled The Bartered Bride, the production draws inspiration from rural Bohemian life and combines traditional musical elements with an entertaining story. The premiere has attracted considerable interest among Prague's musical circles, and the work is expected to become an important addition to the Czech theatrical repertoire."
+  news_fpw.34.a:0 "A fine contribution to the arts."
+
+  news_fpw.35.t:0 "New Zealand Connected by Telegraph"
+  news_fpw.35.d:0 "An important milestone in the development of communications in New Zealand has been reached with the successful completion of a submarine telegraph cable across Cook Strait. The connection links the North and South Islands, allowing messages to be transmitted between the two islands far more rapidly than before. The first telegram has already been sent across the new cable, demonstrating the possibilities of this remarkable engineering achievement."
+  news_fpw.35.a:0 "Progress knows no boundaries."
+
+  news_fpw.36.t:0 "A New Daily Newspaper in Hawaii"
+  news_fpw.36.d:0 "The first issue of the Daily Hawaiian Herald has appeared in Honolulu, marking an important development in the islands' growing press industry. Published in English, the newspaper promises to provide its readers with regular coverage of local affairs, commercial developments and international news. Though the publication faces the challenges of a relatively small readership, its arrival represents a notable step forward for journalism in the Hawaiian Islands."
+  news_fpw.36.a:0 "The press continues to expand."
+
+  news_fpw.37.t:0 "A New Development in Cycling"
+  news_fpw.37.d:0 "French inventor Pierre Lallement has received a United States patent for his pedal-powered bicycle design, featuring a rotary crank mechanism attached to the front wheel. Although earlier velocipedes have already appeared on European roads, Lallement's patented construction represents an important development in the evolution of personal transportation. The invention may help pave the way for a new generation of practical human-powered vehicles."
+  news_fpw.37.a:0 "An invention worth watching."
+
+  news_fpw.38.t:0 "A New Sporting Tradition in America"
+  news_fpw.38.d:0 "A new horse racing competition has been held at Jerome Park Racetrack in New York, marking the inaugural running of the Belmont Stakes. The race has attracted considerable attention from sporting enthusiasts and members of the American public, with the filly Ruthless emerging victorious in the inaugural contest. The event is expected to become an important fixture in American horse racing, as interest in organised sporting competitions continues to grow throughout the country."
+  news_fpw.38.a:0 "A fine spectacle for sporting enthusiasts."
+
+  news_fpw.39.t:0 "The Formation of a Scottish Football Club"
+  news_fpw.39.d:0 "A group of gentlemen has gathered in Glasgow with the intention of establishing a new football club. The organisation, which has been named Queen's Park Football Club, intends to promote the increasingly popular game of association football among its members. Although the sport remains relatively modest in its following compared to more established pastimes, the founders hope to establish a respectable organisation devoted to the game and its development."
+  news_fpw.39.a:0 "A promising beginning for the sport."
+
+  news_fpw.40.t:0 "A New Magazine for Women"
+  news_fpw.40.d:0 "A new weekly publication has appeared in New York under the title Harper's Bazar, offering its readers a combination of fashion, literature, household advice and cultural commentary. Edited by Mary Louise Booth and published by Harper & Brothers, the magazine seeks to provide an extensive account of the latest developments in European and American fashion. Its arrival reflects the growing popularity of specialised publications and the expanding influence of printed media in everyday life."
+  news_fpw.40.a:0 "A welcome addition to the publishing world."
+
+  news_fpw.41.t:0 "Charles Dickens Arrives on the American Stage"
+  news_fpw.41.d:0 "The celebrated English novelist Charles Dickens has given his first public reading in the United States, appearing before a packed audience at the Tremont Temple in Boston. The author, whose literary works have enjoyed immense popularity on both sides of the Atlantic, has attracted considerable attention since announcing his American tour. His performance, featuring selections from A Christmas Carol and other works, has been received with great enthusiasm, demonstrating the continuing international appeal of British literature."
+  news_fpw.41.a:0 "A literary triumph across the Atlantic."
+
+  news_fpw.42.t:0 "A New Work from Charles Darwin"
+  news_fpw.42.d:0 "A substantial new work by the English naturalist Charles Darwin has been published in London. Entitled The Variation of Animals and Plants under Domestication, the two-volume study examines the ways in which plants and animals change under domestication, drawing upon years of observations, correspondence and experiments. The publication develops Darwin’s broader investigations into variation and heredity, and is expected to attract considerable attention among naturalists and scientific readers throughout Europe."
+  news_fpw.42.a:0 "Another valuable contribution to science."
+
+  news_fpw.43.t:0 "A Birth in Great Barrington"
+  news_fpw.43.d:0 "A child named William Edward Burghardt Du Bois has been born in Great Barrington, Massachusetts. Raised in a small community in western Massachusetts, the young boy enters the world at a time of considerable change in American society. What path lies before him, no one can yet say."
+  news_fpw.43.a:0 "May the young child have a bright future."
+
+  news_fpw.44.t:0 "A New University for California"
+  news_fpw.44.d:0 "A charter establishing the University of California has been signed in Oakland, creating a new institution intended to provide higher education across the growing state. The university brings together the resources of the former College of California and a state-supported institution devoted to agriculture, mining and mechanical arts. Though instruction will not begin until the following year, the foundation of the new university represents an important investment in education and scientific learning on the Pacific coast."
+  news_fpw.44.a:0 "A promising investment in education."
+
+  news_fpw.45.t:0 "The Cro-Magnon Discoveries Presented to the Scientific World"
+  news_fpw.45.d:0 "The French geologist Louis Lartet has formally presented the remarkable human remains discovered in the Cro-Magnon rock shelter in the Dordogne. Unearthed during work near Les Eyzies, the skeletons provide scientists with an unusually complete opportunity to examine prehistoric human remains. The discovery is attracting considerable interest among scholars, as it offers new evidence for the study of ancient populations and the distant history of mankind."
+  news_fpw.45.a:0 "A remarkable discovery for science."
+
+  news_fpw.46.t:0 "The Death of Julius Plücker"
+  news_fpw.46.d:0 "The German mathematician and physicist Julius Plücker has died in Bonn after a prolonged illness. Widely respected for his contributions to analytical geometry, Plücker also conducted important investigations into the behaviour of electrical discharges in rarefied gases and the properties of cathode rays. His work has helped advance both mathematics and experimental physics, and his passing is being mourned by colleagues in the scientific community."
+  news_fpw.46.a:0 "His contributions will not be forgotten."
+
+  news_fpw.47.t:0 "A New Step Towards the Typewriter"
+  news_fpw.47.d:0 "A patent has been granted in the United States to Christopher Latham Sholes, Carlos Glidden and Samuel W. Soule for an improved type-writing machine. Their design incorporates a system of type-bars, a paper carriage and an inking ribbon, bringing together several mechanisms needed for practical mechanical writing. Although the machine remains an experimental device, its inventors believe that it may eventually offer a faster and more consistent alternative to handwritten correspondence and documents."
+  news_fpw.47.a:0 "An invention with considerable promise."
+
+  news_fpw.48.t:0 "The Birth of Gertrude Bell"
+  news_fpw.48.d:0 "Gertrude Margaret Lowthian Bell has been born at Washington New Hall in County Durham, England, into the family of an established industrialist. Though her future remains unknown, the young child is entering a household with considerable interest in education, literature and the wider world. What she will make of these advantages, only time will tell."
+  news_fpw.48.a:0 "A bright future may await her."
+
+  news_fpw.49.t:0 "A Devastating Earthquake Strikes Arica"
+  news_fpw.49.d:0 "A powerful earthquake has struck the coastal city of Arica in southern Peru, causing widespread destruction throughout the town and surrounding settlements. The tremors have been followed by a destructive tsunami, which has swept through the harbour and devastated buildings along the waterfront. Ships anchored in the bay have been thrown ashore or badly damaged, while survivors face the enormous task of recovering from one of the most destructive natural disasters to strike the Pacific coast in recent memory."
+  news_fpw.49.a:0 "Our sympathies are with those affected."
+
+  news_fpw.50.t:0 "A New Story for Young Readers"
+  news_fpw.50.d:0 "The first volume of Little Women, a new novel by the American author Louisa May Alcott, has been published in Boston by Roberts Brothers. The story follows the lives of four sisters as they grow up amid the difficulties and joys of family life. Drawing upon the author’s own experiences, the work offers a portrait of domestic life, personal ambition and the bonds between sisters. Its publication adds a promising new work to American literature."
+  news_fpw.50.a:0 "A welcome addition to the literary world."
+
+  news_fpw.51.t:0 "A Powerful Earthquake in California"
+  news_fpw.51.d:0 "A powerful earthquake has shaken the San Francisco Bay Area, causing extensive damage to buildings and infrastructure in communities across the region. The tremors have been particularly destructive along the eastern side of the bay, where streets and structures have suffered serious damage. The shock has also been felt over a wide area of northern California and into neighbouring Nevada. The disaster has renewed concerns about the vulnerability of growing settlements to powerful earthquakes."
+  news_fpw.51.a:0 "A sobering reminder of nature’s power."
+
+  news_fpw.52.t:0 "The Passing of Gioachino Rossini"
+  news_fpw.52.d:0 "The celebrated Italian composer Gioachino Rossini has died at his villa in Passy, near Paris, at the age of seventy-six. Remembered for such celebrated operas as The Barber of Seville and William Tell, Rossini was one of the most influential composers of his generation. Although he had largely withdrawn from composing operas decades earlier, his music has continued to enjoy immense popularity throughout Europe. His death marks the passing of a giant of the musical world."
+  news_fpw.52.a:0 "A master of music deserves to be remembered."
+
+  news_fpw.53.t:0 "A New Signal for London’s Streets"
+  news_fpw.53.d:0 "An experimental traffic signal has been installed near the Houses of Parliament in London, in an attempt to improve the movement of horse-drawn vehicles and pedestrians. Designed by railway engineer John Peake Knight, the apparatus uses semaphore arms during daylight and illuminated red and green gas lamps after dark. A police constable is required to operate the mechanism manually. The unusual installation represents an inventive attempt to address the growing congestion of the capital’s streets."
+  news_fpw.53.a:0 "A clever solution to a modern problem."
+
+  news_fpw.54.t:0 "A New Football Club in Scotland"
+  news_fpw.54.d:0 "A group of young men in Kilmarnock, Scotland, has formally established a football club, laying the foundations of a new sporting institution in the town. The club’s origins lie among local sporting enthusiasts who initially gathered to play a variety of games before turning their attention to association football. Organised football remains in its early stages, but clubs such as this are helping to establish the sport as a recognised pastime throughout Britain."
+  news_fpw.54.a:0 "A promising beginning for the beautiful game."
+
+  news_fpw.55.t:0 "The Discovery of the Welcome Stranger"
+  news_fpw.55.d:0 "An extraordinary gold nugget has been discovered near Moliagul in the Australian colony of Victoria by Cornish miner John Deason, working with his partner Richard Oates. The enormous find, which its delighted finders have named the Welcome Stranger, was buried only a few centimetres beneath the surface near the roots of a tree. Weighing approximately 66 kilograms in its recovered form, it is the largest alluvial gold nugget ever found. The discovery has caused great excitement in the district and is already being spoken of as one of the most celebrated finds of the goldfields."
+  news_fpw.55.a:0 "Fortune favours the persistent."
+
+  news_fpw.56.t:0 "The Periodic Table of the Elements"
+  news_fpw.56.d:0 "The Russian chemist Dmitri Mendeleev has presented his new arrangement of the chemical elements before the Russian Chemical Society in St. Petersburg. By organising the known elements according to their atomic weights and recurring chemical properties, Mendeleev has identified a pattern that promises to bring order to the growing body of chemical knowledge. His table even leaves spaces for elements not yet discovered, suggesting that the properties of these missing substances may one day be predicted."
+  news_fpw.56.a:0 "A remarkable step forward for science."
+
+  news_fpw.57.t:0 "A Museum for the Natural World"
+  news_fpw.57.d:0 "The American Museum of Natural History has been officially incorporated in New York City, following the efforts of naturalist Albert S. Bickmore and a group of prominent supporters. The institution is intended to collect, preserve and exhibit specimens from the natural world, while encouraging public education and scientific research. Although its permanent galleries have yet to open, the foundation of the museum promises to provide the growing city with an important centre for the study of nature and the history of life on Earth."
+  news_fpw.57.a:0 "A worthy home for knowledge and discovery."
+
+  news_fpw.58.t:0 "A Railway Joins Two Oceans"
+  news_fpw.58.d:0 "A momentous engineering achievement has been completed in the United States as the Central Pacific and Union Pacific railways meet at Promontory Summit in Utah Territory. The final ceremonial spike has been driven, joining the tracks and completing the first transcontinental railroad across North America. The journey between the Atlantic and Pacific coasts, once requiring weeks of travel by land and sea, can now be undertaken by rail. The accomplishment is the result of years of construction and the labour of thousands of workers, including many Chinese and Irish immigrants."
+  news_fpw.58.a:0 "An extraordinary triumph of engineering."
+
+  news_fpw.59.t:0 "Thomas Edison Patents an Electric Vote Recorder"
+  news_fpw.59.d:0 "The American inventor Thomas A. Edison has received his first United States patent for an electrographic vote recorder. The apparatus is designed to allow members of a legislative assembly to register their votes electrically, with the results recorded and counted by the machine. Edison believes that the invention will save considerable time compared with the traditional method of calling and recording each vote by hand. Though its practical adoption remains uncertain, the patent shows the promise of a young inventor."
+  news_fpw.59.a:0 "A clever application of electricity."
+
+  news_fpw.60.t:0 "A New Substitute for Butter"
+  news_fpw.60.d:0 "The French chemist Hippolyte Mège-Mouriès has filed a patent application for a new method of producing an artificial butter from animal fats. Developed as an economical alternative to ordinary dairy butter, the substance is intended to provide a more affordable source of fat for households and institutions. The invention has attracted interest for its possible use in feeding large populations and supplying provisions where fresh dairy products are expensive or difficult to obtain. Mège-Mouriès has given his product the name oleomargarine."
+  news_fpw.60.a:0 "An innovation that may benefit every household."
+
+  news_fpw.61.t:0 "An International Boat Race on the Thames"
+  news_fpw.61.d:0 "A remarkable sporting contest has taken place on the River Thames in England, as crews representing Oxford University and Harvard University meet in the first international race between university crews. The challenge has brought together rowers from Britain and the United States for a contest watched with considerable interest by spectators along the river. Oxford emerges victorious, securing a memorable result in a competition that has brought international attention to the sport of rowing."
+  news_fpw.61.a:0 "A fine display of sporting spirit."
+
+  news_fpw.62.t:0 "The Premiere of Das Rheingold"
+  news_fpw.62.d:0 "The new music drama Das Rheingold by the German composer Richard Wagner has received its first performance at the Royal Court and National Theatre in Munich. The work forms the opening part of Wagner’s ambitious Ring cycle, a vast operatic project drawing upon Germanic mythology and legend. Its elaborate staging and unusual musical construction distinguish it from the conventional operas of the period. The premiere has attracted considerable attention among musicians and theatrical circles, marking an important occasion in the development of German opera."
+  news_fpw.62.a:0 "A bold achievement in the world of music."
+
+  news_fpw.63.t:0 "The First Postcards Enter Circulation"
+  news_fpw.63.d:0 "A new form of correspondence has been introduced in Austria and Hungary with the issue of the world’s first official postal cards. Proposed by the economist Emanuel Herrmann, the cards allow short messages to be sent through the post without the need for an envelope, at a lower rate than an ordinary letter. Their simple design and convenience have quickly attracted public interest, with millions expected to be sold. The innovation may transform everyday communication by making written messages cheaper and easier to send."
+  news_fpw.63.a:0 "A practical improvement for everyday life."
+
+  news_fpw.64.t:0 "A New Journal for Scientific Discovery"
+  news_fpw.64.d:0 "The first issue of Nature, a new weekly scientific journal, has been published in London under the editorship of astronomer Norman Lockyer. The publication aims to provide a forum for the discussion of scientific discoveries, experiments and observations across a wide range of disciplines. At a time when scientific knowledge is expanding rapidly, the journal seeks to bring researchers and interested readers into closer contact with the latest developments. Its success could establish a valuable new institution in the world of science."
+  news_fpw.64.a:0 "A welcome voice for scientific progress."
+
+  news_fpw.65.t:0 "A Patent for Chewing Gum"
+  news_fpw.65.d:0 "An American dentist named William Finley Semple has been granted a patent for an improved form of chewing gum. His invention combines rubber with other ingredients to produce a substance that can be softened and chewed, while also being intended to serve as a kind of dentifrice. Although chewing substances have existed for centuries, Semple’s patent represents an early attempt to develop a manufactured product for this purpose. The invention may yet find a place in the growing market for everyday consumer goods."
+  news_fpw.65.a:0 "A curious invention with commercial promise."
+
+  news_fpw.66.t:0 "A New Temple of Music Opens in Vienna"
+  news_fpw.66.d:0 "Vienna has gained a splendid new home for its musical life with the opening of the Musikverein. Designed by the Danish architect Theophil Hansen, the building has been conceived as a monument to the arts, its principal concert hall adorned with classical ornament and intended to provide a worthy setting for the city’s celebrated musicians. The opening marks an important addition to a city whose reputation is already closely bound to music."
+  news_fpw.66.a:0 "Support the arts and celebrate Vienna’s new concert hall."
+
+  news_fpw.67.t:0 "A National Weather Service Is Established"
+  news_fpw.67.d:0 "A new measure signed by President Ulysses S. Grant has placed the gathering of weather observations and the warning of approaching storms on a national footing in the United States. The Army Signal Service is to collect reports from military stations and communicate important information by telegraph and marine signals. What was once the scattered work of individual observers may now develop into a coordinated system, offering merchants, sailors and communities advance notice of dangerous conditions."
+  news_fpw.67.a:0 "Encourage the development of systematic weather observation and public warnings."
+
+  news_fpw.68.t:0 "Moving Photographs Captivate an Audience"
+  news_fpw.68.d:0 "The Franklin Institute in Philadelphia has witnessed a remarkable demonstration by inventor Henry Renno Heyl. His Phasmatrope uses a series of photographic images, arranged on a revolving disk and projected by a lantern, to give the appearance of movement. The device follows an earlier public exhibition in the city and offers a striking glimpse of how photography and mechanical ingenuity may be combined to create a new form of entertainment and instruction."
+  news_fpw.68.a:0 "Invest in experimental optical instruments and the possibilities of animated photography."
+
+  news_fpw.69.t:0 "A Great Museum Is Founded in New York"
+  news_fpw.69.d:0 "The State of New York has formally incorporated the Metropolitan Museum of Art, establishing an institution devoted to the study and appreciation of the fine arts. Its founders hope to bring works of artistic and historical importance within reach of the public and to encourage education in the arts. The museum possesses neither a permanent building nor a collection of its own at the moment of incorporation, but its supporters are confident that these foundations will soon be laid."
+  news_fpw.69.a:0 "Welcome the new institution and promote the preservation of art and history."
+
+  news_fpw.70.t:0 "A Giant Caisson Reaches the Brooklyn Bridge Site"
+  news_fpw.70.d:0 "A vast engineering structure intended for the foundations of the Brooklyn tower has been towed into position on the East River. The enormous caisson, built of timber and iron, will provide a working chamber from which labourers can excavate beneath the riverbed and establish a secure foundation. Its arrival marks another important step in the construction of the great bridge, an undertaking whose scale continues to test the abilities of engineers and builders."
+  news_fpw.70.a:0 "Commend the engineers and support ambitious public works."
+
+  news_fpw.71.t:0 "The Literary World Mourns Charles Dickens"
+  news_fpw.71.d:0 "Charles Dickens, whose novels have been read throughout Britain and far beyond, has died at his home in Kent. From the hardships of Oliver Twist to the crowded streets of Bleak House and the memories of David Copperfield, his writing gave enduring form to the lives, struggles and contradictions of Victorian society. News of his death has brought sorrow to readers across the world, and tributes are expected from literary societies and newspapers alike."
+  news_fpw.71.a:0 "Honour Dickens’s legacy and support literary institutions."
+
+  news_fpw.72.t:0 "A New Convenience for the Postal Service"
+  news_fpw.72.d:0 "The postal authorities in Württemberg have introduced a new form of prepaid postal card. Unlike a conventional letter, the card requires no envelope and can be sent with a short message at a reduced charge. The arrangement promises to make everyday correspondence simpler and more economical, particularly for merchants and those who have frequent need to exchange brief notices. Other postal administrations may soon consider adopting the same practical innovation."
+  news_fpw.72.a:0 "Encourage modern postal services and the wider exchange of correspondence."
+
+  news_fpw.73.t:0 "A Railway Passes Beneath the Thames"
+  news_fpw.73.d:0 "A new underground railway tunnel has opened beneath the River Thames in London. Known as the Tower Subway, the narrow passage carries a small rail carriage between its two stations, offering passengers a novel means of crossing the river without relying on boats or bridges. Though modest in size, the undertaking demonstrates the possibilities of tunnelling beneath a major waterway and may provide valuable lessons for future urban transport projects."
+  news_fpw.73.a:0 "Celebrate the achievement and support further experiments in underground transport."
+
+  news_fpw.74.t:0 "A Woman Casts Her Vote in Wyoming"
+  news_fpw.74.d:0 "In the town of Laramie, Wyoming Territory, Louisa Ann Swain has cast her ballot in a general election. Women in the territory have been granted the right to vote, and Swain’s participation is recorded as the first documented vote by a woman there. The event is attracting attention well beyond the territory, offering a striking example of a society extending the franchise and prompting renewed discussion of women’s place in public life."
+  news_fpw.74.a:0 "Recognise the historic vote and encourage the advancement of civic participation."
+
+  news_fpw.75.t:0 "Britain Introduces the Postal Card"
+  news_fpw.75.d:0 "The British Post Office has begun issuing prepaid postal cards, allowing the public to send short written messages without the expense or formality of a sealed letter. The cards carry their postage in printed form and are intended to make routine communication quicker and cheaper. The innovation follows the successful introduction of postal cards elsewhere in Europe and is expected to find favour among both private correspondents and commercial houses."
+  news_fpw.75.a:0 "Support the expansion of affordable and accessible postal communication."
+
+  news_fpw.76.t:0 "Weather Reports Travel by Telegraph"
+  news_fpw.76.d:0 "A coordinated system of meteorological observations has begun operating across the United States. Reports from twenty-four stations are being transmitted by telegraph to Washington, where they can be assembled into a broader picture of prevailing conditions. The new network is an important step toward more reliable forecasts and warnings, replacing isolated local observations with information gathered simultaneously across a wide area."
+  news_fpw.76.a:0 "Invest in telegraph networks and the scientific study of the weather."
+
+  news_fpw.77.t:0 "Fire in the Brooklyn Bridge Caisson"
+  news_fpw.77.d:0 "A serious fire has broken out within the great caisson being used in the construction of the Brooklyn Bridge. The structure, which forms the working foundation for the Brooklyn tower, has suffered damage and the incident has forced the engineers to take urgent measures. The accident is a reminder of the hazards faced by the men working in these immense underwater chambers, and the delay will add further difficulty to an already demanding undertaking."
+  news_fpw.77.a:0 "Provide additional resources for the safe continuation of the bridge works."
 

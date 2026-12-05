@@ -1,0 +1,112 @@
+# Schedules the dated world news (news_fpw.18-77, events/fpw_NewsEvents.txt) on the start date:
+# all of 1866-70 for the 1866 start, only 1870 for the 1870 start.
+# They are is_triggered_only (their date > X trigger is only checked when each one arrives) and
+# major = yes, which shows a news event to every country instead of only the one it fires on.
+# on_startup also fires on save load, hence the global flag and the exact start-date checks.
+on_actions = {
+	on_startup = {
+		effect = {
+			if = {
+				limit = { NOT = { has_global_flag = lbe_news_scheduled } }
+				set_global_flag = lbe_news_scheduled
+				# The queued events live on one country and die with it, so carry them on a human player
+				# (as lbe_almanach_on_actions.txt does at startup); any country if nobody plays (observer).
+				random_country = {
+					limit = { is_ai = no }
+					set_country_flag = lbe_news_carrier
+				}
+				if = {
+					limit = { NOT = { any_country = { has_country_flag = lbe_news_carrier } } }
+					random_country = {
+						limit = { exists = yes }
+						set_country_flag = lbe_news_carrier
+					}
+				}
+				random_country = {
+					limit = { has_country_flag = lbe_news_carrier }
+					if = {
+						limit = { date < 1866.1.2 }
+						news_event = { id = news_fpw.18 days = 11 }	# 12 Jan 1866
+						news_event = { id = news_fpw.19 days = 51 }	# 21 Feb 1866
+						news_event = { id = news_fpw.33 days = 89 }	# 31 Mar 1866
+						news_event = { id = news_fpw.20 days = 99 }	# 10 Apr 1866
+						news_event = { id = news_fpw.34 days = 149 }	# 30 May 1866
+						news_event = { id = news_fpw.21 days = 155 }	# 5 Jun 1866
+						news_event = { id = news_fpw.22 days = 207 }	# 27 Jul 1866
+						news_event = { id = news_fpw.35 days = 237 }	# 26 Aug 1866
+						news_event = { id = news_fpw.36 days = 246 }	# 4 Sep 1866
+						news_event = { id = news_fpw.23 days = 286 }	# 14 Oct 1866
+						news_event = { id = news_fpw.37 days = 323 }	# 20 Nov 1866
+						news_event = { id = news_fpw.24 days = 345 }	# 12 Dec 1866
+						news_event = { id = news_fpw.25 days = 365 }	# 1 Jan 1867
+						news_event = { id = news_fpw.26 days = 410 }	# 15 Feb 1867
+						news_event = { id = news_fpw.27 days = 439 }	# 16 Mar 1867
+						news_event = { id = news_fpw.28 days = 455 }	# 1 Apr 1867
+						news_event = { id = news_fpw.29 days = 491 }	# 7 May 1867
+						news_event = { id = news_fpw.38 days = 534 }	# 19 Jun 1867
+						news_event = { id = news_fpw.39 days = 554 }	# 9 Jul 1867
+						news_event = { id = news_fpw.30 days = 585 }	# 9 Aug 1867
+						news_event = { id = news_fpw.31 days = 621 }	# 14 Sep 1867
+						news_event = { id = news_fpw.32 days = 649 }	# 12 Oct 1867
+						news_event = { id = news_fpw.40 days = 670 }	# 2 Nov 1867
+						news_event = { id = news_fpw.41 days = 700 }	# 2 Dec 1867
+						news_event = { id = news_fpw.42 days = 759 }	# 30 Jan 1868
+						news_event = { id = news_fpw.43 days = 783 }	# 23 Feb 1868
+						news_event = { id = news_fpw.44 days = 812 }	# 23 Mar 1868
+						news_event = { id = news_fpw.45 days = 836 }	# 16 Apr 1868
+						news_event = { id = news_fpw.46 days = 872 }	# 22 May 1868
+						news_event = { id = news_fpw.47 days = 904 }	# 23 Jun 1868
+						news_event = { id = news_fpw.48 days = 925 }	# 14 Jul 1868
+						news_event = { id = news_fpw.49 days = 955 }	# 13 Aug 1868
+						news_event = { id = news_fpw.50 days = 1003 }	# 30 Sep 1868
+						news_event = { id = news_fpw.51 days = 1024 }	# 21 Oct 1868
+						news_event = { id = news_fpw.52 days = 1047 }	# 13 Nov 1868
+						news_event = { id = news_fpw.53 days = 1073 }	# 9 Dec 1868
+						news_event = { id = news_fpw.54 days = 1100 }	# 5 Jan 1869
+						news_event = { id = news_fpw.55 days = 1131 }	# 5 Feb 1869
+						news_event = { id = news_fpw.56 days = 1172 }	# 18 Mar 1869
+						news_event = { id = news_fpw.57 days = 1191 }	# 6 Apr 1869
+						news_event = { id = news_fpw.58 days = 1225 }	# 10 May 1869
+						news_event = { id = news_fpw.59 days = 1247 }	# 1 Jun 1869
+						news_event = { id = news_fpw.60 days = 1291 }	# 15 Jul 1869
+						news_event = { id = news_fpw.61 days = 1334 }	# 27 Aug 1869
+						news_event = { id = news_fpw.62 days = 1360 }	# 22 Sep 1869
+						news_event = { id = news_fpw.63 days = 1369 }	# 1 Oct 1869
+						news_event = { id = news_fpw.64 days = 1403 }	# 4 Nov 1869
+						news_event = { id = news_fpw.65 days = 1457 }	# 28 Dec 1869
+						news_event = { id = news_fpw.66 days = 1466 }	# 6 Jan 1870
+						news_event = { id = news_fpw.67 days = 1500 }	# 9 Feb 1870
+						news_event = { id = news_fpw.68 days = 1535 }	# 16 Mar 1870
+						news_event = { id = news_fpw.69 days = 1563 }	# 13 Apr 1870
+						news_event = { id = news_fpw.70 days = 1582 }	# 2 May 1870
+						news_event = { id = news_fpw.71 days = 1620 }	# 9 Jun 1870
+						news_event = { id = news_fpw.72 days = 1649 }	# 8 Jul 1870
+						news_event = { id = news_fpw.73 days = 1674 }	# 2 Aug 1870
+						news_event = { id = news_fpw.74 days = 1709 }	# 6 Sep 1870
+						news_event = { id = news_fpw.75 days = 1734 }	# 1 Oct 1870
+						news_event = { id = news_fpw.76 days = 1765 }	# 1 Nov 1870
+						news_event = { id = news_fpw.77 days = 1796 }	# 2 Dec 1870
+					}
+					else_if = {
+						limit = {
+							date > 1869.12.31
+							date < 1870.1.2
+						}
+						news_event = { id = news_fpw.66 days = 5 }	# 6 Jan 1870
+						news_event = { id = news_fpw.67 days = 39 }	# 9 Feb 1870
+						news_event = { id = news_fpw.68 days = 74 }	# 16 Mar 1870
+						news_event = { id = news_fpw.69 days = 102 }	# 13 Apr 1870
+						news_event = { id = news_fpw.70 days = 121 }	# 2 May 1870
+						news_event = { id = news_fpw.71 days = 159 }	# 9 Jun 1870
+						news_event = { id = news_fpw.72 days = 188 }	# 8 Jul 1870
+						news_event = { id = news_fpw.73 days = 213 }	# 2 Aug 1870
+						news_event = { id = news_fpw.74 days = 248 }	# 6 Sep 1870
+						news_event = { id = news_fpw.75 days = 273 }	# 1 Oct 1870
+						news_event = { id = news_fpw.76 days = 304 }	# 1 Nov 1870
+						news_event = { id = news_fpw.77 days = 335 }	# 2 Dec 1870
+					}
+				}
+			}
+		}
+	}
+}
