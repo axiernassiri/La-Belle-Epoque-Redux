@@ -14,11 +14,20 @@ guiTypes = {
 		# --- header plate ---
 		instantTextBoxType = {
 			name = "lbe_almanach_title"
-			position = { x = 150 y = 20 }
+			position = { x = 150 y = 16 }
 			font = "hoi_36header"
 			text = "LBE_ALMANACH_TITLE"
 			maxWidth = 700
 			maxHeight = 36
+			format = centre
+		}
+		instantTextBoxType = {
+			name = "lbe_almanach_subtitle"
+			position = { x = 150 y = 54 }
+			font = "hoi_16mbs"
+			text = "LBE_ALMANACH_SUBTITLE"
+			maxWidth = 700
+			maxHeight = 20
 			format = centre
 		}
 		buttonType = {
@@ -31,12 +40,34 @@ guiTypes = {
 
 		# --- the almanach page: the player's country, always shown ---
 		instantTextBoxType = {
+			name = "lbe_almanach_entry"
+			position = { x = 40 y = 114 }
+			font = "hoi_18"
+			text = "[lbe_almanach_entry]"
+			text_color_code = "b"
+			maxWidth = 376
+			maxHeight = 18
+			format = centre
+		}
+		instantTextBoxType = {
 			name = "lbe_almanach_country"
-			position = { x = 40 y = 145 }
+			position = { x = 40 y = 132 }
 			font = "hoi_24header"
 			text = "[Root.GetName]"
+			text_color_code = "b"
 			maxWidth = 376
 			maxHeight = 28
+			format = centre
+			fixedsize = yes
+		}
+		instantTextBoxType = {
+			name = "lbe_almanach_party"
+			position = { x = 40 y = 154 }
+			font = "hoi_18"
+			text = "[Root.GetRulingPartyLong]"
+			text_color_code = "b"
+			maxWidth = 376
+			maxHeight = 18
 			format = centre
 			fixedsize = yes
 		}
@@ -69,11 +100,16 @@ guiTypes = {
 			maxWidth = 204
 			maxHeight = 48
 		}
+		buttonType = {
+			name = "lbe_almanach_flag"
+			position = { x = 212 y = 280 }
+			quadTextureSprite = "GFX_flag_large"
+		}
 
 		instantTextBoxType = { name = "lbe_almanach_capital_label" position = { x = 40 y = 413 } font = "hoi_18" text = "LBE_ALMANACH_CAPITAL" text_color_code = "b" maxWidth = 145 maxHeight = 18 }
 		instantTextBoxType = { name = "lbe_almanach_capital" position = { x = 190 y = 413 } font = "hoi_18" text = "[Root.Capital.GetName]" text_color_code = "b" maxWidth = 226 maxHeight = 18 fixedsize = yes }
 		instantTextBoxType = { name = "lbe_almanach_govt_label" position = { x = 40 y = 441 } font = "hoi_18" text = "LBE_ALMANACH_GOVERNMENT" text_color_code = "b" maxWidth = 145 maxHeight = 18 }
-		instantTextBoxType = { name = "lbe_almanach_govt" position = { x = 190 y = 441 } font = "hoi_18" text = "[Root.GetRulingPartyLong]" text_color_code = "b" maxWidth = 226 maxHeight = 18 fixedsize = yes }
+		instantTextBoxType = { name = "lbe_almanach_govt" position = { x = 190 y = 441 } font = "hoi_18" text = "[Root.GetRulingIdeology]" text_color_code = "b" maxWidth = 226 maxHeight = 18 fixedsize = yes }
 		instantTextBoxType = { name = "lbe_almanach_rank_label" position = { x = 40 y = 469 } font = "hoi_18" text = "LBE_ALMANACH_RANK" text_color_code = "b" maxWidth = 145 maxHeight = 18 }
 		instantTextBoxType = { name = "lbe_almanach_rank" position = { x = 190 y = 469 } font = "hoi_18" text = "[lbe_almanach_rank]" text_color_code = "b" maxWidth = 226 maxHeight = 18 fixedsize = yes }
 		instantTextBoxType = { name = "lbe_almanach_faction_label" position = { x = 40 y = 497 } font = "hoi_18" text = "LBE_ALMANACH_ALLIANCE" text_color_code = "b" maxWidth = 145 maxHeight = 18 }
@@ -121,7 +157,7 @@ guiTypes = {
 	# (vanilla MapmodesInterface_Ingame sits at lower_right -631,-244 with its column at x 549).
 	containerWindowType = {
 		name = "lbe_almanach_reopen_container"
-		position = { x = -355 y = -1077 }
+		position = { x = -118 y = -240 }
 		size = { width = 28 height = 28 }
 		orientation = lower_right
 		buttonType = {

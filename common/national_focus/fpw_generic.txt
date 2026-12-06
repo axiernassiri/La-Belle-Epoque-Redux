@@ -98,7 +98,7 @@ focus_tree = {
 		x = 0
 		y = 2
 		relative_position_id = army_effort
-		cost = 5
+		cost = 10
 
 		search_filters = { FOCUS_FILTER_RESEARCH }
 		
@@ -184,8 +184,8 @@ focus_tree = {
 			army_experience = 25
 			add_doctrine_cost_reduction = {
 				name = land_doc_bonus
-				cost_reduction = 0.75
-				uses = 1
+				cost_reduction = 0.5
+				uses = 2
 				category = land_doctrine
 			}
 		}
@@ -976,7 +976,7 @@ focus_tree = {
 		x = 1
 		y = 1
 		relative_position_id = industrial_effort
-		cost = 5
+		cost = 10
 
 		search_filters = { FOCUS_FILTER_INDUSTRY }
 		
@@ -1143,6 +1143,7 @@ focus_tree = {
 		id = infrastructure_effort_2
 		icon = GFX_goal_generic_construct_infrastructure
 		prerequisite = { focus = infrastructure_effort }
+		prerequisite = { focus = construction_effort focus = production_effort }
 		x = 0
 		y = 1
 		relative_position_id = infrastructure_effort

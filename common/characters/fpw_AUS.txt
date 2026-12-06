@@ -562,6 +562,9 @@ characters = {
 	}                                                                         
     AUS_gyula_andrassy = {
 		name = AUS_gyula_andrassy
+		available = {
+			has_completed_focus = AUS_the_ausgleich
+		}
 		portraits = {
 			civilian = {
 				small = GFX_idea_AUS_gyula_andrassy
@@ -574,7 +577,7 @@ characters = {
 				original_tag = AUS
 			}
 			available = {
-				has_completed_focus = AUS_the_ausgleich
+
 			}
 			traits = {
 				LBER_magyar_statesman
