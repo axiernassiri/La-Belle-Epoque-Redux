@@ -1,8 +1,15 @@
 ﻿l_english:
- 
-#focuses
+ # Cosmetic & Ideology
+ autonomy_austrian_personal_union: "Habsburg Personal Union"
 
- #Austro-Prussian War
+ # Faction names
+ AUS_anti_german_alliance: "Anti-[PRS.GetNameDef] Entente"
+ AUS_central_powers: "Central Powers"
+ AUS_habsburg_coalition: "Habsburg Coalition"
+ 
+ # Focuses
+
+ # Austro-Prussian War
  AUS_austria_in_despair: "Austria in Despair"
  AUS_austria_in_despair_desc: "Defeat, financial troubles, and growing nationalist movements have brought the empire to a crossroads. Unless Vienna finds a way forward, the Habsburg monarchy may soon lose its grip on the crownlands."
  AUS_shadow_of_frankfurt: "The Shadow of Frankfurt"
@@ -35,8 +42,8 @@
  AUS_peace_of_prague_desc: "The war has ended with Austria excluded from German affairs and Prussia strengthened beyond measure. The peace offers a chance to recover, but the political consequences of defeat will shape the monarchy for years to come."
  AUS_peace_of_vienna: "Peace of Vienna"
  AUS_peace_of_vienna_desc: "A settlement negotiated in Vienna could spare the empire from the harshest consequences of defeat. Preserving our remaining influence will require difficult concessions, but the survival of the monarchy must come first."
- 
- #Aftermath of the Austro-Prussian War (historical)
+
+# Historical
  AUS_great_humiliation: "Great Humiliation"
  AUS_great_humiliation_desc: "The defeat of 1866 has destroyed Austria's position as the leading German power. The monarchy must now confront its military shortcomings, its political isolation, and the growing demands of its dissatisfied peoples."
  AUS_reform_the_army: "Reform the Army"
@@ -73,9 +80,6 @@
  AUS_strength_the_reichsrat_desc: "The Reichsrat must be reformed to ensure that it can effectively represent the interests of the monarchy's diverse peoples. Greater representation and improved procedures will help prevent political deadlock and maintain the legitimacy of the government."
  AUS_the_duel_monarchy: "The Dual Monarchy"
  AUS_the_duel_monarchy_desc: "The Ausgleich has created a new political structure that recognizes the distinct identities of Austria and Hungary. The monarchy must now work to ensure that this arrangement strengthens the empire rather than dividing it."
-
- #Aftermath of the Ausgleich
-  #Balkan Theatre
  AUS_the_balkan_theatre: "The Balkan Theatre"
  AUS_the_balkan_theatre_desc: "The Balkans remain a region of strategic importance and persistent instability. Austria must determine how to protect its interests while managing the complex political and social dynamics of the region."
  AUS_congress_of_berlin: "Congress of Berlin"
@@ -108,14 +112,10 @@
  AUS_illyrian_integration_desc: "The integration of Illyria is the first step of mediterranean dominination. It also solidifies our control over the baltic region and its countries. We will do everything necessary to hold our positions and expand Empire further."
  AUS_expand_austrian_citizenship_into_balkans: "Expand Austrian Citizenship into the Balkans"
  AUS_expand_austrian_citizenship_into_balkans_desc: "By extending Austrian citizenship to the Balkan peoples, we can strengthen our ties with the region and promote loyalty to the monarchy."
-
-  #colonial
  AUS_demand_consessions_from_china: "Demand Concessions from China"
  AUS_demand_consessions_from_china_desc: "The Great Qing dynasty had survived a millenial by a rule of harmony and stable development. But with the rise of industrial revolution, the domination of machines are inevitable. The Qing dynasty is far behind European countries. With that we shall use it in our own advantage and sieze Tianjin as a foot to mainland China. The dragon will weep before us."
  AUS_austrian_colonial_ventures: "Austrian Colonial Ventures"
  AUS_austrian_colonial_ventures_desc: "Our colonial ventures though were unlucky had showed us weaknesses inside the state. With that experience on our shoulders we should improve upon it and continue our efforts on colonisation of African and Asian tribes. We should work on improving of internal and international affair to succed or we shall fail once again..."
-
-  #European Theatre
  AUS_the_european_theatre: "The European Theatre"
  AUS_the_european_theatre_desc: "The European balance of power is shifting, and Austria must determine how to protect its interests in a rapidly changing environment. Diplomacy, alliances, and military preparedness will all be essential to maintaining the monarchy's position."
  AUS_reconcile_with_germany: "Reconcile with Germany"
@@ -156,12 +156,8 @@
  AUS_humble_france_desc: "Though France has been a valuable ally, its ambitions in Europe will forever conflict with Austria's interests. By asserting our authority and limiting French influence, we can ensure that the monarchy remains the dominant power on the continent."
  AUS_scandivian_membership: "Scandinavian Membership"
  AUS_scandivian_membership_desc: "The Scandivians are a proud people, but they have long been divided by internal rivalries. By offering membership in the new Holy Roman Empire, Austria can unite the region under its influence and secure a valuable ally in Northern Europe."
-
-  #Evidenzbureau
  AUS_establish_the_evidenzbureau: "Establish the Evidenzbureau"
  AUS_establish_the_evidenzbureau_desc: "To improve the efficiency of the monarchy's administration, Austria must establish a dedicated evidence-gathering bureau. This institution will help ensure that decisions are made based on accurate and comprehensive information."
-
-  #Czechs
  AUS_the_czech_question: "The Czech Question"
  AUS_the_czech_question_desc: "The Czechs have long sought greater recognition and autonomy within the monarchy. Austria must determine how to address their demands while maintaining the integrity of the empire."
  AUS_the_fundamental_articles: "The Fundamental Articles"
@@ -170,23 +166,115 @@
  AUS_bohemian_industrialization_desc: "Bohemia has the potential to become an industrial powerhouse within the monarchy. By investing in infrastructure, education, and technological development, Austria can harness the region's resources and talent to strengthen the empire's economy."
  AUS_moravian_arms_factories: "Moravian Arms Factories"
  AUS_moravian_arms_factories_desc: "The Moravian provinces have a long tradition of arms manufacturing. By supporting the development of modern arms factories, Austria can ensure that its military is well-equipped and capable of defending the monarchy's interests."
-
-  #the poles
  AUS_develop_galicia: "Develop Galicia"
  AUS_develop_galicia_desc: "Galicia has significant potential for economic development. By investing in infrastructure and industry, Austria can enhance the province's contribution to the empire."
  AUS_saviours_of_poland: "Saviours of Poland"
  AUS_saviours_of_poland_desc: "We can call us the saviours of Poland, since we have protected them from the Prussian and Russian expansion. We should continue to support them and ensure that they remain loyal to the monarchy."
 
- #nonhistorical path
+# ALT HISTORY
  AUS_victory_over_prussia: "Victory Over Prussia"
  AUS_victory_over_prussia_desc: "The unbelievable has happened! We were able to defeat Prussia and restore our influence in Germany. The monarchy must now consolidate its gains, strengthen its alliances, and ensure that it remains a dominant power on the continent."
-
-  #cracking down
+  # ALT HISTORY - LEFT
  AUS_crack_down_on_ethnicities: "Cracking Down on Ethnicities"
- AUS_crack_down_on_ethnicities_desc: "The various ethnic groups within the empire have been expressing discontent with the central government. Austria must take decisive action to address these concerns and maintain stability."
+ AUS_crack_down_on_ethnicities_desc: ""
 
- #Army Branch
- AUS_army_reforms_begin: "Imperial and Royal Army"
+ AUS_germanification: "Germanification"
+ AUS_germanification_desc: ""
+
+ AUS_harsh_integration_of_slovenia_into_austria: "Integrate Slovenia into Austria"
+ AUS_harsh_integration_of_slovenia_into_austria_desc: ""
+
+ AUS_settle_austrians_into_hungary: "Deport Hungarians"
+ AUS_settle_austrians_into_hungary_desc: "just do it"
+
+ AUS_seperate_croatia_from_hungary: "Separate Croatia from Hungary"
+ AUS_seperate_croatia_from_hungary_desc: ""
+
+ AUS_polish_crackdown: "Crack Down on Polish Nationalism"
+ AUS_polish_crackdown_desc: ""
+
+ AUS_resource_extraction: "Exploit the Imperial Resources"
+ AUS_resource_extraction_desc: ""
+
+ AUS_criminilize_culture: "Criminalise Separatist Culture"
+ AUS_criminilize_culture_desc: ""
+
+ AUS_hungarians_pacified: "Hungarians Pacified"
+ AUS_hungarians_pacified_desc: ""
+
+ AUS_illyrians_pacified: "Illyrians Pacified"
+ AUS_illyrians_pacified_desc: ""
+
+ AUS_one_people_one_empire_one_emporer: "One People, One Empire, One Emperor"
+ AUS_one_people_one_empire_one_emporer_desc: ""
+
+ AUS_influencing_greece: "Influence Greece"
+ AUS_influencing_greece_desc: ""
+
+ AUS_settle_germans_into_serbia: "Settle Germans in Serbia"
+ AUS_settle_germans_into_serbia_desc: ""
+
+ AUS_grip_over_the_balkan_states: "Bring the Balkan States to Heel"
+ AUS_grip_over_the_balkan_states_desc: ""
+
+ AUS_settle_germans_into_greece: "Settle Germans in Greece"
+ AUS_settle_germans_into_greece_desc: ""
+
+ AUS_settle_germans_into_bulgaria: "Settle Germans in Bulgaria"
+ AUS_settle_germans_into_bulgaria_desc: ""
+
+ AUS_balkans_pacified: "The Balkans Pacified"
+ AUS_balkans_pacified_desc: ""
+  # ALT HISTORY - MIDDLE
+ AUS_reorganize_south_germany: "Reorganise South Germany"
+ AUS_demand_saxon_integration_into_the_german_confederation: "Demand Saxon Integration into the German Confederation"
+ AUS_instigate_rhineland_strikes: "Instigate Rhineland Strikes"
+ AUS_promise_holstein_for_membership: "Promise Holstein for Membership"
+ AUS_invite_swisterland: "Invite Switzerland"
+ AUS_strong_arm_prussia: "Strong-Arm Prussia"
+ AUS_provoke_thurgianian_revolt: "Provoke the Thuringian Revolt"
+ AUS_provoke_rhineland_revolt: "Provoke the Rhenish Revolt"
+ AUS_to_unite_germany: "Unite Germany"
+ AUS_to_adminster_the_fatherland: "Administer the Fatherland"
+  # ALT HISTORY - RIGHT
+ AUS_riches_of_venice: "The Riches of Venice"
+ AUS_request_french_neutrality: "Request French Neutrality"
+ AUS_venician_naval_armory: "The Venetian Naval Arsenal"
+ AUS_fortify_milan: "Fortify Milan"
+ AUS_stage_border_incident: "Stage a Border Incident"
+ AUS_raid_border_states: "Raid the Border States"
+ AUS_to_secure_italy: "Secure Italy"
+ AUS_capture_of_genoa: "Capture Genoa"
+ AUS_capture_of_naples: "Capture Naples"
+ AUS_capture_of_sardinia: "Capture Sardinia"
+ AUS_capture_of_sicily: "Capture Sicily"
+ AUS_capture_of_florence: "Capture Florence"
+ AUS_italian_interest_secured: "Italian Interests Secured"
+
+ AUS_curtail_russian_ambition: "Curtail Russian Ambition"
+ AUS_winter_adaptations: "Winter Adaptations"
+ AUS_infiltrate_ukraine: "Infiltrate Ukraine"
+ AUS_galician_fortifications: "Galician Fortifications"
+ AUS_conduct_border_raids: "Conduct Border Raids"
+ AUS_rebellous_people_of_the_caucasus: "The Rebellious Peoples of the Caucasus"
+ AUS_relations_with_persia: "Relations with Persia"
+ AUS_deal_with_the_shah: "A Deal with the Shah"
+ AUS_slay_the_orthodox_giant: "Slay the Orthodox Giant"
+ AUS_victory_over_russia: "Victory Over Russia"
+
+ AUS_rivals_of_the_old: "Rivals of Old"
+ AUS_influence_the_balkan_states: "Influence the Balkan Peoples"
+ AUS_gurantee_greece: "Guarantee Greece"
+ AUS_instigate_armenian_resistance: "Instigate Armenian Resistance"
+ AUS_fund_greek_sepratists: "Fund Greek Separatists"
+ AUS_make_a_deal_with_the_arabs: "Make a Deal with the Arabs"
+ AUS_create_the_colition: "Create the Coalition"
+ AUS_call_for_the_dissolution_of_the_ottoman_empire: "Call for the Dissolution of the Ottoman Empire"
+ AUS_victory_against_the_ottomans: "Victory Against the Ottomans"
+ AUS_toward_a_habsburg_europe: "Toward a Habsburg Europe"
+
+ # Military
+ AUS_army_reforms_begin: "Army Reforms Begin"
  AUS_army_reforms_begin_desc: "The reconstruction of the Imperial and Royal Army begins with a thorough review of its command structure, training, and equipment. These first reforms will lay the groundwork for a modern fighting force capable of defending the monarchy against future enemies."
  AUS_modernize_military_command: "Modernize Military Command"
  AUS_modernize_military_command_desc: "The army's command structure must be modernized to improve communication, coordination, and decision-making. By implementing new organizational principles and training programs, Austria can ensure that its military leaders are prepared for the challenges of contemporary warfare."
@@ -215,9 +303,7 @@
  AUS_modernized_austrian_military: "Modernized Austrian Military"
  AUS_modernized_austrian_military_desc: "We finally have a modernized army that can compete with the best in Europe. With improved training, equipment, and organization, Austria is now prepared to defend its interests and assert its influence on the continent."
 
- #economy
-  
-  #Civilian Economy
+ # Economy
  AUS_rebuild_imperial_treasury: "Rebuild the Imperial Treasury"
  AUS_rebuild_imperial_treasury_desc: "The imperial treasury has been depleted due to years of war and economic instability. Rebuilding it will ensure the monarchy has the financial resources necessary to support its ambitions and maintain its position in Europe."
  AUS_reorganize_imperial_railroads: "Reorganize the Imperial Railroads"
@@ -236,8 +322,7 @@
  AUS_ten_year_settlement_desc: "In the Terms of the Ausgleich, Austria has agreed to provide Hungary with a share of the empire's revenues for a period of ten years. This settlement will help maintain stability and cooperation between the two halves of the monarchy."
  AUS_austrian_univeristies: "Austrian Universities"
  AUS_austrian_univeristies_desc: "To ensure the monarchy remains competitive in the modern world, Austria must invest in its universities. By supporting higher education and research, the empire can cultivate a skilled workforce and foster innovation."
-  
-  #Military Economy
+
  AUS_prepare_for_increasing_tensions: "Preparing for increasing Tensions"
  AUS_prepare_for_increasing_tensions_desc: "As tensions rise across Europe, Austria must ensure that its military is adequately supplied and prepared for potential conflicts. Strengthening the defense industry and maintaining a robust logistical network will be essential to the monarchy's security."
  AUS_keeping_up_with_prussian_militarization: "Keeping up with Prussian Militarization"
@@ -251,52 +336,7 @@
  AUS_austrian_coal_mining: "Austrian Coal Mining"
  AUS_austrian_coal_mining_desc: "Coal is a vital resource for the monarchy's industrial and military sectors. By expanding coal mining operations, Austria can ensure a steady supply of this essential energy source."
 
-#decisions
- #pops of empire
- AUS_populations_of_the_empire: "Populations of the Empire"
- AUS_populations_of_the_empire_desc: "The Austrian Empire is home to many different §Yethnic groups§!, most of which are §Rsuspicious of our rule§!. Through §YDecisions§!, we can win the people over to our §Gside§!. Additional §YDecisions§! can be unlocked later in the §Cfocus tree§!. Hover over §YAttitude§! to get more information."
- AUS_gain_hungarian_trust: "Gain Hungarian Trust"
- AUS_improve_hungarian_relations: "Improve Hungarian Attitude"
- AUS_gain_czech_trust: "Gain Czech Trust"
- AUS_improve_czech_relations: "Improve Czech Attitude"
- AUS_gain_illyrian_trust: "Gain Illyrian Trust"
- AUS_improve_illyrian_relations: "Improve Illyrian Attitude"
- AUS_gain_galician_trust: "Gain Galician Trust"
- AUS_improve_galician_relations: "Improve Galician Attitude"
-
- #ten year settlement
- AUS_ten_year_settlement_dec: "Ten Year Settlement"
- AUS_develop_austria: "Develop Austria"
- AUS_develop_hungary: "Develop Hungary"
-
-
- #influencing
- AUS_influencing_balkan: "Influencing the Balkan"
- AUS_influence_greece: "Influence greece"
- AUS_military_cooperation_with_greece: "Military Cooperation with Greece"
- AUS_support_pro_austrian_movements_in_greece: "Support Pro-Austrian movements in Greece"
- AUS_subjagate_greece: "Subjugate Greece"
- AUS_influence_serbia: "Influence Serbia"
- AUS_military_cooperation_with_serbia: "Military Cooperation with Serbia"
- AUS_support_pro_austrian_movements_in_serbia: "Support Pro-Austrian movements in Serbia"
- AUS_subjagate_serbia: "Subjugate Serbia"
- AUS_influence_romania: "Influence Romania"
- AUS_military_cooperation_with_romania: "Military Cooperation with Romania"
- AUS_support_pro_austrian_movements_in_romania: "Support Pro-Austrian movements in Romania"
- AUS_subjagate_romania: "Subjugate Romania"
-
-
- #Settling
- AUS_settling_austria: "Settling in the Empire"
- AUS_settling_hungary: "Settling Hungary"
- AUS_settling_illyria: "Settling Illyria"
- AUS_settling_serbia: "Settling Serbia"
- AUS_settling_greece: "Settling Greece"
- AUS_settling_bulgaria: "Settling Bulgaria"
-
-#ideas
-
- #hidden ideas
+ # Ideas
  AUS_hungary_germanified: "Germanified Hungary"
  AUS_hungary_loyal: "Loyal Hungary"
  AUS_hungary_friendly: "Friendly Hungary"
@@ -323,8 +363,14 @@
  AUS_balkans_neutral: "Neutral Balkans"
  AUS_balkans_hostile: "Hostile Balkans"
  AUS_balkans_irrelevant: "Irrelevant Balkans"
+
+ AUS_winter_preparations: "Winter Preparations"
+ AUS_winter_preparations_desc: "Our soldiers are now equipped and trained to fight through the harsh eastern winters."
+ AUS_heir_to_the_porte: "Heir to the Porte"
+ AUS_heir_to_the_porte_desc: "The Ottoman Empire's European possessions now belong to the House of Habsburg and its clients. Vienna is the master of the Balkans."
+ AUS_the_giant_slain: "The Giant Slain"
+ AUS_the_giant_slain_desc: "Russia, the giant of the east, has been brought to its knees by Austrian arms."
  
- #shown ideas
  fpw_outdated_military: "Outdated Military"
  fpw_outdated_military_desc: "The [Root.GetAdjective] army is woefully unprepared for the modern battlefield. Outdated tactics, aging equipment, and poor coordination plague our forces. Without urgent reform, we risk humiliation at the hands of other armies."
  fpw_idea_austria_shelling_prussians: "Shelling Prussians"
@@ -366,10 +412,49 @@
  AUS_cutting_corners: "Cutting Corners"
  AUS_cutting_corners_desc: "In times of crisis, Austria may be forced to cut corners to maintain its position, but this approach comes with risks."
  AUS_improved_production_methods_id: "Improved Production Methods"
- AUS_landwehr_unpopular: "Landwehr Unpopular"
  AUS_improved_production_methods_id_desc: "New production methods can enhance the efficiency and output of Austria's industries, strengthening the economy and supporting military needs."
- 
-#events
+
+  # Dynamic state modifiers?
+ AUS_anti_ottoman_protests: "Austrian-Backed Agitation"
+ AUS_anti_ottoman_protests_desc: "Austrian agents are stirring anti-Ottoman protests in this region."
+ AUS_armenian_unrest: "Armenian Unrest"
+ AUS_armenian_unrest_desc: "Austrian-armed Armenian partisans are making this region very hard to govern."
+ AUS_ukrainian_unrest: "Ukrainian Unrest"
+ AUS_ukrainian_unrest_desc: "Austrian agents are encouraging Ukrainian nationalists against Russian rule."
+
+ # Decisions
+    # Populations of the Empire
+ AUS_populations_of_the_empire: "Populations of the Empire"
+ AUS_populations_of_the_empire_desc: "The Austrian Empire is home to many different §Yethnic groups§!, most of which are §Rsuspicious of our rule§!. Through §YDecisions§!, we can win the people over to our §Gside§!. Additional §YDecisions§! can be unlocked later in the §Cfocus tree§!. Hover over §YAttitude§! to get more information."
+ AUS_gain_hungarian_trust: "Gain Hungarian Trust"
+ AUS_improve_hungarian_relations: "Improve Hungarian Attitude"
+ AUS_gain_czech_trust: "Gain Czech Trust"
+ AUS_improve_czech_relations: "Improve Czech Attitude"
+ AUS_gain_illyrian_trust: "Gain Illyrian Trust"
+ AUS_improve_illyrian_relations: "Improve Illyrian Attitude"
+ AUS_gain_galician_trust: "Gain Galician Trust"
+ AUS_improve_galician_relations: "Improve Galician Attitude"
+
+ AUS_anti_ottoman_agitation: "Anti-Ottoman Agitation"
+ AUS_anti_ottoman_agitation_desc: "The peoples of the Ottoman Empire are restless. With Austrian support they can be made to rise against the Porte."
+ AUS_stir_protests_in_bulgaria: "Stir Protests in Bulgaria"
+ AUS_launch_bulgaria_uprising: "Launch the Bulgarian Uprising"
+ AUS_stir_protests_in_bosnia: "Stir Protests in Bosnia"
+ AUS_launch_bosnia_uprising: "Launch the Bosnian Uprising"
+ AUS_stir_protests_in_albania: "Stir Protests in Albania"
+ AUS_launch_albania_uprising: "Launch the Albanian Uprising"
+ AUS_stir_protests_in_montenegro: "Stir Protests in Montenegro"
+ AUS_launch_montenegro_uprising: "Launch the Montenegrin Uprising"
+ AUS_stir_protests_in_serbia: "Stir Serbian Nationalism"
+ AUS_launch_serbia_breakaway: "Back Serbian Independence"
+ AUS_stir_protests_in_romania: "Stir Romanian Nationalism"
+ AUS_launch_romania_breakaway: "Back Romanian Independence"
+ AUS_fund_cretan_separatists: "Fund Cretan Separatists"
+ AUS_fund_epirote_separatists: "Fund Epirote and Macedonian Separatists"
+ AUS_fund_aegean_separatists: "Fund Aegean Separatists"
+ AUS_greek_war_of_liberation: "The Greek War of Liberation"
+
+ # Events
  fpw_austria.1.t: "Austria Asks for Our Support"
  fpw_austria.1.d: "The Austrian Empire is requesting our assistance in what they are calling a possible war with [PRS.GetNameDef]."
  fpw_austria.1.a: "We shall help them"
@@ -472,269 +557,6 @@
  fpw_austria.29.t: "Revolts in Thuringia"
  fpw_austria.29.d: "Austria has instigated revolts in Thuringia against Prussia. The people are demanding independence and have risen up against the Prussian authorities. We need to stop the revolting people to maintain our control over the region."
  fpw_austria.29.a: "We need to crush them!"
-
-#Characters
- AUS_von_beust: "Friedrich von Beust"
- AUS_anselm_rothschild: "Anselm von Rothschild"
- AUS_august_zang: "August Zang"
- AUS_josef_werndl: "Josef Werndl"
- AUS_josef_plauenwald: "Josef von Plauenwald"
- AUS_gyula_andrassy: "Gyula Andrássy"
- AUS_anton_schmerling: "Anton von Schmerling"
- AUS_joseph_rauscher: "Joseph von Rauscher"
- AUS_peter_rittinger: "Peter von Rittinger"
- AUS_ferdinand_hebra: "Ferdinand von Hebra"
- AUS_mihaly_tancsics: "Mihály Táncsics"
- AUS_leopold_thun: "Leopold von Thun-Hohenstein"
-
-#advisor traits
- LBER_habsburg_traditionalism: "Habsburg Traditionalism"
- LBER_imperial_foreign_minister: "Imperial Diplomat"
- LBER_financial_magnate: "Financial Magnate"
- LBER_architect_press: "Architect of the Press"
- LBER_armaments_innovator: "Armaments Innovator"
- LBER_intelligence_specialist: "Evidenzbureau Chief"
- LBER_magyar_statesman: "Magyar Statesman"
- LBER_supreme_court_president: "Supreme Court President"
- LBER_kriegsminister: "Minister of War"
- LBER_archbishop_vienna: "Archbishop of Vienna"
- LBER_resourceful_engineer: "Resourceful Engineer"
- LBER_pioneering_physician: "Pioneering Physician"
- LBER_socialist_firebrand: "Socialist Firebrand"
- LBER_conservative_intellectual: "Conservative Intellectual"
- 
-#custom cost texts 
- AUS_hungary_loyal_triger_tt: "§YHungarian§! attitude is at least: §GLoyal§!"
- AUS_czech_loyal_triger_tt: "§YBohemian§! attitude is at least: §GLoyal§!"
- AUS_galicia_loyal_triger_tt: "§YGalician§! attitude is at least: §GLoyal§!"
- AUS_illyria_loyal_triger_tt: "§YIllyrian§! attitude is at least: §GLoyal§!"
- AUS_hungary_friendly_triger_tt: "§YHungarian§! attitude is at least: §7Friendly§!"
- AUS_czech_friendly_triger_tt: "§YBohemian§! attitude is at least: §7Friendly§!"
- AUS_galicia_friendly_triger_tt: "§YGalician§! attitude is at least: §7Friendly§!"
- AUS_illyria_friendly_triger_tt: "§YIllyrian§! attitude is at least: §7Friendly§!"
- AUS_hungary_neutral_triger_tt: "§YHungarian§! attitude is at least: §gNeutral§!"
- AUS_czech_neutral_triger_tt: "§YBohemian§! attitude is at least: §gNeutral§!"
- AUS_galicia_neutral_triger_tt: "§YGalician§! attitude is at least: §gNeutral§!"
- AUS_illyria_neutral_triger_tt: "§YIllyrian§! attitude is at least: §gNeutral§!"
- AUS_hungary_hostile_triger_tt: "§YHungarian§! attitude is at least: §RHostile§!"
- AUS_czech_hostile_triger_tt: "§YBohemian§! attitude is at least: §RHostile§!"
- AUS_galicia_hostile_triger_tt: "§YGalician§! attitude is at least: §RHostile§!"
- AUS_illyria_hostile_triger_tt: "§YIllyrian§! attitude is at least: §RHostile§!"
- AUS_balkans_loyal_triger_tt: "§YBalkans§! attitude is at least: §GLoyal§!"
- AUS_balkans_friendly_triger_tt: "§YBalkans§! attitude is at least: §GFriendly§!"
- AUS_need_5_trust: "At least 5 trust with them."
- 
-#custom effect tooltips
- hungarian_protests_effect: "Set the §YHungarian§! attitude to §RHostile§! \nEvery §YHungarian§! state stops being a core of §YAustria§! \n Start §RResistance§!: 60.0% \n Start §CCompliance§!: 20.0% \n"
- slavic_revolts_effect: "Set the §YBohemian§! attitude to §RHostile§! \nSet the §YGalician§! attitude to §RHostile§! \nSet the §YIllyrian§! attitude to §RHostile§! \nEvery §YSlavic§! state stops being a core of §YAustria§! \n Start §RResistance§! \n Start §CCompliance§!"
- AUS_increse_hungraian_attitude_effect_tt: "This will §Gincrease§! the §YHungarian§! attitude."
- AUS_decrese_hungraian_attitude_effect_tt: "This will §Rdecrease§! the §YHungarian§! attitude."
- AUS_increse_czech_attitude_effect_tt: "This will §Gincrease§! the §YBohemian§! attitude."
- AUS_decrese_czech_attitude_effect_tt: "This will §Rdecrease§! the §YBohemian§! attitude."
- AUS_increse_galician_attitude_effect_tt: "This will §Gincrease§! the §YGalician§! attitude."
- AUS_decrese_galician_attitude_effect_tt: "This will §Rdecrease§! the §YGalician§! attitude."
- AUS_increse_illyrian_attitude_effect_tt: "This will §Gincrease§! the §YIllyrian§! attitude."
- AUS_decrese_illyrian_attitude_effect_tt: "This will §Rdecrese§! the §YIllyrian§! attitude."
- AUS_increse_balkans_attitude_effect_tt: "This will §Gincrease§! the §YBalkans§! attitude."
- AUS_decrese_balkans_attitude_effect_tt: "This will §Rdecrese§! the §YBalkans§! attitude."
- AUS_war_with_ottomans: "This may start a war with [TUR.GetNameDef], the other powers who agreed will join your side."
- AUS_congress_of_berlin_tt: "This will ask the other relevant powers to divide the [TUR.GetNameDef]"
- AUS_balkan_protectorates_tt: "§YSerbia§! and §YBulgaria§! will each receive an ultimatum. Acceptance makes them Austrian subjects; refusal grants Austria a puppet war goal."
- add_1_AUS_hungarian_trust: "Increase Hungarian Trust by 1"
- add_1_AUS_czech_trust: "Increase Czech Trust by 1"
- add_1_AUS_illyrian_trust: "Increase Illyrian Trust by 1"
- add_1_AUS_galician_trust: "Increase Galician Trust by 1"
- add_1_AUS_balkans_trust: "Increase Balkans Trust by 1"
- AUS_ten_year_settlement_tt: "Unlocks custom settlement decisions"
- AUS_populations_of_emp_illyria_tt: "This focus will allow you to gain §YTrust§! and increase §YAttitude§! with the §YIllyrians§!."
- AUS_gain_czech_trust_tt: "This focus will allow you to gain §YTrust§! with the §YCzechs§!."
- AUS_increase_czech_attitude: "This focus will allow you to increase §YAttitude§! with the §YCzechs§!."
- influencing_greece_d_tt: "This §YDecision§! will influence the Specified Country."
- aus_settling_hungary_tt: "This §YFocus§! will allow us to §YSettle§! in §YHungary§!"
- aus_settle_serb_tt: "This §YFocus§! will allow us to §YSettle§! in §YSerbia§!"
- settling_illyria_tt: "This §YFocus§! will allow us to §YSettle§! in §YIllyria§!"
- aus_settle_greece_tt: "This §YFocus§! will allow us to §YSettle§! in §YGreece§!"
- aus_settle_bulgaria_tt: "This §YFocus§! will allow us to §YSettle§! in §YBulgaria§!"
- aus_influencing_greece_tt: "This §YFocus§! will allow us to §YInfluence§! §YGreece§!"
- aus_serb_rom_inf_tt: "This §YFocus§! will allow us to §YInfluence§! §YSerbia§! and §YRomania§!"
- aus_capture_of_city_tt: "This §YFocus§! will automatically complete upon the §Rcapture§! of the specified city. This will §YModify§! the Italian Wars National Idea"
-#custom modifier tooltips
- 
-#scripted gui text
- AUS_ATTITUDE_TOOLTIP: "§YAttitude§! represents the region's desire to cooperate with the government. \n§GLoyal§! and §7Friendly§! regions will grant different bonuses. \n§gNeutral§! regions will grant minor debuffs and §RHostile§! ones will give major penalties."
- AUS_TRUST: "Trust"
- AUS_attitude_loyal: "§GLoyal§!"
- AUS_attitude_friendly: "§7Friendly§!"
- AUS_attitude_neutral: "§gNeutral§!"
- AUS_attitude_hostile: "§RHostile§!"
- AUS_attitude_irrelevant: "§gIrrelevant§!"
- AUS_attitude_germanified: "§gGermanified§!"
- 
- AUS_hungarians_name_text: "Hungarians"
- AUS_hungarian_attitude_tt: "[AUS_get_hungarian_attitude_tt]"
- AUS_hungary_attitude_germanified_tt: "§YGermanified Hungary§! \nPolitical Power Gain: §G+25%§! \nStability: §G+25.00%§! \nWar Support: §G+25.00%§!"
- AUS_hungary_attitude_loyal_tt: "§YLoyal Hungary§! \nPolitical Power Gain: §G+15%§! \nStability: §G+15.00%§! \nWar Support: §G+15.00%§!"
- AUS_hungary_attitude_friendly_tt: "§YFriendly Hungary§! \nPolitical Power Gain: §G+5%§! \nStability: §G+5.00%§! \nWar Support: §G+5.00%§!"
- AUS_hungary_attitude_neutral_tt: "§YNeutral Hungary§! \nPolitical Power Gain: §R-5%§! \nStability: §R-5.00%§! \nWar Support: §R-5.00%§!"
- AUS_hungary_attitude_hostile_tt: "§YHostile Hungary§! \nPolitical Power Gain: §R-15%§! \nStability: §R-15.00%§! \nWar Support: §R-15.00%§!"
- 
- AUS_czech_name_text: "Czechs"
- AUS_czech_attitude_tt: "[AUS_get_czech_attitude_tt]"
- AUS_czech_attitude_germanified_tt: "§YGermanified Bohemia§! \nConsumer Goods Factories Factor: §Y-30.0%§! \nFactory Output: §G+20.00%§! \nDockyard Output: §G+20.00%§!"
- AUS_czech_attitude_loyal_tt: "§YLoyal Bohemia§! \nConsumer Goods Factories Factor: §Y-20.0%§! \nFactory Output: §G+10.00%§! \nDockyard Output: §G+10.00%§!"
- AUS_czech_attitude_friendly_tt: "§YFriendly Bohemia§! \nConsumer Goods Factories Factor: §Y-10.0%§! \nFactory Output: §G+5.00%§! \nDockyard Output: §G+5.00%§!"
- AUS_czech_attitude_neutral_tt: "§YNeutral Bohemia§! \nConsumer Goods Factories Factor: §Y10.0%§! \nFactory Output: §R-5.00%§! \nDockyard Output: §R-5.00%§!"
- AUS_czech_attitude_hostile_tt: "§YHostile Bohemia§! \nConsumer Goods Factories Factor: §Y20.0%§! \nFactory Output: §R-10.00%§! \nDockyard Output: §R-10.00%§!"
- 
- AUS_galician_name_text: "Galicians"
- AUS_galician_attitude_tt: "[AUS_get_galician_attitude_tt]"
- AUS_galicia_attitude_germanified_tt: "§YGermanified Galicia§! \nConsumer Goods Factories Factor: §Y-20.0%§! \nStability: §G+20.00%§! \nConstruction Speed: §G+25.00%§!"
- AUS_galicia_attitude_loyal_tt: "§YLoyal Galicia§! \nConsumer Goods Factories Factor: §Y-10.0%§! \nStability: §G+10.00%§! \nConstruction Speed: §G+15.00%§!"
- AUS_galicia_attitude_friendly_tt: "§YFriendly Galicia§! \nConsumer Goods Factories Factor: §Y5.0%§! \nStability: §G+5.00%§! \nConstruction Speed: §G+5.00%§!"
- AUS_galicia_attitude_neutral_tt: "§YNeutral Galicia§! \nConsumer Goods Factories Factor: §Y10.0%§! \nStability: §R-5.00%§! \nConstruction Speed: §R-10.00%§!"
- AUS_galicia_attitude_hostile_tt: "§YHostile Galicia§! \nConsumer Goods Factories Factor: §Y20.0%§! \nStability: §R-10.00%§! \nConstruction Speed: §R-20.00%§!"
- 
- AUS_illyrian_name_text: "Illyrians"
- AUS_illyrian_attitude_tt: "[AUS_get_illyrian_attitude_tt]"
- AUS_illyria_attitude_germanified_tt: "§YGermanified Illyria§! \nWar Support: §G+20.00%§! \nResistance Target: §G-30%§! \nCompliance Growth Speed: §G+20%§!"
- AUS_illyria_attitude_loyal_tt: "§YLoyal Illyria§! \nWar Support: §G+10.00%§! \nResistance Target: §G-20%§! \nCompliance Growth Speed: §G+10%§!"
- AUS_illyria_attitude_friendly_tt: "§YFriendly Illyria§! \nWar Support: §G+5.00%§! \nResistance Target: §G-10%§! \nCompliance Growth Speed: §G+10%§!"
- AUS_illyria_attitude_neutral_tt: "§YNeutral Illyria§! \nWar Support: §R-5.00%§! \nResistance Target: §R+20%§! \nCompliance Growth Speed: §R-10%§!"
- AUS_illyria_attitude_hostile_tt: "§YHostile Illyria§! \nWar Support: §R-10.00%§! \nResistance Target: §R+40%§! \nCompliance Growth Speed: §R-20%§!"
- 
- AUS_balkans_name_text: "Balkans"
- AUS_balkans_attitude_tt: "[AUS_get_balkans_attitude_tt]"
- AUS_balkans_attitude_germanified_tt: "§YGermanified Balkans§! \nPolitical Power Gain: §G+20%§! \nRecruitable Population Factor: §G20%§! \nCompliance Growth Speed: §G+25%§! \nConstruction Speed: §G+20.00%§!"
- AUS_balkans_attitude_loyal_tt: "§YLoyal Balkans§! \nPolitical Power Gain: §G+10%§! \nRecruitable Population Factor: §G10%§! \nCompliance Growth Speed: §G+15%§! \nConstruction Speed: §G+10.00%§!"
- AUS_balkans_attitude_friendly_tt: "§YFriendly Balkans§! \nPolitical Power Gain: §G+5%§! \nCompliance Growth Speed: §G+2.5%§! \nConstruction Speed: §G+2.50%§!"
- AUS_balkans_attitude_neutral_tt: "§YNeutral Balkans§! \nPolitical Power Gain: §R-5%§! \nCompliance Growth Speed: §R-5%§! \nConstruction Speed: §R-5%§!"
- AUS_balkans_attitude_hostile_tt: "§YHostile Balkans§! \nPolitical Power Gain: §R-10%§! \nRecruitable Population Factor: §R-10%§! \nCompliance Growth Speed: §R-15%§! \nConstruction Speed: §R-10%§!"
- AUS_balkans_attitude_irrelevant_tt: "§YIrrelevant Balkans§!"
- 
- 
-#leaders
- 
-#opinion modifiers
- fpw_rejected_congress_of_berlin: "Rejected Congress of Berlin"
-
-#cosmetic nation/ideology names
- 
- autonomy_austrian_personal_union: "Habsburg Personal Union"
-
-#Faction names
- AUS_anti_german_alliance: "Anti-[PRS.GetNameDef] Entente"
- AUS_central_powers: "Central Powers"
-
-#Austria alt-history: the Eastern Question (Ottoman and Russian wars)
-
-#focuses
- AUS_toward_a_habsburg_europe: "Toward a Habsburg Europe"
- AUS_toward_a_habsburg_europe_desc: "With Prussia humbled, Vienna is once again the heart of Central Europe. Now we must look beyond Germany and decide how far the House of Habsburg's reach will extend."
- AUS_rivals_of_the_old: "Rivals of Old"
- AUS_rivals_of_the_old_desc: "For centuries the Sublime Porte has been our greatest rival in the east. The Turk once stood at the gates of Vienna. Now the old empire is weak, and it is time we pushed it out of Europe."
- AUS_gurantee_greece: "Guarantee Greece"
- AUS_gurantee_greece_desc: "The Hellenic Kingdom has long wanted to free its kin still under Ottoman rule. An Austrian guarantee will keep it safe and bind it to our cause."
- AUS_relations_with_persia: "Relations with Persia"
- AUS_relations_with_persia_desc: "The Shah has lost land to both the Russians and the Turks. A friendly Persia at their backs would be a great help to us."
- AUS_deal_with_the_shah: "A Deal with the Shah"
- AUS_deal_with_the_shah_desc: "We will offer the Shah the lands he lost in exchange for Persian soldiers when the time comes."
- AUS_influence_the_balkan_states: "Influence the Balkan Peoples"
- AUS_influence_the_balkan_states_desc: "Bulgarians, Bosniaks, Albanians and Montenegrins all chafe under the Sultan. With Austrian money and Austrian rifles, they can be made to rise."
- AUS_fund_greek_sepratists: "Fund Greek Separatists"
- AUS_fund_greek_sepratists_desc: "Crete, Epirus and the Aegean islands are full of Greeks who want union with Athens. A little Austrian gold will turn their wishes into open revolt."
- AUS_instigate_armenian_resistance: "Instigate Armenian Resistance"
- AUS_instigate_armenian_resistance_desc: "The Armenians of Erzurum, Van and Kars suffer under Ottoman misrule. If we arm them, the Porte will have to fight a second front in the heart of Anatolia."
- AUS_make_a_deal_with_the_arabs: "Make a Deal with the Arabs"
- AUS_make_a_deal_with_the_arabs_desc: "The House of Saud has no love for the Ottoman governors of the Hejaz. If we promise them the holy cities, they will strike from the south."
- AUS_create_the_colition: "Create the Coalition"
- AUS_create_the_colition_desc: "No single power should have to carve up an empire alone. We will invite all who want to see the Ottoman Empire's end to stand with us."
- AUS_call_for_the_dissolution_of_the_ottoman_empire: "Call for the Dissolution of the Ottoman Empire"
- AUS_call_for_the_dissolution_of_the_ottoman_empire_desc: "The sick man of Europe has lingered long enough. We declare to the world that the Ottoman Empire must be dissolved, and we will enforce it by the sword."
- AUS_victory_against_the_ottomans: "Victory Against the Ottomans"
- AUS_victory_against_the_ottomans_desc: "The Sultan has surrendered. The Balkans are free of Ottoman rule, and the Danube flows through Habsburg lands from its source to the sea."
- AUS_curtail_russian_ambition: "Curtail Russian Ambition"
- AUS_curtail_russian_ambition_desc: "The Tsar thinks of himself as the protector of every Slav and every Orthodox Christian. Russian ambitions in the Balkans directly threaten our own, and they must be stopped."
- AUS_winter_adaptations: "Winter Adaptations"
- AUS_winter_adaptations_desc: "Napoleon's Grande Armée was destroyed by the Russian winter. Our army will not make the same mistake."
- AUS_infiltrate_ukraine: "Infiltrate Ukraine"
- AUS_infiltrate_ukraine_desc: "Our agents in Lemberg have close ties with the Ukrainians across the border. If we stir them up, the Tsar's southern provinces will become a liability."
- AUS_galician_fortifications: "Galician Fortifications"
- AUS_galician_fortifications_desc: "Galicia is the gateway between our empire and Russia. It must be fortified."
- AUS_conduct_border_raids: "Conduct Border Raids"
- AUS_conduct_border_raids_desc: "Quick raids on Russian depots along the border will give our soldiers experience and their rifles."
- AUS_rebellous_people_of_the_caucasus: "Rebellious Peoples of the Caucasus"
- AUS_rebellous_people_of_the_caucasus_desc: "Georgians, Armenians, Azeris and the mountain peoples of Dagestan were only recently conquered by Russia. When war comes, they will rise."
- AUS_slay_the_orthodox_giant: "Slay the Orthodox Giant"
- AUS_slay_the_orthodox_giant_desc: "Russia is the last great obstacle to Habsburg supremacy in the east. The time has come to face the giant."
- AUS_victory_over_russia: "Victory Over Russia"
- AUS_victory_over_russia_desc: "The Tsar has surrendered. Ukraine is under our protection, the Caucasus is free, and Russia will not threaten Central Europe again for a generation."
- AUS_landwehr_law_of_1869: "Landwehr Law of [GetYear]"
- AUS_landstrum_law: "Landstrum Law"
- AUS_franz_joseph_academy_reform: " Franz Joseph Academy Reform"
- AUS_lessons_from_konigratz: "Lessons of Konigratz"
-#ideas
- AUS_winter_preparations: "Winter Preparations"
- AUS_winter_preparations_desc: "Our soldiers are now equipped and trained to fight through the harsh eastern winters."
- AUS_heir_to_the_porte: "Heir to the Porte"
- AUS_heir_to_the_porte_desc: "The Ottoman Empire's European possessions now belong to the House of Habsburg and its clients. Vienna is the master of the Balkans."
- AUS_the_giant_slain: "The Giant Slain"
- AUS_the_giant_slain_desc: "Russia, the giant of the east, has been brought to its knees by Austrian arms."
-
-#dynamic modifiers
- AUS_anti_ottoman_protests: "Austrian-Backed Agitation"
- AUS_anti_ottoman_protests_desc: "Austrian agents are stirring anti-Ottoman protests in this region."
- AUS_armenian_unrest: "Armenian Unrest"
- AUS_armenian_unrest_desc: "Austrian-armed Armenian partisans are making this region very hard to govern."
- AUS_ukrainian_unrest: "Ukrainian Unrest"
- AUS_ukrainian_unrest_desc: "Austrian agents are encouraging Ukrainian nationalists against Russian rule."
-
-#faction
- AUS_habsburg_coalition: "Habsburg Coalition"
-
-#decisions
- AUS_anti_ottoman_agitation: "Anti-Ottoman Agitation"
- AUS_anti_ottoman_agitation_desc: "The peoples of the Ottoman Empire are restless. With Austrian support they can be made to rise against the Porte."
- AUS_stir_protests_in_bulgaria: "Stir Protests in Bulgaria"
- AUS_launch_bulgaria_uprising: "Launch the Bulgarian Uprising"
- AUS_stir_protests_in_bosnia: "Stir Protests in Bosnia"
- AUS_launch_bosnia_uprising: "Launch the Bosnian Uprising"
- AUS_stir_protests_in_albania: "Stir Protests in Albania"
- AUS_launch_albania_uprising: "Launch the Albanian Uprising"
- AUS_stir_protests_in_montenegro: "Stir Protests in Montenegro"
- AUS_launch_montenegro_uprising: "Launch the Montenegrin Uprising"
- AUS_stir_protests_in_serbia: "Stir Serbian Nationalism"
- AUS_launch_serbia_breakaway: "Back Serbian Independence"
- AUS_stir_protests_in_romania: "Stir Romanian Nationalism"
- AUS_launch_romania_breakaway: "Back Romanian Independence"
- AUS_fund_cretan_separatists: "Fund Cretan Separatists"
- AUS_fund_epirote_separatists: "Fund Epirote and Macedonian Separatists"
- AUS_fund_aegean_separatists: "Fund Aegean Separatists"
- AUS_greek_war_of_liberation: "The Greek War of Liberation"
-
-#custom effect tooltips
- AUS_stir_protests_tt: "After §Y60 days§!, every §YOttoman-held§! state of this people gets §RAustrian-Backed Agitation§!:\n   Local Manpower: §R-25%§!\n   Local Factories: §R-15%§!\n   Construction Speed: §R-25%§!\n   Local Supplies: §R-15%§!\nUnlocks a decision to launch their §Ruprising§!."
- AUS_launch_uprising_tt: "This people §Rrises up§! and takes control of its §YOttoman-held core states§!, becoming an §Yindependent country§!.\nThey receive §Y2 militia§! and §Y1 infantry§! division in every state they hold, §Y20,000§! manpower, and §Y3,000 infantry equipment§! and §Y300 support equipment§! from our stockpile.\nWe lose §R3,000 infantry equipment§!.\n[TUR.GetNameDef] will §Rdeclare war§! on them. §gWe do not join this war.§!\nWhen we defeat [TUR.GetNameDef], they become our §Ysubjects§!."
- AUS_launch_breakaway_tt: "This nation breaks free of [TUR.GetNameDef]: it stops being an §YOttoman subject§! and leaves the Ottoman faction.\nThey receive §Y3,000 infantry equipment§! from our stockpile. We lose §R3,000 infantry equipment§!.\n[TUR.GetNameDef] will §Rdeclare war§! on them. §gWe do not join this war.§!"
- AUS_greek_war_tt: "[GRE.GetNameDef] gets claims on the regions we funded and §Rdeclares war§! on [TUR.GetNameDef].\n[GRE.GetNameDef] receives §Y3,000 infantry equipment§!, §Y15,000§! manpower and §G+15%§! war support. We lose §R3,000 infantry equipment§!.\n§gWe do not join this war.§!"
- AUS_deal_with_the_shah_tt: "If the Shah accepts, §YPersia§! will §Rdeclare war§! alongside us on the §YOttomans§! and §YRussia§!, and will receive §YMesopotamia§! (Iraq and Mosul) and §YBaku§! in the peace."
- AUS_armenian_revolt_tt: "When we start the §YWar of Dissolution§!, §YErzurum§!, §YVan§! and §YKars§! will §Rrevolt§! as §YArmenia§!, which joins our faction as our §Ysubject§!."
- AUS_arab_deal_tt: "When we start the §YWar of Dissolution§!, the §YSaudis§! will §Rdeclare war§! on the Ottomans, and they will receive the §YHejaz§!, §YTabuk§! and §YAsir-Makkah§! in the peace."
- AUS_dissolution_war_tt: "Every member of our faction will join the war.\n§YSerbia§! and §YRomania§! will fight for the Ottomans while they remain Ottoman subjects."
- AUS_war_armenia_revolts_tt: "§YArmenia§! will §Rrevolt§! in Erzurum, Van and Kars and join our faction as our subject."
- AUS_war_caucasus_revolts_tt: "§YGeorgia§!, §YArmenia§!, §YAzerbaijan§! and §YDagestan§! will §Rrevolt§! and join our faction, each with its own militia."
- AUS_ottoman_peace_terms_tt: "\n§YPeace terms when [TUR.GetNameDef] capitulates:§!\n - §YAustria§! annexes Bosnia, Herzegovina, Eastern Serbia, Southern Serbia and Kosovo\n - §YBulgaria§!, §YAlbania§!, §YMontenegro§! and §YArmenia§! become independent as our §Ysubjects§!\n - §YGreece§! gets Crete, Epirus, Thrace, Central Macedonia and the Aegean islands\n - The §YSaudis§! get the Hejaz; §YPersia§! gets Mesopotamia if it fought, otherwise §YIraq§! is released\n - §YSyria§! and §YLibya§! are released\n - Serbia, Romania and other Ottoman subjects are freed\n - [TUR.GetNameDef] keeps only Anatolia, Constantinople and Cyprus"
- AUS_victory_against_the_ottomans_tt: "If the §YBalkans§! were an irrelevant population, they become a §RHostile§! population of the empire."
- AUS_victory_against_the_ottomans_trigger_tt: "Completes automatically when [TUR.GetNameDef] §Ycapitulates§! in the §YWar of Dissolution§!."
- AUS_ottoman_peace_tt: "The War of Dissolution is over."
- aus_caucausus_revolt: "When we go to war with [SOV.GetNameDef], §YGeorgia§!, §YArmenia§!, §YAzerbaijan§! and §YDagestan§! will §Rrevolt§! and join our faction, each with its own militia."
- AUS_infiltrate_ukraine_tt: "The §RUkrainian Unrest§! is removed when the war with Russia ends."
- AUS_start_russian_war_tt: "Every member of our faction will join the war.\n§YFinland§! will fight for Russia."
- AUS_russian_peace_terms_tt: "\n§YPeace terms when [SOV.GetNameDef] capitulates:§!\n - §YAustria§! annexes Volhynia (Rivne) and Podolia (Khmelnytskyi)\n - §YUkraine§! is released as our §Ysubject§!\n - §YGeorgia§!, §YArmenia§! and §YDagestan§! become independent\n - §YBaku§! goes to §YPersia§! if it fought, otherwise to an independent §YAzerbaijan§!"
- AUS_victory_over_russia_trigger_tt: "Completes automatically when [SOV.GetNameDef] §Ycapitulates§! in our war against them."
- AUS_victory_over_russia_tt: "§GThe Galician attitude toward the empire improves.§!"
- AUS_russian_peace_tt: "The war with Russia is over."
-
-#events
  fpw_austria.30.t: "An Austrian Proposal"
  fpw_austria.30.d: "The Austrian ambassador has come to the Shah with an offer. If Persia fights with Austria against the Ottomans or the Russians, Vienna promises to return the lands Persia lost to them: Mesopotamia from the Turks and Baku from the Russians."
  fpw_austria.30.a: "Persia accepts."
@@ -765,12 +587,28 @@
  fpw_austria.43.d: ""
  fpw_austria.43.a: "All is failing."
 
-#trigger tooltips (Germanification)
- AUS_all_illyria_cored_tt: "Every §YIllyrian§! state we own is an §YAustrian core§!."
- AUS_all_hungary_cored_tt: "Every §YHungarian§! state we own is an §YAustrian core§!."
- AUS_all_balkans_cored_tt: "Every §YBalkan§! state (Serbian, Bulgarian, Croatian, Bosnian, Greek, Albanian and Romanian cores) is an §YAustrian core§!."
+# Custom tt
+ AUS_hungary_loyal_triger_tt: "§YHungarian§! attitude is at least: §GLoyal§!"
+ AUS_czech_loyal_triger_tt: "§YBohemian§! attitude is at least: §GLoyal§!"
+ AUS_galicia_loyal_triger_tt: "§YGalician§! attitude is at least: §GLoyal§!"
+ AUS_illyria_loyal_triger_tt: "§YIllyrian§! attitude is at least: §GLoyal§!"
+ AUS_hungary_friendly_triger_tt: "§YHungarian§! attitude is at least: §7Friendly§!"
+ AUS_czech_friendly_triger_tt: "§YBohemian§! attitude is at least: §7Friendly§!"
+ AUS_galicia_friendly_triger_tt: "§YGalician§! attitude is at least: §7Friendly§!"
+ AUS_illyria_friendly_triger_tt: "§YIllyrian§! attitude is at least: §7Friendly§!"
+ AUS_hungary_neutral_triger_tt: "§YHungarian§! attitude is at least: §gNeutral§!"
+ AUS_czech_neutral_triger_tt: "§YBohemian§! attitude is at least: §gNeutral§!"
+ AUS_galicia_neutral_triger_tt: "§YGalician§! attitude is at least: §gNeutral§!"
+ AUS_illyria_neutral_triger_tt: "§YIllyrian§! attitude is at least: §gNeutral§!"
+ AUS_hungary_hostile_triger_tt: "§YHungarian§! attitude is at least: §RHostile§!"
+ AUS_czech_hostile_triger_tt: "§YBohemian§! attitude is at least: §RHostile§!"
+ AUS_galicia_hostile_triger_tt: "§YGalician§! attitude is at least: §RHostile§!"
+ AUS_illyria_hostile_triger_tt: "§YIllyrian§! attitude is at least: §RHostile§!"
+ AUS_balkans_loyal_triger_tt: "§YBalkans§! attitude is at least: §GLoyal§!"
+ AUS_balkans_friendly_triger_tt: "§YBalkans§! attitude is at least: §GFriendly§!"
+ AUS_need_5_trust: "At least 5 trust with them."
 
-#focus summary tooltips (first line of every Ottoman/Russia focus tooltip)
+  # Focus tt
  AUS_toward_a_habsburg_europe_summary_tt: "§YA new Habsburg foreign policy.§!\nUnlocks three paths: rivalry with the §YOttoman Empire§!, containing §YRussia§!, and securing §YItaly§!."
  AUS_rivals_of_the_old_summary_tt: "§YWe turn on the Porte.§!\nWe embargo the §YOttoman Empire§! and relations worsen.\nUnlocks the path to the §YWar of Dissolution§!: Balkan uprisings, allies in Greece, Persia and Arabia, and finally war."
  AUS_gurantee_greece_summary_tt: "§YWe guarantee Greek independence.§!\nIf the Ottomans attack §YGreece§!, we will go to war to defend it. Greece will see us as a friend."
@@ -791,9 +629,152 @@
  AUS_rebellous_people_of_the_caucasus_summary_tt: "§YWe arm the peoples of the Caucasus.§!\nThey will rise up against Russia as soon as our war starts."
  AUS_slay_the_orthodox_giant_summary_tt: "§RWe go to war with Russia.§!\nOur allies join us, and when the Tsar capitulates, a scripted peace frees Ukraine and the Caucasus."
  AUS_victory_over_russia_summary_tt: "§YRussia has been defeated.§!\nWe gain the §YThe Giant Slain§! national spirit, political power and army experience."
+  # Custom effect tt
+ hungarian_protests_effect: "Set the §YHungarian§! attitude to §RHostile§! \nEvery §YHungarian§! state stops being a core of §YAustria§! \n Start §RResistance§!: 60.% \n Start §CCompliance§!: 20.% \n"
+ slavic_revolts_effect: "Set the §YBohemian§! attitude to §RHostile§! \nSet the §YGalician§! attitude to §RHostile§! \nSet the §YIllyrian§! attitude to §RHostile§! \nEvery §YSlavic§! state stops being a core of §YAustria§! \n Start §RResistance§! \n Start §CCompliance§!"
+ AUS_increse_hungraian_attitude_effect_tt: "This will §Gincrease§! the §YHungarian§! attitude."
+ AUS_decrese_hungraian_attitude_effect_tt: "This will §Rdecrease§! the §YHungarian§! attitude."
+ AUS_increse_czech_attitude_effect_tt: "This will §Gincrease§! the §YBohemian§! attitude."
+ AUS_decrese_czech_attitude_effect_tt: "This will §Rdecrease§! the §YBohemian§! attitude."
+ AUS_increse_galician_attitude_effect_tt: "This will §Gincrease§! the §YGalician§! attitude."
+ AUS_decrese_galician_attitude_effect_tt: "This will §Rdecrease§! the §YGalician§! attitude."
+ AUS_increse_illyrian_attitude_effect_tt: "This will §Gincrease§! the §YIllyrian§! attitude."
+ AUS_decrese_illyrian_attitude_effect_tt: "This will §Rdecrese§! the §YIllyrian§! attitude."
+ AUS_increse_balkans_attitude_effect_tt: "This will §Gincrease§! the §YBalkans§! attitude."
+ AUS_decrese_balkans_attitude_effect_tt: "This will §Rdecrese§! the §YBalkans§! attitude."
+ AUS_war_with_ottomans: "This may start a war with [TUR.GetNameDef], the other powers who agreed will join your side."
+ AUS_congress_of_berlin_tt: "This will ask the other relevant powers to divide the [TUR.GetNameDef]"
+ AUS_balkan_protectorates_tt: "§YSerbia§! and §YBulgaria§! will each receive an ultimatum. Acceptance makes them Austrian subjects; refusal grants Austria a puppet war goal."
 
+ add_1_AUS_hungarian_trust: "Increase Hungarian Trust by 1"
+ add_1_AUS_czech_trust: "Increase Czech Trust by 1"
+ add_1_AUS_illyrian_trust: "Increase Illyrian Trust by 1"
+ add_1_AUS_galician_trust: "Increase Galician Trust by 1"
+ add_1_AUS_balkans_trust: "Increase Balkans Trust by 1"
 
- # modifier tooltips
+ AUS_populations_of_emp_illyria_tt: "This focus will allow you to gain §YTrust§! and increase §YAttitude§! with the §YIllyrians§!."
+ AUS_gain_czech_trust_tt: "This focus will allow you to gain §YTrust§! with the §YCzechs§!."
+ AUS_increase_czech_attitude: "This focus will allow you to increase §YAttitude§! with the §YCzechs§!."
+ influencing_greece_d_tt: "This §YDecision§! will influence the Specified Country."
+ aus_settling_hungary_tt: "This §YFocus§! will allow us to §YSettle§! in §YHungary§!"
+
+ aus_settle_serb_tt: "This §YFocus§! will allow us to §YSettle§! in §YSerbia§!"
+ settling_illyria_tt: "This §YFocus§! will allow us to §YSettle§! in §YIllyria§!"
+ aus_settle_greece_tt: "This §YFocus§! will allow us to §YSettle§! in §YGreece§!"
+ aus_settle_bulgaria_tt: "This §YFocus§! will allow us to §YSettle§! in §YBulgaria§!"
+ aus_influencing_greece_tt: "This §YFocus§! will allow us to §YInfluence§! §YGreece§!"
+ aus_serb_rom_inf_tt: "This §YFocus§! will allow us to §YInfluence§! §YSerbia§! and §YRomania§!"
+
+ aus_capture_of_city_tt: "This §YFocus§! will automatically complete upon the §Rcapture§! of the specified city. This will §YModify§! the Italian Wars National Idea"
+ AUS_stir_protests_tt: "After §Y60 days§!, every §YOttoman-held§! state of this people gets §RAustrian-Backed Agitation§!:\n   Local Manpower: §R-25%§!\n   Local Factories: §R-15%§!\n   Construction Speed: §R-25%§!\n   Local Supplies: §R-15%§!\nUnlocks a decision to launch their §Ruprising§!."
+ AUS_launch_uprising_tt: "This people §Rrises up§! and takes control of its §YOttoman-held core states§!, becoming an §Yindependent country§!.\nThey receive §Y2 militia§! and §Y1 infantry§! division in every state they hold, §Y20,000§! manpower, and §Y3,000 infantry equipment§! and §Y300 support equipment§! from our stockpile.\nWe lose §R3,000 infantry equipment§!.\n[TUR.GetNameDef] will §Rdeclare war§! on them. §gWe do not join this war.§!\nWhen we defeat [TUR.GetNameDef], they become our §Ysubjects§!."
+ AUS_launch_breakaway_tt: "This nation breaks free of [TUR.GetNameDef]: it stops being an §YOttoman subject§! and leaves the Ottoman faction.\nThey receive §Y3,000 infantry equipment§! from our stockpile. We lose §R3,000 infantry equipment§!.\n[TUR.GetNameDef] will §Rdeclare war§! on them. §gWe do not join this war.§!"
+ AUS_greek_war_tt: "[GRE.GetNameDef] gets claims on the regions we funded and §Rdeclares war§! on [TUR.GetNameDef].\n[GRE.GetNameDef] receives §Y3,000 infantry equipment§!, §Y15,000§! manpower and §G+15%§! war support. We lose §R3,000 infantry equipment§!.\n§gWe do not join this war.§!"
+ AUS_deal_with_the_shah_tt: "If the Shah accepts, §YPersia§! will §Rdeclare war§! alongside us on the §YOttomans§! and §YRussia§!, and will receive §YMesopotamia§! (Iraq and Mosul) and §YBaku§! in the peace."
+ AUS_armenian_revolt_tt: "When we start the §YWar of Dissolution§!, §YErzurum§!, §YVan§! and §YKars§! will §Rrevolt§! as §YArmenia§!, which joins our faction as our §Ysubject§!."
+ AUS_arab_deal_tt: "When we start the §YWar of Dissolution§!, the §YSaudis§! will §Rdeclare war§! on the Ottomans, and they will receive the §YHejaz§!, §YTabuk§! and §YAsir-Makkah§! in the peace."
+ AUS_dissolution_war_tt: "Every member of our faction will join the war.\n§YSerbia§! and §YRomania§! will fight for the Ottomans while they remain Ottoman subjects."
+ AUS_war_armenia_revolts_tt: "§YArmenia§! will §Rrevolt§! in Erzurum, Van and Kars and join our faction as our subject."
+ AUS_war_caucasus_revolts_tt: "§YGeorgia§!, §YArmenia§!, §YAzerbaijan§! and §YDagestan§! will §Rrevolt§! and join our faction, each with its own militia."
+ AUS_ottoman_peace_terms_tt: "\n§YPeace terms when [TUR.GetNameDef] capitulates:§!\n - §YAustria§! annexes Bosnia, Herzegovina, Eastern Serbia, Southern Serbia and Kosovo\n - §YBulgaria§!, §YAlbania§!, §YMontenegro§! and §YArmenia§! become independent as our §Ysubjects§!\n - §YGreece§! gets Crete, Epirus, Thrace, Central Macedonia and the Aegean islands\n - The §YSaudis§! get the Hejaz; §YPersia§! gets Mesopotamia if it fought, otherwise §YIraq§! is released\n - §YSyria§! and §YLibya§! are released\n - Serbia, Romania and other Ottoman subjects are freed\n - [TUR.GetNameDef] keeps only Anatolia, Constantinople and Cyprus"
+ AUS_victory_against_the_ottomans_tt: "If the §YBalkans§! were an irrelevant population, they become a §RHostile§! population of the empire."
+ AUS_victory_against_the_ottomans_trigger_tt: "Completes automatically when [TUR.GetNameDef] §Ycapitulates§! in the §YWar of Dissolution§!."
+ AUS_ottoman_peace_tt: "The War of Dissolution is over."
+ aus_caucausus_revolt: "When we go to war with [SOV.GetNameDef], §YGeorgia§!, §YArmenia§!, §YAzerbaijan§! and §YDagestan§! will §Rrevolt§! and join our faction, each with its own militia."
+ AUS_infiltrate_ukraine_tt: "The §RUkrainian Unrest§! is removed when the war with Russia ends."
+ AUS_start_russian_war_tt: "Every member of our faction will join the war.\n§YFinland§! will fight for Russia."
+ AUS_russian_peace_terms_tt: "\n§YPeace terms when [SOV.GetNameDef] capitulates:§!\n - §YAustria§! annexes Volhynia (Rivne) and Podolia (Khmelnytskyi)\n - §YUkraine§! is released as our §Ysubject§!\n - §YGeorgia§!, §YArmenia§! and §YDagestan§! become independent\n - §YBaku§! goes to §YPersia§! if it fought, otherwise to an independent §YAzerbaijan§!"
+ AUS_victory_over_russia_trigger_tt: "Completes automatically when [SOV.GetNameDef] §Ycapitulates§! in our war against them."
+ AUS_victory_over_russia_tt: "§GThe Galician attitude toward the empire improves.§!"
+ AUS_russian_peace_tt: "The war with Russia is over."
+ AUS_ten_year_settlement_tt: "Unlocks custom settlement decisions"
+
+# Characters
+ AUS_von_beust: "Friedrich von Beust"
+ AUS_anselm_rothschild: "Anselm von Rothschild"
+ AUS_august_zang: "August Zang"
+ AUS_josef_werndl: "Josef Werndl"
+ AUS_josef_plauenwald: "Josef von Plauenwald"
+ AUS_gyula_andrassy: "Gyula Andrássy"
+ AUS_anton_schmerling: "Anton von Schmerling"
+ AUS_joseph_rauscher: "Joseph von Rauscher"
+ AUS_peter_rittinger: "Peter von Rittinger"
+ AUS_ferdinand_hebra: "Ferdinand von Hebra"
+ AUS_mihaly_tancsics: "Mihály Táncsics"
+ AUS_leopold_thun: "Leopold von Thun-Hohenstein"
+  # Advisor traits
+ LBER_habsburg_traditionalism: "Habsburg Traditionalism"
+ LBER_imperial_foreign_minister: "Imperial Diplomat"
+ LBER_financial_magnate: "Financial Magnate"
+ LBER_architect_press: "Architect of the Press"
+ LBER_armaments_innovator: "Armaments Innovator"
+ LBER_intelligence_specialist: "Evidenzbureau Chief"
+ LBER_magyar_statesman: "Magyar Statesman"
+ LBER_supreme_court_president: "Supreme Court President"
+ LBER_kriegsminister: "Minister of War"
+ LBER_archbishop_vienna: "Archbishop of Vienna"
+ LBER_resourceful_engineer: "Resourceful Engineer"
+ LBER_pioneering_physician: "Pioneering Physician"
+ LBER_socialist_firebrand: "Socialist Firebrand"
+ LBER_conservative_intellectual: "Conservative Intellectual"
+ 
+# Scripted gui text
+ AUS_ATTITUDE_TOOLTIP: "§YAttitude§! represents the region's desire to cooperate with the government. \n§GLoyal§! and §7Friendly§! regions will grant different bonuses. \n§gNeutral§! regions will grant minor debuffs and §RHostile§! ones will give major penalties."
+ AUS_TRUST: "Trust"
+ AUS_attitude_loyal: "§GLoyal§!"
+ AUS_attitude_friendly: "§7Friendly§!"
+ AUS_attitude_neutral: "§gNeutral§!"
+ AUS_attitude_hostile: "§RHostile§!"
+ AUS_attitude_irrelevant: "§gIrrelevant§!"
+ AUS_attitude_germanified: "§gGermanified§!"
+ 
+ AUS_hungarians_name_text: "Hungarians"
+ AUS_hungarian_attitude_tt: "[AUS_get_hungarian_attitude_tt]"
+ AUS_hungary_attitude_germanified_tt: "§YGermanified Hungary§! \nPolitical Power Gain: §G+25%§! \nStability: §G+25.00%§! \nWar Support: §G+25.00%§!"
+ AUS_hungary_attitude_loyal_tt: "§YLoyal Hungary§! \nPolitical Power Gain: §G+15%§! \nStability: §G+15.00%§! \nWar Support: §G+15.00%§!"
+ AUS_hungary_attitude_friendly_tt: "§YFriendly Hungary§! \nPolitical Power Gain: §G+5%§! \nStability: §G+5.00%§! \nWar Support: §G+5.00%§!"
+ AUS_hungary_attitude_neutral_tt: "§YNeutral Hungary§! \nPolitical Power Gain: §R-5%§! \nStability: §R-5.00%§! \nWar Support: §R-5.00%§!"
+ AUS_hungary_attitude_hostile_tt: "§YHostile Hungary§! \nPolitical Power Gain: §R-15%§! \nStability: §R-15.00%§! \nWar Support: §R-15.00%§!"
+ 
+ AUS_czech_name_text: "Czechs"
+ AUS_czech_attitude_tt: "[AUS_get_czech_attitude_tt]"
+ AUS_czech_attitude_germanified_tt: "§YGermanified Bohemia§! \nConsumer Goods Factories Factor: §Y-30.%§! \nFactory Output: §G+20.00%§! \nDockyard Output: §G+20.00%§!"
+ AUS_czech_attitude_loyal_tt: "§YLoyal Bohemia§! \nConsumer Goods Factories Factor: §Y-20.%§! \nFactory Output: §G+10.00%§! \nDockyard Output: §G+10.00%§!"
+ AUS_czech_attitude_friendly_tt: "§YFriendly Bohemia§! \nConsumer Goods Factories Factor: §Y-10.%§! \nFactory Output: §G+5.00%§! \nDockyard Output: §G+5.00%§!"
+ AUS_czech_attitude_neutral_tt: "§YNeutral Bohemia§! \nConsumer Goods Factories Factor: §Y10.%§! \nFactory Output: §R-5.00%§! \nDockyard Output: §R-5.00%§!"
+ AUS_czech_attitude_hostile_tt: "§YHostile Bohemia§! \nConsumer Goods Factories Factor: §Y20.%§! \nFactory Output: §R-10.00%§! \nDockyard Output: §R-10.00%§!"
+ 
+ AUS_galician_name_text: "Galicians"
+ AUS_galician_attitude_tt: "[AUS_get_galician_attitude_tt]"
+ AUS_galicia_attitude_germanified_tt: "§YGermanified Galicia§! \nConsumer Goods Factories Factor: §Y-20.%§! \nStability: §G+20.00%§! \nConstruction Speed: §G+25.00%§!"
+ AUS_galicia_attitude_loyal_tt: "§YLoyal Galicia§! \nConsumer Goods Factories Factor: §Y-10.%§! \nStability: §G+10.00%§! \nConstruction Speed: §G+15.00%§!"
+ AUS_galicia_attitude_friendly_tt: "§YFriendly Galicia§! \nConsumer Goods Factories Factor: §Y5.%§! \nStability: §G+5.00%§! \nConstruction Speed: §G+5.00%§!"
+ AUS_galicia_attitude_neutral_tt: "§YNeutral Galicia§! \nConsumer Goods Factories Factor: §Y10.%§! \nStability: §R-5.00%§! \nConstruction Speed: §R-10.00%§!"
+ AUS_galicia_attitude_hostile_tt: "§YHostile Galicia§! \nConsumer Goods Factories Factor: §Y20.%§! \nStability: §R-10.00%§! \nConstruction Speed: §R-20.00%§!"
+ 
+ AUS_illyrian_name_text: "Illyrians"
+ AUS_illyrian_attitude_tt: "[AUS_get_illyrian_attitude_tt]"
+ AUS_illyria_attitude_germanified_tt: "§YGermanified Illyria§! \nWar Support: §G+20.00%§! \nResistance Target: §G-30%§! \nCompliance Growth Speed: §G+20%§!"
+ AUS_illyria_attitude_loyal_tt: "§YLoyal Illyria§! \nWar Support: §G+10.00%§! \nResistance Target: §G-20%§! \nCompliance Growth Speed: §G+10%§!"
+ AUS_illyria_attitude_friendly_tt: "§YFriendly Illyria§! \nWar Support: §G+5.00%§! \nResistance Target: §G-10%§! \nCompliance Growth Speed: §G+10%§!"
+ AUS_illyria_attitude_neutral_tt: "§YNeutral Illyria§! \nWar Support: §R-5.00%§! \nResistance Target: §R+20%§! \nCompliance Growth Speed: §R-10%§!"
+ AUS_illyria_attitude_hostile_tt: "§YHostile Illyria§! \nWar Support: §R-10.00%§! \nResistance Target: §R+40%§! \nCompliance Growth Speed: §R-20%§!"
+ 
+ AUS_balkans_name_text: "Balkans"
+ AUS_balkans_attitude_tt: "[AUS_get_balkans_attitude_tt]"
+ AUS_balkans_attitude_germanified_tt: "§YGermanified Balkans§! \nPolitical Power Gain: §G+20%§! \nRecruitable Population Factor: §G20%§! \nCompliance Growth Speed: §G+25%§! \nConstruction Speed: §G+20.00%§!"
+ AUS_balkans_attitude_loyal_tt: "§YLoyal Balkans§! \nPolitical Power Gain: §G+10%§! \nRecruitable Population Factor: §G10%§! \nCompliance Growth Speed: §G+15%§! \nConstruction Speed: §G+10.00%§!"
+ AUS_balkans_attitude_friendly_tt: "§YFriendly Balkans§! \nPolitical Power Gain: §G+5%§! \nCompliance Growth Speed: §G+2.5%§! \nConstruction Speed: §G+2.50%§!"
+ AUS_balkans_attitude_neutral_tt: "§YNeutral Balkans§! \nPolitical Power Gain: §R-5%§! \nCompliance Growth Speed: §R-5%§! \nConstruction Speed: §R-5%§!"
+ AUS_balkans_attitude_hostile_tt: "§YHostile Balkans§! \nPolitical Power Gain: §R-10%§! \nRecruitable Population Factor: §R-10%§! \nCompliance Growth Speed: §R-15%§! \nConstruction Speed: §R-10%§!"
+ AUS_balkans_attitude_irrelevant_tt: "§YIrrelevant Balkans§!"
+ 
+#trigger tooltips (Germanification)
+ AUS_all_illyria_cored_tt: "Every §YIllyrian§! state we own is an §YAustrian core§!."
+ AUS_all_hungary_cored_tt: "Every §YHungarian§! state we own is an §YAustrian core§!."
+ AUS_all_balkans_cored_tt: "Every §YBalkan§! state (Serbian, Bulgarian, Croatian, Bosnian, Greek, Albanian and Romanian cores) is an §YAustrian core§!."
+
+# modifier tooltips
  aus_ethnicities_question_tt: "This spirit will be removed when the matter of ethnicities is resolved."
 
 #Italian war capture focus triggers
@@ -802,3 +783,37 @@
  AUS_capture_of_sardinia_trigger_tt: "Completes automatically when we §Ycontrol Cagliari§! during the war with [ITA.GetNameDef]."
  AUS_capture_of_sicily_trigger_tt: "Completes automatically when we §Ycontrol Palermo§! during the war with [ITA.GetNameDef]."
  AUS_capture_of_florence_trigger_tt: "Completes automatically when we §Ycontrol Firenze§! during the war with [ITA.GetNameDef]."
+
+#opinion modifiers
+ fpw_rejected_congress_of_berlin: "Rejected Congress of Berlin"
+
+#ten year settlement
+ AUS_ten_year_settlement_dec: "Ten Year Settlement"
+ AUS_develop_austria: "Develop Austria"
+ AUS_develop_hungary: "Develop Hungary"
+
+
+ #influencing
+ AUS_influencing_balkan: "Influencing the Balkan"
+ AUS_influence_greece: "Influence greece"
+ AUS_military_cooperation_with_greece: "Military Cooperation with Greece"
+ AUS_support_pro_austrian_movements_in_greece: "Support Pro-Austrian movements in Greece"
+ AUS_subjagate_greece: "Subjugate Greece"
+ AUS_influence_serbia: "Influence Serbia"
+ AUS_military_cooperation_with_serbia: "Military Cooperation with Serbia"
+ AUS_support_pro_austrian_movements_in_serbia: "Support Pro-Austrian movements in Serbia"
+ AUS_subjagate_serbia: "Subjugate Serbia"
+ AUS_influence_romania: "Influence Romania"
+ AUS_military_cooperation_with_romania: "Military Cooperation with Romania"
+ AUS_support_pro_austrian_movements_in_romania: "Support Pro-Austrian movements in Romania"
+ AUS_subjagate_romania: "Subjugate Romania"
+
+
+ #Settling
+ AUS_settling_austria: "Settling in the Empire"
+ AUS_settling_hungary: "Settling Hungary"
+ AUS_settling_illyria: "Settling Illyria"
+ AUS_settling_serbia: "Settling Serbia"
+ AUS_settling_greece: "Settling Greece"
+ AUS_settling_bulgaria: "Settling Bulgaria"
+
