@@ -547,7 +547,7 @@ news_event = {
 	id = news_fpw.18
 	title = news_fpw.18.t
 	desc = news_fpw.18.d
-	picture = GFX_news_event_hindenburg_intact
+	picture = GFX_news_lbe_fpw_18
 	major = yes
 
 	trigger = {
@@ -567,7 +567,7 @@ news_event = {
 	id = news_fpw.19
 	title = news_fpw.19.t
 	desc = news_fpw.19.d
-	picture = GFX_news_event_election_vote
+	picture = GFX_news_lbe_fpw_19
 	major = yes
 
 	trigger = {
@@ -587,7 +587,7 @@ news_event = {
 	id = news_fpw.20
 	title = news_fpw.20.t
 	desc = news_fpw.20.d
-	picture = GFX_news_event_royal_visit
+	picture = GFX_news_lbe_fpw_20
 	major = yes
 
 	trigger = {
@@ -607,7 +607,7 @@ news_event = {
 	id = news_fpw.21
 	title = news_fpw.21.t
 	desc = news_fpw.21.d
-	picture = GFX_news_event_NOR_queen_maud_funeral
+	picture = GFX_news_lbe_fpw_21
 	major = yes
 
 	trigger = {
@@ -627,7 +627,7 @@ news_event = {
 	id = news_fpw.22
 	title = news_fpw.22.t
 	desc = news_fpw.22.d
-	picture = GFX_news_event_FIN_continuation_uusima_ship
+	picture = GFX_news_lbe_fpw_22
 	major = yes
 
 	trigger = {
@@ -647,7 +647,7 @@ news_event = {
 	id = news_fpw.23
 	title = news_fpw.23.t
 	desc = news_fpw.23.d
-	picture = GFX_news_event_kiev_ruins
+	picture = GFX_news_lbe_fpw_23
 	major = yes
 
 	trigger = {
@@ -667,7 +667,7 @@ news_event = {
 	id = news_fpw.24
 	title = news_fpw.24.t
 	desc = news_fpw.24.d
-	picture = GFX_news_event_generic_ruins
+	picture = GFX_news_lbe_fpw_24
 	major = yes
 
 	trigger = {
@@ -707,7 +707,7 @@ news_event = {
 	id = news_fpw.26
 	title = news_fpw.26.t
 	desc = news_fpw.26.d
-	picture = GFX_news_event_generic_parliament
+	picture = GFX_news_lbe_fpw_26
 	major = yes
 
 	trigger = {
@@ -727,7 +727,7 @@ news_event = {
 	id = news_fpw.27
 	title = news_fpw.27.t
 	desc = news_fpw.27.d
-	picture = GFX_news_event_generic_research_lab
+	picture = GFX_news_lbe_fpw_27
 	major = yes
 
 	trigger = {
@@ -747,7 +747,7 @@ news_event = {
 	id = news_fpw.28
 	title = news_fpw.28.t
 	desc = news_fpw.28.d
-	picture = GFX_news_event_069
+	picture = GFX_news_lbe_fpw_28
 	major = yes
 
 	trigger = {
@@ -767,7 +767,7 @@ news_event = {
 	id = news_fpw.29
 	title = news_fpw.29.t
 	desc = news_fpw.29.d
-	picture = GFX_news_event_generic_factory
+	picture = GFX_news_lbe_fpw_29
 	major = yes
 
 	trigger = {
@@ -787,7 +787,7 @@ news_event = {
 	id = news_fpw.30
 	title = news_fpw.30.t
 	desc = news_fpw.30.d
-	picture = GFX_news_event_052
+	picture = GFX_news_lbe_fpw_30
 	major = yes
 
 	trigger = {
@@ -807,7 +807,7 @@ news_event = {
 	id = news_fpw.31
 	title = news_fpw.31.t
 	desc = news_fpw.31.d
-	picture = GFX_news_event_generic_read_write
+	picture = GFX_news_lbe_fpw_31
 	major = yes
 
 	trigger = {
@@ -827,7 +827,7 @@ news_event = {
 	id = news_fpw.32
 	title = news_fpw.32.t
 	desc = news_fpw.32.d
-	picture = GFX_news_event_ast_troops_landing
+	picture = GFX_news_lbe_fpw_32
 	major = yes
 
 	trigger = {
@@ -848,7 +848,7 @@ news_event = {
 	id = news_fpw.33
 	title = news_fpw.33.t
 	desc = news_fpw.33.d
-	picture = GFX_news_event_montreux_convention_war
+	picture = GFX_news_lbe_fpw_33
 	major = yes
 
 	trigger = {
@@ -868,7 +868,7 @@ news_event = {
 	id = news_fpw.34
 	title = news_fpw.34.t
 	desc = news_fpw.34.d
-	picture = GFX_news_event_romania_parliament
+	picture = GFX_news_lbe_fpw_34
 	major = yes
 
 	trigger = {
@@ -888,7 +888,7 @@ news_event = {
 	id = news_fpw.35
 	title = news_fpw.35.t
 	desc = news_fpw.35.d
-	picture = GFX_news_event_hol_polderen
+	picture = GFX_news_lbe_fpw_35
 	major = yes
 
 	trigger = {
@@ -908,7 +908,7 @@ news_event = {
 	id = news_fpw.36
 	title = news_fpw.36.t
 	desc = news_fpw.36.d
-	picture = GFX_news_event_024
+	picture = GFX_news_lbe_fpw_36
 	major = yes
 
 	trigger = {
@@ -928,7 +928,7 @@ news_event = {
 	id = news_fpw.37
 	title = news_fpw.37.t
 	desc = news_fpw.37.d
-	picture = GFX_news_event_002
+	picture = GFX_news_lbe_fpw_37
 	major = yes
 
 	trigger = {
@@ -948,7 +948,7 @@ news_event = {
 	id = news_fpw.38
 	title = news_fpw.38.t
 	desc = news_fpw.38.d
-	picture = GFX_news_event_006
+	picture = GFX_news_lbe_fpw_38
 	major = yes
 
 	trigger = {
@@ -968,7 +968,7 @@ news_event = {
 	id = news_fpw.39
 	title = news_fpw.39.t
 	desc = news_fpw.39.d
-	picture = GFX_news_event_olympics_1940
+	picture = GFX_news_lbe_fpw_39
 	major = yes
 
 	trigger = {
@@ -988,7 +988,7 @@ news_event = {
 	id = news_fpw.40
 	title = news_fpw.40.t
 	desc = news_fpw.40.d
-	picture = GFX_news_event_journalists_speech
+	picture = GFX_news_lbe_fpw_40
 	major = yes
 
 	trigger = {
@@ -1008,7 +1008,7 @@ news_event = {
 	id = news_fpw.41
 	title = news_fpw.41.t
 	desc = news_fpw.41.d
-	picture = GFX_news_event_generic_rally_3
+	picture = GFX_news_lbe_fpw_41
 	major = yes
 
 	trigger = {
@@ -1030,7 +1030,7 @@ news_event = {
 	id = news_fpw.42
 	title = news_fpw.42.t
 	desc = news_fpw.42.d
-	picture = GFX_news_event_generic_research_lab
+	picture = GFX_news_lbe_fpw_42
 	major = yes
 
 	trigger = {
@@ -1070,7 +1070,7 @@ news_event = {
 	id = news_fpw.44
 	title = news_fpw.44.t
 	desc = news_fpw.44.d
-	picture = GFX_news_event_generic_sign_treaty1
+	picture = GFX_news_lbe_fpw_44
 	major = yes
 
 	trigger = {
@@ -1090,7 +1090,7 @@ news_event = {
 	id = news_fpw.45
 	title = news_fpw.45.t
 	desc = news_fpw.45.d
-	picture = GFX_news_event_CHL_chillan_earthquake
+	picture = GFX_news_lbe_fpw_45
 	major = yes
 
 	trigger = {
@@ -1110,7 +1110,7 @@ news_event = {
 	id = news_fpw.46
 	title = news_fpw.46.t
 	desc = news_fpw.46.d
-	picture = GFX_news_event_generic_funeral
+	picture = GFX_news_lbe_fpw_46
 	major = yes
 
 	trigger = {
@@ -1130,7 +1130,7 @@ news_event = {
 	id = news_fpw.47
 	title = news_fpw.47.t
 	desc = news_fpw.47.d
-	picture = GFX_news_event_generic_sign_treaty2
+	picture = GFX_news_lbe_fpw_47
 	major = yes
 
 	trigger = {
@@ -1150,7 +1150,7 @@ news_event = {
 	id = news_fpw.48
 	title = news_fpw.48.t
 	desc = news_fpw.48.d
-	picture = GFX_news_event_tsar_ferdinand_of_bulgaria
+	picture = GFX_news_lbe_fpw_48
 	major = yes
 
 	trigger = {
@@ -1170,7 +1170,7 @@ news_event = {
 	id = news_fpw.49
 	title = news_fpw.49.t
 	desc = news_fpw.49.d
-	picture = GFX_news_event_panay_incident
+	picture = GFX_news_lbe_fpw_49
 	major = yes
 
 	trigger = {
@@ -1190,7 +1190,7 @@ news_event = {
 	id = news_fpw.50
 	title = news_fpw.50.t
 	desc = news_fpw.50.d
-	picture = GFX_news_event_generic_read_write
+	picture = GFX_news_lbe_fpw_50
 	major = yes
 
 	trigger = {
@@ -1210,7 +1210,7 @@ news_event = {
 	id = news_fpw.51
 	title = news_fpw.51.t
 	desc = news_fpw.51.d
-	picture = GFX_news_event_vrancea_earthquake
+	picture = GFX_news_lbe_fpw_51
 	major = yes
 
 	trigger = {
@@ -1230,7 +1230,7 @@ news_event = {
 	id = news_fpw.52
 	title = news_fpw.52.t
 	desc = news_fpw.52.d
-	picture = GFX_news_event_banovina_croatia
+	picture = GFX_news_lbe_fpw_52
 	major = yes
 
 	trigger = {
@@ -1250,7 +1250,7 @@ news_event = {
 	id = news_fpw.53
 	title = news_fpw.53.t
 	desc = news_fpw.53.d
-	picture = GFX_news_event_royal_visit
+	picture = GFX_news_lbe_fpw_53
 	major = yes
 
 	trigger = {
@@ -1272,7 +1272,7 @@ news_event = {
 	id = news_fpw.54
 	title = news_fpw.54.t
 	desc = news_fpw.54.d
-	picture = GFX_news_event_olympics_1940
+	picture = GFX_news_lbe_fpw_54
 	major = yes
 
 	trigger = {
@@ -1292,7 +1292,7 @@ news_event = {
 	id = news_fpw.55
 	title = news_fpw.55.t
 	desc = news_fpw.55.d
-	picture = GFX_news_event_BRA_cangaco
+	picture = GFX_news_lbe_fpw_55
 	major = yes
 
 	trigger = {
@@ -1312,7 +1312,7 @@ news_event = {
 	id = news_fpw.56
 	title = news_fpw.56.t
 	desc = news_fpw.56.d
-	picture = GFX_news_event_HUN_gyor_program_announcement
+	picture = GFX_news_lbe_fpw_56
 	major = yes
 
 	trigger = {
@@ -1332,7 +1332,7 @@ news_event = {
 	id = news_fpw.57
 	title = news_fpw.57.t
 	desc = news_fpw.57.d
-	picture = GFX_news_event_eng_imperial_conference
+	picture = GFX_news_lbe_fpw_57
 	major = yes
 
 	trigger = {
@@ -1352,7 +1352,7 @@ news_event = {
 	id = news_fpw.58
 	title = news_fpw.58.t
 	desc = news_fpw.58.d
-	picture = GFX_news_event_generic_handshake
+	picture = GFX_news_lbe_fpw_58
 	major = yes
 
 	trigger = {
@@ -1372,7 +1372,7 @@ news_event = {
 	id = news_fpw.59
 	title = news_fpw.59.t
 	desc = news_fpw.59.d
-	picture = GFX_news_event_ITA_grand_council
+	picture = GFX_news_lbe_fpw_59
 	major = yes
 
 	trigger = {
@@ -1392,7 +1392,7 @@ news_event = {
 	id = news_fpw.60
 	title = news_fpw.60.t
 	desc = news_fpw.60.d
-	picture = GFX_news_event_generic_factory
+	picture = GFX_news_lbe_fpw_60
 	major = yes
 
 	trigger = {
@@ -1412,7 +1412,7 @@ news_event = {
 	id = news_fpw.61
 	title = news_fpw.61.t
 	desc = news_fpw.61.d
-	picture = GFX_news_event_hol_polderen
+	picture = GFX_news_lbe_fpw_61
 	major = yes
 
 	trigger = {
@@ -1432,7 +1432,7 @@ news_event = {
 	id = news_fpw.62
 	title = news_fpw.62.t
 	desc = news_fpw.62.d
-	picture = GFX_news_event_generic_parliament
+	picture = GFX_news_lbe_fpw_62
 	major = yes
 
 	trigger = {
@@ -1452,7 +1452,7 @@ news_event = {
 	id = news_fpw.63
 	title = news_fpw.63.t
 	desc = news_fpw.63.d
-	picture = GFX_news_event_canada_treaty
+	picture = GFX_news_lbe_fpw_63
 	major = yes
 
 	trigger = {
@@ -1472,7 +1472,7 @@ news_event = {
 	id = news_fpw.64
 	title = news_fpw.64.t
 	desc = news_fpw.64.d
-	picture = GFX_news_event_024
+	picture = GFX_news_lbe_fpw_64
 	major = yes
 
 	trigger = {
@@ -1492,7 +1492,7 @@ news_event = {
 	id = news_fpw.65
 	title = news_fpw.65.t
 	desc = news_fpw.65.d
-	picture = GFX_news_event_generic_sign_treaty3
+	picture = GFX_news_lbe_fpw_65
 	major = yes
 
 	trigger = {
@@ -1514,7 +1514,7 @@ news_event = {
 	id = news_fpw.66
 	title = news_fpw.66.t
 	desc = news_fpw.66.d
-	picture = GFX_news_event_banovina_croatia
+	picture = GFX_news_lbe_fpw_66
 	major = yes
 
 	trigger = {
@@ -1534,7 +1534,7 @@ news_event = {
 	id = news_fpw.67
 	title = news_fpw.67.t
 	desc = news_fpw.67.d
-	picture = GFX_news_event_generic_usa_treaty
+	picture = GFX_news_lbe_fpw_67
 	major = yes
 
 	trigger = {
@@ -1554,7 +1554,7 @@ news_event = {
 	id = news_fpw.68
 	title = news_fpw.68.t
 	desc = news_fpw.68.d
-	picture = GFX_news_event_019
+	picture = GFX_news_lbe_fpw_68
 	major = yes
 
 	trigger = {
@@ -1574,7 +1574,7 @@ news_event = {
 	id = news_fpw.69
 	title = news_fpw.69.t
 	desc = news_fpw.69.d
-	picture = GFX_news_event_ast_parliament_house
+	picture = GFX_news_lbe_fpw_69
 	major = yes
 
 	trigger = {
@@ -1594,7 +1594,7 @@ news_event = {
 	id = news_fpw.70
 	title = news_fpw.70.t
 	desc = news_fpw.70.d
-	picture = GFX_news_event_generic_naval_treaty
+	picture = GFX_news_lbe_fpw_70
 	major = yes
 
 	trigger = {
@@ -1614,7 +1614,7 @@ news_event = {
 	id = news_fpw.71
 	title = news_fpw.71.t
 	desc = news_fpw.71.d
-	picture = GFX_news_event_NOR_queen_maud_funeral
+	picture = GFX_news_lbe_fpw_71
 	major = yes
 
 	trigger = {
@@ -1634,7 +1634,7 @@ news_event = {
 	id = news_fpw.72
 	title = news_fpw.72.t
 	desc = news_fpw.72.d
-	picture = GFX_news_event_canada_patriation
+	picture = GFX_news_lbe_fpw_72
 	major = yes
 
 	trigger = {
@@ -1654,7 +1654,7 @@ news_event = {
 	id = news_fpw.73
 	title = news_fpw.73.t
 	desc = news_fpw.73.d
-	picture = GFX_news_event_hol_polderen
+	picture = GFX_news_lbe_fpw_73
 	major = yes
 
 	trigger = {
@@ -1674,7 +1674,7 @@ news_event = {
 	id = news_fpw.74
 	title = news_fpw.74.t
 	desc = news_fpw.74.d
-	picture = GFX_news_event_election_vote
+	picture = GFX_news_lbe_fpw_74
 	major = yes
 
 	trigger = {
@@ -1714,7 +1714,7 @@ news_event = {
 	id = news_fpw.76
 	title = news_fpw.76.t
 	desc = news_fpw.76.d
-	picture = GFX_news_event_military_planning
+	picture = GFX_news_lbe_fpw_76
 	major = yes
 
 	trigger = {
@@ -1734,7 +1734,7 @@ news_event = {
 	id = news_fpw.77
 	title = news_fpw.77.t
 	desc = news_fpw.77.d
-	picture = GFX_news_event_french_fleet_scuttled
+	picture = GFX_news_lbe_fpw_77
 	major = yes
 
 	trigger = {

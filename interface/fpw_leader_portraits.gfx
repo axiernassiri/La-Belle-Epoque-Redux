@@ -401,6 +401,18 @@ spriteTypes = {
 		name = "GFX_portrait_TUR_abdulaziz"
 		texturefile = "gfx/leaders/TUR/Portrait_TUR_abdulaziz.dds"
 	}
+	spriteType = {
+		name = "GFX_portrait_TUR_midhat_pasha"
+		texturefile = "gfx/leaders/TUR/Portrait_TUR_midhat_pasha.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_TUR_mehmed_reshad"
+		texturefile = "gfx/leaders/TUR/Portrait_TUR_mehmed_reshad_.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait__TUR_mehmed_reshad"
+		texturefile = "gfx/leaders/TUR/Portrait_TUR_mehmed_reshad_.dds"
+	}
 
 	# ITA
 	spriteType = {

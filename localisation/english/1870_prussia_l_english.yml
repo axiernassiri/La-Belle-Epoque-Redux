@@ -224,6 +224,8 @@
       PRS_the_franco_russian_threat_desc: ""
       PRS_with_the_uk: "Alliance with Britain"
       PRS_with_the_uk_desc: ""
+      PRS_ally_with_russia: "Alliance with Russia"
+      PRS_ally_with_russia_desc: "The Tsar stood by us in 1863 and has no wish to see Austria strong. A firm understanding with St. Petersburg would secure our eastern border while we settle the German question."
       PRS_with_italy: "Alliance with Italy"
       PRS_with_italy_desc: ""
 
@@ -241,7 +243,7 @@
       PRS_focus_central_command_structure: "Centralize the Command Structure"
       PRS_focus_central_command_structure_desc: ""
       PRS_focus_appoint_alfred: "Appoint Alfred"
-      PRS_focus_appoint_clausewitz_desc: ""
+      PRS_focus_appoint_alfred_desc: "General of the Cavalry Alfred von Rauch holds no high post on the General Staff, yet his case for fast, mobile warfare has won the King's ear. We will build the army around speed and the cavalry arm."
       PRS_focus_new_general_staff: "A New General Staff"
       PRS_focus_new_general_staff_desc: ""
       PRS_focus_concentration_of_forces: "Concentration of Forces"
@@ -283,7 +285,7 @@
       PRS_torpedo_boats: "Prussian Torpedo Boats"
       PRS_torpedo_boats_desc: ""
       PRS_frigates_effort: "Frigate Effort"
-      PRS_frigates_desc: ""
+      PRS_frigates_effort_desc: "Screw frigates remain the workhorses of any navy that means to show its flag beyond the Baltic. We will design and lay down a new class for our growing fleet."
       PRS_kaiserliche_marine: "Kaiserliche Marine"
       PRS_kaiserliche_marine_desc: ""
       

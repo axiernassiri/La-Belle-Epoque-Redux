@@ -1,3 +1,6 @@
+# NOT YET TRIGGERED by any focus, decision, event or on_action (kept for the team to hook up):
+#   franco_prussian_fpw.7 The Fall of Paris
+
 add_namespace = franco_prussian_fpw
  
  # France capitulates

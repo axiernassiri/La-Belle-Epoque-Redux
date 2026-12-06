@@ -1,0 +1,80 @@
+# Fonts for the newspaper news window. The Garamond faces have no Cyrillic or curly quotes,
+# so the typewriter faces fill in missing glyphs and take over for Russian and Polish.
+bitmapfonts = {
+
+	bitmapfont = {
+		name = "lbe_news_title"
+		fontfiles = {
+			"gfx/fonts/garamond_24"
+			"gfx/fonts/hoi_22typewriter"
+		}
+		color = 0xff000000
+	}
+	bitmapfont_override = {
+		name = "lbe_news_title"
+		fontfiles = {
+			"gfx/fonts/hoi_22typewriter"
+			"gfx/fonts/hoi_22typewriter_cryllic"
+		}
+		languages = { "l_russian" "l_polish" }
+	}
+	bitmapfont_override = {
+		name = "lbe_news_title"
+		fontfiles = {
+			"gfx/fonts/garamond_24"
+			"gfx/fonts/chinese/Arial_14"
+		}
+		languages = { "l_simp_chinese" }
+	}
+
+	bitmapfont = {
+		name = "lbe_news_body"
+		fontfiles = {
+			"gfx/fonts/vic_22"
+			"gfx/fonts/hoi_16typewriter"
+		}
+		color = 0xff000000
+	}
+	bitmapfont_override = {
+		name = "lbe_news_body"
+		fontfiles = {
+			"gfx/fonts/hoi_16typewriter"
+			"gfx/fonts/hoi_16typewriter_cryllic"
+		}
+		languages = { "l_russian" "l_polish" }
+	}
+	bitmapfont_override = {
+		name = "lbe_news_body"
+		fontfiles = {
+			"gfx/fonts/vic_22"
+			"gfx/fonts/chinese/Arial_14"
+		}
+		languages = { "l_simp_chinese" }
+	}
+
+	# option buttons on every event window: dark text on the cream button
+	bitmapfont = {
+		name = "lbe_option"
+		fontfiles = {
+			"gfx/fonts/vic_22"
+			"gfx/fonts/hoi_18"
+		}
+		color = 0xff000000
+	}
+	bitmapfont_override = {
+		name = "lbe_option"
+		fontfiles = {
+			"gfx/fonts/hoi_18"
+			"gfx/fonts/hoi_18_cryllic"
+		}
+		languages = { "l_russian" "l_polish" }
+	}
+	bitmapfont_override = {
+		name = "lbe_option"
+		fontfiles = {
+			"gfx/fonts/vic_22"
+			"gfx/fonts/chinese/Arial_14"
+		}
+		languages = { "l_simp_chinese" }
+	}
+}

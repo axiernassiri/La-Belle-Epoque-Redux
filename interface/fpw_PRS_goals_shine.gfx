@@ -992,7 +992,7 @@ spriteTypes = {
 		legacy_lazy_load = no
 	}
 	SpriteType = {
-		name = "GFX_focus_PRS_tripple_alliance_shine"
+		name = "GFX_focus_PRS_triple_alliance_shine"
 		texturefile = "gfx/interface/goals/PRS/focus_PRS_triple_alliance.png"
 		effectFile = "gfx/FX/buttonstate.lua"
 		animation = {

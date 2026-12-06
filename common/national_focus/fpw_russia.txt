@@ -3821,25 +3821,6 @@ focus_tree = {
 			factor = 0
 		}
 
-		available = {
-			ITA = {
-				NOT = { has_completed_focus = ITA_colonial_empire }
-				OR = {
-					NOT = { has_completed_focus = ITA_focus_on_the_mediterranean }
-					NOT = { has_completed_focus = ITA_plotting_against_the_ottomans }
-				}
-			}
-		}
-		
-		bypass = {
-			ITA = {
-				OR = {
-					has_completed_focus = ITA_focus_on_the_mediterranean
-					has_completed_focus = ITA_plotting_against_the_ottomans
-				}
-			}
-		}
-
 		cancel_if_invalid = yes
 		continue_if_invalid = no
 		available_if_capitulated = no
