@@ -1,1087 +1,949 @@
 technologies = {
-	
-	@radio = -3
-	@radar = -1
-	@computing = 3
-	@firecontrol = 4
-	@encryption_x = 1
-	@decryption_x = 5
+
+	### LA BELLE EPOQUE ELECTRONICS 1866-1874 ###
 
 	electronic_mechanical_engineering = {
 
 		# small boost to research speed
 		research_speed_factor = 0.03
-		
+
 		path = {
-			leads_to_tech = radio 
+			leads_to_tech = fpw_electric_telegraph_network
 			research_cost_coeff = 1
 		}
 		path = {
-			leads_to_tech = mechanical_computing 
+			leads_to_tech = fpw_submarine_cable
 			research_cost_coeff = 1
 		}
-
 		path = {
-			leads_to_tech = cavity_magnatron 
+			leads_to_tech = fpw_playfair_cipher
 			research_cost_coeff = 1
 		}
-		
+		path = {
+			leads_to_tech = mechanical_computing
+			research_cost_coeff = 1
+		}
+		path = {
+			leads_to_tech = fpw_magneto_lighthouses
+			research_cost_coeff = 1
+		}
+		path = {
+			leads_to_tech = fpw_ballistic_chronograph
+			research_cost_coeff = 1
+		}
 
-
-		enable_equipment_modules = { 
+		enable_equipment_modules = {
 			ship_fire_control_system_0
 		}
-		
+
 		research_cost = 1
 		start_year = 1866
 		folder = {
 			name = fpw_electronics_folder
-			position = { x = -1 y = 0 }
+			position = { x = 9 y = 0 }
 		}
-		
+
 		ai_will_do = {
 			factor = 30
-			
-			
-			modifier = {
-				factor = 3
-				date > "1937.1.1"
-			}
 		}
-		
+
 		categories = {
 			electronics
 		}
+	}
 
-		on_research_complete = {
-			custom_effect_tooltip = {
-				localization_key = SP_UNLOCK_PROJECT
-				PROJECT = sp_air_radar	
+	fpw_electric_telegraph_network = {
+
+		political_power_gain = 0.05
+		stability_factor = 0.02
+
+		path = {
+			leads_to_tech = radio
+			research_cost_coeff = 1
+		}
+		path = {
+			leads_to_tech = fpw_stock_ticker
+			research_cost_coeff = 1
+		}
+
+		research_cost = 1
+		start_year = 1866
+		folder = {
+			name = fpw_electronics_folder
+			position = { x = 0 y = 2 }
+		}
+
+		ai_will_do = {
+			factor = 8
+			modifier = {
+				factor = 2
+				has_war = yes
 			}
 		}
 
-		special_project_specialization = { specialization_air specialization_nuclear }
-		
-
+		categories = {
+			electronics
+		}
 	}
-	
+
 	radio = {
 
-		# units with radios can more efficiently join combats when there is room
-		land_reinforce_rate = 0.02
-		coordination_bonus = 0.02
-		
+		max_planning = 0.05
+		planning_speed = 0.05
+		coordination_bonus = 0.05
+
 		path = {
-			leads_to_tech = improved_radio 
+			leads_to_tech = fpw_heliograph
 			research_cost_coeff = 1
 		}
-		
-		research_cost = 2
-		
+
+		research_cost = 1
+		start_year = 1866
 		folder = {
 			name = fpw_electronics_folder
-			position = { x = @radio y = 2 }
+			position = { x = -3 y = 4 }
 		}
 		folder = {
 			name = fpw_support_folder
-			position = { x = 11 y = 9 } # x = 12 y = 0
+			position = { x = 11 y = 9 }
 		}
-		
-		enable_equipment_modules = { 
-			tank_radio_1
-			radio_navigation_1
-			lc_radio_1 #Module for Land Cruiser
-		}
-		
+
 		ai_will_do = {
-			factor = 3
-			
+			factor = 6
 			modifier = {
-				factor = 6
+				factor = 2
 				has_war = yes
 			}
-			modifier = {
-				is_major = yes
-				factor = 2
-			}
-			modifier = {
-				factor = 5
-				date > "1939.8.1"
-			}
 		}
-		
+
 		categories = {
 			electronics
 		}
-
-		special_project_specialization = { specialization_air }
 	}
 
-	improved_radio = {
+	fpw_heliograph = {
 
-		# units with radios can more efficiently join combats when there is room
-		land_reinforce_rate = 0.02
-		coordination_bonus = 0.02
-		
+		org_loss_when_moving = -0.03
+		army_intel_factor = 0.05
+
 		path = {
-			leads_to_tech = advanced_radio 
+			leads_to_tech = fpw_military_telegraph_corps
 			research_cost_coeff = 1
 		}
-		
-		research_cost = 2
-		start_year = 1938
+
+		research_cost = 1
+		start_year = 1869
 		folder = {
 			name = fpw_electronics_folder
-			position = { x = @radio y = 6 }
-		}
-		
-		enable_equipment_modules = { 
-			radio_navigation_2
-			tank_radio_2
-			lc_radio_2 #Module for Land Cruiser
+			position = { x = -3 y = 8 }
 		}
 
 		ai_will_do = {
 			factor = 3
-			
 			modifier = {
-				factor = 6
+				factor = 2
 				has_war = yes
 			}
-			modifier = {
-				is_major = yes
-				factor = 2
-			}
-			modifier = {
-				factor = 5
-				date > "1939.8.1"
-			}
 		}
-		
+
 		categories = {
 			electronics
 		}
-
-		special_project_specialization = { specialization_air }
 	}
 
-	advanced_radio = {
+	fpw_military_telegraph_corps = {
 
-		# units with radios can more efficiently join combats when there is room
+		army_org_factor = 0.02
+		initiative_factor = 0.05
 		land_reinforce_rate = 0.01
-		coordination_bonus = 0.02
-		
-		start_year = 1941
-		
-		research_cost = 2
-		
+
+		path = {
+			leads_to_tech = fpw_track_circuit_signalling
+			research_cost_coeff = 1
+		}
+
+		research_cost = 1.5
+		start_year = 1870
 		folder = {
 			name = fpw_electronics_folder
-			position = { x = @radio y = 12 }
+			position = { x = -3 y = 10 }
 		}
-		
-		enable_equipment_modules = { 
-			tank_radio_3
-			lc_radio_3 #Module for Land Cruiser
-		}
-		
+
 		ai_will_do = {
-			factor = 3
-			
+			factor = 5
 			modifier = {
-				factor = 6
+				factor = 2
 				has_war = yes
 			}
+		}
+
+		categories = {
+			electronics
+		}
+	}
+
+	fpw_track_circuit_signalling = {
+
+		supply_factor = 0.03
+		supply_node_range = 0.05
+
+
+		research_cost = 1.5
+		start_year = 1872
+		folder = {
+			name = fpw_electronics_folder
+			position = { x = -3 y = 14 }
+		}
+
+		ai_will_do = {
+			factor = 4
 			modifier = {
-				is_major = yes
 				factor = 2
-			}
-			modifier = {
-				factor = 5
-				date > "1942.3.1"
+				has_war = yes
 			}
 		}
-		
+
 		categories = {
 			electronics
 		}
-
-		special_project_specialization = { specialization_air }
 	}
-	
-	radio_detection = {
-		allow = {
-	 		ROOT = {
-				is_special_project_completed = sp:sp_air_radar
-			}
-		}
 
-		enable_building = {
-			building = radar_station
-			level = 1
-		}
-		coordination_bonus = 0.01
+	fpw_stock_ticker = {
+
+		consumer_goods_factor = -0.01
+		trade_opinion_factor = 0.05
+
 		path = {
-			leads_to_tech = cavity_magnatron 
+			leads_to_tech = fpw_meteorological_telegraphy
 			research_cost_coeff = 1
 		}
-		#enable_equipment_modules = {
-		#	ship_radar_1
-		#	radio_navigation_1
-		#}
-		research_cost = 1.75
-		
-		#folder = {
-		#	name = electronics_folder
-		#	position = { x = @radar y = 2 }
-		#}
-		
-		ai_will_do = {
-			factor = 0
-		}
-		
-		categories = {
-			electronics
-			radar_tech
-		}
 
-	}
-	
-	cavity_magnatron = { #was decimetric radar
-
-		# can build radars/radar boost in air/sea combat depends on radar level
-		allow = {
-	 		ROOT = {
-				is_special_project_completed = sp:sp_air_radar
-			}
-		}
-
-		is_special_project_tech = yes
-		
-		coordination_bonus = 0.01
-		research_cost = 1.25
-		start_year = 1938
-		enable_equipment_modules = { 
-			ship_radar_2
-			
-		}
-		
+		research_cost = 1
+		start_year = 1867
 		folder = {
 			name = fpw_electronics_folder
-			position = { x = @radar y = 6 }
+			position = { x = 0 y = 4 }
 		}
 
-		special_project_specialization = { specialization_air specialization_nuclear }
-
-		path = {
-			leads_to_tech = centimetric_radar 
-			research_cost_coeff = 1
-		}
-		
 		ai_will_do = {
-			factor = 1
+			factor = 3
 			modifier = {
-				OR = {
-					tag = ENG
-				}
-				factor = 10
-			}
-			modifier = {
-				OR = {
-					tag = USA
-					date > "1939.6.1"
-				}
-				factor = 10
-			}
-			modifier = {
-				date < "1938.1.1"
-				factor = 0.1
-			}
-			modifier = {
-				date > "1939.6.1"
 				factor = 2
+				has_war = yes
 			}
+		}
+
+		categories = {
+			electronics
+		}
+	}
+
+	fpw_meteorological_telegraphy = {
+
+		winter_attrition_factor = -0.05
+		navy_weather_penalty = -0.05
+		naval_attrition = -0.05
+
+		path = {
+			leads_to_tech = fpw_duplex_telegraphy
+			research_cost_coeff = 1
+		}
+
+		research_cost = 1
+		start_year = 1870
+		folder = {
+			name = fpw_electronics_folder
+			position = { x = 0 y = 10 }
+		}
+
+		ai_will_do = {
+			factor = 3
 			modifier = {
-				date > "1940.6.1"
 				factor = 2
+				has_war = yes
 			}
 		}
-		
+
 		categories = {
 			electronics
-			radar_tech
-		}
-		
-		enable_building = {
-			building = radar_station
-			level = 2
 		}
 	}
-	
-	#improved_cavity_magnatron = {
-#
-	#	# radar boost in air/sea combat depends on radar level
-	#	enable_building = {
-	#		building = radar_station
-	#		level = 3
-	#	}
-	#	coordination_bonus = 0.01
-	#	enable_equipment_modules = { 
-	#		ship_radar_2
-	#	}
-#
-	#	path = {
-	#		leads_to_tech = centimetric_radar 
-	#		research_cost_coeff = 1
-	#	}
-	#	
-	#	research_cost = 1.25
-	#	start_year = 1939
-	#	
-	#	folder = {
-	#		name = electronics_folder
-	#		position = { x = 0 y = 8 }
-	#	}
-	#	
-	#	ai_will_do = {
-	#		factor = 1
-	#		modifier = {
-	#			OR = {
-	#				tag = ENG
-	#				tag = USA
-	#			}
-	#			factor = 5
-	#		}
-	#		modifier = {
-	#			date < "1939.1.1"
-	#			factor = 0.5
-	#		}
-	#	}
-	#	
-	#	categories = {
-	#		electronics
-	#		radar_tech
-	#	}
-	#}
-	
-	centimetric_radar = {
 
-		allow = {
-	 		ROOT = {
-				is_special_project_completed = sp:sp_air_radar
-			}
-		}
-		# radar boost in air/sea combat depends on radar level
-		enable_building = {
-			building = radar_station
-			level = 4
-		}
-		is_special_project_tech = yes
-		special_project_specialization = { specialization_air specialization_nuclear }
-		coordination_bonus = 0.02
-		static_anti_air_hit_chance_factor = 0.2
+	fpw_duplex_telegraphy = {
 
-		enable_equipment_modules = { 
-			air_air_radar_1
-			air_ground_radar_1
-		}
-		
+		planning_speed = 0.05
+		intel_network_gain_factor = 0.05
+
 		path = {
-			leads_to_tech = phased_array 
+			leads_to_tech = fpw_quadruplex_telegraphy
 			research_cost_coeff = 1
 		}
-		
-		research_cost = 1.25
-		start_year = 1940
-		
+
+		research_cost = 1.5
+		start_year = 1872
 		folder = {
 			name = fpw_electronics_folder
-			position = { x = @radar y = 10 }
+			position = { x = 0 y = 14 }
 		}
-		
+
 		ai_will_do = {
-			factor = 1
+			factor = 4
 			modifier = {
-				factor = 4
-				OR = {
-					tag = ENG
-					tag = USA
-				}
-			}
-			modifier = {
-				factor = 0.1
-				date < "1940.1.1"
+				factor = 2
+				has_war = yes
 			}
 		}
-		
+
 		categories = {
 			electronics
-			radar_tech
 		}
 	}
-	
-	phased_array = {
-		is_special_project_tech = yes
-		# radar boost in air/sea combat depends on radar level
-		allow = {
-			ROOT = {
-				is_special_project_completed = sp:sp_air_radar
-			}
-		}
-		enable_building = {
-			building = radar_station
-			level = 5
-		}
-		coordination_bonus = 0.01
-		enable_equipment_modules = {
-			air_air_radar_2
-			ship_radar_3
-		}
 
-		special_project_specialization = { specialization_air specialization_nuclear }
+	fpw_quadruplex_telegraphy = {
 
-		static_anti_air_hit_chance_factor = 0.2
-		
-		path = {
-			leads_to_tech = monopulse_radar 
-			research_cost_coeff = 1
-		}
-		
-		research_cost = 1.25
-		start_year = 1941
-		
+		coordination_bonus = 0.05
+		max_planning = 0.05
+		research_speed_factor = 0.02
+
+
+		research_cost = 1.5
+		start_year = 1874
 		folder = {
 			name = fpw_electronics_folder
-			position = { x = @radar y = 12 }
+			position = { x = 0 y = 18 }
 		}
-		
-		ai_will_do = {
-			factor = 1
-			modifier = {
-				OR = {
-					tag = ENG
-					tag = USA
-				}
-				factor = 4
-			}
-			modifier = {
-				date < "1941.1.1"
-				factor = 0.5
-			}
-		}
-		
-		categories = {
-			electronics
-			radar_tech
-		}
-	}
-	
-	monopulse_radar = {
-		is_special_project_tech = yes
-		# radar boost in air/sea combat depends on radar level
-		allow = {
-			ROOT = {
-				is_special_project_completed = sp:sp_air_radar
-			}
-		}
-		enable_building = {
-			building = radar_station
-			level = 6
-		}
-		coordination_bonus = 0.01
-		enable_equipment_modules = { 
-			ship_radar_4
-			air_ground_radar_2
-			
-		}
-		special_project_specialization = { specialization_air specialization_nuclear }
-		
-		static_anti_air_hit_chance_factor = 0.2
-		
-		research_cost = 1.25
-		start_year = 1942
-		
-		folder = {
-			name = fpw_electronics_folder
-			position = { x = @radar y = 14 }
-		}
-		
-		ai_will_do = {
-			factor = 1
-			modifier = {
-				OR = {
-					tag = ENG
-					tag = USA
-				}
-				factor = 5
-			}
-		}
-		
-		categories = {
-			electronics
-			radar_tech
-		}
-	}
-	
-	mechanical_computing = {
 
-		# small boost to research speed
-		research_speed_factor = 0.04
-		
+		ai_will_do = {
+			factor = 4
+			modifier = {
+				factor = 2
+				has_war = yes
+			}
+		}
+
+		categories = {
+			electronics
+		}
+	}
+
+	fpw_submarine_cable = {
+
+		trade_opinion_factor = 0.10
+		opinion_gain_monthly_factor = 0.10
+		navy_intel_factor = 0.05
+
 		path = {
-			leads_to_tech = computing_machine 
+			leads_to_tech = fpw_siphon_recorder
 			research_cost_coeff = 1
 		}
 
-		path = {
-			leads_to_tech = basic_fire_control_system
-			research_cost_coeff = 1
-		}
-		enable_equipment_modules = {
-			bomb_sights_1
-		}
-		
-		research_cost = 2.5
-		
+		research_cost = 1.5
+		start_year = 1866
 		folder = {
 			name = fpw_electronics_folder
 			position = { x = 3 y = 2 }
 		}
-		
-		ai_will_do = {
-			factor = 10
-		}
-		
-		categories = {
-			electronics
-			computing_tech
-		}
-		special_project_specialization = { specialization_nuclear }
 
-	}
-	
-	computing_machine = {
-
-		# small boost to research speed
-		research_speed_factor = 0.05
-		
-		path = {
-			leads_to_tech = improved_computing_machine 
-			research_cost_coeff = 1
-		}
-		path = {
-			leads_to_tech = basic_encryption 
-			research_cost_coeff = 1
-		}
-		path = {
-			leads_to_tech = basic_decryption 
-			research_cost_coeff = 1
-		}
-		path = {
-			leads_to_tech = improved_fire_control_system
-			research_cost_coeff = 1
-		}
-		research_cost = 2.5
-		start_year = 1938
-		
-		folder = {
-			name = fpw_electronics_folder
-			position = { x = @computing y = 6 }
-		}
-		
 		ai_will_do = {
 			factor = 6
-			
-			modifier = {
-				factor = 3
-				date > "1938.1.6"
-			}
-			
-			modifier = {
-				factor = 3
-				date > "1939.1.1"
-			}
-		}
-		
-		categories = {
-			electronics
-			encryption_tech
-			decryption_tech
-			computing_tech
-		}
-		special_project_specialization = { specialization_nuclear }
-	}
-	
-	improved_computing_machine = {
-
-		# small boost to research speed
-		research_speed_factor = 0.08
-		enable_equipment_modules = {
-			stabilizer
-			bomb_sights_2
-		}
-		path = {
-			leads_to_tech = advanced_computing_machine 
-			research_cost_coeff = 1
-		}
-		path = {
-			leads_to_tech = improved_encryption 
-			research_cost_coeff = 1
-		}
-		path = {
-			leads_to_tech = improved_decryption 
-			research_cost_coeff = 1
-		}
-
-		path = {
-			leads_to_tech = advanced_fire_control_system
-			research_cost_coeff = 1
-		}
-		
-		research_cost = 2.5
-		start_year = 1940
-		
-		folder = {
-			name = fpw_electronics_folder
-			position = { x = @computing y = 10 }
-		}
-		
-		ai_will_do = {
-			factor = 3
-			
-			modifier = {
-				factor = 3
-				date > "1940.1.6"
-			}
-			
-			modifier = {
-				factor = 3
-				date > "1941.1.1"
-			}
-
 			modifier = {
 				factor = 2
-				tag = GER
+				has_war = yes
 			}
 		}
-		
+
 		categories = {
 			electronics
-			encryption_tech
-			decryption_tech
-			computing_tech
 		}
-		special_project_specialization = { specialization_nuclear }
 	}
-	
-	advanced_computing_machine = {
 
-		# small boost to research speed
-		research_speed_factor = 0.08
-		
+	fpw_siphon_recorder = {
+
+		improve_relations_maintain_cost_factor = -0.10
+		civilian_intel_factor = 0.05
+
 		path = {
-			leads_to_tech = advanced_encryption 
+			leads_to_tech = fpw_imperial_cable_network
 			research_cost_coeff = 1
 		}
-		path = {
-			leads_to_tech = advanced_decryption 
-			research_cost_coeff = 1
-		}
-		
-		research_cost = 2.5
-		start_year = 1942
-		
+
+		research_cost = 1
+		start_year = 1867
 		folder = {
 			name = fpw_electronics_folder
-			position = { x = @computing y = 14 }
+			position = { x = 3 y = 4 }
 		}
-		
+
 		ai_will_do = {
 			factor = 3
-			
 			modifier = {
-				factor = 3
-				date > "1942.1.6"
-			}
-			
-			modifier = {
-				factor = 3
-				date > "1943.1.1"
-			}
-		}
-		
-		categories = {
-			electronics
-			encryption_tech
-			decryption_tech
-			computing_tech
-		}
-		special_project_specialization = { specialization_nuclear }
-	}
-	
-	basic_encryption = {
-
-		# encryption 1
-		encryption = 1
-		
-		research_cost = 1
-		start_year = 1938
-		allow_branch = {
-			NOT = { has_dlc = "La Resistance" }
-		}
-		folder = {
-			name = fpw_electronics_folder
-			position = { x = @encryption_x y = 6 }
-		}
-		
-		ai_will_do = {
-			factor = 1.75
-			modifier = {
+				factor = 2
 				has_war = yes
-				factor = 3
-			}
-			modifier = {
-				num_of_military_factories < 50
-				factor = 1.5 # not a major
-			}
-			modifier = {
-				factor = 3
-
-				tag = GER
-			}
-			modifier = {
-				factor = 3
-
-				tag = SOV
 			}
 		}
-		
+
 		categories = {
 			electronics
-			encryption_tech
 		}
 	}
-	
-	improved_encryption = {
 
-		# encryption 2
-		encryption = 1
-		allow_branch = {
-			NOT = { has_dlc = "La Resistance" }
+	fpw_imperial_cable_network = {
+
+		stability_factor = 0.03
+		naval_coordination = 0.05
+		send_volunteer_size = 1
+
+		path = {
+			leads_to_tech = fpw_printing_telegraph
+			research_cost_coeff = 1
 		}
-		research_cost = 1
-		start_year = 1940
-		
+
+		research_cost = 2
+		start_year = 1871
 		folder = {
 			name = fpw_electronics_folder
-			position = { x = @encryption_x y = 10 }
+			position = { x = 3 y = 12 }
 		}
-		
+
 		ai_will_do = {
-			factor = 1.75
+			factor = 5
 			modifier = {
+				factor = 2
 				has_war = yes
-				factor = 3
-			}
-			modifier = {
-				num_of_military_factories < 50
-				factor = 1.5 # not a major
-			}
-			modifier = {
-				factor = 3
-
-				tag = GER
-			}
-			modifier = {
-				factor = 3
-
-				tag = SOV
 			}
 		}
-		
+
 		categories = {
 			electronics
-			encryption_tech
 		}
 	}
-	
-	advanced_encryption = {
 
-		# encryption 3
-		encryption = 1
-		allow_branch = {
-			NOT = { has_dlc = "La Resistance" }
-		}
-		research_cost = 1
-		start_year = 1942
-		
+	fpw_printing_telegraph = {
+
+		political_power_gain = 0.05
+		army_intel_factor = 0.05
+		encryption_factor = 0.05
+
+
+		research_cost = 1.5
+		start_year = 1874
 		folder = {
 			name = fpw_electronics_folder
-			position = { x = @encryption_x y = 14 }
+			position = { x = 3 y = 18 }
 		}
-		
+
 		ai_will_do = {
-			factor = 1.75
+			factor = 4
 			modifier = {
+				factor = 2
 				has_war = yes
-				factor = 3
-			}
-			modifier = {
-				num_of_military_factories < 50
-				factor = 1.5 # not a major
-			}
-			modifier = {
-				factor = 3
-
-				tag = GER
-			}
-			modifier = {
-				factor = 3
-
-				tag = SOV
 			}
 		}
-		
+
+		categories = {
+			electronics
+		}
+	}
+
+	fpw_playfair_cipher = {
+
+		encryption_factor = 0.10
+
+		path = {
+			leads_to_tech = fpw_kasiski_analysis
+			research_cost_coeff = 1
+		}
+
+		research_cost = 1
+		start_year = 1866
+		folder = {
+			name = fpw_electronics_folder
+			position = { x = 6 y = 2 }
+		}
+
+		ai_will_do = {
+			factor = 3
+			modifier = {
+				factor = 2
+				has_war = yes
+			}
+		}
+
 		categories = {
 			electronics
 			encryption_tech
 		}
 	}
-	
-	basic_decryption = {
 
-		# decryption 1
-		decryption = 1
-		allow_branch = {
-			NOT = { has_dlc = "La Resistance" }
-		}
-		research_cost = 1.5
-		start_year = 1938
-		
-		folder = {
-			name = fpw_electronics_folder
-			position = { x = @decryption_x y = 6 }
-		}
-		
-		ai_will_do = {
-			factor = 1.5
-			modifier = {
-				num_of_military_factories < 50
-				factor = 1.5 # not a major
-			}
-			modifier = {
-				factor = 3
+	fpw_kasiski_analysis = {
 
-				tag = GER
-			}
-			modifier = {
-				factor = 3
+		decryption_factor = 0.10
 
-				tag = SOV
-			}
-		}
-		
-		categories = {
-			electronics
-			decryption_tech
-		}
-	}
-	
-	improved_decryption = {
-
-		# decryption 2
-		decryption = 1
-		allow_branch = {
-			NOT = { has_dlc = "La Resistance" }
-		}
-		research_cost = 1.5
-		start_year = 1940
-		
-		folder = {
-			name = fpw_electronics_folder
-			position = { x = @decryption_x y = 10 }
-		}
-		
-		ai_will_do = {
-			factor = 1.5
-			modifier = {
-				num_of_military_factories < 50
-				factor = 1.5 # not a major
-			}
-			modifier = {
-				factor = 3
-
-				tag = GER
-			}
-			modifier = {
-				factor = 3
-
-				tag = SOV
-			}
-		}
-		
-		categories = {
-			electronics
-			decryption_tech
-		}
-	}
-	
-	advanced_decryption = {
-
-		# decryption 3
-		decryption = 1
-		allow_branch = {
-			NOT = { has_dlc = "La Resistance" }
-		}
-		research_cost = 1.5
-		start_year = 1942
-		
-		folder = {
-			name = fpw_electronics_folder
-			position = { x = @decryption_x y = 14 }
-		}
-		
-		ai_will_do = {
-			factor = 1.5
-			modifier = {
-				num_of_military_factories < 50
-				factor = 1.5 # not a major
-			}
-			modifier = {
-				factor = 3
-
-				tag = GER
-			}
-			modifier = {
-				factor = 3
-
-				tag = SOV
-			}
-		}
-		
-		categories = {
-			electronics
-			decryption_tech
-		}
-	}
-
-	basic_fire_control_system = {
-
-		allow_branch = {
-			has_dlc = "Man the Guns"
+		path = {
+			leads_to_tech = fpw_typewriter
+			research_cost_coeff = 1
 		}
 
-		enable_equipment_modules = { 
-			ship_fire_control_system_1
-		}
-		
 		research_cost = 1
-		
+		start_year = 1866
 		folder = {
 			name = fpw_electronics_folder
-			position = { x = @firecontrol y = 4 }
+			position = { x = 6 y = 4 }
 		}
-		
+
 		ai_will_do = {
-			factor = 0.75
+			factor = 3
 			modifier = {
-				OR = {
-					tag = ENG
-					tag = USA
-					tag = JAP
-				}
-				factor = 3
-			}
-			modifier = {
-				OR = {
-					can_research = improved_fire_control_system
-					has_tech = improved_fire_control_system
-				}
-				factor = 0
+				factor = 2
+				has_war = yes
 			}
 		}
-		
+
+		categories = {
+			electronics
+			decryption_tech
+		}
+	}
+
+	fpw_typewriter = {
+
+		political_power_gain = 0.05
+		command_power_gain = 0.05
+
+
+		research_cost = 1
+		start_year = 1873
+		folder = {
+			name = fpw_electronics_folder
+			position = { x = 6 y = 16 }
+		}
+
+		ai_will_do = {
+			factor = 3
+			modifier = {
+				factor = 2
+				has_war = yes
+			}
+		}
+
+		categories = {
+			electronics
+		}
+	}
+
+	mechanical_computing = {
+
+		research_speed_factor = 0.02
+		decryption_factor = 0.03
+
+		path = {
+			leads_to_tech = fpw_difference_engine_tables
+			research_cost_coeff = 1
+		}
+
+		research_cost = 1
+		start_year = 1866
+		folder = {
+			name = fpw_electronics_folder
+			position = { x = 9 y = 2 }
+		}
+
+		ai_will_do = {
+			factor = 6
+			modifier = {
+				factor = 2
+				has_war = yes
+			}
+		}
+
 		categories = {
 			electronics
 			computing_tech
+		}
+	}
+
+	fpw_difference_engine_tables = {
+
+		monthly_population = 0.03
+		conscription_factor = 0.02
+
+		path = {
+			leads_to_tech = fpw_tide_predicting_machine
+			research_cost_coeff = 1
+		}
+
+		research_cost = 1.5
+		start_year = 1866
+		folder = {
+			name = fpw_electronics_folder
+			position = { x = 9 y = 4 }
+		}
+
+		ai_will_do = {
+			factor = 4
+			modifier = {
+				factor = 2
+				has_war = yes
+			}
+		}
+
+		categories = {
+			electronics
+			computing_tech
+		}
+	}
+
+	fpw_tide_predicting_machine = {
+
+		naval_invasion_prep_speed = 0.10
+		naval_invasion_capacity = 1
+
+		path = {
+			leads_to_tech = fpw_pinwheel_calculator
+			research_cost_coeff = 1
+		}
+
+		research_cost = 1.5
+		start_year = 1872
+		folder = {
+			name = fpw_electronics_folder
+			position = { x = 9 y = 14 }
+		}
+
+		ai_will_do = {
+			factor = 3
+			modifier = {
+				factor = 2
+				has_war = yes
+			}
+		}
+
+		categories = {
+			electronics
+			computing_tech
+		}
+	}
+
+	fpw_pinwheel_calculator = {
+
+		research_speed_factor = 0.03
+		production_factory_start_efficiency_factor = 0.03
+
+
+		research_cost = 1.5
+		start_year = 1874
+		folder = {
+			name = fpw_electronics_folder
+			position = { x = 9 y = 18 }
+		}
+
+		ai_will_do = {
+			factor = 5
+			modifier = {
+				factor = 2
+				has_war = yes
+			}
+		}
+
+		categories = {
+			electronics
+			computing_tech
+		}
+	}
+
+	fpw_magneto_lighthouses = {
+
+		naval_detection = 0.05
+		navy_weather_penalty = -0.03
+
+		path = {
+			leads_to_tech = fpw_self_exciting_dynamo
+			research_cost_coeff = 1
+		}
+
+		research_cost = 1
+		start_year = 1866
+		folder = {
+			name = fpw_electronics_folder
+			position = { x = 12 y = 2 }
+		}
+
+		ai_will_do = {
+			factor = 3
+			modifier = {
+				factor = 2
+				has_war = yes
+			}
+		}
+
+		categories = {
+			electronics
+		}
+	}
+
+	fpw_self_exciting_dynamo = {
+
+		production_factory_efficiency_gain_factor = 0.03
+
+		path = {
+			leads_to_tech = fpw_electrolytic_refining
+			research_cost_coeff = 1
+		}
+
+		research_cost = 1.5
+		start_year = 1867
+		folder = {
+			name = fpw_electronics_folder
+			position = { x = 12 y = 4 }
+		}
+
+		ai_will_do = {
+			factor = 6
+			modifier = {
+				factor = 2
+				has_war = yes
+			}
+		}
+
+		categories = {
+			electronics
+			industry
+		}
+	}
+
+	fpw_electrolytic_refining = {
+
+		local_resources_factor = 0.03
+
+		path = {
+			leads_to_tech = fpw_gramme_dynamo
+			research_cost_coeff = 1
+		}
+
+		research_cost = 1.5
+		start_year = 1869
+		folder = {
+			name = fpw_electronics_folder
+			position = { x = 12 y = 8 }
+		}
+
+		ai_will_do = {
+			factor = 4
+			modifier = {
+				factor = 2
+				has_war = yes
+			}
+		}
+
+		categories = {
+			electronics
+			industry
+		}
+	}
+
+	fpw_gramme_dynamo = {
+
+		production_factory_max_efficiency_factor = 0.03
+		industry_repair_factor = 0.05
+
+		path = {
+			leads_to_tech = fpw_electric_motor
+			research_cost_coeff = 1
+		}
+
+		research_cost = 2
+		start_year = 1871
+		folder = {
+			name = fpw_electronics_folder
+			position = { x = 12 y = 12 }
+		}
+
+		ai_will_do = {
+			factor = 6
+			modifier = {
+				factor = 2
+				has_war = yes
+			}
+		}
+
+		categories = {
+			electronics
+			industry
+		}
+	}
+
+	fpw_electric_motor = {
+
+		production_speed_buildings_factor = 0.05
+		line_change_production_efficiency_factor = 0.05
+
+
+		research_cost = 2
+		start_year = 1873
+		folder = {
+			name = fpw_electronics_folder
+			position = { x = 12 y = 16 }
+		}
+
+		ai_will_do = {
+			factor = 5
+			modifier = {
+				factor = 2
+				has_war = yes
+			}
+		}
+
+		categories = {
+			electronics
+			industry
+		}
+	}
+
+	fpw_ballistic_chronograph = {
+
+		army_artillery_attack_factor = 0.03
+		naval_hit_chance = 0.02
+
+		path = {
+			leads_to_tech = fpw_electric_demolition
+			research_cost_coeff = 1
+		}
+
+		research_cost = 1
+		start_year = 1866
+		folder = {
+			name = fpw_electronics_folder
+			position = { x = 15 y = 2 }
+		}
+
+		ai_will_do = {
+			factor = 4
+			modifier = {
+				factor = 2
+				has_war = yes
+			}
+		}
+
+		categories = {
+			electronics
+			artillery
+		}
+	}
+
+	fpw_electric_demolition = {
+
+		dig_in_speed_factor = 0.10
+		max_dig_in = 1
+
+		path = {
+			leads_to_tech = fpw_electric_harbour_mines
+			research_cost_coeff = 1
+		}
+
+		research_cost = 1
+		start_year = 1867
+		folder = {
+			name = fpw_electronics_folder
+			position = { x = 15 y = 4 }
+		}
+
+		ai_will_do = {
+			factor = 3
+			modifier = {
+				factor = 2
+				has_war = yes
+			}
+		}
+
+		categories = {
+			electronics
+		}
+	}
+
+	fpw_electric_harbour_mines = {
+
+		coastal_bunker_effectiveness_factor = 0.10
+		naval_mines_damage_factor = 0.10
+
+		path = {
+			leads_to_tech = fpw_electric_searchlight
+			research_cost_coeff = 1
+		}
+
+		research_cost = 1.5
+		start_year = 1868
+		folder = {
+			name = fpw_electronics_folder
+			position = { x = 15 y = 6 }
+		}
+
+		ai_will_do = {
+			factor = 3
+			modifier = {
+				factor = 2
+				has_war = yes
+			}
+		}
+
+		categories = {
+			electronics
 			naval_equipment
 		}
 	}
 
-	improved_fire_control_system = {
+	fpw_electric_searchlight = {
 
-		enable_equipment_modules = { 
-			ship_fire_control_system_2
+		land_night_attack = 0.05
+		land_bunker_effectiveness_factor = 0.05
+
+		path = {
+			leads_to_tech = fpw_naval_searchlight
+			research_cost_coeff = 1
 		}
-		
-		research_cost = 1
-		start_year = 1939
-		allow_branch = {
-			has_dlc = "Man the Guns"
-		}
+
+		research_cost = 1.5
+		start_year = 1870
 		folder = {
 			name = fpw_electronics_folder
-			position = { x = @firecontrol y = 8 }
+			position = { x = 15 y = 10 }
 		}
-		
+
 		ai_will_do = {
-			factor = 0.75
+			factor = 4
 			modifier = {
-				OR = {
-					tag = ENG
-					tag = USA
-					tag = JAP
-				}
-				factor = 3
-			}
-			modifier = {
-				OR = {
-					can_research = advanced_fire_control_system
-					has_tech = advanced_fire_control_system
-				}
-				factor = 0
+				factor = 2
+				has_war = yes
 			}
 		}
-		
+
 		categories = {
 			electronics
-			computing_tech
-			naval_equipment
 		}
 	}
 
-	advanced_fire_control_system = {
+	fpw_naval_searchlight = {
 
-		enable_equipment_modules = { 
-			ship_fire_control_system_3
-		}
-		allow_branch = {
-			has_dlc = "Man the Guns"
-		}
-		
-		research_cost = 1
-		start_year = 1941
+		naval_night_attack = 0.05
+		naval_detection = 0.05
+
+
+		research_cost = 1.5
+		start_year = 1872
 		folder = {
 			name = fpw_electronics_folder
-			position = { x = @firecontrol y = 12 }
+			position = { x = 15 y = 14 }
 		}
-		
+
 		ai_will_do = {
-			factor = 0.75
+			factor = 3
 			modifier = {
-				OR = {
-					tag = ENG
-					tag = USA
-					tag = JAP
-				}
-				factor = 3
+				factor = 2
+				has_war = yes
 			}
-			
 		}
-		
+
 		categories = {
 			electronics
-			computing_tech
 			naval_equipment
 		}
 	}
