@@ -29,8 +29,16 @@ spriteTypes = {
 		texturefile = "gfx/interface/goals/focus_generic_wip.dds"
 	}
 	spriteType = {
-		name = "GFX_focus_generic_deport_hungarians"
-		texturefile = "gfx/interface/goals/focus_generic_deport_hungarians.dds"
+		name = "GFX_focus_attack_germany"
+		texturefile = "gfx/interface/goals/focus_attack_germany.dds"
+	}
+	spriteType = {
+		name = "GFX_focus_chi_mission_to_germany"
+		texturefile = "gfx/interface/goals/focus_chi_mission_to_germany.dds"
+	}
+	spriteType = {
+		name = "GFX_focus_france_is_cool"
+		texturefile = "gfx/interface/goals/france_is_cool.png"
 	}
 }
 # SPAIN #
@@ -82,18 +90,7 @@ spriteTypes = {
 		name = "GFX_focus_france_africa"
 		texturefile = "gfx/interface/goals/attack_africa_france_2.png"
 	}
-	spriteType = {
-		name = "GFX_focus_attack_germany"
-		texturefile = "gfx/interface/goals/focus_attack_germany.dds"
-	}
-	spriteType = {
-		name = "GFX_focus_chi_mission_to_germany"
-		texturefile = "gfx/interface/goals/focus_chi_mission_to_germany.dds"
-	}
-	spriteType = {
-		name = "GFX_focus_france_is_cool"
-		texturefile = "gfx/interface/goals/france_is_cool.png"
-	}
+	
 }
 
 

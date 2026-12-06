@@ -186,7 +186,7 @@
  AUS_crack_down_on_ethnicities_desc: "The various ethnic groups within the empire have been expressing discontent with the central government. Austria must take decisive action to address these concerns and maintain stability."
 
  #Army Branch
- AUS_army_reforms_begin: "Army Reforms Begin"
+ AUS_army_reforms_begin: "Imperial and Royal Army"
  AUS_army_reforms_begin_desc: "The reconstruction of the Imperial and Royal Army begins with a thorough review of its command structure, training, and equipment. These first reforms will lay the groundwork for a modern fighting force capable of defending the monarchy against future enemies."
  AUS_modernize_military_command: "Modernize Military Command"
  AUS_modernize_military_command_desc: "The army's command structure must be modernized to improve communication, coordination, and decision-making. By implementing new organizational principles and training programs, Austria can ensure that its military leaders are prepared for the challenges of contemporary warfare."
@@ -366,6 +366,7 @@
  AUS_cutting_corners: "Cutting Corners"
  AUS_cutting_corners_desc: "In times of crisis, Austria may be forced to cut corners to maintain its position, but this approach comes with risks."
  AUS_improved_production_methods_id: "Improved Production Methods"
+ AUS_landwehr_unpopular: "Landwehr Unpopular"
  AUS_improved_production_methods_id_desc: "New production methods can enhance the efficiency and output of Austria's industries, strengthening the economy and supporting military needs."
  
 #events
@@ -667,7 +668,10 @@
  AUS_slay_the_orthodox_giant_desc: "Russia is the last great obstacle to Habsburg supremacy in the east. The time has come to face the giant."
  AUS_victory_over_russia: "Victory Over Russia"
  AUS_victory_over_russia_desc: "The Tsar has surrendered. Ukraine is under our protection, the Caucasus is free, and Russia will not threaten Central Europe again for a generation."
-
+ AUS_landwehr_law_of_1869: "Landwehr Law of [GetYear]"
+ AUS_landstrum_law: "Landstrum Law"
+ AUS_franz_joseph_academy_reform: " Franz Joseph Academy Reform"
+ AUS_lessons_from_konigratz: "Lessons of Konigratz"
 #ideas
  AUS_winter_preparations: "Winter Preparations"
  AUS_winter_preparations_desc: "Our soldiers are now equipped and trained to fight through the harsh eastern winters."
