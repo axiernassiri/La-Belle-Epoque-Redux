@@ -17,7 +17,7 @@
 	focus = {
 		id = AUS_austria_in_despair
 		icon = GFX_AUS_austria_in_despair
-		x = 8
+		x = 7
 		y = 0
 		cost = 2
 
@@ -521,7 +521,7 @@
 	focus = {
 		id = AUS_great_humiliation
 		icon = GFX_focus_CZE_german_puppet
-		x = 10
+		x = 7
 		y = 0
 		relative_position_id = AUS_austria_in_despair
 		#prerequisite = { focus = AUS_peace_of_vienna }
@@ -2134,9 +2134,8 @@
 	focus = {
 		id = AUS_army_reforms_begin
 		icon = GFX_focus_generic_advanced_military_studies
-		x = 10
+		x = 32
 		y = 0
-		relative_position_id = AUS_great_humiliation
 		cost = 5
 		available = {
 		}
@@ -2145,24 +2144,9 @@
 		}
 	}
 
-	focus = {
-		id = AUS_modernize_military_command
-		icon = GFX_focus_PRC_invite_soviet_general
-		x = 2
-		y = 1
-		relative_position_id = AUS_army_reforms_begin
-		prerequisite = { focus =  AUS_army_reforms_begin }
-		cost = 10
-		available = {
-		}
-		completion_reward = {
-			add_command_power = 50
-			add_ideas = fpw_modernized_military_command
-		}
-	}
 
 	focus = {
-		id = AUS_military_studies
+		id = AUS_lessons_from_konigratz
 		icon = GFX_focus_AUS_legitimistische_studentenverbindung
 		x = 3
 		y = 2
@@ -2185,8 +2169,8 @@
 		icon = GFX_goal_generic_army_doctrines
 		x = 0
 		y = 1
-		relative_position_id = AUS_military_studies
-		prerequisite = { focus =  AUS_military_studies }
+		relative_position_id = AUS_lessons_from_konigratz
+		prerequisite = { focus =  AUS_lessons_from_konigratz }
 		cost = 5
 		available = {
 		}
@@ -2230,11 +2214,10 @@
 	focus = {
 		id = AUS_for_the_emporer
 		icon = GFX_focus_AUS_bring_back_the_habsburg_rule
-		x = -1
+		x = 1
 		y = 1
-		relative_position_id = AUS_modernize_military_command
+		relative_position_id = AUS_apline_warefare
 		prerequisite = { focus = AUS_apline_warefare }
-		prerequisite = { focus =  AUS_modernize_military_command }
 		cost = 10
 		available = {
 		}
@@ -2256,7 +2239,7 @@
 	focus = {
 		id = AUS_apline_warefare
 		icon = GFX_focus_GRE_a_land_of_mountains
-		x = -1
+		x = 0
 		y = 1
 		relative_position_id = AUS_army_reforms_begin
 		prerequisite = { focus =  AUS_army_reforms_begin }
@@ -2418,13 +2401,276 @@
 		}
 	}
 
+	focus = {
+		id = AUS_landwehr
+		icon = GFX
+		x = -5
+		y = 1
+		relative_position_id = AUS_modernized_austrian_military
+		prerequisite = { focus =  AUS_modernized_austrian_military }
+		cost = 5
+		bypass = {
+			has_completed_focus = AUS_modernized_austrian_military
+		}
+		available = {
+		}
+		completion_reward = {
+		
+		}
+	}
+
+	focus = {
+		id = AUS_landwehr_law_of_1869
+		icon = GFX
+		x = -1
+		y = 1
+		relative_position_id = AUS_landwehr
+		prerequisite = { focus =  AUS_landwehr }
+		cost = 5
+		available = {
+		}
+		completion_reward = {
+			remove_ideas = AUS_landwehr_unpopular
+			add_political_power = 100
+		}
+	}
+
+	focus = {
+		id = AUS_landstrum_law
+		icon = GFX
+		x = 1
+		y = 1
+		relative_position_id = AUS_landwehr
+		prerequisite = { focus =  AUS_landwehr }
+		cost = 5
+		available = {
+		}
+		completion_reward = {
+			### add a conscription idea
+		}
+	}
+
+	focus = {
+		id = AUS_franz_joseph_academy_reform
+		icon = GFX
+		x = 1
+		y = 1
+		relative_position_id = AUS_landwehr_law_of_1869
+		prerequisite = { focus =  AUS_landwehr_law_of_1869 }
+		prerequisite = { focus =  AUS_landstrum_law }
+		cost = 5
+		available = {
+		}
+		completion_reward = {
+			add_ideas = fpw_modernized_military_command
+		}
+	}
+
+	focus = {
+		id = AUS_landwehr_calavlry_squadrons
+		icon = GFX
+		x = -1
+		y = 1
+		relative_position_id = AUS_landwehr_law_of_1869
+		prerequisite = { focus =  AUS_landwehr_law_of_1869 }
+		cost = 5
+		available = {
+		}
+		completion_reward = {
+			### something something cav
+		}
+	}
+
+	focus = {
+		id = AUS_mounted_rifles
+		icon = GFX
+		x = 3
+		y = 1
+		relative_position_id = AUS_landwehr_law_of_1869
+		prerequisite = { focus =  AUS_landstrum_law }
+		cost = 5
+		available = {
+		}
+		completion_reward = {
+			### unlocks mgs
+		}
+	}
+
+	focus = {
+		id = AUS_honved
+		icon = GFX
+		x = 5
+		y = 1
+		relative_position_id = AUS_modernized_austrian_military
+		prerequisite = { focus =  AUS_modernized_austrian_military }
+		cost = 5
+		bypass = {
+			has_completed_focus = AUS_modernized_austrian_military
+		}
+		available = {
+		}
+		completion_reward = {
+		
+		}
+	}
+
+	focus = {
+		id = AUS_act_xli
+		icon = GFX
+		x = 3
+		y = 2
+		relative_position_id = AUS_modernized_austrian_military
+		prerequisite = { focus =  AUS_honved }
+		cost = 5
+
+		available = {
+		}
+		completion_reward = {
+			
+		}
+	}
+	focus = {
+		id = AUS_war_ministry_centralization
+		icon = GFX
+		x = -1
+		y = 2
+		relative_position_id = AUS_modernized_austrian_military
+		prerequisite = { focus =  AUS_honved focus = AUS_landwehr }
+		mutually_exclusive = { focus = AUS_generalinspekteur_circle}
+		cost = 5
+
+		available = {
+		}
+		completion_reward = {
+			### KUHN
+		}
+	}
+
+	focus = {
+		id = AUS_defense_act
+		icon = GFX
+		x = -1
+		y = 3
+		relative_position_id = AUS_modernized_austrian_military
+		prerequisite = { focus =  AUS_war_ministry_centralization }
+		cost = 5
+
+		available = {
+		}
+		completion_reward = {
+			### dual army structure, lowered efficieny 
+		}
+	}
+
+	focus = {
+		id = AUS_generalinspekteur_circle
+		icon = GFX
+		x = 1
+		y = 2
+		relative_position_id = AUS_modernized_austrian_military
+		prerequisite = { focus =  AUS_honved focus = AUS_landwehr }
+		mutually_exclusive = { focus = AUS_war_ministry_centralization}
+		cost = 5
+
+		available = {
+		}
+		completion_reward = {
+			### ALBERT
+		}
+	}
+
+	focus = {
+		id = AUS_territoral_ministers
+		icon = GFX
+		x = 1
+		y = 3
+		relative_position_id = AUS_modernized_austrian_military
+		prerequisite = { focus =  AUS_generalinspekteur_circle }
+		cost = 5
+
+		available = {
+		}
+		completion_reward = {
+			### dual army structure, lowered efficieny 
+		}
+	}
+
+	focus = {
+		id = AUS_hungarian_artillery_question
+		icon = GFX
+		x = 5
+		y = 2
+		relative_position_id = AUS_modernized_austrian_military
+		prerequisite = { focus =  AUS_honved }
+		cost = 5
+
+		available = {
+		}
+		completion_reward = {
+			### gives and event
+		}
+	}
+	focus = {
+		id = AUS_arms_granted
+		icon = GFX
+		x = -1
+		y = 1
+		relative_position_id = AUS_hungarian_artillery_question
+		prerequisite = { focus =  AUS_hungarian_artillery_question }
+		mutually_exclusive = {
+			focus = AUS_hold_the_ban
+		}
+		cost = 5
+
+		available = {
+		}
+		completion_reward = {
+			### gives and event
+		}
+	}
+
+	focus = {
+		id = AUS_hold_the_ban
+		icon = GFX
+		x = 6
+		y = 3
+		relative_position_id = AUS_modernized_austrian_military
+		prerequisite = { focus =  AUS_hungarian_artillery_question }
+		mutually_exclusive = {
+			focus = AUS_arms_granted
+		}
+		cost = 5
+
+		available = {
+		}
+		completion_reward = {
+			### gives and event
+		}
+	}
+
+	focus = {
+		id = AUS_mobilization_protocal
+		icon = GFX
+		x = 7
+		y = 2
+		relative_position_id = AUS_modernized_austrian_military
+		prerequisite = { focus =  AUS_honved }
+		cost = 5
+
+		available = {
+		}
+		completion_reward = {
+			
+		}
+	}
+
 
 	##### ECONOMY
 
 	focus = {
 		id = AUS_rebuild_imperial_treasury
 		icon = GFX_focus_usa_reestablish_the_gold_standard
-		x = 11
+		x = 12
 		y = 0
 		relative_position_id = AUS_army_reforms_begin
 		cost = 5
@@ -2826,7 +3072,7 @@
 	focus = {
 		id = AUS_victory_over_prussia
 		icon = GFX_focus_AUS_heritage_of_an_empire
-		x = 50
+		x = 58
 		y = 6
 		#relative_position_id = AUS_rebuild_imperial_treasury
 		cost = 1
