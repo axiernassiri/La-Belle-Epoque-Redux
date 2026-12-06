@@ -1,6 +1,7 @@
 ﻿l_spanish:
  fpw_colonial_debuff: "Costo de mantenimiento colonial" #NT!
  fpw_tribal_state_modifier: "Estado tribal" #NT!
+ FPW_CANNOT_JUSTIFY_AGAINST_TRB: "§RNo se pueden justificar objetivos de guerra contra Naturaleza sin reclamar.§!"
   
  fpw_german_nationalism_modifier: "Nacionalismo alemán" #NT!
   

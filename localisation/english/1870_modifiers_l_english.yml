@@ -1,6 +1,7 @@
 ﻿l_english:
  fpw_colonial_debuff:0 "Colonial Maintenance Cost"
  fpw_tribal_state_modifier:0 "Tribal State"
+ FPW_CANNOT_JUSTIFY_AGAINST_TRB:0 "§RCannot justify war goals against Unclaimed Wilderness.§!"
 
  fpw_german_nationalism_modifier:0 "German Nationalism"
 

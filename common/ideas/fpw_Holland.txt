@@ -76,4 +76,30 @@ ideas = {
             picture = generic_agrarian_reform
         }
     }
+    hidden_ideas = {
+        willem_iii = {
+			allowed = {
+				original_tag = HOL
+			}
+			cancel = {
+                NOT = {
+					OR = {
+						has_government = fascism
+						has_government = democratic
+					}
+				}	
+            }
+			on_add = {
+                set_country_flag = fpw_secondary_leader_hol_willem_iii
+            }
+			
+			removal_cost = -1
+			
+			modifier = {
+				war_support_factor = 0.10
+				army_org_factor = 0.05
+				stability_factor = -0.05
+			}
+		}
+    }
 }

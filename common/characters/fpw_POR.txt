@@ -1,0 +1,15 @@
+characters = {
+	POR_joaquim_antonio_de_aguiar = {
+		name = "Joaquim António de Aguiar"
+		portraits = {
+			civilian = {
+				large = GFX_portrait_CHL_jose_joaquin_perez
+			}
+		}
+		country_leader = {
+			ideology = centrism
+			expire = "1956.1.1.1"
+			id = -1
+		}
+	}
+}

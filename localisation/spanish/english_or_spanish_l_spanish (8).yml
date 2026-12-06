@@ -35,9 +35,9 @@
  JAB_DEF: "El Emirato de Jabal Shammar" #NT!
  JAB_ADJ: "Shamari" #NT!
   
- TRB: ""
- TRB_DEF: ""
- TRB_ADJ: "Tribal" #NT!
+ TRB: "Naturaleza sin reclamar"
+ TRB_DEF: "Naturaleza sin reclamar"
+ TRB_ADJ: "Salvaje"
   
  BRU: "Ducado de Brunswick" #NT!
  BRU_DEF: "El ducado de Brunswick" #NT!

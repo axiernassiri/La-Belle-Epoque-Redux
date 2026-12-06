@@ -35,9 +35,9 @@
  JAB_DEF:1 "the Emirate of Jabal Shammar"
  JAB_ADJ:0 "Shammari"
 
- TRB:1 ""
- TRB_DEF:1 "Unclaimed Territory"
- TRB_ADJ:0 "Tribal"
+ TRB:1 "Unclaimed Wilderness"
+ TRB_DEF:1 "Unclaimed Wilderness"
+ TRB_ADJ:0 "Wilderness"
 
  BRU:0 "Duchy of Brunswick"
  BRU_DEF:1 "the Duchy of Brunswick"

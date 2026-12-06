@@ -1,6 +1,7 @@
 ﻿l_simp_chinese:
  fpw_colonial_debuff:0 "殖民地维护费"
  fpw_tribal_state_modifier:0 "部族国家"
+ FPW_CANNOT_JUSTIFY_AGAINST_TRB:0 "§R无法对无主荒野正当化战争目标。§!"
  fpw_schutz_und_trutz_budniss:0 "攻守同盟"
  fpw_france_prussia_modifier:0 "普法友谊"
  fpw_AUS_loser_of_the_brotherswar:0 "阋墙战争之殇"

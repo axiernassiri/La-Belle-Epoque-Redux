@@ -87,6 +87,10 @@ set_popularities = {
 	communism = 4
 }
 
+add_ideas = {
+	willem_iii
+}
+
 set_convoys = 150
 set_stability = 0.75
 

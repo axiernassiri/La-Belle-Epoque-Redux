@@ -64,8 +64,8 @@
  SPR_austrian_subject:0 "Kingdom of Habsburg Spain"
  SPR_austrian_subject_DEF:0 "the Kingdom of Habsburg Spain"
 
- POR_neutrality:0 "Kingdom of Habsburg Portugal"
- POR_neutrality_DEF:0 "the Kingdom of Habsburg Portugal"
+ POR_neutrality:0 "Kingdom of Portugal"
+ POR_neutrality_DEF:0 "the Kingdom of Portugal"
 
  SPR_iberian_union:0 "Iberian Union"
  SPR_iberian_union_DEF:0 "the Iberian Union"

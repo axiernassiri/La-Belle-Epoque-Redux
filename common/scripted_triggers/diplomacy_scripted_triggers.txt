@@ -442,6 +442,17 @@ DIPLOMACY_REQUEST_LICENSED_PRODUCTION_ENABLE_TRIGGER = {
 DIPLOMACY_GENERATE_WARGOAL_ENABLE_TRIGGER = {
 	if = {
 		limit = {
+			FROM = {
+				original_tag = TRB
+			}
+		}
+		custom_trigger_tooltip = {
+			tooltip = FPW_CANNOT_JUSTIFY_AGAINST_TRB
+			always = no
+		}
+	}
+	if = {
+		limit = {
 			has_game_rule = {
 				rule = allow_wargoals
 				option = ALWAYS_FREE

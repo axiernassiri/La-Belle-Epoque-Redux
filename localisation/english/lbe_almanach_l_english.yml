@@ -53,16 +53,16 @@
  LBE_ALMANACH_SITU_USA_1866:0 "The war is over. Lee surrendered at Appomattox last April, and the Thirteenth Amendment ended slavery in December. Five days after Appomattox, Lincoln was shot at Ford's Theatre.\n\nAndrew Johnson, a Tennessee Democrat who stayed loyal to the Union, now has to put the country back together, and he and the Republicans in Congress cannot agree on how. Out west, the railroads are pushing across the plains. Down south, French soldiers keep an emperor on the throne of Mexico, and Washington has made it very clear it does not approve."
 
  LBE_ALMANACH_PATHS_GENERIC:0 "Your focus tree has the details. Have a look before you unpause."
- LBE_ALMANACH_PATHS_PRS:0 "• Unite Germany without Austria, or with it\n• Look for friends in Petersburg and Vienna, in London, or in Florence"
- LBE_ALMANACH_PATHS_AUS:0 "• Keep the crown lands happy, or tighten Vienna's grip\n• Stay a multinational empire, or strike a deal with Hungary\n• Go to war with the Turks, or carve out protectorates in the Balkans"
- LBE_ALMANACH_PATHS_FRA:0 "• Liberalise the Empire, or back one of the Bonapartist factions\n• Bring back the Continental System, or chase the old glory of France"
- LBE_ALMANACH_PATHS_ENG:0 "• A Conservative government, or rule by Order in Council\n• Stand by the Queen's cabinet, or work against it\n• Go looking for new colonies"
- LBE_ALMANACH_PATHS_SOV:0 "• Reform the empire under the Tsar, all the way to a constitution\n• Or plot against him"
- LBE_ALMANACH_PATHS_TUR:0 "• Back the conservatives, or the constitutionalists\n• Keep Abdülaziz on the throne, or get rid of him\n• Turn to Europe, or try to stand on your own feet economically"
- LBE_ALMANACH_PATHS_JAP:0 "• Stand by the shogunate, or turn against the Shogun\n• Reform by charter oath, or stick with the old ways"
- LBE_ALMANACH_PATHS_PAP:0 "• Hold to Catholic tradition, make a secret pact with the Habsburgs, or come to terms with Italy\n• All power to the Pope, or let laymen run the state"
- LBE_ALMANACH_PATHS_ITA:0 "• Finish the Risorgimento with Prussia, with France, or on your own\n• Or throw out the crown and go socialist"
- LBE_ALMANACH_PATHS_AFG:0 "• Stand up to Russia, or pick a fight with the British\n• A Barakzai dynasty, or a state with political parties\n• Diplomacy or the army, reform or militarism\n• Build a modern economy, or stick to farming"
+ LBE_ALMANACH_PATHS_PRS:0 "- Unite Germany without Austria, or with it\n- Look for friends in Petersburg and Vienna, in London, or in Florence"
+ LBE_ALMANACH_PATHS_AUS:0 "- Keep the crown lands happy, or tighten Vienna's grip\n- Stay a multinational empire, or strike a deal with Hungary\n- Go to war with the Turks, or carve out protectorates in the Balkans"
+ LBE_ALMANACH_PATHS_FRA:0 "- Liberalise the Empire, or back one of the Bonapartist factions\n- Bring back the Continental System, or chase the old glory of France"
+ LBE_ALMANACH_PATHS_ENG:0 "- A Conservative government, or rule by Order in Council\n- Stand by the Queen's cabinet, or work against it\n- Go looking for new colonies"
+ LBE_ALMANACH_PATHS_SOV:0 "- Reform the empire under the Tsar, all the way to a constitution\n- Or plot against him"
+ LBE_ALMANACH_PATHS_TUR:0 "- Back the conservatives, or the constitutionalists\n- Keep Abdülaziz on the throne, or get rid of him\n- Turn to Europe, or try to stand on your own feet economically"
+ LBE_ALMANACH_PATHS_JAP:0 "- Stand by the shogunate, or turn against the Shogun\n- Reform by charter oath, or stick with the old ways"
+ LBE_ALMANACH_PATHS_PAP:0 "- Hold to Catholic tradition, make a secret pact with the Habsburgs, or come to terms with Italy\n- All power to the Pope, or let laymen run the state"
+ LBE_ALMANACH_PATHS_ITA:0 "- Finish the Risorgimento with Prussia, with France, or on your own\n- Or throw out the crown and go socialist"
+ LBE_ALMANACH_PATHS_AFG:0 "- Stand up to Russia, or pick a fight with the British\n- A Barakzai dynasty, or a state with political parties\n- Diplomacy or the army, reform or militarism\n- Build a modern economy, or stick to farming"
 
  ###########################################################################
  # The World
