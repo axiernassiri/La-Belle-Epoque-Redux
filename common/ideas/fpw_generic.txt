@@ -141,7 +141,7 @@ ideas = {
 
 			removal_cost = -1
 
-			picture = generic_internationalism
+			picture = generic_vanguard_revolution
 			
 			modifier = {
 				war_support_factor = 0.10

@@ -27,11 +27,11 @@ spriteTypes = {
 	### generic equipment archetypes ###
 	# supply waggons #
 	SpriteType = {
-		name = "GFX_fpw_supply_waggon_medium"
+		name = "GFX_fpw_supply_wagon_medium"
 		texturefile = "gfx/interface/technologies/supply_waggons/fpw_supply_waggon_0.dds"
 	}
 	SpriteType = {
-		name = "GFX_fpw_improved_supply_waggon_medium"
+		name = "GFX_fpw_improved_supply_wagon_medium"
 		texturefile = "gfx/interface/technologies/supply_waggons/fpw_supply_waggon_1.dds"
 	}
 

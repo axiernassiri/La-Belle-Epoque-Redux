@@ -65,6 +65,8 @@
  extra_tech_slot_desc:0 "Our industrial expansion and other recent advances might allow us to conduct more R&D in parallel."
  extra_tech_slot_2:0 "Extra Research Slot II"
  extra_tech_slot_2_desc:0 "The rapid industrialization of our nation has opened up new opportunities in R&D that we should pursue."
+ electronics_effort:0 "Electronics Effort"
+ electronics_effort_desc:0 ""
 
 
  political_effort:0 "Political Effort"
@@ -163,7 +165,6 @@
  generic_national_security:0 "National Security"
  generic_defensive_militia:0 "National Militia"
  generic_manifest_destiny:0 "Manifest Destiny"
-
  fpw_generic.5.t:0 "[FROM.GetFlag] [FROM.GetName] wishes to join our Confederation"
 
  generic_authoritarian_revolution_tt:0 "The §RAuthoritarians§! will launch a coup if this focus is completed while their support is above §Y30%§!"
