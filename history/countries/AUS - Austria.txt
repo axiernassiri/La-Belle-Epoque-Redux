@@ -112,6 +112,7 @@ add_ideas = {
 	AUS_galicia_hostile
 	AUS_illyria_neutral
 	AUS_balkans_irrelevant
+	AUS_landwehr_unpopular
 }
 
 recruit_character = AUS_franz_joseph_I

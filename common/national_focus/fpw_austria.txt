@@ -16,8 +16,8 @@
 
 	focus = {
 		id = AUS_austria_in_despair
-		icon = GFX_AUS_austria_in_despair_shine
-		x = 8
+		icon = GFX_AUS_austria_in_despair
+		x = 7
 		y = 0
 		cost = 2
 
@@ -33,6 +33,7 @@
 
 	focus = {
 		id = AUS_shadow_of_frankfurt
+		icon = GFX_goal_generic_political_pressure
 		x = -1
 		y = 1
 		relative_position_id = AUS_austria_in_despair
@@ -52,6 +53,7 @@
 
 	focus = {
 		id = AUS_strengthen_central_power
+		icon = GFX_focus_generic_improve_the_administration
 		x = -2
 		y = 1
 		relative_position_id = AUS_shadow_of_frankfurt
@@ -87,6 +89,7 @@
 
 	focus = {
 		id = AUS_appease_the_lands
+		icon = GFX_goal_generic_national_unity
 		x = 0
 		y = 1
 		relative_position_id = AUS_shadow_of_frankfurt
@@ -122,6 +125,7 @@
 
 	focus = {
 		id = AUS_status_of_confed
+		icon = GFX_AUS_influence_germany
 		x = 1
 		y = 1
 		relative_position_id = AUS_austria_in_despair
@@ -153,6 +157,7 @@
 
 	focus = {
 		id = AUS_outmaneuver_prussia
+		icon = GFX_goal_generic_forceful_treaty
 		x = 0
 		y = 1
 		relative_position_id = AUS_status_of_confed
@@ -221,6 +226,7 @@
 
 	focus = {
 		id = AUS_prussian_front
+		icon = GFX_focus_attack_prussia
 		x = -1
 		y = 1
 		relative_position_id = AUS_holstein_crisis
@@ -252,6 +258,7 @@
 
 	focus = {
 		id = AUS_study_prussian_tech
+		icon = GFX_goal_generic_small_arms
 		x = 0
 		y = 1
 		relative_position_id = AUS_prussian_front
@@ -321,6 +328,7 @@
 
 	focus = {
 		id = AUS_italian_front
+		icon = GFX_focus_attack_italy
 		x = 1
 		y = 1
 		relative_position_id = AUS_holstein_crisis
@@ -352,6 +360,7 @@
 
 	focus = {
 		id = AUS_fortify_south_tyrol
+		icon = GFX_focus_generic_mountain_fortification
 		x = 0
 		y = 1
 		relative_position_id = AUS_italian_front
@@ -400,6 +409,7 @@
 
 	focus = {
 		id = AUS_utilize_our_navy
+		icon = GFX_focus_generic_adriatic_sea_focus
 		x = 2
 		y = 1
 		relative_position_id = AUS_italian_front
@@ -435,6 +445,7 @@
 
 	focus = {
 		id = AUS_peace_of_prague
+		icon = GFX_focus_generic_treaty
 		x = 0
 		y = 1
 		relative_position_id = AUS_study_prussian_tech
@@ -471,6 +482,7 @@
 
 	focus = {
 		id = AUS_peace_of_vienna
+		icon = GFX_focus_generic_diplomatic_treaty
 		x = 0
 		y = 1
 		relative_position_id = AUS_fortify_south_tyrol
@@ -509,7 +521,7 @@
 	focus = {
 		id = AUS_great_humiliation
 		icon = GFX_focus_CZE_german_puppet
-		x = 10
+		x = 7
 		y = 0
 		relative_position_id = AUS_austria_in_despair
 		#prerequisite = { focus = AUS_peace_of_vienna }
@@ -530,32 +542,12 @@
 	}
 	
 	focus = {
-		id = AUS_reform_the_army
-		icon = GFX_focus_generic_army_doctrines_2
-		x = -2
-		y = 1
-		relative_position_id = AUS_great_humiliation
-		prerequisite = { focus = AUS_great_humiliation }
-		cost = 5
-		available = {
-			
-		}
-		completion_reward = {
-			army_experience = 50
-			add_doctrine_cost_reduction = {
-				cost_reduction = 0.5
-				uses = 1
-				category = land_doctrine
-			}
-		}
-	}
-	focus = {
 		id = AUS_military_crackdowns
 		icon = GFX_focus_generic_army_doctrines_2
 		x = 0
-		y = 2
-		relative_position_id = AUS_reform_the_army
-		prerequisite = { focus = AUS_reform_the_army }
+		y = 1
+		relative_position_id = AUS_great_humiliation
+		prerequisite = { focus = AUS_great_humiliation }
 		cost = 2
 		available = {
 			
@@ -566,28 +558,14 @@
 		}
 	}
 	
-	focus = {
-		id = AUS_prepare_for_whats_coming
-		icon = GFX_goal_generic_dangerous_deal
-		x = 2
-		y = 1
-		relative_position_id = AUS_great_humiliation
-		prerequisite = { focus = AUS_great_humiliation }
-		cost = 5
-		available = {
-			
-		}
-		completion_reward = {
-			add_stability = 0.05
-		}
-	}
+
 	focus = {
 		id = AUS_trouble_in_hungary
 		icon = GFX_focus_HUN_a_revolutionary_greater_hungary
 		x = -1
 		y = 1
-		relative_position_id = AUS_prepare_for_whats_coming
-		prerequisite = { focus = AUS_prepare_for_whats_coming }
+		relative_position_id = AUS_military_crackdowns
+		prerequisite = { focus = AUS_military_crackdowns }
 		cost = 3
 		available = {
 			has_country_flag = hungarian_protests
@@ -603,8 +581,8 @@
 		icon = GFX_focus_generic_spur_communist_revolutions
 		x = 1
 		y = 1
-		relative_position_id = AUS_prepare_for_whats_coming
-		prerequisite = { focus = AUS_prepare_for_whats_coming }
+		relative_position_id = AUS_military_crackdowns
+		prerequisite = { focus = AUS_military_crackdowns }
 		cost = 5
 		available = {
 			has_country_flag = slavic_revolts
@@ -636,10 +614,9 @@
 	focus = {
 		id = AUS_setting_a_new_course
 		icon = GFX_focus_generic_support_the_left_right
-		x = -2
+		x = 0
 		y = 1
 		relative_position_id = AUS_push_for_reforms
-		prerequisite = { focus = AUS_military_crackdowns }
 		prerequisite = { focus = AUS_push_for_reforms }
 		cost = 5
 		available = {
@@ -654,7 +631,7 @@
 	focus = {
 		id = AUS_appease_hungary
 		icon = GFX_focus_generic_befriend_hungary
-		x = -2
+		x = 0
 		y = 2
 		relative_position_id = AUS_push_for_reforms
 		prerequisite = { focus = AUS_setting_a_new_course }
@@ -701,22 +678,7 @@
 			show_ideas_tooltip = gyula_andrassy
 		}
 	}
-	focus = {
-		id = AUS_uneasy_compromise
-		#icon = 
-		x = 0
-		y = 1
-		relative_position_id = AUS_the_ausgleich
-		prerequisite = { focus = AUS_the_ausgleich }
-		cost = 5
-		available = {
-			
-		}
-		completion_reward = {
-			add_stability = 0.05
-			add_war_support = 0.15
-		}
-	}
+
 	focus = {
 		id = AUS_crown_of_hungary
 		icon = GFX_focus_hun_elect_a_king
@@ -760,7 +722,7 @@
 	focus = {
 		id = AUS_common_minstries
 		icon = GFX_focus_generic_improve_the_administration
-		x = -3
+		x = -1
 		y = 1
 		relative_position_id = AUS_december_constition
 		prerequisite = { focus = AUS_december_constition }
@@ -776,27 +738,9 @@
 	}
 
 	focus = {
-		id = AUS_common_army
-		icon = GFX_focus_generic_diverse_army
-		x = 3
-		y = 1
-		relative_position_id = AUS_december_constition
-		prerequisite = { focus = AUS_december_constition }
-		cost = 2
-		available = {
-			has_political_power > 50
-		}
-		completion_reward = {
-			add_political_power = -50
-			army_experience = 25
-			add_stability = 0.025
-		}
-	}
-
-	focus = {
 		id = AUS_strength_the_reichsrat
 		icon = GFX_focus_AFG_parliamentary_democracy
-		x = 0
+		x = 1
 		y = 1
 		relative_position_id = AUS_december_constition
 		prerequisite = { focus = AUS_december_constition }
@@ -819,7 +763,6 @@
 		y = 2
 		relative_position_id = AUS_december_constition
 		prerequisite = { focus = AUS_strength_the_reichsrat }
-		prerequisite = { focus = AUS_common_army }
 		prerequisite = { focus = AUS_common_minstries }
 		cost = 5
 		available = {
@@ -835,7 +778,7 @@
 	### Intelegence Agency
 	focus = {
 		id = AUS_establish_the_evidenzbureau
-		icon = GFX_
+		icon = GFX_focus_AUS_the_evidenzburo
 		x = 7
 		y = 2
 		relative_position_id = AUS_the_duel_monarchy
@@ -868,40 +811,6 @@
 		completion_reward = {
 			### unlocks ability to gain trust and increase attitude with the illyrians
 			custom_effect_tooltip = AUS_populations_of_emp_illyria_tt
-		}
-	}
-
-	focus = {
-		id = AUS_demand_consessions_from_china
-		icon = GFX_focus_generic_balkan_diplomacy
-		x = -3
-		y = 1
-		relative_position_id = AUS_the_duel_monarchy
-		prerequisite = { focus = AUS_the_duel_monarchy }
-		cost = 5
-		available = {
-		}
-		completion_reward = {
-			# gives event to China demanding tianjin
-		}
-	}
-
-	focus = {
-		id = AUS_austrian_colonial_ventures
-		icon = GFX_focus_generic_balkan_diplomacy
-		x = 0
-		y = 1
-		relative_position_id = AUS_demand_consessions_from_china
-		prerequisite = { focus = AUS_demand_consessions_from_china }
-		cost = 5
-		available = {
-		}
-		completion_reward = {
-			add_tech_bonus = {
-				bonus = 0.20
-				uses = 3
-				category = colonial
-			}
 		}
 	}
 
@@ -970,7 +879,7 @@
 	# Congress of Berlin: diplomatic settlement
 	focus = {
 		id = AUS_bosnian_administration
-		icon = GFX_
+		icon = GFX_AUS_occupy_bosnia
 		x = -1
 		y = 1
 		relative_position_id = AUS_diplomatic_victory
@@ -997,7 +906,7 @@
 
 	focus = {
 		id = AUS_danube_adriatic_railway
-		#icon = 
+		icon = GFX_focus_generic_railroad
 		x = -2
 		y = 2
 		relative_position_id = AUS_bosnian_administration
@@ -1033,7 +942,7 @@
 		id = AUS_south_slav_compromise
 		icon = GFX_focus_generic_diverse_army
 		x = 1
-		y = 1
+		y = 3
 		relative_position_id = AUS_bosnian_administration
 		prerequisite = { focus = AUS_bosnian_administration }
 		cost = 5
@@ -1042,24 +951,6 @@
 		completion_reward = {
 			add_stability = 0.05
 			AUS_increse_illyrian_attitude_effect = yes
-		}
-	}
-
-	focus = {
-		id = AUS_danubian_settlement
-		icon = GFX_focus_AUS_the_danubian_federation
-		x = 1
-		y = 3
-		relative_position_id = AUS_bosnian_administration
-		prerequisite = { focus = AUS_danube_adriatic_railway }
-		prerequisite = { focus = AUS_south_slav_compromise }
-		cost = 5
-		available = {
-		}
-		completion_reward = {
-			add_political_power = 50
-			add_stability = 0.10
-			add_war_support = 0.05
 		}
 	}
 
@@ -1086,7 +977,7 @@
 
 	focus = {
 		id = AUS_secure_the_sanjak
-		#icon = 
+		icon = GFX_goal_generic_more_territorial_claims
 		x = 0
 		y = 2
 		relative_position_id = AUS_war_against_the_ottomans
@@ -1215,11 +1106,11 @@
 
 	focus = {
 		id = AUS_illyrian_integration
-		icon = GFX
+		icon = GFX_AUS_west_balkan
 		x = -1
 		y = 1
 		relative_position_id = AUS_balkan_protectorates
-		prerequisite = { focus = AUS_balkan_protectorates focus = AUS_balkan_annexation focus = AUS_danubian_settlement}
+		prerequisite = { focus = AUS_balkan_protectorates focus = AUS_balkan_annexation focus = AUS_south_slav_compromise}
 		cost = 5
 		available = {
 			
@@ -1263,7 +1154,7 @@
 
 	focus = {
 		id = AUS_expand_austrian_citizenship_into_balkans
-		icon = GFX
+		icon = GFX_focus_generic_balkans_focus
 		x = -1
 		y = 2
 		relative_position_id = AUS_balkan_protectorates
@@ -1295,7 +1186,7 @@
 		available = {
 		}
 		completion_reward = {
-			
+			add_war_support = 0.05
 		}
 	}
 
@@ -1770,7 +1661,7 @@
 
 	focus = {
 		id = AUS_reclaim_rome
-		#icon = GFX_focus_generic_the_council_of_europe
+		icon = GFX_focus_generic_vatican_state
 		x = 0
 		y = 1
 		relative_position_id = AUS_restitutio_romae
@@ -1793,7 +1684,7 @@
 
 	focus = {
 		id = AUS_imperial_glory
-		#icon = GFX_focus_generic_the_council_of_europe
+		icon = GFX_focus_AUS_proclaim_austrian_empire
 		x = -2
 		y = 1
 		relative_position_id = AUS_reclaim_rome
@@ -1809,7 +1700,7 @@
 
 	focus = {
 		id = AUS_destroy_prussia
-		#icon = GFX_focus_generic_the_council_of_europe
+		icon = GFX_focus_generic_annex_country
 		x = 0
 		y = 1
 		relative_position_id = AUS_reclaim_rome
@@ -1833,7 +1724,7 @@
 
 	focus = {
 		id = AUS_humble_france
-		#icon = GFX_focus_generic_the_council_of_europe
+		icon = GFX_focus_attack_france
 		x = 2
 		y = 1
 		relative_position_id = AUS_reclaim_rome
@@ -1857,7 +1748,7 @@
 
 	focus = {
 		id = AUS_scandivian_membership
-		#icon = GFX_focus_generic_the_council_of_europe
+		icon = GFX_focus_generic_scandinavian_alliance
 		x = 0
 		y = 1
 		relative_position_id = AUS_destroy_prussia
@@ -1882,7 +1773,7 @@
 
 	focus = {
 		id = AUS_habsburg_sea
-		#icon = GFX_focus_generic_the_council_of_europe
+		icon = GFX_focus_generic_mediterranean_sea_focus
 		x = 7
 		y = 1
 		relative_position_id = AUS_restitutio_romae
@@ -2001,7 +1892,7 @@
 
 	focus = {
 		id = AUS_moravian_arms_factories
-		#icon = GFX_focus_generic_the_council_of_europe
+		icon = GFX_goal_generic_construct_mil_factory
 		x = 1
 		y = 1
 		relative_position_id = AUS_the_fundamental_articles
@@ -2243,39 +2134,19 @@
 	focus = {
 		id = AUS_army_reforms_begin
 		icon = GFX_focus_generic_advanced_military_studies
-		x = 10
+		x = 32
 		y = 0
-		relative_position_id = AUS_great_humiliation
 		cost = 5
 		available = {
-			OR = {
-				has_completed_focus = AUS_victory_over_prussia
-				has_completed_focus = AUS_reform_the_army
-			}
 		}
 		completion_reward = {
 			army_experience = 25
 		}
 	}
 
-	focus = {
-		id = AUS_modernize_military_command
-		icon = GFX_focus_PRC_invite_soviet_general
-		x = 2
-		y = 1
-		relative_position_id = AUS_army_reforms_begin
-		prerequisite = { focus =  AUS_army_reforms_begin }
-		cost = 10
-		available = {
-		}
-		completion_reward = {
-			add_command_power = 50
-			add_ideas = fpw_modernized_military_command
-		}
-	}
 
 	focus = {
-		id = AUS_military_studies
+		id = AUS_lessons_from_konigratz
 		icon = GFX_focus_AUS_legitimistische_studentenverbindung
 		x = 3
 		y = 2
@@ -2298,8 +2169,8 @@
 		icon = GFX_goal_generic_army_doctrines
 		x = 0
 		y = 1
-		relative_position_id = AUS_military_studies
-		prerequisite = { focus =  AUS_military_studies }
+		relative_position_id = AUS_lessons_from_konigratz
+		prerequisite = { focus =  AUS_lessons_from_konigratz }
 		cost = 5
 		available = {
 		}
@@ -2343,11 +2214,10 @@
 	focus = {
 		id = AUS_for_the_emporer
 		icon = GFX_focus_AUS_bring_back_the_habsburg_rule
-		x = -1
+		x = 1
 		y = 1
-		relative_position_id = AUS_modernize_military_command
+		relative_position_id = AUS_apline_warefare
 		prerequisite = { focus = AUS_apline_warefare }
-		prerequisite = { focus =  AUS_modernize_military_command }
 		cost = 10
 		available = {
 		}
@@ -2369,7 +2239,7 @@
 	focus = {
 		id = AUS_apline_warefare
 		icon = GFX_focus_GRE_a_land_of_mountains
-		x = -1
+		x = 0
 		y = 1
 		relative_position_id = AUS_army_reforms_begin
 		prerequisite = { focus =  AUS_army_reforms_begin }
@@ -2413,7 +2283,7 @@
 
 	focus = {
 		id = AUS_unified_military
-		#icon = GFX_focus_generic_advanced_military_studies
+		icon = GFX_focus_generic_combined_arms
 		x = 1
 		y = 1
 		relative_position_id = AUS_lessons_from_italian_front
@@ -2514,7 +2384,7 @@
 
 	focus = {
 		id = AUS_modernized_austrian_military
-		#icon = GFX_focus_generic_advanced_military_studies
+		icon = GFX_focus_AUS_osterreichische_bundesheer
 		x = -2
 		y = 1
 		relative_position_id = AUS_traditional_ways
@@ -2531,13 +2401,281 @@
 		}
 	}
 
+	focus = {
+		id = AUS_landwehr
+		icon = GFX
+		x = -5
+		y = 1
+		relative_position_id = AUS_modernized_austrian_military
+		prerequisite = { focus =  AUS_modernized_austrian_military }
+		cost = 5
+		bypass = {
+			has_completed_focus = AUS_modernized_austrian_military
+		}
+		available = {
+		}
+		completion_reward = {
+		
+		}
+	}
+
+	focus = {
+		id = AUS_landwehr_law_of_1869
+		icon = GFX
+		x = -1
+		y = 1
+		relative_position_id = AUS_landwehr
+		prerequisite = { focus =  AUS_landwehr }
+		cost = 5
+		available = {
+		}
+		completion_reward = {
+			remove_ideas = AUS_landwehr_unpopular
+			add_political_power = 100
+		}
+	}
+
+	focus = {
+		id = AUS_landstrum_law
+		icon = GFX
+		x = 1
+		y = 1
+		relative_position_id = AUS_landwehr
+		prerequisite = { focus =  AUS_landwehr }
+		cost = 5
+		available = {
+		}
+		completion_reward = {
+			### add a conscription idea
+		}
+	}
+
+	focus = {
+		id = AUS_franz_joseph_academy_reform
+		icon = GFX
+		x = 1
+		y = 1
+		relative_position_id = AUS_landwehr_law_of_1869
+		prerequisite = { focus =  AUS_landwehr_law_of_1869 }
+		prerequisite = { focus =  AUS_landstrum_law }
+		cost = 5
+		available = {
+		}
+		completion_reward = {
+			add_ideas = fpw_modernized_military_command
+		}
+	}
+
+	focus = {
+		id = AUS_landwehr_calavlry_squadrons
+		icon = GFX
+		x = -1
+		y = 1
+		relative_position_id = AUS_landwehr_law_of_1869
+		prerequisite = { focus =  AUS_landwehr_law_of_1869 }
+		cost = 5
+		available = {
+		}
+		completion_reward = {
+			### something something cav
+		}
+	}
+
+	focus = {
+		id = AUS_mounted_rifles
+		icon = GFX
+		x = 3
+		y = 1
+		relative_position_id = AUS_landwehr_law_of_1869
+		prerequisite = { focus =  AUS_landstrum_law }
+		cost = 5
+		available = {
+		}
+		completion_reward = {
+			### unlocks mgs
+		}
+	}
+
+	focus = {
+		id = AUS_honved
+		icon = GFX
+		x = 5
+		y = 1
+		relative_position_id = AUS_modernized_austrian_military
+		prerequisite = { focus =  AUS_modernized_austrian_military }
+		cost = 5
+		bypass = {
+			has_completed_focus = AUS_modernized_austrian_military
+		}
+		available = {
+		}
+		completion_reward = {
+		
+		}
+	}
+
+	focus = {
+		id = AUS_act_xli
+		icon = GFX
+		x = 3
+		y = 2
+		relative_position_id = AUS_modernized_austrian_military
+		prerequisite = { focus =  AUS_honved }
+		cost = 5
+
+		available = {
+		}
+		completion_reward = {
+			
+		}
+	}
+	focus = {
+		id = AUS_war_ministry_centralization
+		icon = GFX
+		x = -1
+		y = 2
+		relative_position_id = AUS_modernized_austrian_military
+		prerequisite = { focus =  AUS_honved focus = AUS_landwehr }
+		mutually_exclusive = { focus = AUS_generalinspekteur_circle}
+		cost = 5
+
+		available = {
+		}
+		completion_reward = {
+			### KUHN
+		}
+	}
+
+	focus = {
+		id = AUS_defense_act
+		icon = GFX
+		x = -1
+		y = 3
+		relative_position_id = AUS_modernized_austrian_military
+		prerequisite = { focus =  AUS_war_ministry_centralization }
+		prerequisite = { focus =  AUS_landstrum_law }
+		prerequisite = { focus =  AUS_hungarian_artillery_question }
+
+		cost = 5
+
+		available = {
+		}
+		completion_reward = {
+			### dual army structure, lowered efficieny 
+		}
+	}
+
+	focus = {
+		id = AUS_generalinspekteur_circle
+		icon = GFX
+		x = 1
+		y = 2
+		relative_position_id = AUS_modernized_austrian_military
+		prerequisite = { focus =  AUS_honved focus = AUS_landwehr }
+		mutually_exclusive = { focus = AUS_war_ministry_centralization}
+		cost = 5
+
+		available = {
+		}
+		completion_reward = {
+			### ALBERT
+		}
+	}
+
+	focus = {
+		id = AUS_territoral_ministers
+		icon = GFX
+		x = 1
+		y = 3
+		relative_position_id = AUS_modernized_austrian_military
+		prerequisite = { focus =  AUS_generalinspekteur_circle }
+		prerequisite = { focus =  AUS_landstrum_law }
+		prerequisite = { focus =  AUS_hungarian_artillery_question }
+		cost = 5
+
+		available = {
+		}
+		completion_reward = {
+			### dual army structure, lowered efficieny 
+		}
+	}
+
+	focus = {
+		id = AUS_hungarian_artillery_question
+		icon = GFX
+		x = 5
+		y = 2
+		relative_position_id = AUS_modernized_austrian_military
+		prerequisite = { focus =  AUS_honved }
+		cost = 5
+
+		available = {
+		}
+		completion_reward = {
+			### gives and event
+		}
+	}
+	focus = {
+		id = AUS_arms_granted
+		icon = GFX
+		x = -1
+		y = 1
+		relative_position_id = AUS_hungarian_artillery_question
+		prerequisite = { focus =  AUS_hungarian_artillery_question }
+		mutually_exclusive = {
+			focus = AUS_hold_the_ban
+		}
+		cost = 5
+
+		available = {
+		}
+		completion_reward = {
+			### gives and event
+		}
+	}
+
+	focus = {
+		id = AUS_hold_the_ban
+		icon = GFX
+		x = 6
+		y = 3
+		relative_position_id = AUS_modernized_austrian_military
+		prerequisite = { focus =  AUS_hungarian_artillery_question }
+		mutually_exclusive = {
+			focus = AUS_arms_granted
+		}
+		cost = 5
+
+		available = {
+		}
+		completion_reward = {
+			### gives and event
+		}
+	}
+
+	focus = {
+		id = AUS_mobilization_protocal
+		icon = GFX
+		x = 7
+		y = 2
+		relative_position_id = AUS_modernized_austrian_military
+		prerequisite = { focus =  AUS_honved }
+		cost = 5
+
+		available = {
+		}
+		completion_reward = {
+			
+		}
+	}
+
 
 	##### ECONOMY
 
 	focus = {
 		id = AUS_rebuild_imperial_treasury
 		icon = GFX_focus_usa_reestablish_the_gold_standard
-		x = 11
+		x = 12
 		y = 0
 		relative_position_id = AUS_army_reforms_begin
 		cost = 5
@@ -2678,7 +2816,7 @@
 
 	focus = {
 		id = AUS_encourage_private_entreprise
-		icon = GFX
+		icon = GFX_focus_generic_industrialists
 		x = -3
 		y = 2
 		relative_position_id = AUS_rebuild_imperial_treasury
@@ -2709,7 +2847,7 @@
 
 	focus = {
 		id = AUS_stabilize_the_economy
-		icon = GFX
+		icon = GFX_focus_generic_economic_recovery
 		x = -5
 		y = 3
 		relative_position_id = AUS_rebuild_imperial_treasury
@@ -2727,7 +2865,7 @@
 
 	focus = {
 		id = AUS_salzburg_tungsten_mine
-		icon = GFX
+		icon = GFX_focus_generic_tungsten
 		x = -3
 		y = 3
 		relative_position_id = AUS_rebuild_imperial_treasury
@@ -2938,8 +3076,8 @@
 
 	focus = {
 		id = AUS_victory_over_prussia
-		#icon = GFX_focus_generic_coal_mining
-		x = 50
+		icon = GFX_focus_AUS_heritage_of_an_empire
+		x = 58
 		y = 6
 		#relative_position_id = AUS_rebuild_imperial_treasury
 		cost = 1
@@ -2959,7 +3097,7 @@
 	### ALT HIST GERMAN AFFAIRS
 	focus = {
 		id = AUS_reorganize_south_germany
-		#icon = GFX_focus_generic_coal_mining
+		icon = GFX_focus_GER_mitteleuropa
 		x = 0
 		y = 1
 		relative_position_id = AUS_victory_over_prussia
@@ -2979,7 +3117,7 @@
 
 	focus = {
 		id = AUS_demand_saxon_integration_into_the_german_confederation
-		#icon = GFX_focus_generic_coal_mining
+		icon = GFX_goal_generic_territory_or_war
 		x = -4
 		y = 1
 		relative_position_id = AUS_reorganize_south_germany
@@ -2998,7 +3136,7 @@
 
 	focus = {
 		id = AUS_instigate_rhineland_strikes
-		#icon = GFX_focus_generic_coal_mining
+		icon = GFX_focus_GER_remilitarize_the_rhineland
 		x = 0
 		y = 1
 		relative_position_id = AUS_reorganize_south_germany
@@ -3016,7 +3154,7 @@
 
 	focus = {
 		id = AUS_strong_arm_prussia
-		#icon = GFX_focus_generic_coal_mining
+		icon = GFX_goal_generic_demand_territory
 		x = 0
 		y = 1
 		relative_position_id = AUS_instigate_rhineland_strikes
@@ -3036,7 +3174,7 @@
 
 	focus = {
 		id = AUS_promise_holstein_for_membership
-		#icon = GFX_focus_generic_coal_mining
+		icon = GFX_focus_generic_befriend_denmark
 		x = -1
 		y = 1
 		relative_position_id = AUS_demand_saxon_integration_into_the_german_confederation
@@ -3057,7 +3195,7 @@
 
 	focus = {
 		id = AUS_invite_swisterland
-		#icon = GFX_focus_generic_coal_mining
+		icon = GFX_focus_generic_befriend_switzerland
 		x = 2
 		y = 1
 		relative_position_id = AUS_demand_saxon_integration_into_the_german_confederation
@@ -3075,7 +3213,7 @@
 
 	focus = {
 		id = AUS_provoke_thurgianian_revolt
-		#icon = GFX_focus_generic_coal_mining
+		icon = GFX_focus_generic_infiltration
 		x = 1
 		y = 2
 		relative_position_id = AUS_demand_saxon_integration_into_the_german_confederation
@@ -3092,7 +3230,7 @@
 
 	focus = {
 		id = AUS_provoke_rhineland_revolt
-		#icon = GFX_focus_generic_coal_mining
+		icon = GFX_focus_generic_public_meetings
 		x = 3
 		y = 2
 		relative_position_id = AUS_demand_saxon_integration_into_the_german_confederation
@@ -3108,7 +3246,7 @@
 
 	focus = {
 		id = AUS_to_unite_germany
-		#icon = GFX_focus_generic_coal_mining
+		icon = GFX_goal_generic_major_war
 		x = 2
 		y = 3
 		relative_position_id = AUS_demand_saxon_integration_into_the_german_confederation
@@ -3141,7 +3279,7 @@
 	}
 	focus = {
 		id = AUS_to_adminster_the_fatherland
-		#icon = GFX_focus_generic_coal_mining
+		icon = GFX_focus_generic_improve_the_administration_2
 		x = 2
 		y = 4
 		relative_position_id = AUS_demand_saxon_integration_into_the_german_confederation
@@ -3163,7 +3301,7 @@
 	### ALT HIST EXTERNAL POLITICS
 	focus = {
 		id = AUS_toward_a_habsburg_europe
-		#icon = GFX_focus_generic_coal_mining
+		icon = GFX_focus_AUS_bring_back_the_habsburg_rule
 		x = 11
 		y = 1
 		relative_position_id = AUS_victory_over_prussia
@@ -3796,7 +3934,7 @@
 
 	focus = {
 		id = AUS_riches_of_venice
-		#icon = GFX_focus_generic_coal_mining
+		icon = GFX_focus_generic_land_reclamation
 		x = -4
 		y = 1
 		relative_position_id = AUS_toward_a_habsburg_europe
@@ -3829,7 +3967,7 @@
 
 	focus = {
 		id = AUS_venician_naval_armory
-		#icon = GFX_focus_generic_coal_mining
+		icon = GFX_goal_generic_construct_naval_dockyard
 		x = -1
 		y = 1
 		relative_position_id = AUS_riches_of_venice
@@ -3851,7 +3989,7 @@
 
 	focus = {
 		id = AUS_request_french_neutrality
-		#icon = GFX_focus_generic_coal_mining
+		icon = GFX_goal_generic_neutrality_focus
 		x = -4
 		y = 1
 		relative_position_id = AUS_riches_of_venice
@@ -3867,7 +4005,7 @@
 
 	focus = {
 		id = AUS_fortify_milan
-		#icon = GFX_focus_generic_coal_mining
+		icon = GFX_goal_generic_fortify_city
 		x = 1
 		y = 1
 		relative_position_id = AUS_riches_of_venice
@@ -3892,7 +4030,7 @@
 
 	focus = {
 		id = AUS_stage_border_incident
-		#icon = GFX_focus_generic_coal_mining
+		icon = GFX_focus_generic_provoke_border_clashes
 		x = -1
 		y = 2
 		relative_position_id = AUS_riches_of_venice
@@ -3917,7 +4055,7 @@
 
 	focus = {
 		id = AUS_raid_border_states
-		#icon = GFX_focus_generic_coal_mining
+		icon = GFX_focus_AUS_raid_military_storages
 		x = 1
 		y = 2
 		relative_position_id = AUS_riches_of_venice
@@ -3944,7 +4082,7 @@
 
 	focus = {
 		id = AUS_to_secure_italy
-		#icon = GFX_focus_generic_coal_mining
+		icon = GFX_goal_generic_occupy_start_war
 		x = 0
 		y = 4
 		relative_position_id = AUS_riches_of_venice
@@ -3984,7 +4122,7 @@
 
 	focus = {
 		id = AUS_capture_of_genoa
-		#icon = GFX_focus_generic_coal_mining
+		icon = GFX_goal_generic_occupy_states_coastal
 		x = -4
 		y = 1
 		relative_position_id = AUS_to_secure_italy
@@ -4025,7 +4163,7 @@
 
 	focus = {
 		id = AUS_capture_of_naples
-		#icon = GFX_focus_generic_coal_mining
+		icon = GFX_goal_generic_occupy_states_ongoing_war
 		x = -2
 		y = 1
 		relative_position_id = AUS_to_secure_italy
@@ -4066,7 +4204,7 @@
 
 	focus = {
 		id = AUS_capture_of_sardinia
-		#icon = GFX_focus_generic_coal_mining
+		icon = GFX_goal_generic_amphibious_assault
 		x = 0
 		y = 1
 		relative_position_id = AUS_to_secure_italy
@@ -4107,7 +4245,7 @@
 	
 	focus = {
 		id = AUS_capture_of_sicily
-		#icon = GFX_focus_generic_coal_mining
+		icon = GFX_focus_generic_naval_invasion
 		x = 2
 		y = 1
 		relative_position_id = AUS_to_secure_italy
@@ -4148,7 +4286,7 @@
 
 	focus = {
 		id = AUS_capture_of_florence
-		#icon = GFX_focus_generic_coal_mining
+		icon = GFX_goal_generic_position_armies
 		x = 4
 		y = 1
 		relative_position_id = AUS_to_secure_italy
@@ -4189,7 +4327,7 @@
 
 	focus = {
 		id = AUS_italian_interest_secured
-		#icon = GFX_focus_generic_coal_mining
+		icon = GFX_goal_generic_military_sphere
 		x = 0
 		y = 2
 		relative_position_id = AUS_to_secure_italy
@@ -4219,7 +4357,7 @@
 	#### GERMANIFICATION
 	focus = {
 		id = AUS_crack_down_on_ethnicities
-		#icon = GFX_focus_generic_coal_mining
+		icon = GFX_focus_generic_national_security
 		x = -11
 		y = 1
 		relative_position_id = AUS_victory_over_prussia
@@ -4239,7 +4377,7 @@
 
 	focus = {
 		id = AUS_germanification
-		#icon = GFX_focus_generic_coal_mining
+		icon = GFX_goal_generic_propaganda
 		x = -2
 		y = 1
 		relative_position_id = AUS_crack_down_on_ethnicities
@@ -4256,7 +4394,7 @@
 
 	focus = {
 		id = AUS_settle_austrians_into_hungary
-		#icon = GFX_focus_generic_coal_mining
+		icon = GFX_focus_generic_immigration
 		x = -2
 		y = 1
 		relative_position_id = AUS_germanification
@@ -4272,7 +4410,7 @@
 
 	focus = {
 		id = AUS_seperate_croatia_from_hungary
-		#icon = GFX_focus_generic_coal_mining
+		icon = GFX_focus_GER_divide_and_conquer
 		x = 0
 		y = 1
 		relative_position_id = AUS_germanification
@@ -4294,7 +4432,7 @@
 
 	focus = {
 		id = AUS_hungarians_pacified
-		#icon = GFX_focus_generic_coal_mining
+		icon = GFX_focus_generic_befriend_hungary
 		x = -1
 		y = 2
 		relative_position_id = AUS_germanification
@@ -4329,7 +4467,7 @@
 
 	focus = {
 		id = AUS_polish_crackdown
-		#icon = GFX_focus_generic_coal_mining
+		icon = GFX_focus_generic_attack_poland
 		x = 2
 		y = 1
 		relative_position_id = AUS_germanification
@@ -4376,7 +4514,7 @@
 
 	focus = {
 		id = AUS_harsh_integration_of_slovenia_into_austria
-		#icon = GFX_focus_generic_coal_mining
+		icon = GFX_focus_generic_attack_slovenia
 		x = 2
 		y = 1
 		relative_position_id = AUS_crack_down_on_ethnicities
@@ -4403,7 +4541,7 @@
 
 	focus = {
 		id = AUS_resource_extraction
-		#icon = GFX_focus_generic_coal_mining
+		icon = GFX_focus_generic_resource_extraction
 		x = 0
 		y = 1
 		relative_position_id = AUS_harsh_integration_of_slovenia_into_austria
@@ -4421,7 +4559,7 @@
 
 	focus = {
 		id = AUS_criminilize_culture
-		#icon = GFX_focus_generic_coal_mining
+		icon = GFX_focus_generic_sympathetic_judges
 		x = 2
 		y = 1
 		relative_position_id = AUS_harsh_integration_of_slovenia_into_austria
@@ -4439,7 +4577,7 @@
 
 	focus = {
 		id = AUS_illyrians_pacified
-		#icon = GFX_focus_generic_coal_mining
+		icon = GFX_focus_generic_surrender
 		x = -1
 		y = 1
 		relative_position_id = AUS_criminilize_culture
@@ -4477,7 +4615,7 @@
 
 	focus = {
 		id = AUS_one_people_one_empire_one_emporer
-		#icon = GFX_focus_generic_coal_mining
+		icon = GFX_focus_generic_monarchy_2
 		x = -4
 		y = 2
 		relative_position_id = AUS_criminilize_culture
@@ -4497,7 +4635,7 @@
 
 	focus = {
 		id = AUS_influencing_greece
-		#icon = GFX_focus_generic_coal_mining
+		icon = GFX_focus_generic_befriend_greece
 		x = -6
 		y = 3
 		relative_position_id = AUS_criminilize_culture
@@ -4514,7 +4652,7 @@
 
 	focus = {
 		id = AUS_grip_over_the_balkan_states
-		#icon = GFX_focus_generic_coal_mining
+		icon = GFX_focus_GER_fate_of_yugoslavia
 		x = -6
 		y = 4
 		relative_position_id = AUS_criminilize_culture
@@ -4531,7 +4669,7 @@
 
 	focus = {
 		id = AUS_settle_germans_into_serbia
-		#icon = GFX_focus_generic_coal_mining
+		icon = GFX_focus_generic_land_reclamation
 		x = -2
 		y = 3
 		relative_position_id = AUS_criminilize_culture
@@ -4549,7 +4687,7 @@
 
 	focus = {
 		id = AUS_settle_germans_into_bulgaria
-		#icon = GFX_focus_generic_coal_mining
+		icon = GFX_focus_generic_population_growth
 		x = -1
 		y = 4
 		relative_position_id = AUS_criminilize_culture
@@ -4566,7 +4704,7 @@
 
 	focus = {
 		id = AUS_settle_germans_into_greece
-		#icon = GFX_focus_generic_coal_mining
+		icon = GFX_focus_GER_fate_of_greece
 		x = -3
 		y = 4
 		relative_position_id = AUS_criminilize_culture
@@ -4583,7 +4721,7 @@
 
 	focus = {
 		id = AUS_balkans_pacified
-		#icon = GFX_focus_generic_coal_mining
+		icon = GFX_focus_BUL_the_unification_of_the_balkans
 		x = -4
 		y = 5
 		relative_position_id = AUS_criminilize_culture
