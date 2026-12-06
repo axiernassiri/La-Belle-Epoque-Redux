@@ -367,7 +367,7 @@ equipment_modules = {
 		xp_cost = 1
 
 		build_cost_resources = {
-			steel = 2
+			steel = 1
 		}
 	}
 	
@@ -384,7 +384,6 @@ equipment_modules = {
 		xp_cost = 1
 
 		build_cost_resources = {
-			steel = 1
 		}
 	}
 	
@@ -398,7 +397,7 @@ equipment_modules = {
 		xp_cost = 1
 
 		build_cost_resources = {
-			rubber = 2
+			rubber = 1
 		}
 	}
 
@@ -407,12 +406,12 @@ equipment_modules = {
 		category = fpw_saddle_category_type
 
 		add_stats = {
-			build_cost_ic = 0.1
+			build_cost_ic = 0.15
 		}
 		xp_cost = 0
 
 		build_cost_resources = {
-			steel = 2
+
 		}
 	}
 	light_saddle_cav = {
@@ -429,7 +428,6 @@ equipment_modules = {
 		xp_cost = 1
 
 		build_cost_resources = {
-			steel = 1
 		}
 	}
 	reinforced_saddle_cav = {
@@ -446,7 +444,7 @@ equipment_modules = {
 		xp_cost = 1
 
 		build_cost_resources = {
-			steel = 2
+			steel = 1
 		}
 	}
 

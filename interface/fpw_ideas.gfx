@@ -119,8 +119,8 @@ spriteTypes = {
 		texturefile = "gfx/interface/ideas/ENG/ENG_raes.png"
 	}
 	SpriteType = {
-		name = "GFX_idea_victor_of_crimean_war"
-		texturefile = "gfx/interface/ideas/prestige_modifiers/WIP.dds"
+		name = "GFX_idea_victors_of_the_crimean_war"
+		texturefile = "gfx/interface/ideas/idea_victors_of_the_crimean_war.dds"
 	}
 	SpriteType = {
 		name = "GFX_idea_ENG_matthew_arnold"

@@ -32,7 +32,7 @@ fpw_unwanted_colonization = {
 
 fpw_victors_of_the_crimean_war = {
 	enable = { always = yes }
-	icon = GFX_idea_wip
+	icon = GFX_idea_victors_of_the_crimean_war
 
 	custom_modifier_tooltip = prestige_modifier_crimean_victors
 }
