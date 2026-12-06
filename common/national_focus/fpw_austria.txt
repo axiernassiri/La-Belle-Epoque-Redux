@@ -2553,6 +2553,9 @@
 		y = 3
 		relative_position_id = AUS_modernized_austrian_military
 		prerequisite = { focus =  AUS_war_ministry_centralization }
+		prerequisite = { focus =  AUS_landstrum_law }
+		prerequisite = { focus =  AUS_hungarian_artillery_question }
+
 		cost = 5
 
 		available = {
@@ -2586,6 +2589,8 @@
 		y = 3
 		relative_position_id = AUS_modernized_austrian_military
 		prerequisite = { focus =  AUS_generalinspekteur_circle }
+		prerequisite = { focus =  AUS_landstrum_law }
+		prerequisite = { focus =  AUS_hungarian_artillery_question }
 		cost = 5
 
 		available = {
