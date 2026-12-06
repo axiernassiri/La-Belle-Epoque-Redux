@@ -81,15 +81,42 @@ guiTypes = {
 
 		# --- briefing pane: the tab's heading over one scrolling article (scripted loc, follows the selected tab) ---
 		instantTextBoxType = { name = "lbe_almanach_heading" position = { x = 474 y = 116 } font = "hoi_18mbs" text = "[lbe_almanach_heading]" maxWidth = 488 maxHeight = 20 fixedsize = yes }
-		instantTextBoxType = {
-			name = "lbe_almanach_article"
+		# the article grows to its full length inside a clipped container with a scroll bar,
+		# so long text is never cut off (a fixedsize box would truncate it and show the rest as a tooltip)
+		containerWindowType = {
+			name = "lbe_almanach_article_scroll"
 			position = { x = 474 y = 146 }
-			font = "hoi_16mbs"
-			text = "[lbe_almanach_article]"
-			maxWidth = 490
-			maxHeight = 392
-			fixedsize = yes
-			scrollbarType = standardtext_slider
+			size = { width = 506 height = 392 }
+			verticalScrollbar = "right_vertical_slider"
+			scroll_wheel_factor = 40
+			smooth_scrolling = yes
+			clipping = yes
+
+			# a scroll area only clips its content when it has a background (vanilla uses this invisible one)
+			background = {
+				name = "Background"
+				quadTextureSprite = "GFX_tiled_window_transparent"
+			}
+
+			# the scrolled content. The scroll range comes from this inner window's size (text boxes are
+			# not measured), so its height must cover the longest article: ~33 lines x 16 px in German and
+			# Spanish Mod Features. Raise it if an article grows past 620 px.
+			containerWindowType = {
+				name = "lbe_almanach_article_content"
+				position = { x = 0 y = 0 }
+				size = { width = 474 height = 620 }
+				clipping = no
+
+				instantTextBoxType = {
+					name = "lbe_almanach_article"
+					position = { x = 0 y = 0 }
+					font = "hoi_16mbs"
+					text = "[lbe_almanach_article]"
+					maxWidth = 474
+					maxHeight = 620
+					format = left
+				}
+			}
 		}
 
 		# --- footer: tabs and Begin ---
