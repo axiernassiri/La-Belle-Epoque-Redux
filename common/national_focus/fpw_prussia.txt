@@ -217,6 +217,105 @@ focus_tree = {
 	}
 
 	focus = {
+		id = PRS_austro_prussian_victory
+		icon = GFX_focus_ger_revive_kaiserreich
+
+		search_filters = { FOCUS_FILTER_HISTORICAL }
+		prerequisite = { focus = PRS_annex_holstein }
+		mutually_exclusive = { focus = PRS_bruderkrieg_ending }
+		relative_position_id = PRS_annex_holstein
+
+		allow_branch = {
+			NOT = {
+				has_completed_focus = PRS_bruderkrieg_ending
+				has_completed_focus = PRS_greater_german_solution
+			}
+		}
+
+		offset = {
+			x = -4
+			y = 0
+			trigger = {
+				has_completed_focus = PRS_austro_prussian_victory
+			}
+		}
+
+		x = 4
+		y = 1
+
+		cost = 10
+
+		ai_will_do = {
+			factor = 10
+		}
+
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = fpw_focus_autocomplete_brotherwar_tt
+				always = no
+			}
+		}
+
+		completion_reward = {
+			mark_focus_tree_layout_dirty = yes
+			custom_effect_tooltip = fpw_focus_prussian_victory_tt
+		}
+	}
+
+	focus = {
+		id = PRS_integrate_minor_austrian_lands
+		icon = GFX_goal_generic_demand_territory
+		prerequisite = { focus = PRS_austro_prussian_victory }
+		mutually_exclusive = { focus = PRS_continue_bismarcks_plan }
+		relative_position_id = PRS_austro_prussian_victory
+
+		allow_branch = {
+			NOT = {
+				OR = {
+					has_completed_focus = PRS_continue_bismarcks_plan
+					has_completed_focus = PRS_bruderkrieg_ending
+					has_completed_focus = PRS_greater_german_solution
+				}	
+			}
+		}
+
+		offset = {
+			x = -1
+			y = 0
+			trigger = {
+				has_completed_focus = PRS_austro_prussian_victory
+			}
+		}
+
+		offset = {
+			x = 4
+			y = 0
+			trigger = {
+				has_completed_focus = PRS_integrate_minor_austrian_lands
+			}
+		}
+
+		x = -3
+		y = 1
+
+		cost = 10
+		
+		ai_will_do = {
+			factor = 10
+		}
+
+		completion_reward = {
+			# Bismarck made an ultimatum to the king, if he took austrian land bismarck would resign!
+			# possibly also with an event
+			country_event = prussia_fpw.1
+			hidden_effect = {
+				set_global_flag = fpw_kaiser_path_not_allowed
+			}
+			mark_focus_tree_layout_dirty = yes
+		}
+	}
+
+	focus = {
 		id = PRS_towards_a_greater_prussia
 		icon = GFX_goal_support_fascism
 		prerequisite = { focus = PRS_governmental_reform focus = PRS_integrate_minor_austrian_lands }
@@ -610,105 +709,7 @@ focus_tree = {
 		}
 	}
 
-	focus = {
-		id = PRS_austro_prussian_victory
-		icon = GFX_focus_ger_revive_kaiserreich
-
-		search_filters = { FOCUS_FILTER_HISTORICAL }
-		prerequisite = { focus = PRS_annex_holstein }
-		mutually_exclusive = { focus = PRS_bruderkrieg_ending }
-		relative_position_id = PRS_annex_holstein
-
-		allow_branch = {
-			NOT = {
-				has_completed_focus = PRS_bruderkrieg_ending
-				has_completed_focus = PRS_greater_german_solution
-			}
-		}
-
-		offset = {
-			x = -4
-			y = 0
-			trigger = {
-				has_completed_focus = PRS_austro_prussian_victory
-			}
-		}
-
-		x = 4
-		y = 1
-
-		cost = 10
-
-		ai_will_do = {
-			factor = 10
-		}
-
-		available = {
-			custom_trigger_tooltip = {
-				tooltip = fpw_focus_autocomplete_brotherwar_tt
-				always = no
-			}
-		}
-
-		completion_reward = {
-			mark_focus_tree_layout_dirty = yes
-			custom_effect_tooltip = fpw_focus_prussian_victory_tt
-		}
-	}
-
 	# This could be a absolute monarchy branch
-	focus = {
-		id = PRS_integrate_minor_austrian_lands
-		icon = GFX_goal_generic_demand_territory
-		prerequisite = { focus = PRS_austro_prussian_victory }
-		mutually_exclusive = { focus = PRS_continue_bismarcks_plan }
-		relative_position_id = PRS_austro_prussian_victory
-
-		allow_branch = {
-			NOT = {
-				OR = {
-					has_completed_focus = PRS_continue_bismarcks_plan
-					has_completed_focus = PRS_bruderkrieg_ending
-					has_completed_focus = PRS_greater_german_solution
-				}	
-			}
-		}
-
-		offset = {
-			x = -1
-			y = 0
-			trigger = {
-				has_completed_focus = PRS_austro_prussian_victory
-			}
-		}
-
-		offset = {
-			x = 4
-			y = 0
-			trigger = {
-				has_completed_focus = PRS_integrate_minor_austrian_lands
-			}
-		}
-
-		x = -3
-		y = 1
-
-		cost = 10
-		
-		ai_will_do = {
-			factor = 10
-		}
-
-		completion_reward = {
-			# Bismarck made an ultimatum to the king, if he took austrian land bismarck would resign!
-			# possibly also with an event
-			country_event = prussia_fpw.1
-			hidden_effect = {
-				set_global_flag = fpw_kaiser_path_not_allowed
-			}
-			mark_focus_tree_layout_dirty = yes
-		}
-	}
 
 	# Ultimatum to the reichsrat of the independent northern states(faction).
 	focus = {
@@ -766,7 +767,7 @@ focus_tree = {
 						}
 					}
 					HNV = {
-						create_faction = north_german_faction
+						create_faction_from_template = faction_template_lbe_north_german_faction
 					}
 					every_country = { 
 						limit = { 								
@@ -1696,7 +1697,7 @@ focus_tree = {
 					is_faction_leader = yes
 				}
 				set_faction_name = fpw_league_of_three_emeperors
-			} else = { create_faction = fpw_league_of_three_emeperors }
+			} else = { create_faction_from_template = faction_template_lbe_fpw_league_of_three_emeperors }
 			every_country = {
 				limit = {
 					OR = {
@@ -1776,7 +1777,7 @@ focus_tree = {
 					is_faction_leader = yes
 				}
 				set_faction_name = fpw_central_powers
-			} else = { create_faction = fpw_central_powers }
+			} else = { create_faction_from_template = faction_template_lbe_fpw_central_powers }
 			every_country = {
 				limit = {
 					OR = {
@@ -2421,7 +2422,7 @@ focus_tree = {
 					is_faction_leader = yes
 				}
 				set_faction_name = fpw_british_prussian
-			} else = { create_faction = fpw_british_prussian }
+			} else = { create_faction_from_template = faction_template_lbe_fpw_british_prussian }
 			ENG = { 
 				country_event = {
 					id = fpw_generic.2
@@ -2459,7 +2460,7 @@ focus_tree = {
 					is_faction_leader = yes
 				}
 				set_faction_name = fpw_italo_prussian
-			} else = { create_faction = fpw_italo_prussian }
+			} else = { create_faction_from_template = faction_template_lbe_fpw_italo_prussian }
 			ITA = { 
 				country_event = {
 					id = fpw_generic.2
@@ -2544,7 +2545,7 @@ focus_tree = {
 						}
 					}
 					HNV = {
-						create_faction = north_german_faction
+						create_faction_from_template = faction_template_lbe_north_german_faction
 					}
 					every_country = { 
 						limit = { 								
@@ -5853,7 +5854,7 @@ focus = {
 				retire_country_leader = yes
 				create_country_leader = {
 					name = "Otto zu Stolberg-Wernigerode"
-					picture = GFX_portrait_PRS_otto_zu
+					picture = GFX_portrait_PRS_Otto_Zu
 					expire = "1965.1.1"
 					ideology = conservative_semi_constitutional_monarchism
 					traits = {
@@ -5890,14 +5891,6 @@ focus = {
 			}
 		}
 
-		available = {
-			if = {
-				limit = {
-					is_debug = no
-				}
-				always = false
-			}
-		}
 
 		available_if_capitulated = yes
 		cost = 4

@@ -2574,7 +2574,7 @@ political_actions = {
 		cost = 100
 		
 		complete_effect = {
-			create_faction = iron_triangle
+			create_faction_from_template = faction_template_lbe_iron_triangle
 			AUS = {
 				add_to_faction = FRA
 				add_to_faction = DEN

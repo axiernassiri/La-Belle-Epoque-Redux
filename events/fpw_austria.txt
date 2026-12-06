@@ -359,7 +359,7 @@ country_event = {
 		name = fpw_austria.11.a
 		ai_chance = { factor = 60 }
 		AUS = {
-			create_faction = AUS_anti_german_alliance
+			create_faction_from_template = faction_template_lbe_aus_anti_german_alliance
 		}
 		add_to_faction = AUS
 	}
@@ -388,7 +388,7 @@ country_event = {
 		name = fpw_austria.12.a
 		ai_chance = { factor = 60 }
 		AUS = {
-			create_faction = AUS_brothers_alliance_faction
+			create_faction_from_template = faction_template_lbe_aus_brothers_alliance_faction
 		}
 		add_to_faction = AUS
 	}
@@ -698,7 +698,7 @@ country_event = {
 		name = fpw_austria.23.a
 		ai_chance = { factor = 401 }
 		AUS = {
-			create_faction = AUS_congress_of_berlin
+			create_faction_from_template = faction_template_lbe_aus_congress_of_berlin
 			declare_war_on = {
 				target = TUR
 				type = annex_everything
@@ -1091,9 +1091,11 @@ country_event = {
 	option = {
 		name = fpw_austria.36.a
 		ai_chance = { factor = 401 }
-		create_faction = anti_austria_alliance
-		ITA = {
-			add_to_faction = FRA
+		create_faction_from_template = faction_template_lbe_anti_austria_alliance
+		add_to_faction = ITA
+		add_to_war = {
+			targeted_alliance = ITA
+			enemy = AUS
 		}
 		
 	}

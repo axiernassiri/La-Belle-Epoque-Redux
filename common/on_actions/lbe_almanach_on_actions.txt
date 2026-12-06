@@ -1,0 +1,20 @@
+# Opens the Almanach of the Powers (common/scripted_guis/lbe_almanach_scripted_gui.txt)
+# for every human player once per campaign; on_startup also fires when a save is loaded.
+on_actions = {
+	on_startup = {
+		effect = {
+			if = {
+				limit = { NOT = { has_global_flag = lbe_almanach_shown } }
+				set_global_flag = lbe_almanach_shown
+				if = {
+					limit = { date > 1868.1.1 }
+					set_global_flag = lbe_almanach_1870
+				}
+				every_country = {
+					limit = { is_ai = no }
+					set_country_flag = lbe_almanach_open
+				}
+			}
+		}
+	}
+}

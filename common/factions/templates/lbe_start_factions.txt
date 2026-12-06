@@ -1,0 +1,78 @@
+# Factions that exist at game start (created in history/countries).
+# Script-only: not offered when a player creates a new faction.
+# shortcut: manifest is a vanilla placeholder, replace when start-faction manifests are designed
+
+faction_template_lbe_british_empire = {
+	name = fpw_british_empire_faction
+	icon = GFX_faction_logo_lbe_british_empire
+	manifest = faction_manifest_strength_in_unity
+	can_leader_join_other_factions = yes
+	visible = { always = no }
+	goals = {
+		# Starting goals; the rest are in common/factions/goals/lbe_start_faction_goals.txt
+		faction_goal_lbe_eng_straits_settlements	# short term
+		faction_goal_lbe_eng_jewel_in_the_crown	# medium term
+		faction_goal_lbe_eng_sun_never_sets	# long term
+	}
+	default_rules = { change_leader_rule_influence }
+}
+
+faction_template_lbe_russian_empire = {
+	name = fpw_russian_empire_faction
+	icon = GFX_faction_logo_lbe_russian_empire
+	manifest = faction_manifest_strength_in_unity
+	can_leader_join_other_factions = yes
+	visible = { always = no }
+	goals = {
+		# Starting goals; the rest are in common/factions/goals/lbe_russian_faction_goals.txt
+		faction_goal_lbe_sov_heal_crimea	# short term
+		faction_goal_lbe_sov_turkestan		# medium term
+		faction_goal_lbe_sov_tsargrad		# long term
+	}
+	default_rules = { change_leader_rule_influence }
+}
+
+faction_template_lbe_ottoman_empire = {
+	name = fpw_ottoman_empire_faction
+	icon = GFX_faction_logo_lbe_ottoman_empire
+	manifest = faction_manifest_strength_in_unity
+	can_leader_join_other_factions = yes
+	visible = { always = no }
+	goals = {
+		# Starting goals; the rest are in common/factions/goals/lbe_start_faction_goals.txt
+		faction_goal_lbe_tur_tanzimat	# short term
+		faction_goal_lbe_tur_hold_the_balkans	# medium term
+		faction_goal_lbe_tur_sick_man_no_more	# long term
+	}
+	default_rules = { change_leader_rule_influence }
+}
+
+faction_template_lbe_qing_tributary = {
+	name = fpw_qing_faction
+	icon = GFX_faction_logo_lbe_qing_tributary
+	manifest = faction_manifest_strength_in_unity
+	can_leader_join_other_factions = yes
+	visible = { always = no }
+	goals = {
+		# Starting goals; the rest are in common/factions/goals/lbe_start_faction_goals.txt
+		faction_goal_lbe_chi_crush_the_nian	# short term
+		faction_goal_lbe_chi_self_strengthening	# medium term
+		faction_goal_lbe_chi_restore_the_realm	# long term
+	}
+	default_rules = { change_leader_rule_influence }
+}
+
+faction_template_lbe_triple_alliance = {
+	name = fpw_triplice_alliance
+	icon = GFX_faction_logo_lbe_triple_alliance
+	manifest = faction_manifest_strength_in_unity
+	can_leader_join_other_factions = yes
+	visible = { always = no }
+	goals = {
+		# Starting goals; the rest are in common/factions/goals/lbe_start_faction_goals.txt
+		faction_goal_lbe_bra_defeat_paraguay	# short term
+		faction_goal_lbe_bra_the_chaco	# medium term
+		faction_goal_lbe_bra_guardians_of_the_plata	# long term
+	}
+	default_rules = { change_leader_rule_influence }
+}

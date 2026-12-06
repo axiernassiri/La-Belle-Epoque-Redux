@@ -165,7 +165,7 @@ fpw_german_unification_category = {
 		timeout_effect = {
 			minor_german_states_involvement = yes
 			PRS = {
-				create_faction = prussian_faction
+				create_faction_from_template = faction_template_lbe_prussian_faction
 			}
 			AUS = {
 				if = {
@@ -176,7 +176,7 @@ fpw_german_unification_category = {
 							}
 						}
 					}
-					create_faction = austrian_faction
+					create_faction_from_template = faction_template_lbe_austrian_faction
 				}
 				declare_war_on = {
 					target = PRS

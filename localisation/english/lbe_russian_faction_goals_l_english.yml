@@ -1,0 +1,21 @@
+﻿l_english:
+ lbe_state_held_by_root_bloc_tt:0 "Held by §Y[Root.GetName]§!, one of its subjects, or a member of its faction"
+
+ faction_goal_lbe_sov_heal_crimea_name:0 "Heal the Wounds of Crimea"
+ faction_goal_lbe_sov_heal_crimea_desc:0 "Sevastopol fell, and the Treaty of Paris has stripped the Black Sea of our fleet. Until the Empire recovers its prestige, no ally will take its word seriously."
+ faction_goal_lbe_sov_grand_duchy_name:0 "The Grand Duchy"
+ faction_goal_lbe_sov_grand_duchy_desc:0 "Helsingfors grows restless under its Diet and its own currency. Whether through autonomy or integration, the Finnish question must be settled while the Grand Duchy still stands with Saint Petersburg."
+ faction_goal_lbe_sov_polish_question_name:0 "The Polish Question"
+ faction_goal_lbe_sov_polish_question_desc:0 "The January Uprising has been put down, but its embers still glow. The Empire must decide whether to stamp them out or to win the Poles back with clemency."
+
+ faction_goal_lbe_sov_turkestan_name:0 "Turkestan"
+ faction_goal_lbe_sov_turkestan_desc:0 "Beyond the Kazakh steppe lie the khanates of Bukhara and Khiva: rich, divided, and coveted by Calcutta. Russia must reach them first."
+ faction_goal_lbe_sov_southern_slavs_name:0 "Protector of the Southern Slavs"
+ faction_goal_lbe_sov_southern_slavs_desc:0 "Our Orthodox brothers in the Balkans still suffer under the Porte. A free Bulgaria and a free Serbia, looking to Russia, would make the Empire the true guardian of the Slavs."
+ faction_goal_lbe_sov_revise_paris_name:0 "Overturn the Treaty of Paris"
+ faction_goal_lbe_sov_revise_paris_desc:0 "In 1856 we were made to give up Southern Bessarabia and the mouths of the Danube. Retaking them, and Kars in the Caucasus besides, would erase the shame of Crimea."
+
+ faction_goal_lbe_sov_tsargrad_name:0 "Tsargrad"
+ faction_goal_lbe_sov_tsargrad_desc:0 "For four centuries the Second Rome has been in the Sultan's hands. Holding Constantinople and the Straits would give the Black Sea to Russia, and the Third Rome its inheritance."
+ faction_goal_lbe_sov_great_game_name:0 "The Great Game"
+ faction_goal_lbe_sov_great_game_desc:0 "Britain watches every Cossack patrol from beyond the Hindu Kush. With Turkestan secured and the Emir of Afghanistan in our orbit, the road to India would lie open."

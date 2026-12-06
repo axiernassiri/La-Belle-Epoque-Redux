@@ -218,7 +218,7 @@ guiTypes = {
 		}
 
 		gridboxtype = {
-			name = "fpw_supply_waggon_tree"
+			name = "fpw_supply_wagon_tree"
 			position = { x = 160 y = 325 }
 			slotsize = { width = 70 height = 70 }
 			format = "LEFT"

@@ -1,3 +1,7 @@
+# NOT YET TRIGGERED by any focus, decision, event or on_action (kept for the team to hook up):
+#   prussia_fpw.10 Spanish Glorious Revolution, prussia_fpw.11 Modified Ems-Dispatch, prussia_fpw.15 German Unification,
+#   prussia_fpw.23 German North Unifies!, prussia_fpw.33 [FROM] declines ultimatum!, prussia_fpw.41 Liberal Front Prevails
+
 add_namespace = prussia_fpw
 add_namespace = prussia_fpw_news
 
@@ -101,7 +105,7 @@ country_event = {
 				}
 			}
 			PRS = {
-				create_faction = nordachse_faction
+				create_faction_from_template = faction_template_lbe_nordachse_faction
 				add_to_faction = PREV
 				if = {
 					limit = {
@@ -131,7 +135,7 @@ country_event = {
 				}
 			}
 			AUS = {
-				create_faction = sudachse_faction
+				create_faction_from_template = faction_template_lbe_sudachse_faction
 				add_to_faction = PREV
 				if = {
 					limit = {
@@ -815,7 +819,7 @@ country_event = {
 		}
 		else = {
 			ROOT = {
-				create_faction = FRA_SOV_faction
+				create_faction_from_template = faction_template_lbe_fra_sov_faction
 				add_to_faction = SOV
 			}
 		}
@@ -887,7 +891,7 @@ country_event = {
 		}
 		else = {
 			ROOT = {
-				create_faction = PRS_SOV_faction
+				create_faction_from_template = faction_template_lbe_prs_sov_faction
 				add_to_faction = SOV
 			}
 		}
@@ -944,7 +948,7 @@ news_event = {
 
 	option = {
 		name = prussia_fpw_news.1.a
-		events = fpw_disagree_with_bismarck_absolute
+		custom_effect_tooltip = fpw_disagree_with_bismarck_absolute
 	}
 }
 
@@ -1639,7 +1643,7 @@ country_event = {
 
 	option = {
 		name = "How dare they, go get the other great powers."
-		declare_war_on = CHI
+		declare_war_on = { target = CHI type = take_state_focus generator = { 743 } }
 		ENG = {
 			country_event = prussia_fpw.51
 		}
@@ -1663,7 +1667,7 @@ country_event = {
 
 	option = {
 		name = "We Shall Help Them"
-		declare_war_on = CHI
+		declare_war_on = { target = CHI type = take_state_focus generator = { 743 } }
 	}
 }	
 	

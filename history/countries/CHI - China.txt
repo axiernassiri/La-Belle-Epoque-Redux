@@ -7,7 +7,7 @@ set_autonomy = {
 	freedom_level = 0.5
 }
 
-create_faction = fpw_qing_faction
+create_faction_from_template = faction_template_lbe_qing_tributary
 add_to_faction = CHI
 add_to_faction = KOR
 add_to_faction = VIN

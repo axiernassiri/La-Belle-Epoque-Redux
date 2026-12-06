@@ -1,0 +1,16 @@
+# State-letter event window (interface/eventwindow.gui, EventWindow) and the option button shared by all event windows.
+spriteTypes = {
+	spriteType = { name = "GFX_lbe_letter_top" texturefile = "gfx/interface/lbe_letter/lbe_letter_top.dds" alwaystransparent = yes }
+	spriteType = { name = "GFX_lbe_letter_bottom" texturefile = "gfx/interface/lbe_letter/lbe_letter_bottom.dds" alwaystransparent = yes }
+	spriteType = { name = "GFX_lbe_letter_pic_overlay" texturefile = "gfx/interface/lbe_letter/lbe_letter_pic_overlay.dds" }
+	spriteType = { name = "GFX_lbe_event_option" texturefile = "gfx/interface/lbe_letter/lbe_event_option.dds" }
+
+	# rows repeat every 34 px, so the tiled middle joins the top and bottom pieces without a seam
+	corneredTileSpriteType = {
+		name = "GFX_lbe_letter_mid"
+		size = { x = 581 y = 66 }
+		textureFile = "gfx/interface/lbe_letter/lbe_letter_mid.dds"
+		borderSize = { x = 290 y = 16 }
+		alwaystransparent = yes
+	}
+}

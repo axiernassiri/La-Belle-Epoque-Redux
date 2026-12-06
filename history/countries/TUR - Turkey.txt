@@ -17,6 +17,9 @@ fpw_TUR_on_going_reform
 fpw_TUR_over_sized_navy
 fpw_TUR_agrarian_economy
 fpw_TUR_inefficient_tax_farming
+fpw_TUR_disorganised_legislature
+fpw_TUR_serbian_tribute
+limited_conscription
 }
 
 
@@ -44,8 +47,12 @@ set_cosmetic_tag = TUR_ottoman_empire
 
 recruit_character = TUR_abdulaziz
 recruit_character = TUR_murad_v
+recruit_character = TUR_mehmed_resad
+recruit_character = TUR_midhat_pasha
 
-set_research_slots = 3
+promote_character = TUR_midhat_pasha
+
+set_research_slots = 2
 
 set_technology = {
     fpw_cavalry_equipment = 1
@@ -69,15 +76,16 @@ if = {
 
 }
 }
-
 set_politics = {
 	ruling_party = neutrality
 	last_election = "1935.2.8"
 	elections_allowed = no
 }
+
 set_popularities = {
 	democratic = 6
-	neutrality = 94
+	neutrality = 73
+	fascism = 21
 }
 if = {
 	limit = {

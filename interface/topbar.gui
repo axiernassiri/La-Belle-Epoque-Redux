@@ -273,7 +273,7 @@ guiTypes = {
 
 		containerWindowType = {
 			name = "nukes"
-			position = { x= 970 y = 5}
+			position = { x= 100970 y = 5}	# hidden: moved off screen, as nuke_icon is below
 			clipping = no
 			size = { width=56 height=30 }
 			Orientation = UPPER_LEFT

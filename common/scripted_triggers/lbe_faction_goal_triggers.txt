@@ -1,0 +1,24 @@
+# State scope. True if the state is owned by ROOT (the faction leader), a faction member, or one of ROOT's subjects.
+lbe_state_held_by_root_bloc = {
+	custom_trigger_tooltip = {
+		tooltip = lbe_state_held_by_root_bloc_tt
+		OR = {
+			is_owned_by = ROOT
+			owner = {
+				OR = {
+					is_in_faction_with = ROOT
+					is_subject_of = ROOT
+				}
+			}
+		}
+	}
+}
+
+# Country scope. True if the country is in ROOT's faction or is one of ROOT's subjects.
+lbe_country_in_root_bloc = {
+	exists = yes
+	OR = {
+		is_in_faction_with = ROOT
+		is_subject_of = ROOT
+	}
+}

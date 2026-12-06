@@ -141,7 +141,7 @@
  fpw_austria.8.d: " Bestimmte Mächte haben sich in Berlin getroffen, um die Zukunft unseres Landes für uns zu besprechen. Sie haben beschlossen, den Balkan unter sich aufzuteilen."
  fpw_austria.8.a: "Wir können nicht das Risiko eines großen Krieges eingehen."
  fpw_austria.8.b: "Hölle nein."
- AUS_anti_german_alliance: "Anti-[PRS.GetNameDef] Entente."
+ AUS_anti_german_alliance: "Anti-[PRS.GetNameDef] Entente"
  fpw_austria.10.t: "[AUS.GetNameDef] Fordert."
  fpw_austria.10.d: ""
  fpw_austria.10.a: "Wir akzeptieren die Forderungen."

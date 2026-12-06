@@ -7,6 +7,8 @@ guiTypes = {
  ##   ##   ##  #  #  #  #  #   #       ###   #   ### #  #  #  ##
 
 	containerWindowType = {
+		# LBE: a state letter. Paper, letterhead and photo mount are painted into gfx/interface/lbe_letter/
+		# (top 121, tiling middle, bottom 206); sprites in interface/lbe_letter.gfx.
 		name = "EventWindow"
 		position = { x=-282 y=-310 }
 		size = { width = 581 height =547 }
@@ -30,13 +32,13 @@ guiTypes = {
 
 			background = {
 				name = "Background"
-				spriteType ="GFX_event_report_top_win"
+				spriteType = "GFX_lbe_letter_top"
 			}
 
 			instantTextBoxType = {
 				name = "Title"
-				position = { x = 14 y = 70 }
-				font = "hoi4_typewriter22"
+				position = { x = 14 y = 86 }
+				font = "lbe_news_title"
 				borderSize = {x = 0 y = 0}
 				text = "Title text here!"
 				maxWidth = 551
@@ -46,7 +48,7 @@ guiTypes = {
 
 			buttonType = {
 				name = "btn_minimize"
-				position = {x=10 y=45}
+				position = {x=10 y=10}
 				spriteType = "GFX_event_button_minimize"
 				clicksound = click_default
 				pdx_tooltip = "MINIMIZE_EVENT"
@@ -63,16 +65,16 @@ guiTypes = {
 
 			background = {
 				name = "Background"
-				quadTextureSprite ="GFX_event_report_tileable_midsection"
+				quadTextureSprite = "GFX_lbe_letter_mid"
 			}
 
 			instantTextBoxType = {
 				name = "Description"
 				position = { x = 31 y = 0 }
-				font = "hoi4_typewriter16"
+				font = "lbe_news_body"
 				borderSize = {x = 0 y = 0}
 				text = "Long text here!"
-				maxWidth = 512
+				maxWidth = 519
 				maxHeight = 230
 				format = left
 			}
@@ -93,28 +95,29 @@ guiTypes = {
 
 			background = {
 				name = "Background"
-				spriteType ="GFX_event_report_bottom_win"
+				spriteType = "GFX_lbe_letter_bottom"
 			}
 
 			iconType = {
 				name ="event_picture"
 				spriteType = "GFX_report_event_001"
-				position = { x = 5 y = 5 }
+				position = { x = 31 y = 12 }
 				Orientation = "UPPER_LEFT"
 				alwaystransparent = yes
 			}
 
 			iconType = {
 				name ="event_pic_clip"
-				spriteType = "GFX_event_pic_clip"
-				position = { x = -3 y = 35 }
+				spriteType = "GFX_lbe_letter_pic_overlay"
+				position = { x = 25 y = 6 }
+				alwaystransparent = yes
 				Orientation = "UPPER_LEFT"
 			}
 
 
 			gridBoxType = {
 				name = "options_grid"
-				position = { x = 215 y = -1 }
+				position = { x = 262 y = 4 }
 				size = { width = 300 height = 49 }
 				slotsize = { width = 300 height = 47 }
 				max_slots_horizontal = 1
@@ -464,10 +467,14 @@ guiTypes = {
 #  # #   # # #   #     #    # #  #   #  #  #    #
 #  # ###  # #  ##      ###   #   ### #  #  #  ##
 
+	# LBE news popup, styled as a period broadsheet ("The Courier of Nations").
+	# Masthead, rules, ornament, picture frame, caption and footer are painted into
+	# gfx/interface/lbe_news/lbe_news_bg.dds (560x680); only the live text sits on top.
+	# The option button (event_option_entry, at the end of this file) is shared by every event window.
 	containerWindowType = {
 		name = "EventWindow_News"
-		position = { x=-282 y=-310 }
-		size = { width = 528 height = 595 }
+		position = { x=-280 y=-340 }
+		size = { width = 560 height = 680 }
 		moveable = yes
 		Orientation = CENTER
 		show_sound = world_news_effect
@@ -475,46 +482,46 @@ guiTypes = {
 
 		background = {
 			name = "Background"
-			spriteType ="GFX_event_news_bg"
+			spriteType = "GFX_lbe_news_bg"
 		}
 
 		containerWindowType = {
 			name = "top_Window"
 			position = { x=0 y=0 }
-			size = { width = 581 height =121 }
+			size = { width = 560 height = 350 }
 			Orientation = UPPER_LEFT
 
-			iconType =
-			{
-				name ="event_picture"
+			iconType = {
+				name = "event_picture"
 				spriteType = "GFX_news_event_001"
-				position = { x = 59 y = 91 }
+				position = { x = 82 y = 174 }
 				Orientation = "UPPER_LEFT"
 				alwaystransparent = yes
 			}
 
+			# sepia veil, vignette and grain over the picture
 			iconType = {
-				name ="event_picture_overlay"
-				spriteType = "GFX_event_news_pic_overlay"
-				position = { x = 59 y = 91 }
+				name = "event_picture_overlay"
+				spriteType = "GFX_lbe_news_pic_tint"
+				position = { x = 82 y = 174 }
 				Orientation = "UPPER_LEFT"
 				alwaystransparent = yes
 			}
 
 			instantTextBoxType = {
 				name = "Title"
-				position = { x = 12 y = 260 }
-				font = "hoi4_typewriter22"
+				position = { x = 34 y = 124 }
+				font = "lbe_news_title"
 				borderSize = {x = 0 y = 0}
 				text = "Title text here!"
-				maxWidth = 490
-				maxHeight = 32
+				maxWidth = 492
+				maxHeight = 28
 				format = centre
 			}
 
 			buttonType = {
 				name = "btn_minimize"
-				position = {x=10 y=10}
+				position = {x=6 y=6}
 				spriteType = "GFX_event_button_minimize"
 				clicksound = click_default
 			}
@@ -523,32 +530,31 @@ guiTypes = {
 		containerWindowType = {
 			name = "midsection"
 			position = { x=0 y=121 }
-			size = { width = 580 height = 385 }
+			size = { width = 560 height = 385 }
 			Orientation = UPPER_LEFT
 
 			instantTextBoxType = {
 				name = "Description"
 				scrollbarType = standardtext_slider
-				position = { x = 39 y = 170 }
-				font = "hoi4_typewriter16"
+				position = { x = 34 y = 231 }
+				font = "lbe_news_body"
 				borderSize = {x = 0 y = 0}
 				text = "Long text here!"
-				maxWidth = 460
-				maxHeight = 230
+				maxWidth = 492
+				maxHeight = 188
 				format = left
 			}
 		}
 
-
 		containerWindowType = {
 			name = "bottom_Window"
 			position = { x=0 y=221 }
-			size = { width = 581 height = 405 }
+			size = { width = 560 height = 405 }
 			Orientation = UPPER_LEFT
 
 			gridBoxType = {
 				name = "options_grid"
-				position = { x = 80 y = -1 }
+				position = { x = 130 y = -1 }
 				size = { width = 300 height = 30 }
 				slotsize = { width = 300 height = 47 }
 				max_slots_horizontal = 1
@@ -565,15 +571,15 @@ guiTypes = {
 
 		background = {
 			name = "event_option_background"
-			spriteType ="GFX_event_option_entry"
+			spriteType = "GFX_lbe_event_option"
 		}
 
 		instantTextBoxType = {
 			name = "Name"
 			position = { x = 5 y = 0 }
-			font = "hoi_20bs"
-			maxWidth = 340
-			maxHeight = 40
+			font = "lbe_option"
+			maxWidth = 290
+			maxHeight = 44
 			format = center
 			vertical_alignment = center
 			alwaystransparent = yes

@@ -3,7 +3,7 @@
 #PAPAL
  PAP_catholic_tradition:0 "Maintain Catholic Tradition"
  PAP_catholic_tradition_desc:0 "Our traditions as the catholic headquarters of the world dates back all the way to 756 AD. It has taken us this far, why abandon it?"
- PAP_1866_DESC:0 "After the Risorgimento of 1861, the Papal States stands as the last remaining free Italian nation other than the Kingdom of Italy, even though more than half of our territory was taken from us. Despite our autonomy, Italy still remains as a threat, as there is nothing stopping them from taking further territory from us except France, our closest ally and protector. In the event France gets into a major war, they may not be able to protect us further. We must prepare for such an event by gathering new allies and, if it comes to it, taking the initiative and attacking first."
+ PAP_1866_DESC:0 "After the Risorgimento of 1861, the Papal States stand as the last free Italian state other than the Kingdom of Italy, even though more than half of our territory was taken from us. Despite our autonomy, Italy still remains as a threat, as there is nothing stopping them from taking further territory from us except France, our closest ally and protector. In the event France gets into a major war, they may not be able to protect us further. We must prepare for such an event by gathering new allies and, if it comes to it, taking the initiative and attacking first."
  
  PAP_austria:0 "Secret Pact with the Habsburgs"
  PAP_austria_desc:0 "In order to reclaim our lost lands, we should sign a treaty with [AUS.GetNameDef], who has been having increasingly hostile tensions with [ITA.GetNameDef]. If we play our cards right, we might be able to regain our lost lands, and potentially even more."

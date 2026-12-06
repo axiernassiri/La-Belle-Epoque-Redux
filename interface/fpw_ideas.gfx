@@ -185,6 +185,10 @@ spriteTypes = {
 		texturefile = "gfx/interface/ideas/idea_generic_universal_franchise.dds"
 	}
 	SpriteType = {
+		name = "GFX_idea_generic_vanguard_revolution"
+		texturefile = "gfx/interface/ideas/idea_generic_vanguard_revolution.dds"
+	}
+	SpriteType = {
 		name = "GFX_idea_generic_internationalism"
 		texturefile = "gfx/interface/ideas/idea_generic_internationalism.dds"
 	}

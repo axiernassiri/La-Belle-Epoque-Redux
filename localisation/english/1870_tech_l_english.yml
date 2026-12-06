@@ -1,14 +1,14 @@
 ﻿l_english:
   # SUPPLY WAGON
-  fpw_supply_waggon_equipment:0 "Supply Wagons"
-  fpw_supply_waggon_equipment_short:0 "Supply Wagons"
-  fpw_supply_waggon_equipment_desc:0 "These Horse-drawn Supply Wagons are used for delivering supply from supply hubs to armies."
-  fpw_supply_waggon_equipment_0:0 "Basic Supply Wagon"
-  fpw_supply_waggon_equipment_0_short:0 "Basic Supply Wagon"
-  fpw_supply_waggon_equipment_0_desc:0 ""
-  fpw_supply_waggon_equipment_1:0 "Supply Wagon"
-  fpw_supply_waggon_equipment_1_short:0 "Supply Wagon"
-  fpw_supply_waggon_equipment_1_desc:0 ""
+  fpw_supply_wagon_equipment:0 "Supply Wagons"
+  fpw_supply_wagon_equipment_short:0 "Supply Wagons"
+  fpw_supply_wagon_equipment_desc:0 "These Horse-drawn Supply Wagons are used for delivering supply from supply hubs to armies."
+  fpw_supply_wagon_equipment_0:0 "Basic Supply Wagon"
+  fpw_supply_wagon_equipment_0_short:0 "Basic Supply Wagon"
+  fpw_supply_wagon_equipment_0_desc:0 ""
+  fpw_supply_wagon_equipment_1:0 "Supply Wagon"
+  fpw_supply_wagon_equipment_1_short:0 "Supply Wagon"
+  fpw_supply_wagon_equipment_1_desc:0 ""
 
  # CAVALRY
  fpw_cavalry_equipment:0 "Cavalry Equipment"
@@ -233,10 +233,10 @@
  fpw_improved_infantry_weapons_3_desc:0 ""
  fpw_advanced_infantry_weapons:0 "Advanced Infantry Weapons"
  fpw_advanced_infantry_weapons_desc:0 ""
- fpw_supply_waggon:0 "Basic Supply Wagon"
- fpw_supply_waggon_desc:0 ""
- fpw_improved_supply_waggon:0 "Improved Supply Wagon"
- fpw_improved_supply_waggon_desc:0 ""
+ fpw_supply_wagon:0 "Basic Supply Wagon"
+ fpw_supply_wagon_desc:0 ""
+ fpw_improved_supply_wagon:0 "Improved Supply Wagon"
+ fpw_improved_supply_wagon_desc:0 ""
  fpw_wartime_train:0 "Wartime Train"
  fpw_wartime_train_desc:0 ""
 
@@ -327,6 +327,9 @@
  fpw_colonial_effort_three_desc:0 "This Technology will grant a §YColonist§!"
  fpw_colonial_effort_four:0 "Colonial Effort IV"
  fpw_colonial_effort_four_desc:0 "This Technology will grant a §YColonist§!"
+
+ colonial:0 "Colonial" # Technology category
+ lbe_supply_wagon_tech:0 "Supply Wagons" # Technology category
 
  #fpw_colonial_anti_malaria_tt:0 "This Technology will decrease the affects that §YMalaria§ has on our colonial settlement"
  #fpw_colonial_improved_settling_tt:0 "This Technology will decrease §YColonial Time§"

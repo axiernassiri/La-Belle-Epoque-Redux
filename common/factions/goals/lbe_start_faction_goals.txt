@@ -1,0 +1,738 @@
+#####################################################################
+# Goals for the start factions other than Russia
+# (Russia's are in lbe_russian_faction_goals.txt).
+# Only one goal per category is active at a time (NFactions MAX_NUM_*_GOALS = 1).
+# Scopes: visible/available ROOT = leader, FROM = member; completed/effects = leader.
+# lbe_state_held_by_root_bloc / lbe_country_in_root_bloc: common/scripted_triggers/lbe_faction_goal_triggers.txt
+#####################################################################
+
+
+#####################################################################
+# BRITISH EMPIRE (faction_template_lbe_british_empire)
+#####################################################################
+
+# Short: make the Straits Settlements a crown colony (ENG_crown_colony_of_the_straits_settlements)
+faction_goal_lbe_eng_straits_settlements = {
+	name = faction_goal_lbe_eng_straits_settlements_name
+	description = faction_goal_lbe_eng_straits_settlements_desc
+	category = short_term
+	group = FOCUS_FILTER_CONSOLIDATION
+	visible = {
+		FROM = { has_faction_template = faction_template_lbe_british_empire }
+	}
+	completed = {
+		has_completed_focus = ENG_crown_colony_of_the_straits_settlements
+		MAL = { lbe_country_in_root_bloc = yes }
+	}
+	complete_effect = {
+		add_faction_power_projection = 50
+		custom_effect_tooltip = THE_FACTION_LEADER
+		add_faction_initiative = 1
+		add_political_power = 50
+	}
+	ai_will_do = {
+		base = 15
+	}
+}
+
+# Short: the Second Reform Act (ENG_expansion_of_the_franchise)
+faction_goal_lbe_eng_reform_act = {
+	name = faction_goal_lbe_eng_reform_act_name
+	description = faction_goal_lbe_eng_reform_act_desc
+	category = short_term
+	group = FOCUS_FILTER_INTERNAL_AFFAIRS
+	visible = {
+		FROM = { has_faction_template = faction_template_lbe_british_empire }
+	}
+	completed = {
+		has_completed_focus = ENG_expansion_of_the_franchise
+	}
+	complete_effect = {
+		add_faction_power_projection = 50
+		custom_effect_tooltip = THE_FACTION_LEADER
+		add_faction_initiative = 1
+		add_stability = 0.05
+	}
+	ai_will_do = {
+		base = 10
+	}
+}
+
+# Medium: develop India (ENG_indian_industrialization), with the Raj still in the Empire
+faction_goal_lbe_eng_jewel_in_the_crown = {
+	name = faction_goal_lbe_eng_jewel_in_the_crown_name
+	description = faction_goal_lbe_eng_jewel_in_the_crown_desc
+	category = medium_term
+	group = FOCUS_FILTER_INDUSTRY
+	visible = {
+		FROM = { has_faction_template = faction_template_lbe_british_empire }
+	}
+	cancel = {
+		NOT = { RAJ = { lbe_country_in_root_bloc = yes } }
+	}
+	completed = {
+		has_completed_focus = ENG_indian_industrialization
+		RAJ = { lbe_country_in_root_bloc = yes }
+	}
+	complete_effect = {
+		add_faction_power_projection = 100
+		custom_effect_tooltip = THE_FACTION_LEADER
+		add_faction_initiative = 1
+		add_political_power = 75
+		RAJ = {
+			add_stability = 0.05
+		}
+	}
+	ai_will_do = {
+		base = 15
+	}
+}
+
+# Medium: the Suez Canal open and Egypt under British influence.
+# SUEZ_CANAL_NOT_BUILT is only set in the 1866 start; in 1870 the canal already counts as open.
+faction_goal_lbe_eng_lifeline_to_india = {
+	name = faction_goal_lbe_eng_lifeline_to_india_name
+	description = faction_goal_lbe_eng_lifeline_to_india_desc
+	category = medium_term
+	group = FOCUS_FILTER_NAVY_XP
+	visible = {
+		FROM = { has_faction_template = faction_template_lbe_british_empire }
+	}
+	completed = {
+		NOT = { has_global_flag = SUEZ_CANAL_NOT_BUILT }
+		EGY = {
+			exists = yes
+			has_idea = fpw_egy_british_influence
+		}
+	}
+	complete_effect = {
+		add_faction_power_projection = 100
+		custom_effect_tooltip = THE_FACTION_LEADER
+		add_faction_initiative = 1
+		navy_experience = 50
+	}
+	ai_will_do = {
+		base = 10
+	}
+}
+
+# Medium: ENG_the_empire_is_booming
+faction_goal_lbe_eng_empire_booming = {
+	name = faction_goal_lbe_eng_empire_booming_name
+	description = faction_goal_lbe_eng_empire_booming_desc
+	category = medium_term
+	group = FOCUS_FILTER_INDUSTRY
+	visible = {
+		FROM = { has_faction_template = faction_template_lbe_british_empire }
+	}
+	completed = {
+		has_completed_focus = ENG_the_empire_is_booming
+	}
+	complete_effect = {
+		add_faction_power_projection = 100
+		custom_effect_tooltip = THE_FACTION_LEADER
+		add_faction_initiative = 1
+		add_political_power = 100
+	}
+	ai_will_do = {
+		base = 10
+	}
+}
+
+# Long: 12+ subjects, with India, Canada and the Cape still loyal (starts with 10 subjects)
+faction_goal_lbe_eng_sun_never_sets = {
+	name = faction_goal_lbe_eng_sun_never_sets_name
+	description = faction_goal_lbe_eng_sun_never_sets_desc
+	category = long_term
+	group = FOCUS_FILTER_ANNEXATION
+	visible = {
+		FROM = { has_faction_template = faction_template_lbe_british_empire }
+	}
+	completed = {
+		num_subjects > 11
+		RAJ = { lbe_country_in_root_bloc = yes }
+		CAN = { lbe_country_in_root_bloc = yes }
+		SAF = { lbe_country_in_root_bloc = yes }
+	}
+	complete_effect = {
+		add_faction_power_projection = 200
+		custom_effect_tooltip = THE_FACTION_LEADER
+		add_faction_initiative = 2
+		add_stability = 0.1
+		custom_effect_tooltip = generic_skip_one_line_tt
+		every_collection_element = {
+			input = {
+				input = game:scope
+				operators = { faction_members }
+				name = ALL_FACTION_MEMBERS
+			}
+			custom_effect_tooltip = ALL_FACTION_MEMBERS
+			add_stability = 0.05
+			add_war_support = 0.05
+		}
+	}
+	ai_will_do = {
+		base = 5
+	}
+}
+
+# Long: win the Great Game, Afghanistan as a British buffer (Russia has the mirror goal)
+faction_goal_lbe_eng_great_game = {
+	name = faction_goal_lbe_eng_great_game_name
+	description = faction_goal_lbe_eng_great_game_desc
+	category = long_term
+	group = FOCUS_FILTER_POLITICAL
+	visible = {
+		FROM = { has_faction_template = faction_template_lbe_british_empire }
+	}
+	completed = {
+		AFG = { lbe_country_in_root_bloc = yes }
+		RAJ = { lbe_country_in_root_bloc = yes }
+	}
+	complete_effect = {
+		add_faction_power_projection = 200
+		custom_effect_tooltip = THE_FACTION_LEADER
+		add_faction_initiative = 2
+		add_political_power = 150
+		army_experience = 50
+	}
+	ai_will_do = {
+		base = 5
+	}
+}
+
+
+#####################################################################
+# OTTOMAN EMPIRE - Devlet-i Aliyye (faction_template_lbe_ottoman_empire)
+#####################################################################
+
+# Short: TUR_tanzimat_reforms
+faction_goal_lbe_tur_tanzimat = {
+	name = faction_goal_lbe_tur_tanzimat_name
+	description = faction_goal_lbe_tur_tanzimat_desc
+	category = short_term
+	group = FOCUS_FILTER_INTERNAL_AFFAIRS
+	visible = {
+		FROM = { has_faction_template = faction_template_lbe_ottoman_empire }
+	}
+	completed = {
+		has_completed_focus = TUR_tanzimat_reforms
+	}
+	complete_effect = {
+		add_faction_power_projection = 50
+		custom_effect_tooltip = THE_FACTION_LEADER
+		add_faction_initiative = 1
+		add_stability = 0.05
+	}
+	ai_will_do = {
+		base = 15
+	}
+}
+
+# Short: curb the Khedive's navy, with Egypt still a vassal
+faction_goal_lbe_tur_rein_in_the_khedive = {
+	name = faction_goal_lbe_tur_rein_in_the_khedive_name
+	description = faction_goal_lbe_tur_rein_in_the_khedive_desc
+	category = short_term
+	group = FOCUS_FILTER_NAVY_XP
+	visible = {
+		FROM = { has_faction_template = faction_template_lbe_ottoman_empire }
+	}
+	available = {
+		EGY = { lbe_country_in_root_bloc = yes }
+	}
+	cancel = {
+		NOT = { EGY = { lbe_country_in_root_bloc = yes } }
+	}
+	completed = {
+		OR = {
+			has_completed_focus = TUR_limit_egypt_navy
+			has_completed_focus = TUR_seize_egypt_ironclads
+		}
+		EGY = { lbe_country_in_root_bloc = yes }
+	}
+	complete_effect = {
+		add_faction_power_projection = 50
+		custom_effect_tooltip = THE_FACTION_LEADER
+		add_faction_initiative = 1
+		navy_experience = 25
+	}
+	ai_will_do = {
+		base = 10
+	}
+}
+
+# Short: TUR_railway_investments
+faction_goal_lbe_tur_anatolian_railways = {
+	name = faction_goal_lbe_tur_anatolian_railways_name
+	description = faction_goal_lbe_tur_anatolian_railways_desc
+	category = short_term
+	group = FOCUS_FILTER_INDUSTRY
+	visible = {
+		FROM = { has_faction_template = faction_template_lbe_ottoman_empire }
+	}
+	completed = {
+		has_completed_focus = TUR_railway_investments
+	}
+	complete_effect = {
+		add_faction_power_projection = 50
+		custom_effect_tooltip = THE_FACTION_LEADER
+		add_faction_initiative = 1
+		add_political_power = 50
+	}
+	ai_will_do = {
+		base = 10
+	}
+}
+
+# Medium: the Vilayet Law in force and the Balkan provinces still held
+faction_goal_lbe_tur_hold_the_balkans = {
+	name = faction_goal_lbe_tur_hold_the_balkans_name
+	description = faction_goal_lbe_tur_hold_the_balkans_desc
+	category = medium_term
+	group = FOCUS_FILTER_CONSOLIDATION
+	visible = {
+		FROM = { has_faction_template = faction_template_lbe_ottoman_empire }
+	}
+	completed = {
+		has_completed_focus = TUR_vilayet_law
+		48 = { lbe_state_held_by_root_bloc = yes }  # Bulgaria
+		212 = { lbe_state_held_by_root_bloc = yes } # Plovdiv
+		104 = { lbe_state_held_by_root_bloc = yes } # Bosnia
+		804 = { lbe_state_held_by_root_bloc = yes } # Herzegovina
+		182 = { lbe_state_held_by_root_bloc = yes } # Crete
+	}
+	complete_effect = {
+		add_faction_power_projection = 100
+		custom_effect_tooltip = THE_FACTION_LEADER
+		add_faction_initiative = 1
+		add_stability = 0.05
+		army_experience = 25
+	}
+	ai_will_do = {
+		base = 15
+	}
+}
+
+# Medium: TUR_presence_in_black_sea
+faction_goal_lbe_tur_black_sea = {
+	name = faction_goal_lbe_tur_black_sea_name
+	description = faction_goal_lbe_tur_black_sea_desc
+	category = medium_term
+	group = FOCUS_FILTER_NAVY_XP
+	visible = {
+		FROM = { has_faction_template = faction_template_lbe_ottoman_empire }
+	}
+	completed = {
+		has_completed_focus = TUR_presence_in_black_sea
+		797 = { lbe_state_held_by_root_bloc = yes } # Istanbul
+	}
+	complete_effect = {
+		add_faction_power_projection = 100
+		custom_effect_tooltip = THE_FACTION_LEADER
+		add_faction_initiative = 1
+		navy_experience = 50
+	}
+	ai_will_do = {
+		base = 10
+	}
+}
+
+# Medium: assert the Sultan's authority with Egypt, Serbia and Romania still vassals
+faction_goal_lbe_tur_loyal_vassals = {
+	name = faction_goal_lbe_tur_loyal_vassals_name
+	description = faction_goal_lbe_tur_loyal_vassals_desc
+	category = medium_term
+	group = FOCUS_FILTER_POLITICAL
+	visible = {
+		FROM = { has_faction_template = faction_template_lbe_ottoman_empire }
+	}
+	completed = {
+		has_completed_focus = TUR_sultan_authority
+		EGY = { lbe_country_in_root_bloc = yes }
+		SER = { lbe_country_in_root_bloc = yes }
+		ROM = { lbe_country_in_root_bloc = yes }
+	}
+	complete_effect = {
+		add_faction_power_projection = 100
+		custom_effect_tooltip = THE_FACTION_LEADER
+		add_faction_initiative = 1
+		add_political_power = 100
+	}
+	ai_will_do = {
+		base = 10
+	}
+}
+
+# Long: a modern army, an independent economy, and the empire intact
+faction_goal_lbe_tur_sick_man_no_more = {
+	name = faction_goal_lbe_tur_sick_man_no_more_name
+	description = faction_goal_lbe_tur_sick_man_no_more_desc
+	category = long_term
+	group = FOCUS_FILTER_ARMY_XP
+	visible = {
+		FROM = { has_faction_template = faction_template_lbe_ottoman_empire }
+	}
+	completed = {
+		has_completed_focus = TUR_army_modernisation
+		has_completed_focus = TUR_economic_independance
+		797 = { lbe_state_held_by_root_bloc = yes } # Istanbul
+		48 = { lbe_state_held_by_root_bloc = yes }  # Bulgaria
+		104 = { lbe_state_held_by_root_bloc = yes } # Bosnia
+		EGY = { lbe_country_in_root_bloc = yes }
+	}
+	complete_effect = {
+		add_faction_power_projection = 200
+		custom_effect_tooltip = THE_FACTION_LEADER
+		add_faction_initiative = 2
+		add_stability = 0.1
+		add_war_support = 0.1
+		custom_effect_tooltip = generic_skip_one_line_tt
+		every_collection_element = {
+			input = {
+				input = game:scope
+				operators = { faction_members }
+				name = ALL_FACTION_MEMBERS
+			}
+			custom_effect_tooltip = ALL_FACTION_MEMBERS
+			army_experience = 25
+		}
+	}
+	ai_will_do = {
+		base = 5
+	}
+}
+
+# Long: take back the Crimea, lost to Russia in 1783
+faction_goal_lbe_tur_crimea = {
+	name = faction_goal_lbe_tur_crimea_name
+	description = faction_goal_lbe_tur_crimea_desc
+	category = long_term
+	group = FOCUS_FILTER_ANNEXATION
+	visible = {
+		FROM = { has_faction_template = faction_template_lbe_ottoman_empire }
+	}
+	completed = {
+		137 = { lbe_state_held_by_root_bloc = yes } # Crimea
+	}
+	complete_effect = {
+		add_faction_power_projection = 200
+		custom_effect_tooltip = THE_FACTION_LEADER
+		add_faction_initiative = 2
+		add_war_support = 0.1
+		navy_experience = 50
+	}
+	ai_will_do = {
+		base = 3
+	}
+}
+
+
+#####################################################################
+# QING - Tianchao System (faction_template_lbe_qing_tributary)
+# China has no focus tree, so these use states, tags and factory counts.
+# Undated 1866 history: CHI has 22 civilian / 6 military factories.
+#####################################################################
+
+# Short: destroy the Nian Army (owns Shandong and two neighbouring states at start)
+faction_goal_lbe_chi_crush_the_nian = {
+	name = faction_goal_lbe_chi_crush_the_nian_name
+	description = faction_goal_lbe_chi_crush_the_nian_desc
+	category = short_term
+	group = FOCUS_FILTER_CONSOLIDATION
+	visible = {
+		FROM = { has_faction_template = faction_template_lbe_qing_tributary }
+	}
+	completed = {
+		NOT = { country_exists = NIA }
+	}
+	complete_effect = {
+		add_faction_power_projection = 50
+		custom_effect_tooltip = THE_FACTION_LEADER
+		add_faction_initiative = 1
+		add_stability = 0.05
+		army_experience = 25
+	}
+	ai_will_do = {
+		base = 20
+	}
+}
+
+# Short: destroy the Pingnan Kingdom (Panthay rebellion, holds Dali)
+faction_goal_lbe_chi_pacify_yunnan = {
+	name = faction_goal_lbe_chi_pacify_yunnan_name
+	description = faction_goal_lbe_chi_pacify_yunnan_desc
+	category = short_term
+	group = FOCUS_FILTER_CONSOLIDATION
+	visible = {
+		FROM = { has_faction_template = faction_template_lbe_qing_tributary }
+	}
+	completed = {
+		NOT = { country_exists = PIN }
+	}
+	complete_effect = {
+		add_faction_power_projection = 50
+		custom_effect_tooltip = THE_FACTION_LEADER
+		add_faction_initiative = 1
+		add_stability = 0.05
+	}
+	ai_will_do = {
+		base = 15
+	}
+}
+
+# Short: fortify Taiwan (Taiwan starts with a level 2 naval base)
+faction_goal_lbe_chi_fortify_taiwan = {
+	name = faction_goal_lbe_chi_fortify_taiwan_name
+	description = faction_goal_lbe_chi_fortify_taiwan_desc
+	category = short_term
+	group = FOCUS_FILTER_NAVY_XP
+	visible = {
+		FROM = { has_faction_template = faction_template_lbe_qing_tributary }
+	}
+	available = {
+		524 = { is_owned_by = ROOT }
+	}
+	cancel = {
+		NOT = { 524 = { is_owned_by = ROOT } }
+	}
+	completed = {
+		524 = {
+			is_owned_by = ROOT
+			naval_base > 3
+		}
+	}
+	complete_effect = {
+		add_faction_power_projection = 50
+		custom_effect_tooltip = THE_FACTION_LEADER
+		add_faction_initiative = 1
+		navy_experience = 25
+	}
+	ai_will_do = {
+		base = 5
+	}
+}
+
+# Medium: the Self-Strengthening Movement, double the arsenals and grow industry
+faction_goal_lbe_chi_self_strengthening = {
+	name = faction_goal_lbe_chi_self_strengthening_name
+	description = faction_goal_lbe_chi_self_strengthening_desc
+	category = medium_term
+	group = FOCUS_FILTER_INDUSTRY
+	visible = {
+		FROM = { has_faction_template = faction_template_lbe_qing_tributary }
+	}
+	completed = {
+		num_of_military_factories > 11
+		num_of_civilian_factories > 29
+	}
+	complete_effect = {
+		add_faction_power_projection = 100
+		custom_effect_tooltip = THE_FACTION_LEADER
+		add_faction_initiative = 1
+		add_political_power = 100
+	}
+	ai_will_do = {
+		base = 15
+	}
+}
+
+# Medium: the rebellions over and the tributaries still in the system
+faction_goal_lbe_chi_celestial_order = {
+	name = faction_goal_lbe_chi_celestial_order_name
+	description = faction_goal_lbe_chi_celestial_order_desc
+	category = medium_term
+	group = FOCUS_FILTER_POLITICAL
+	visible = {
+		FROM = { has_faction_template = faction_template_lbe_qing_tributary }
+	}
+	completed = {
+		NOT = { country_exists = NIA }
+		NOT = { country_exists = PIN }
+		KOR = { lbe_country_in_root_bloc = yes }
+		VIN = { lbe_country_in_root_bloc = yes }
+		has_war = no
+	}
+	complete_effect = {
+		add_faction_power_projection = 100
+		custom_effect_tooltip = THE_FACTION_LEADER
+		add_faction_initiative = 1
+		add_stability = 0.1
+		every_collection_element = {
+			input = {
+				input = game:scope
+				operators = { faction_members }
+				name = ALL_FACTION_MEMBERS
+			}
+			custom_effect_tooltip = ALL_FACTION_MEMBERS
+			add_stability = 0.05
+		}
+	}
+	ai_will_do = {
+		base = 10
+	}
+}
+
+# Long: every Chinese core held again, including Hong Kong (British) and Macau (Portuguese)
+faction_goal_lbe_chi_restore_the_realm = {
+	name = faction_goal_lbe_chi_restore_the_realm_name
+	description = faction_goal_lbe_chi_restore_the_realm_desc
+	category = long_term
+	group = FOCUS_FILTER_ANNEXATION
+	visible = {
+		FROM = { has_faction_template = faction_template_lbe_qing_tributary }
+	}
+	completed = {
+		custom_trigger_tooltip = {
+			tooltip = faction_goal_lbe_chi_restore_the_realm_tt
+			NOT = {
+				any_state = {
+					is_core_of = CHI
+					NOT = { lbe_state_held_by_root_bloc = yes }
+				}
+			}
+		}
+	}
+	complete_effect = {
+		add_faction_power_projection = 200
+		custom_effect_tooltip = THE_FACTION_LEADER
+		add_faction_initiative = 2
+		add_stability = 0.1
+		add_war_support = 0.1
+	}
+	ai_will_do = {
+		base = 3
+	}
+}
+
+# Long: humble the rising Japan
+faction_goal_lbe_chi_humble_japan = {
+	name = faction_goal_lbe_chi_humble_japan_name
+	description = faction_goal_lbe_chi_humble_japan_desc
+	category = long_term
+	group = FOCUS_FILTER_NAVY_XP
+	visible = {
+		FROM = { has_faction_template = faction_template_lbe_qing_tributary }
+	}
+	completed = {
+		OR = {
+			NOT = { country_exists = JAP }
+			JAP = { lbe_country_in_root_bloc = yes }
+		}
+	}
+	complete_effect = {
+		add_faction_power_projection = 200
+		custom_effect_tooltip = THE_FACTION_LEADER
+		add_faction_initiative = 2
+		navy_experience = 100
+		add_war_support = 0.1
+	}
+	ai_will_do = {
+		base = 3
+	}
+}
+
+
+#####################################################################
+# TRIPLE ALLIANCE - Triplice Alleanza (faction_template_lbe_triple_alliance)
+# Brazil, Argentina and Uruguay have no focus trees: state/tag based only.
+#####################################################################
+
+# Short: win the Paraguayan War (PAR declares war on all three at start)
+faction_goal_lbe_bra_defeat_paraguay = {
+	name = faction_goal_lbe_bra_defeat_paraguay_name
+	description = faction_goal_lbe_bra_defeat_paraguay_desc
+	category = short_term
+	group = FOCUS_FILTER_WAR_SUPPORT
+	visible = {
+		FROM = { has_faction_template = faction_template_lbe_triple_alliance }
+	}
+	completed = {
+		OR = {
+			NOT = { country_exists = PAR }
+			PAR = { lbe_country_in_root_bloc = yes }
+			301 = { lbe_state_held_by_root_bloc = yes } # Asuncion
+		}
+	}
+	complete_effect = {
+		add_faction_power_projection = 50
+		custom_effect_tooltip = THE_FACTION_LEADER
+		add_faction_initiative = 1
+		add_war_support = 0.05
+		custom_effect_tooltip = generic_skip_one_line_tt
+		every_collection_element = {
+			input = {
+				input = game:scope
+				operators = { faction_members }
+				name = ALL_FACTION_MEMBERS
+			}
+			custom_effect_tooltip = ALL_FACTION_MEMBERS
+			army_experience = 15
+		}
+	}
+	ai_will_do = {
+		base = 20
+	}
+}
+
+# Medium: the Chaco Boreal (Bolivian-owned, Paraguayan core) in allied hands
+faction_goal_lbe_bra_the_chaco = {
+	name = faction_goal_lbe_bra_the_chaco_name
+	description = faction_goal_lbe_bra_the_chaco_desc
+	category = medium_term
+	group = FOCUS_FILTER_ANNEXATION
+	visible = {
+		FROM = { has_faction_template = faction_template_lbe_triple_alliance }
+	}
+	completed = {
+		688 = { lbe_state_held_by_root_bloc = yes } # Chaco Boreal
+	}
+	complete_effect = {
+		add_faction_power_projection = 100
+		custom_effect_tooltip = THE_FACTION_LEADER
+		add_faction_initiative = 1
+		add_political_power = 75
+	}
+	ai_will_do = {
+		base = 5
+	}
+}
+
+# Long: hegemony over the River Plate, with Paraguay and Bolivia in the alliance's orbit
+faction_goal_lbe_bra_guardians_of_the_plata = {
+	name = faction_goal_lbe_bra_guardians_of_the_plata_name
+	description = faction_goal_lbe_bra_guardians_of_the_plata_desc
+	category = long_term
+	group = FOCUS_FILTER_POLITICAL
+	visible = {
+		FROM = { has_faction_template = faction_template_lbe_triple_alliance }
+	}
+	completed = {
+		OR = {
+			NOT = { country_exists = PAR }
+			PAR = { lbe_country_in_root_bloc = yes }
+		}
+		BOL = { lbe_country_in_root_bloc = yes }
+		ARG = { lbe_country_in_root_bloc = yes }
+		URG = { lbe_country_in_root_bloc = yes }
+	}
+	complete_effect = {
+		add_faction_power_projection = 200
+		custom_effect_tooltip = THE_FACTION_LEADER
+		add_faction_initiative = 2
+		add_stability = 0.1
+		custom_effect_tooltip = generic_skip_one_line_tt
+		every_collection_element = {
+			input = {
+				input = game:scope
+				operators = { faction_members }
+				name = ALL_FACTION_MEMBERS
+			}
+			custom_effect_tooltip = ALL_FACTION_MEMBERS
+			add_political_power = 50
+		}
+	}
+	ai_will_do = {
+		base = 3
+	}
+}
