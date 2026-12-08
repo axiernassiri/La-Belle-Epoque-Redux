@@ -94,11 +94,11 @@ spriteTypes = {
 		legacy_lazy_load = no
 	}
 	SpriteType = {
-		name = "GFX_focus_generic_wip_shine"
-		texturefile = "gfx/interface/goals/focus_generic_wip.png"
+		name = "GFX_focus_generic_no_icon_shine"
+		texturefile = "gfx/interface/goals/focus_generic_no_icon.dds"
 		effectFile = "gfx/FX/buttonstate.lua"
 		animation = {
-			animationmaskfile = "gfx/interface/goals/focus_generic_wip.png"
+			animationmaskfile = "gfx/interface/goals/focus_generic_no_icon.dds"
 			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
 			animationrotation = -90.0
 			animationlooping = no
@@ -111,7 +111,7 @@ spriteTypes = {
 		}
 
 		animation = {
-			animationmaskfile = "gfx/interface/goals/focus_generic_wip.png"
+			animationmaskfile = "gfx/interface/goals/focus_generic_no_icon.dds"
 			animationtexturefile = "gfx/interface/goals/shine_overlay.tga"
 			animationrotation = 90.0
 			animationlooping = no

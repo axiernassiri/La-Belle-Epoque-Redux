@@ -25,8 +25,8 @@ spriteTypes = {
 		texturefile = "gfx/interface/goals/generic_colonial_police.dds"
 	}
 	spriteType = {
-		name = "GFX_focus_generic_wip"
-		texturefile = "gfx/interface/goals/focus_generic_wip.dds"
+		name = "GFX_focus_generic_no_icon"
+		texturefile = "gfx/interface/goals/focus_generic_no_icon.dds"
 	}
 	spriteType = {
 		name = "GFX_focus_generic_deport_hungarians"
