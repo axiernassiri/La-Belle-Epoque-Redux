@@ -789,5 +789,20 @@ spriteTypes = {
 		name = "GFX_portrait_PAP_pope"
 		texturefile = "gfx/leaders/PAP/Portrait_PAP_pope.dds"
 	}
+		name = "GFX_Portrait_PAP_general"
+		texturefile = "gfx/leaders/PAP/Portrait_PAP_general.dds"
+	}
+	spriteType = {
+		name = "GFX_Portrait_PAP_hermann_kanzler"
+		texturefile = "gfx/leaders/PAP/Portrait_PAP_hermann_kanzler.dds"
+	}
+	spriteType = {
+		name = "GFX_Portrait_PAP_giacomo_antonelli"
+		texturefile = "gfx/leaders/PAP/idea_PAP_giacomo_antonelli.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PAP_hermann_kanzler"
+		texturefile = "gfx/leaders/PAP/idea_PAP_hermann_kanzler.png"
+	}
 }
 

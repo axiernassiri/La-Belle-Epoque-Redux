@@ -9,24 +9,64 @@ characters={
 		}
 		country_leader={
 			ideology=theocracy
+			traits = { LBER_anti-italian_unification }
 			expire="1956.01.01.01"
 			id=-1
+			desc = PAP_pope_desc
 		}
 	}
 	PAP_general={
 		name="Eugène Allet"
 		portraits={
-			civilian={
-				large=GFX_portrait_PAP_pope
+			army={
+				large=GFX_Portrait_PAP_general
 			}
 		}
 		corps_commander = {
-			traits = { }
+			traits = { urban_assault_specialist }
 			skill = 2
 			attack_skill = 2
 			defense_skill = 2
 			planning_skill = 1
 			logistics_skill = 2
+		}
+	}
+	PAP_hermann_kanzler={
+		name="Hermann Kanzler"
+		portraits={
+			army={
+				large=GFX_Portrait_PAP_hermann_kanzler
+			}
+			civilian = {
+				small = GFX_idea_PAP_hermann_kanzler
+			}
+		}
+		advisor = {
+			slot = army_chief
+			idea_token = PAP_hermann_kanzler
+			ledger = army
+			traits = { army_chief_drill_1 }      # Unspecified cost defaults to 150.
+		}
+		corps_commander = {
+			traits = { infantry_leader }
+			skill = 2
+			attack_skill = 2
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	PAP_giacomo_antonelli={
+		name="Cardinal Giacomo Antonelli"
+		portraits={
+			civilian = {
+				small = GFX_idea_PAP_giacomo_antonelli
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = PAP_giacomo_antonelli
+			traits = { skillful_diplomat }
 		}
 	}
 }

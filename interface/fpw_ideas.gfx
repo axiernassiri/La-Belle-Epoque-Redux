@@ -208,4 +208,11 @@ spriteTypes = {
 		name = "GFX_idea_generic_manifest_destiny"
 		texturefile = "gfx/interface/ideas/idea_generic_manifest_destiny.dds"
 	}
+		name = "GFX_idea_catholicism"
+		texturefile = "gfx/interface/ideas/catholicism.png"
+	}
+	SpriteType = {
+		name = "GFX_idea_stupid_people"
+		texturefile = "gfx/interface/ideas/stupid_people.png"
+	}
 }
