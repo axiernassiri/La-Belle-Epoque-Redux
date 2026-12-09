@@ -13,8 +13,14 @@ FPC_french_federation: "French Federation"
 FPC_french_federation_DEF: "The Communard Federation of France"
 FRA_french_republic: "French Republic"
 FRA_french_republic_DEF: "The Third French Republic"
-FPC_french_revolutionary_state: "French Revolutionary State"
-FPC_french_revolutionary_state_DEF: "The French National Revolutionary State"
+FPC_third_french_republic: "French Republic"
+FPC_third_french_republic_DEF: "The Third French Republic"
+FPC_jacobin_france: "French Republic"
+FPC_jacobin_france_DEF: "The Third French Republic"
+FPC_hugos_socialist_empire: "French Empire"
+FPC_hugos_socialist_empire_DEF: "The Third French Empire"
+FPC_union_of_socialist_european_republics: "Union of European Socialist Republics"
+FPC_union_of_socialist_european_republics_DEF: "The Union of European Socialist Republics"
 
 FRA_RHI_confederation_of_the_rhine: "Confederation of the Rhine"
 FRA_RHI_confederation_of_the_rhine_DEF: "The Confederated States of the Rhine"
@@ -515,6 +521,16 @@ lbe_france_news.9.title: "Austria Forms the European Coalition!"
 lbe_france_news.9.desc: ""
 lbe_france_news.9.a: "It was inevitable"
 lbe_france_news.9.b: "Wait, What the fuck!??"
+lbe_france_news.10.title: "European Triple Alliance!"
+lbe_france_news.11.title: "Restoration of the Franco-Russian Entente"
+lbe_france_news.12.title: "Franco-Ottoman Alliance"
+lbe_france_news.13.title: "Rise of the Anarchist Party in France!"
+lbe_france_news.14.title: "The Return of Robespierre France!"
+lbe_france_news.15.title: "Internationale Secures Power in France!"
+lbe_france_news.16.title: "Radical Socialists Take Power in France!"
+lbe_france_news.17.title: "Radical Republicans Elected in France!"
+lbe_france_news.18.title: "French Proudhonists Announce Liberation of Belgium"
+
 
 
 
@@ -685,6 +701,9 @@ FRA_european_threat: "European Threat"
 FRA_reestablished_the_continental_system: "Reestablished the Continental System"
 
 FPC_restore_order_in_the_state: "Restore Order in [From.GetName]"
+FPC_europe_required_states: ""
+
+
 
 # TECH STUFF LOC
 
