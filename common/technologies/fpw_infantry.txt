@@ -412,9 +412,9 @@ technologies = {
 		}
 	}
 
-	fpw_supply_waggon = {
+	fpw_supply_wagon = {
 		enable_equipments = {
-			fpw_supply_waggon_equipment_0
+			fpw_supply_wagon_equipment_0
 		}
 
 		research_cost = 1.5
@@ -425,12 +425,12 @@ technologies = {
 		}
 
 		path = {
-			leads_to_tech = fpw_improved_supply_waggon
+			leads_to_tech = fpw_improved_supply_wagon
 			research_cost_coeff = 1
 		}
 		
 		categories = {
-			cavalry
+			lbe_supply_wagon_tech
 		}
 		
 		ai_will_do = {
@@ -452,9 +452,9 @@ technologies = {
 		}
 	}
 
-	fpw_improved_supply_waggon = {
+	fpw_improved_supply_wagon = {
 		enable_equipments = {
-			fpw_supply_waggon_equipment_1
+			fpw_supply_wagon_equipment_1
 		}
 
 		research_cost = 1.5
@@ -465,7 +465,7 @@ technologies = {
 		}
 		
 		categories = {
-			cavalry
+			lbe_supply_wagon_tech
 		}
 		
 		ai_will_do = {

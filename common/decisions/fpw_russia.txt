@@ -1301,9 +1301,6 @@ fpw_russia_uprising_cat = {
 		visible = {
 			is_debug = yes
 		}
-		allowed = {
-			is_debug = yes
-		}
 		
 		#icon = 
 		

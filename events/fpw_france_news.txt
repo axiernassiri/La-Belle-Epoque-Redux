@@ -511,3 +511,166 @@ news_event = {
 		}
 	}
 }
+# News that the proudhonist faction won
+news_event = {
+	id = lbe_france_news.13
+	title = lbe_france_news.13.title
+	desc = lbe_france_news.13.desc
+	picture = GFX_news_event_generic_sign_treaty3
+	
+	major = yes
+	
+	fire_only_once = yes
+	is_triggered_only = yes
+	
+	option = { # dear god
+		name = lbe_france_news.13.a
+		trigger = {
+			NOT = {
+				tag = FRA
+			}
+		}
+	}
+	option = { # lets fucking go
+		name = lbe_france_news.13.b
+		trigger = {
+			tag = FRA
+		}
+	}
+}
+
+# News that the jacobin faction won
+news_event = {
+	id = lbe_france_news.14
+	title = lbe_france_news.14.title
+	desc = lbe_france_news.14.desc
+	picture = GFX_news_event_generic_sign_treaty3
+	
+	major = yes
+	
+	fire_only_once = yes
+	is_triggered_only = yes
+	
+	option = { # dear god
+		name = lbe_france_news.14.a
+		trigger = {
+			NOT = {
+				tag = FRA
+			}
+		}
+	}
+	option = { # lets fucking go
+		name = lbe_france_news.14.b
+		trigger = {
+			tag = FRA
+		}
+	}
+}
+# News that the internationale faction won
+news_event = {
+	id = lbe_france_news.15
+	title = lbe_france_news.15.title
+	desc = lbe_france_news.15.desc
+	picture = GFX_news_event_generic_sign_treaty3
+	
+	major = yes
+	
+	fire_only_once = yes
+	is_triggered_only = yes
+	
+	option = { # dear god
+		name = lbe_france_news.15.a
+		trigger = {
+			NOT = {
+				tag = FRA
+			}
+		}
+	}
+	option = { # lets fucking go
+		name = lbe_france_news.15.b
+		trigger = {
+			tag = FRA
+		}
+	}
+}
+# News that the Blanquist faction won
+news_event = {
+	id = lbe_france_news.16
+	title = lbe_france_news.16.title
+	desc = lbe_france_news.16.desc
+	picture = GFX_news_event_generic_sign_treaty3
+	
+	major = yes
+	
+	fire_only_once = yes
+	is_triggered_only = yes
+	
+	option = { # dear god
+		name = lbe_france_news.16.a
+		trigger = {
+			NOT = {
+				tag = FRA
+			}
+		}
+	}
+	option = { # lets fucking go
+		name = lbe_france_news.16.b
+		trigger = {
+			tag = FRA
+		}
+	}
+}
+# News that the Radical Republicans faction won
+news_event = {
+	id = lbe_france_news.17
+	title = lbe_france_news.17.title
+	desc = lbe_france_news.17.desc
+	picture = GFX_news_event_generic_sign_treaty3
+	
+	major = yes
+	
+	fire_only_once = yes
+	is_triggered_only = yes
+	
+	option = { # dear god
+		name = lbe_france_news.17.a
+		trigger = {
+			NOT = {
+				tag = FRA
+			}
+		}
+	}
+	option = { # lets fucking go
+		name = lbe_france_news.17.b
+		trigger = {
+			tag = FRA
+		}
+	}
+}
+# Proudhonist France Announces "Liberation" of the Belgians
+news_event = {
+	id = lbe_france_news.18
+	title = lbe_france_news.18.title
+	desc = lbe_france_news.18.desc
+	picture = GFX_news_event_generic_sign_treaty3
+	
+	major = yes
+	
+	fire_only_once = yes
+	is_triggered_only = yes
+	
+	option = { # dear god
+		name = lbe_france_news.18.a
+		trigger = {
+			NOT = {
+				tag = FRA
+			}
+		}
+	}
+	option = { # lets fucking go
+		name = lbe_france_news.18.b
+		trigger = {
+			tag = FRA
+		}
+	}
+}

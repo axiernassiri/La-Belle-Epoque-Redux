@@ -1,0 +1,30 @@
+ideas = {
+    country = {
+    }
+    hidden_ideas = {
+        leopold_ii = {
+			allowed = {
+				original_tag = BEL
+			}
+			cancel = {
+                NOT = {
+					OR = {
+						has_government = fascism
+						has_government = democratic
+					}
+				}	
+            }
+			on_add = {
+                set_country_flag = fpw_secondary_leader_bel_leopold_ii
+            }
+			
+			removal_cost = -1
+			
+			modifier = {
+				political_power_factor = 0.10
+				consumer_goods_factor = -0.05
+				production_speed_buildings_factor = 0.05
+			}
+		}
+    }
+}

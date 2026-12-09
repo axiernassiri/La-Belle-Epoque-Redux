@@ -2,8 +2,7 @@
  # The State of the World (interface/lbe_almanach.gui).
  # Written as of the start date: nothing here may describe events that have not yet happened.
  # Section headings use §7 (sage green) to match the window.
- LBE_ALMANACH_TITLE:0 "LA BELLE ÉPOQUE"
- LBE_ALMANACH_SUBTITLE:0 "The State of the World in [GetYear]"
+ LBE_ALMANACH_TITLE:0 "LA BELLE ÉPOQUE REDUX"
  LBE_ALMANACH_REOPEN_TT:0 "§HThe State of the World§!\nOpen or close the briefing."
  LBE_ALMANACH_TAB_NATION:0 "Your Nation"
  LBE_ALMANACH_TAB_WORLD:0 "The World"
@@ -12,8 +11,6 @@
  LBE_ALMANACH_BEGIN:0 "Begin"
 
  # The country page
- LBE_ALMANACH_ENTRY_GREAT:0 "Among the Great Powers"
- LBE_ALMANACH_ENTRY_LESSER:0 "Among the Lesser States"
  LBE_ALMANACH_HEAD_OF_STATE:0 "Head of State"
  LBE_ALMANACH_CAPITAL:0 "Capital"
  LBE_ALMANACH_GOVERNMENT:0 "Government"
@@ -28,7 +25,6 @@
 
  # Briefing pane headings
  LBE_ALMANACH_HEAD_NATION:0 "[Root.GetNameDefCap]"
- LBE_ALMANACH_HEAD_WORLD:0 "The State of the World"
  LBE_ALMANACH_HEAD_CREDITS:0 "With Thanks"
  LBE_ALMANACH_HEAD_FEATURES:0 "About La Belle Époque"
 
@@ -57,16 +53,16 @@
  LBE_ALMANACH_SITU_USA_1866:0 "The war is over. Lee surrendered at Appomattox last April, and the Thirteenth Amendment ended slavery in December. Five days after Appomattox, Lincoln was shot at Ford's Theatre.\n\nAndrew Johnson, a Tennessee Democrat who stayed loyal to the Union, now has to put the country back together, and he and the Republicans in Congress cannot agree on how. Out west, the railroads are pushing across the plains. Down south, French soldiers keep an emperor on the throne of Mexico, and Washington has made it very clear it does not approve."
 
  LBE_ALMANACH_PATHS_GENERIC:0 "Your focus tree has the details. Have a look before you unpause."
- LBE_ALMANACH_PATHS_PRS:0 "• Unite Germany without Austria, or with it\n• Look for friends in Petersburg and Vienna, in London, or in Florence"
- LBE_ALMANACH_PATHS_AUS:0 "• Keep the crown lands happy, or tighten Vienna's grip\n• Stay a multinational empire, or strike a deal with Hungary\n• Go to war with the Turks, or carve out protectorates in the Balkans"
- LBE_ALMANACH_PATHS_FRA:0 "• Liberalise the Empire, or back one of the Bonapartist factions\n• Bring back the Continental System, or chase the old glory of France"
- LBE_ALMANACH_PATHS_ENG:0 "• A Conservative government, or rule by Order in Council\n• Stand by the Queen's cabinet, or work against it\n• Go looking for new colonies"
- LBE_ALMANACH_PATHS_SOV:0 "• Reform the empire under the Tsar, all the way to a constitution\n• Or plot against him"
- LBE_ALMANACH_PATHS_TUR:0 "• Back the conservatives, or the constitutionalists\n• Keep Abdülaziz on the throne, or get rid of him\n• Turn to Europe, or try to stand on your own feet economically"
- LBE_ALMANACH_PATHS_JAP:0 "• Stand by the shogunate, or turn against the Shogun\n• Reform by charter oath, or stick with the old ways"
- LBE_ALMANACH_PATHS_PAP:0 "• Hold to Catholic tradition, make a secret pact with the Habsburgs, or come to terms with Italy\n• All power to the Pope, or let laymen run the state"
- LBE_ALMANACH_PATHS_ITA:0 "• Finish the Risorgimento with Prussia, with France, or on your own\n• Or throw out the crown and go socialist"
- LBE_ALMANACH_PATHS_AFG:0 "• Stand up to Russia, or pick a fight with the British\n• A Barakzai dynasty, or a state with political parties\n• Diplomacy or the army, reform or militarism\n• Build a modern economy, or stick to farming"
+ LBE_ALMANACH_PATHS_PRS:0 "- Unite Germany without Austria, or with it\n- Look for friends in Petersburg and Vienna, in London, or in Florence"
+ LBE_ALMANACH_PATHS_AUS:0 "- Keep the crown lands happy, or tighten Vienna's grip\n- Stay a multinational empire, or strike a deal with Hungary\n- Go to war with the Turks, or carve out protectorates in the Balkans"
+ LBE_ALMANACH_PATHS_FRA:0 "- Liberalise the Empire, or back one of the Bonapartist factions\n- Bring back the Continental System, or chase the old glory of France"
+ LBE_ALMANACH_PATHS_ENG:0 "- A Conservative government, or rule by Order in Council\n- Stand by the Queen's cabinet, or work against it\n- Go looking for new colonies"
+ LBE_ALMANACH_PATHS_SOV:0 "- Reform the empire under the Tsar, all the way to a constitution\n- Or plot against him"
+ LBE_ALMANACH_PATHS_TUR:0 "- Back the conservatives, or the constitutionalists\n- Keep Abdülaziz on the throne, or get rid of him\n- Turn to Europe, or try to stand on your own feet economically"
+ LBE_ALMANACH_PATHS_JAP:0 "- Stand by the shogunate, or turn against the Shogun\n- Reform by charter oath, or stick with the old ways"
+ LBE_ALMANACH_PATHS_PAP:0 "- Hold to Catholic tradition, make a secret pact with the Habsburgs, or come to terms with Italy\n- All power to the Pope, or let laymen run the state"
+ LBE_ALMANACH_PATHS_ITA:0 "- Finish the Risorgimento with Prussia, with France, or on your own\n- Or throw out the crown and go socialist"
+ LBE_ALMANACH_PATHS_AFG:0 "- Stand up to Russia, or pick a fight with the British\n- A Barakzai dynasty, or a state with political parties\n- Diplomacy or the army, reform or militarism\n- Build a modern economy, or stick to farming"
 
  ###########################################################################
  # The World
@@ -85,4 +81,4 @@
  LBE_ALMANACH_LINK_DISCORD_TT:0 "§HDiscord§!\nCome hang out with the LBE community."
  LBE_ALMANACH_LINK_YOUTUBE_TT:0 "§HYouTube§!\nDev updates and showcases."
  LBE_ALMANACH_LINK_TIKTOK_TT:0 "§HTikTok§!\nFind us at @lbe_redux."
- LBE_ALMANACH_ARTICLE_CREDITS:0 "Brought to you by the La Belle Époque team and everyone who has pitched in along the way:\n\nSoyPobre123, ArchDuKe-7, Gata, danciathevikings, Dragontwo12, Rares, MONEYBALL011, Pastero-Marketing, JustAce01, NickThesoldier, Mauser08 and MrWojtek5\n\nWhether you wrote a whole focus tree or fixed a single typo, thank you. The mod wouldn't be here without you.\n\n§7TRANSLATIONS§!\nBig thanks to the people who translated the mod into German, Russian, Spanish and Simplified Chinese.\n\n§7COME SAY HI§!\nThe buttons at the bottom of this window take you to our Discord, YouTube and TikTok. Drop by, show us your campaigns, and tell us what broke.\n\nThanks for playing!"
+ LBE_ALMANACH_ARTICLE_CREDITS:0 "Brought to you by the La Belle Époque Redux Team: \n\nJunker, dS0, Gata, Dancia, Dragoniuos, Rares, LuckyNumber7, Mauser, Kan\n\n§7COME SAY HI§!\n\nThe buttons at the bottom of this window take you to our Discord, YouTube and TikTok. Drop by, show us your campaigns, and tell us what broke.\n\nThanks for playing!"

@@ -117,7 +117,7 @@ ideas = {
 
 			removal_cost = -1
 
-			picture = icon
+			picture = HABSBURG_imperial_integration
 
 			modifier = {
 				stability_factor = 0.25
@@ -135,7 +135,7 @@ ideas = {
 
 			removal_cost = -1
 
-			picture = icon
+			picture = generic_army_problems
 
 			modifier = {
 				army_attack_factor = -0.25
@@ -155,7 +155,7 @@ ideas = {
 
 			removal_cost = -1
 
-			picture = icon
+			picture = POL_disjointed_industry
 
 			modifier = {
 				consumer_goods_factor =  0.15
@@ -176,7 +176,7 @@ ideas = {
 
 			removal_cost = -1
 
-			picture = icon
+			picture = ger_revive_the_kaiserreich
 
 			modifier = {
 				stability_factor = 0.5
@@ -196,7 +196,7 @@ ideas = {
 
 			removal_cost = -1
 
-			picture = icon
+			picture = CZE_divided_nation
 
 			modifier = {
 				stability_factor = -0.15

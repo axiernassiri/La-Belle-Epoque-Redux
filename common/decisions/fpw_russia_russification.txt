@@ -454,13 +454,6 @@ fpw_russification_cat = {
 		icon = generic_break_treaty
 		available = {
 			
-		}
-		visible = {
-			has_country_flag = russification_poland_visible
-			has_completed_focus = SOV_russification_programs
-			
-		}
-		allowed = {
 			NOT = {
 				check_variable = {
 					var = poland_russification
@@ -469,6 +462,14 @@ fpw_russification_cat = {
 				}
 				
 			}
+		}
+		visible = {
+			has_country_flag = russification_poland_visible
+			has_completed_focus = SOV_russification_programs
+			
+		}
+		allowed = {
+			
 		}
 		cost = 60
 		complete_effect = {
@@ -558,13 +559,6 @@ fpw_russification_cat = {
 		icon = generic_police_action
 		available = {
 			
-		}
-		visible = {
-			has_country_flag = russification_poland_visible
-			has_completed_focus = SOV_russification_programs
-			
-		}
-		allowed = {
 			NOT = {
 				check_variable = {
 					var = poland_russification
@@ -573,6 +567,14 @@ fpw_russification_cat = {
 				}
 				
 			}
+		}
+		visible = {
+			has_country_flag = russification_poland_visible
+			has_completed_focus = SOV_russification_programs
+			
+		}
+		allowed = {
+			
 		}
 		cost = 25
 		days_re_enable = 80
@@ -667,13 +669,6 @@ fpw_russification_cat = {
 		icon = generic_military
 		available = {
 			
-		}
-		visible = {
-			has_country_flag = russification_poland_visible
-			has_completed_focus = SOV_russification_programs
-			
-		}
-		allowed = {
 			NOT = {
 				check_variable = {
 					var = poland_russification
@@ -682,6 +677,14 @@ fpw_russification_cat = {
 				}
 				
 			}
+		}
+		visible = {
+			has_country_flag = russification_poland_visible
+			has_completed_focus = SOV_russification_programs
+			
+		}
+		allowed = {
+			
 		}
 		cost = 10
 		days_re_enable = 60
@@ -776,13 +779,6 @@ fpw_russification_cat = {
 		icon = eng_propaganda_campaigns
 		available = {
 			
-		}
-		visible = {
-			has_country_flag = russification_poland_visible
-			has_completed_focus = SOV_undermine_national_identity
-			
-		}
-		allowed = {
 			NOT = {
 				check_variable = {
 					var = poland_russification
@@ -791,6 +787,14 @@ fpw_russification_cat = {
 				}
 				
 			}
+		}
+		visible = {
+			has_country_flag = russification_poland_visible
+			has_completed_focus = SOV_undermine_national_identity
+			
+		}
+		allowed = {
+			
 		}
 		cost = 20
 		days_re_enable = 80
@@ -940,13 +944,6 @@ fpw_russification_cat = {
 		icon = generic_arrest
 		available = {
 			
-		}
-		visible = {
-			has_country_flag = russification_poland_visible
-			has_completed_focus = SOV_undermine_national_identity
-			
-		}
-		allowed = {
 			NOT = {
 				check_variable = {
 					var = poland_russification
@@ -955,6 +952,14 @@ fpw_russification_cat = {
 				}
 				
 			}
+		}
+		visible = {
+			has_country_flag = russification_poland_visible
+			has_completed_focus = SOV_undermine_national_identity
+			
+		}
+		allowed = {
+			
 		}
 		cost = 25
 		days_re_enable = 80
@@ -1303,13 +1308,6 @@ fpw_russification_cat = {
 		icon = generic_break_treaty
 		available = {
 			has_completed_focus = SOV_finnish_question
-		}
-		visible = {
-			has_country_flag = russification_finland_visible
-			has_completed_focus = SOV_russification_programs
-			
-		}
-		allowed = {
 			NOT = {
 				check_variable = {
 					var = finland_russification
@@ -1318,6 +1316,14 @@ fpw_russification_cat = {
 				}
 				
 			}
+		}
+		visible = {
+			has_country_flag = russification_finland_visible
+			has_completed_focus = SOV_russification_programs
+			
+		}
+		allowed = {
+			
 		}
 		cost = 60
 		complete_effect = {
@@ -1407,13 +1413,6 @@ fpw_russification_cat = {
 		icon = generic_police_action
 		available = {
 			has_completed_focus = SOV_finnish_question
-		}
-		visible = {
-			has_country_flag = russification_finland_visible
-			has_completed_focus = SOV_russification_programs
-			
-		}
-		allowed = {
 			NOT = {
 				check_variable = {
 					var = finland_russification
@@ -1422,6 +1421,14 @@ fpw_russification_cat = {
 				}
 				
 			}
+		}
+		visible = {
+			has_country_flag = russification_finland_visible
+			has_completed_focus = SOV_russification_programs
+			
+		}
+		allowed = {
+			
 		}
 		cost = 25
 		days_re_enable = 80
@@ -1516,13 +1523,6 @@ fpw_russification_cat = {
 		icon = generic_military
 		available = {
 			has_completed_focus = SOV_finnish_question
-		}
-		visible = {
-			has_country_flag = russification_finland_visible
-			has_completed_focus = SOV_russification_programs
-			
-		}
-		allowed = {
 			NOT = {
 				check_variable = {
 					var = finland_russification
@@ -1531,6 +1531,14 @@ fpw_russification_cat = {
 				}
 				
 			}
+		}
+		visible = {
+			has_country_flag = russification_finland_visible
+			has_completed_focus = SOV_russification_programs
+			
+		}
+		allowed = {
+			
 		}
 		cost = 10
 		days_re_enable = 60
@@ -1625,13 +1633,6 @@ fpw_russification_cat = {
 		icon = eng_propaganda_campaigns
 		available = {
 			has_completed_focus = SOV_finnish_question
-		}
-		visible = {
-			has_country_flag = russification_finland_visible
-			has_completed_focus = SOV_undermine_national_identity
-			
-		}
-		allowed = {
 			NOT = {
 				check_variable = {
 					var = finland_russification
@@ -1640,6 +1641,14 @@ fpw_russification_cat = {
 				}
 				
 			}
+		}
+		visible = {
+			has_country_flag = russification_finland_visible
+			has_completed_focus = SOV_undermine_national_identity
+			
+		}
+		allowed = {
+			
 		}
 		cost = 20
 		days_re_enable = 80
@@ -1789,13 +1798,6 @@ fpw_russification_cat = {
 		icon = generic_arrest
 		available = {
 			has_completed_focus = SOV_finnish_question
-		}
-		visible = {
-			has_country_flag = russification_finland_visible
-			has_completed_focus = SOV_undermine_national_identity
-			
-		}
-		allowed = {
 			NOT = {
 				check_variable = {
 					var = finland_russification
@@ -1804,6 +1806,14 @@ fpw_russification_cat = {
 				}
 				
 			}
+		}
+		visible = {
+			has_country_flag = russification_finland_visible
+			has_completed_focus = SOV_undermine_national_identity
+			
+		}
+		allowed = {
+			
 		}
 		cost = 25
 		days_re_enable = 80
@@ -2165,13 +2175,6 @@ fpw_russification_cat = {
 		icon = generic_break_treaty
 		available = {
 			
-		}
-		visible = {
-			has_country_flag = russification_caucasus_visible
-			has_completed_focus = SOV_russification_programs
-			
-		}
-		allowed = {
 			NOT = {
 				check_variable = {
 					var = caucasus_russification
@@ -2180,6 +2183,14 @@ fpw_russification_cat = {
 				}
 				
 			}
+		}
+		visible = {
+			has_country_flag = russification_caucasus_visible
+			has_completed_focus = SOV_russification_programs
+			
+		}
+		allowed = {
+			
 		}
 		cost = 60
 		complete_effect = {
@@ -2269,13 +2280,6 @@ fpw_russification_cat = {
 		icon = generic_police_action
 		available = {
 			
-		}
-		visible = {
-			has_country_flag = russification_caucasus_visible
-			has_completed_focus = SOV_russification_programs
-			
-		}
-		allowed = {
 			NOT = {
 				check_variable = {
 					var = caucasus_russification
@@ -2284,6 +2288,14 @@ fpw_russification_cat = {
 				}
 				
 			}
+		}
+		visible = {
+			has_country_flag = russification_caucasus_visible
+			has_completed_focus = SOV_russification_programs
+			
+		}
+		allowed = {
+			
 		}
 		cost = 25
 		days_re_enable = 80
@@ -2378,13 +2390,6 @@ fpw_russification_cat = {
 		icon = generic_military
 		available = {
 			
-		}
-		visible = {
-			has_country_flag = russification_caucasus_visible
-			has_completed_focus = SOV_russification_programs
-			
-		}
-		allowed = {
 			NOT = {
 				check_variable = {
 					var = caucasus_russification
@@ -2393,6 +2398,14 @@ fpw_russification_cat = {
 				}
 				
 			}
+		}
+		visible = {
+			has_country_flag = russification_caucasus_visible
+			has_completed_focus = SOV_russification_programs
+			
+		}
+		allowed = {
+			
 		}
 		cost = 10
 		days_re_enable = 60
@@ -2487,13 +2500,6 @@ fpw_russification_cat = {
 		icon = eng_propaganda_campaigns
 		available = {
 			
-		}
-		visible = {
-			has_country_flag = russification_caucasus_visible
-			has_completed_focus = SOV_undermine_national_identity
-			
-		}
-		allowed = {
 			NOT = {
 				check_variable = {
 					var = caucasus_russification
@@ -2502,6 +2508,14 @@ fpw_russification_cat = {
 				}
 				
 			}
+		}
+		visible = {
+			has_country_flag = russification_caucasus_visible
+			has_completed_focus = SOV_undermine_national_identity
+			
+		}
+		allowed = {
+			
 		}
 		cost = 20
 		days_re_enable = 80
@@ -2651,13 +2665,6 @@ fpw_russification_cat = {
 		icon = generic_arrest
 		available = {
 			
-		}
-		visible = {
-			has_country_flag = russification_caucasus_visible
-			has_completed_focus = SOV_undermine_national_identity
-			
-		}
-		allowed = {
 			NOT = {
 				check_variable = {
 					var = caucasus_russification
@@ -2666,6 +2673,14 @@ fpw_russification_cat = {
 				}
 				
 			}
+		}
+		visible = {
+			has_country_flag = russification_caucasus_visible
+			has_completed_focus = SOV_undermine_national_identity
+			
+		}
+		allowed = {
+			
 		}
 		cost = 25
 		days_re_enable = 80
@@ -3005,13 +3020,6 @@ fpw_russification_cat = {
 		icon = generic_break_treaty
 		available = {
 			
-		}
-		visible = {
-			has_country_flag = russification_ukraine_visible
-			has_completed_focus = SOV_russification_programs
-			
-		}
-		allowed = {
 			NOT = {
 				check_variable = {
 					var = ukraine_russification
@@ -3020,6 +3028,14 @@ fpw_russification_cat = {
 				}
 				
 			}
+		}
+		visible = {
+			has_country_flag = russification_ukraine_visible
+			has_completed_focus = SOV_russification_programs
+			
+		}
+		allowed = {
+			
 		}
 		cost = 60
 		complete_effect = {
@@ -3109,13 +3125,6 @@ fpw_russification_cat = {
 		icon = generic_police_action
 		available = {
 			
-		}
-		visible = {
-			has_country_flag = russification_ukraine_visible
-			has_completed_focus = SOV_russification_programs
-			
-		}
-		allowed = {
 			NOT = {
 				check_variable = {
 					var = ukraine_russification
@@ -3124,6 +3133,14 @@ fpw_russification_cat = {
 				}
 				
 			}
+		}
+		visible = {
+			has_country_flag = russification_ukraine_visible
+			has_completed_focus = SOV_russification_programs
+			
+		}
+		allowed = {
+			
 		}
 		cost = 25
 		days_re_enable = 80
@@ -3218,13 +3235,6 @@ fpw_russification_cat = {
 		icon = generic_military
 		available = {
 			
-		}
-		visible = {
-			has_country_flag = russification_ukraine_visible
-			has_completed_focus = SOV_russification_programs
-			
-		}
-		allowed = {
 			NOT = {
 				check_variable = {
 					var = ukraine_russification
@@ -3233,6 +3243,14 @@ fpw_russification_cat = {
 				}
 				
 			}
+		}
+		visible = {
+			has_country_flag = russification_ukraine_visible
+			has_completed_focus = SOV_russification_programs
+			
+		}
+		allowed = {
+			
 		}
 		cost = 10
 		days_re_enable = 60
@@ -3327,13 +3345,6 @@ fpw_russification_cat = {
 		icon = eng_propaganda_campaigns
 		available = {
 			
-		}
-		visible = {
-			has_country_flag = russification_ukraine_visible
-			has_completed_focus = SOV_undermine_national_identity
-			
-		}
-		allowed = {
 			NOT = {
 				check_variable = {
 					var = ukraine_russification
@@ -3342,6 +3353,14 @@ fpw_russification_cat = {
 				}
 				
 			}
+		}
+		visible = {
+			has_country_flag = russification_ukraine_visible
+			has_completed_focus = SOV_undermine_national_identity
+			
+		}
+		allowed = {
+			
 		}
 		cost = 20
 		days_re_enable = 80
@@ -3491,13 +3510,6 @@ fpw_russification_cat = {
 		icon = generic_arrest
 		available = {
 			
-		}
-		visible = {
-			has_country_flag = russification_ukraine_visible
-			has_completed_focus = SOV_undermine_national_identity
-			
-		}
-		allowed = {
 			NOT = {
 				check_variable = {
 					var = ukraine_russification
@@ -3506,6 +3518,14 @@ fpw_russification_cat = {
 				}
 				
 			}
+		}
+		visible = {
+			has_country_flag = russification_ukraine_visible
+			has_completed_focus = SOV_undermine_national_identity
+			
+		}
+		allowed = {
+			
 		}
 		cost = 25
 		days_re_enable = 80
@@ -3772,13 +3792,6 @@ fpw_russification_cat = {
 		icon = generic_break_treaty
 		available = {
 			
-		}
-		visible = {
-			has_country_flag = russification_belarus_visible
-			has_completed_focus = SOV_russification_programs
-			
-		}
-		allowed = {
 			NOT = {
 				check_variable = {
 					var = belarus_russification
@@ -3787,6 +3800,14 @@ fpw_russification_cat = {
 				}
 				
 			}
+		}
+		visible = {
+			has_country_flag = russification_belarus_visible
+			has_completed_focus = SOV_russification_programs
+			
+		}
+		allowed = {
+			
 		}
 		cost = 60
 		complete_effect = {
@@ -3876,13 +3897,6 @@ fpw_russification_cat = {
 		icon = generic_police_action
 		available = {
 			
-		}
-		visible = {
-			has_country_flag = russification_belarus_visible
-			has_completed_focus = SOV_russification_programs
-			
-		}
-		allowed = {
 			NOT = {
 				check_variable = {
 					var = belarus_russification
@@ -3891,6 +3905,14 @@ fpw_russification_cat = {
 				}
 				
 			}
+		}
+		visible = {
+			has_country_flag = russification_belarus_visible
+			has_completed_focus = SOV_russification_programs
+			
+		}
+		allowed = {
+			
 		}
 		cost = 25
 		days_re_enable = 80
@@ -3985,13 +4007,6 @@ fpw_russification_cat = {
 		icon = generic_military
 		available = {
 			
-		}
-		visible = {
-			has_country_flag = russification_belarus_visible
-			has_completed_focus = SOV_russification_programs
-			
-		}
-		allowed = {
 			NOT = {
 				check_variable = {
 					var = belarus_russification
@@ -4000,6 +4015,14 @@ fpw_russification_cat = {
 				}
 				
 			}
+		}
+		visible = {
+			has_country_flag = russification_belarus_visible
+			has_completed_focus = SOV_russification_programs
+			
+		}
+		allowed = {
+			
 		}
 		cost = 10
 		days_re_enable = 60
@@ -4094,13 +4117,6 @@ fpw_russification_cat = {
 		icon = eng_propaganda_campaigns
 		available = {
 			
-		}
-		visible = {
-			has_country_flag = russification_belarus_visible
-			has_completed_focus = SOV_undermine_national_identity
-			
-		}
-		allowed = {
 			NOT = {
 				check_variable = {
 					var = belarus_russification
@@ -4109,6 +4125,14 @@ fpw_russification_cat = {
 				}
 				
 			}
+		}
+		visible = {
+			has_country_flag = russification_belarus_visible
+			has_completed_focus = SOV_undermine_national_identity
+			
+		}
+		allowed = {
+			
 		}
 		cost = 20
 		days_re_enable = 80
@@ -4258,13 +4282,6 @@ fpw_russification_cat = {
 		icon = generic_arrest
 		available = {
 			
-		}
-		visible = {
-			has_country_flag = russification_belarus_visible
-			has_completed_focus = SOV_undermine_national_identity
-			
-		}
-		allowed = {
 			NOT = {
 				check_variable = {
 					var = belarus_russification
@@ -4273,6 +4290,14 @@ fpw_russification_cat = {
 				}
 				
 			}
+		}
+		visible = {
+			has_country_flag = russification_belarus_visible
+			has_completed_focus = SOV_undermine_national_identity
+			
+		}
+		allowed = {
+			
 		}
 		cost = 25
 		days_re_enable = 80
@@ -4546,13 +4571,6 @@ fpw_russification_cat = {
 		icon = generic_break_treaty
 		available = {
 			
-		}
-		visible = {
-			has_country_flag = russification_baltic_visible
-			has_completed_focus = SOV_russification_programs
-			
-		}
-		allowed = {
 			NOT = {
 				check_variable = {
 					var = baltic_russification
@@ -4561,6 +4579,14 @@ fpw_russification_cat = {
 				}
 				
 			}
+		}
+		visible = {
+			has_country_flag = russification_baltic_visible
+			has_completed_focus = SOV_russification_programs
+			
+		}
+		allowed = {
+			
 		}
 		cost = 60
 		complete_effect = {
@@ -4650,13 +4676,6 @@ fpw_russification_cat = {
 		icon = generic_police_action
 		available = {
 			
-		}
-		visible = {
-			has_country_flag = russification_baltic_visible
-			has_completed_focus = SOV_russification_programs
-			
-		}
-		allowed = {
 			NOT = {
 				check_variable = {
 					var = baltic_russification
@@ -4665,6 +4684,14 @@ fpw_russification_cat = {
 				}
 				
 			}
+		}
+		visible = {
+			has_country_flag = russification_baltic_visible
+			has_completed_focus = SOV_russification_programs
+			
+		}
+		allowed = {
+			
 		}
 		cost = 25
 		days_re_enable = 80
@@ -4759,13 +4786,6 @@ fpw_russification_cat = {
 		icon = generic_military
 		available = {
 			
-		}
-		visible = {
-			has_country_flag = russification_baltic_visible
-			has_completed_focus = SOV_russification_programs
-			
-		}
-		allowed = {
 			NOT = {
 				check_variable = {
 					var = baltic_russification
@@ -4774,6 +4794,14 @@ fpw_russification_cat = {
 				}
 				
 			}
+		}
+		visible = {
+			has_country_flag = russification_baltic_visible
+			has_completed_focus = SOV_russification_programs
+			
+		}
+		allowed = {
+			
 		}
 		cost = 10
 		days_re_enable = 60
@@ -4868,13 +4896,6 @@ fpw_russification_cat = {
 		icon = eng_propaganda_campaigns
 		available = {
 			
-		}
-		visible = {
-			has_country_flag = russification_baltic_visible
-			has_completed_focus = SOV_undermine_national_identity
-			
-		}
-		allowed = {
 			NOT = {
 				check_variable = {
 					var = baltic_russification
@@ -4883,6 +4904,14 @@ fpw_russification_cat = {
 				}
 				
 			}
+		}
+		visible = {
+			has_country_flag = russification_baltic_visible
+			has_completed_focus = SOV_undermine_national_identity
+			
+		}
+		allowed = {
+			
 		}
 		cost = 20
 		days_re_enable = 80
@@ -5032,13 +5061,6 @@ fpw_russification_cat = {
 		icon = generic_arrest
 		available = {
 			
-		}
-		visible = {
-			has_country_flag = russification_baltic_visible
-			has_completed_focus = SOV_undermine_national_identity
-			
-		}
-		allowed = {
 			NOT = {
 				check_variable = {
 					var = baltic_russification
@@ -5047,6 +5069,14 @@ fpw_russification_cat = {
 				}
 				
 			}
+		}
+		visible = {
+			has_country_flag = russification_baltic_visible
+			has_completed_focus = SOV_undermine_national_identity
+			
+		}
+		allowed = {
+			
 		}
 		cost = 25
 		days_re_enable = 80

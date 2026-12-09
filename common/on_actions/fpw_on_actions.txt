@@ -220,6 +220,18 @@ on_actions = {
 			CHI = {
 				set_country_flag = fpw_secondary_leader_chi_tongzhi
 			}				
+			POR = {
+				set_country_flag = fpw_secondary_leader_por_d_luis_i
+			}
+			SPR = {
+				set_country_flag = fpw_secondary_leader_spr_d_isabel_ii
+			}
+			BEL = {
+				set_country_flag = fpw_secondary_leader_bel_leopold_ii
+			}
+			HOL = {
+				set_country_flag = fpw_secondary_leader_hol_willem_iii
+			}
 		}
 	}
 	

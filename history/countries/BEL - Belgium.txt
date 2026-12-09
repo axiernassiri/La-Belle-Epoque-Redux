@@ -17,9 +17,6 @@ set_technology = {
 
 recruit_character = BEL_charles_rogier
 
-
-
-
 set_politics = {
 	ruling_party = fascism
 	last_election = "1932.11.27"
@@ -32,6 +29,10 @@ set_popularities = {
 	fascism = 45
 	neutrality = 11
 	communism = 6
+}
+
+add_ideas = {
+	leopold_ii
 }
 
 

@@ -25,20 +25,12 @@ spriteTypes = {
 		texturefile = "gfx/interface/goals/generic_colonial_police.dds"
 	}
 	spriteType = {
-		name = "GFX_focus_generic_wip"
-		texturefile = "gfx/interface/goals/focus_generic_wip.dds"
+		name = "GFX_focus_generic_no_icon"
+		texturefile = "gfx/interface/goals/focus_generic_no_icon.dds"
 	}
 	spriteType = {
-		name = "GFX_focus_attack_germany"
-		texturefile = "gfx/interface/goals/focus_attack_germany.dds"
-	}
-	spriteType = {
-		name = "GFX_focus_chi_mission_to_germany"
-		texturefile = "gfx/interface/goals/focus_chi_mission_to_germany.dds"
-	}
-	spriteType = {
-		name = "GFX_focus_france_is_cool"
-		texturefile = "gfx/interface/goals/france_is_cool.png"
+		name = "GFX_focus_generic_deport_hungarians"
+		texturefile = "gfx/interface/goals/focus_generic_deport_hungarians.dds"
 	}
 }
 # SPAIN #
@@ -90,7 +82,18 @@ spriteTypes = {
 		name = "GFX_focus_france_africa"
 		texturefile = "gfx/interface/goals/attack_africa_france_2.png"
 	}
-	
+		spriteType = {
+		name = "GFX_focus_attack_germany"
+		texturefile = "gfx/interface/goals/focus_attack_germany.dds"
+	}
+	spriteType = {
+		name = "GFX_focus_chi_mission_to_germany"
+		texturefile = "gfx/interface/goals/focus_chi_mission_to_germany.dds"
+	}
+	spriteType = {
+		name = "GFX_focus_france_is_cool"
+		texturefile = "gfx/interface/goals/france_is_cool.png"
+	}
 }
 
 
@@ -108,5 +111,25 @@ spriteTypes = {
 	spriteType = {
 		name = "GFX_focus_PAP_catholic_hegemon"
 		texturefile = "gfx/interface/goals/PAP_catholic_hegemon.png"
+	}
+	spriteType = {
+		name = "GFX_focus_PAP_anti_italian_propoganda"
+		texturefile = "gfx/interface/goals/PAP_anti-italian_propaganda.png"
+	}
+	spriteType = {
+		name = "GFX_focus_PAP_anti_italian_policies"
+		texturefile = "gfx/interface/goals/PAP_anti-italian_policies.png"
+	}
+	spriteType = {
+		name = "GFX_focus_generic_constitutional_monarchy"
+		texturefile = "gfx/interface/goals/generic_constitutional_monarchy.png"
+	}
+	spriteType = {
+		name = "GFX_focus_PAP_demand_constitutional_reforms"
+		texturefile = "gfx/interface/goals/PAP_demand_constitutional_reforms.png"
+	}
+	spriteType = {
+		name = "GFX_focus_PAP_memories_of_1849"
+		texturefile = "gfx/interface/goals/PAP_memories_of_1849.png"
 	}
 }

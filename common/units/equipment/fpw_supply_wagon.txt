@@ -1,6 +1,6 @@
 equipments = {
 
-	fpw_supply_waggon_equipment = {
+	fpw_supply_wagon_equipment = {
 		year = 1860
 
 		is_archetype = yes
@@ -31,19 +31,19 @@ equipments = {
 		supply_truck = yes
 	}
 
-	fpw_supply_waggon_equipment_0 = {
+	fpw_supply_wagon_equipment_0 = {
 		year = 1860
 
-		archetype = fpw_supply_waggon_equipment
+		archetype = fpw_supply_wagon_equipment
 		active = no
 		priority = 30	
 	}
 
-	fpw_supply_waggon_equipment_1 = {
+	fpw_supply_wagon_equipment_1 = {
 		year = 1862
 
-		archetype = fpw_supply_waggon_equipment
-		parent = fpw_supply_waggon_equipment_0
+		archetype = fpw_supply_wagon_equipment
+		parent = fpw_supply_wagon_equipment_0
 		priority = 30	
 
 		maximum_speed = 10

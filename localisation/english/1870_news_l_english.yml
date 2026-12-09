@@ -33,7 +33,7 @@
   news_fpw.12.a:0 "Is war coming?"
   news_fpw.12.b:0 "Let's see how France reacts."
   news_fpw.12.c:0 "Damn Prussian liars!"
-  news_fpw.4.a:0 "Let’s see where this is going"
+  news_fpw.4.a:0 "Let's see where this is going"
   news_fpw.13.d:0 "The Afghan Civil War has finally come to a close after Sher Ali Khan led his armies onto kabul while crushing the rebellion. [AFG.GetNameDef] has finally been stabilized after many long years, and with the death of Sher Ali Khan's brother, the leader of the rebellion, the rebels have laid down their arms."
   news_fpw.14.d:0 "[AFG.GetNameDef] has proclaim the restoration of the Durrani Empire. The Durrani Empire which had previously collapsed because of internal conflict and the start of the Afghan Civil War."
   news_fpw.15.d:0 "[AFG.GetNameDef] after conquering Arabia and the Ottoman Sultanate, have now claimed the title of the caliph. There was no muslim nation that could oppose the [AFG.GetNameDef]."
@@ -160,7 +160,7 @@
   news_fpw.41.a:0 "A literary triumph across the Atlantic."
 
   news_fpw.42.t:0 "A New Work from Charles Darwin"
-  news_fpw.42.d:0 "A substantial new work by the English naturalist Charles Darwin has been published in London. Entitled The Variation of Animals and Plants under Domestication, the two-volume study examines the ways in which plants and animals change under domestication, drawing upon years of observations, correspondence and experiments. The publication develops Darwin’s broader investigations into variation and heredity, and is expected to attract considerable attention among naturalists and scientific readers throughout Europe."
+  news_fpw.42.d:0 "A substantial new work by the English naturalist Charles Darwin has been published in London. Entitled The Variation of Animals and Plants under Domestication, the two-volume study examines the ways in which plants and animals change under domestication, drawing upon years of observations, correspondence and experiments. The publication develops Darwin's broader investigations into variation and heredity, and is expected to attract considerable attention among naturalists and scientific readers throughout Europe."
   news_fpw.42.a:0 "Another valuable contribution to science."
 
   news_fpw.43.t:0 "A Birth in Great Barrington"
@@ -192,23 +192,23 @@
   news_fpw.49.a:0 "Our sympathies are with those affected."
 
   news_fpw.50.t:0 "A New Story for Young Readers"
-  news_fpw.50.d:0 "The first volume of Little Women, a new novel by the American author Louisa May Alcott, has been published in Boston by Roberts Brothers. The story follows the lives of four sisters as they grow up amid the difficulties and joys of family life. Drawing upon the author’s own experiences, the work offers a portrait of domestic life, personal ambition and the bonds between sisters. Its publication adds a promising new work to American literature."
+  news_fpw.50.d:0 "The first volume of Little Women, a new novel by the American author Louisa May Alcott, has been published in Boston by Roberts Brothers. The story follows the lives of four sisters as they grow up amid the difficulties and joys of family life. Drawing upon the author's own experiences, the work offers a portrait of domestic life, personal ambition and the bonds between sisters. Its publication adds a promising new work to American literature."
   news_fpw.50.a:0 "A welcome addition to the literary world."
 
   news_fpw.51.t:0 "A Powerful Earthquake in California"
   news_fpw.51.d:0 "A powerful earthquake has shaken the San Francisco Bay Area, causing extensive damage to buildings and infrastructure in communities across the region. The tremors have been particularly destructive along the eastern side of the bay, where streets and structures have suffered serious damage. The shock has also been felt over a wide area of northern California and into neighbouring Nevada. The disaster has renewed concerns about the vulnerability of growing settlements to powerful earthquakes."
-  news_fpw.51.a:0 "A sobering reminder of nature’s power."
+  news_fpw.51.a:0 "A sobering reminder of nature's power."
 
   news_fpw.52.t:0 "The Passing of Gioachino Rossini"
   news_fpw.52.d:0 "The celebrated Italian composer Gioachino Rossini has died at his villa in Passy, near Paris, at the age of seventy-six. Remembered for such celebrated operas as The Barber of Seville and William Tell, Rossini was one of the most influential composers of his generation. Although he had largely withdrawn from composing operas decades earlier, his music has continued to enjoy immense popularity throughout Europe. His death marks the passing of a giant of the musical world."
   news_fpw.52.a:0 "A master of music deserves to be remembered."
 
-  news_fpw.53.t:0 "A New Signal for London’s Streets"
-  news_fpw.53.d:0 "An experimental traffic signal has been installed near the Houses of Parliament in London, in an attempt to improve the movement of horse-drawn vehicles and pedestrians. Designed by railway engineer John Peake Knight, the apparatus uses semaphore arms during daylight and illuminated red and green gas lamps after dark. A police constable is required to operate the mechanism manually. The unusual installation represents an inventive attempt to address the growing congestion of the capital’s streets."
+  news_fpw.53.t:0 "A New Signal for London's Streets"
+  news_fpw.53.d:0 "An experimental traffic signal has been installed near the Houses of Parliament in London, in an attempt to improve the movement of horse-drawn vehicles and pedestrians. Designed by railway engineer John Peake Knight, the apparatus uses semaphore arms during daylight and illuminated red and green gas lamps after dark. A police constable is required to operate the mechanism manually. The unusual installation represents an inventive attempt to address the growing congestion of the capital's streets."
   news_fpw.53.a:0 "A clever solution to a modern problem."
 
   news_fpw.54.t:0 "A New Football Club in Scotland"
-  news_fpw.54.d:0 "A group of young men in Kilmarnock, Scotland, has formally established a football club, laying the foundations of a new sporting institution in the town. The club’s origins lie among local sporting enthusiasts who initially gathered to play a variety of games before turning their attention to association football. Organised football remains in its early stages, but clubs such as this are helping to establish the sport as a recognised pastime throughout Britain."
+  news_fpw.54.d:0 "A group of young men in Kilmarnock, Scotland, has formally established a football club, laying the foundations of a new sporting institution in the town. The club's origins lie among local sporting enthusiasts who initially gathered to play a variety of games before turning their attention to association football. Organised football remains in its early stages, but clubs such as this are helping to establish the sport as a recognised pastime throughout Britain."
   news_fpw.54.a:0 "A promising beginning for the beautiful game."
 
   news_fpw.55.t:0 "The Discovery of the Welcome Stranger"
@@ -240,11 +240,11 @@
   news_fpw.61.a:0 "A fine display of sporting spirit."
 
   news_fpw.62.t:0 "The Premiere of Das Rheingold"
-  news_fpw.62.d:0 "The new music drama Das Rheingold by the German composer Richard Wagner has received its first performance at the Royal Court and National Theatre in Munich. The work forms the opening part of Wagner’s ambitious Ring cycle, a vast operatic project drawing upon Germanic mythology and legend. Its elaborate staging and unusual musical construction distinguish it from the conventional operas of the period. The premiere has attracted considerable attention among musicians and theatrical circles, marking an important occasion in the development of German opera."
+  news_fpw.62.d:0 "The new music drama Das Rheingold by the German composer Richard Wagner has received its first performance at the Royal Court and National Theatre in Munich. The work forms the opening part of Wagner's ambitious Ring cycle, a vast operatic project drawing upon Germanic mythology and legend. Its elaborate staging and unusual musical construction distinguish it from the conventional operas of the period. The premiere has attracted considerable attention among musicians and theatrical circles, marking an important occasion in the development of German opera."
   news_fpw.62.a:0 "A bold achievement in the world of music."
 
   news_fpw.63.t:0 "The First Postcards Enter Circulation"
-  news_fpw.63.d:0 "A new form of correspondence has been introduced in Austria and Hungary with the issue of the world’s first official postal cards. Proposed by the economist Emanuel Herrmann, the cards allow short messages to be sent through the post without the need for an envelope, at a lower rate than an ordinary letter. Their simple design and convenience have quickly attracted public interest, with millions expected to be sold. The innovation may transform everyday communication by making written messages cheaper and easier to send."
+  news_fpw.63.d:0 "A new form of correspondence has been introduced in Austria and Hungary with the issue of the world's first official postal cards. Proposed by the economist Emanuel Herrmann, the cards allow short messages to be sent through the post without the need for an envelope, at a lower rate than an ordinary letter. Their simple design and convenience have quickly attracted public interest, with millions expected to be sold. The innovation may transform everyday communication by making written messages cheaper and easier to send."
   news_fpw.63.a:0 "A practical improvement for everyday life."
 
   news_fpw.64.t:0 "A New Journal for Scientific Discovery"
@@ -252,12 +252,12 @@
   news_fpw.64.a:0 "A welcome voice for scientific progress."
 
   news_fpw.65.t:0 "A Patent for Chewing Gum"
-  news_fpw.65.d:0 "An American dentist named William Finley Semple has been granted a patent for an improved form of chewing gum. His invention combines rubber with other ingredients to produce a substance that can be softened and chewed, while also being intended to serve as a kind of dentifrice. Although chewing substances have existed for centuries, Semple’s patent represents an early attempt to develop a manufactured product for this purpose. The invention may yet find a place in the growing market for everyday consumer goods."
+  news_fpw.65.d:0 "An American dentist named William Finley Semple has been granted a patent for an improved form of chewing gum. His invention combines rubber with other ingredients to produce a substance that can be softened and chewed, while also being intended to serve as a kind of dentifrice. Although chewing substances have existed for centuries, Semple's patent represents an early attempt to develop a manufactured product for this purpose. The invention may yet find a place in the growing market for everyday consumer goods."
   news_fpw.65.a:0 "A curious invention with commercial promise."
 
   news_fpw.66.t:0 "A New Temple of Music Opens in Vienna"
-  news_fpw.66.d:0 "Vienna has gained a splendid new home for its musical life with the opening of the Musikverein. Designed by the Danish architect Theophil Hansen, the building has been conceived as a monument to the arts, its principal concert hall adorned with classical ornament and intended to provide a worthy setting for the city’s celebrated musicians. The opening marks an important addition to a city whose reputation is already closely bound to music."
-  news_fpw.66.a:0 "Support the arts and celebrate Vienna’s new concert hall."
+  news_fpw.66.d:0 "Vienna has gained a splendid new home for its musical life with the opening of the Musikverein. Designed by the Danish architect Theophil Hansen, the building has been conceived as a monument to the arts, its principal concert hall adorned with classical ornament and intended to provide a worthy setting for the city's celebrated musicians. The opening marks an important addition to a city whose reputation is already closely bound to music."
+  news_fpw.66.a:0 "Support the arts and celebrate Vienna's new concert hall."
 
   news_fpw.67.t:0 "A National Weather Service Is Established"
   news_fpw.67.d:0 "A new measure signed by President Ulysses S. Grant has placed the gathering of weather observations and the warning of approaching storms on a national footing in the United States. The Army Signal Service is to collect reports from military stations and communicate important information by telegraph and marine signals. What was once the scattered work of individual observers may now develop into a coordinated system, offering merchants, sailors and communities advance notice of dangerous conditions."
@@ -277,7 +277,7 @@
 
   news_fpw.71.t:0 "The Literary World Mourns Charles Dickens"
   news_fpw.71.d:0 "Charles Dickens, whose novels have been read throughout Britain and far beyond, has died at his home in Kent. From the hardships of Oliver Twist to the crowded streets of Bleak House and the memories of David Copperfield, his writing gave enduring form to the lives, struggles and contradictions of Victorian society. News of his death has brought sorrow to readers across the world, and tributes are expected from literary societies and newspapers alike."
-  news_fpw.71.a:0 "Honour Dickens’s legacy and support literary institutions."
+  news_fpw.71.a:0 "Honour Dickens's legacy and support literary institutions."
 
   news_fpw.72.t:0 "A New Convenience for the Postal Service"
   news_fpw.72.d:0 "The postal authorities in Württemberg have introduced a new form of prepaid postal card. Unlike a conventional letter, the card requires no envelope and can be sent with a short message at a reduced charge. The arrangement promises to make everyday correspondence simpler and more economical, particularly for merchants and those who have frequent need to exchange brief notices. Other postal administrations may soon consider adopting the same practical innovation."
@@ -288,7 +288,7 @@
   news_fpw.73.a:0 "Celebrate the achievement and support further experiments in underground transport."
 
   news_fpw.74.t:0 "A Woman Casts Her Vote in Wyoming"
-  news_fpw.74.d:0 "In the town of Laramie, Wyoming Territory, Louisa Ann Swain has cast her ballot in a general election. Women in the territory have been granted the right to vote, and Swain’s participation is recorded as the first documented vote by a woman there. The event is attracting attention well beyond the territory, offering a striking example of a society extending the franchise and prompting renewed discussion of women’s place in public life."
+  news_fpw.74.d:0 "In the town of Laramie, Wyoming Territory, Louisa Ann Swain has cast her ballot in a general election. Women in the territory have been granted the right to vote, and Swain's participation is recorded as the first documented vote by a woman there. The event is attracting attention well beyond the territory, offering a striking example of a society extending the franchise and prompting renewed discussion of women's place in public life."
   news_fpw.74.a:0 "Recognise the historic vote and encourage the advancement of civic participation."
 
   news_fpw.75.t:0 "Britain Introduces the Postal Card"

@@ -80,6 +80,30 @@ defined_text = {
 	}
 	text = {
 		trigger = {
+			has_country_flag = fpw_secondary_leader_por_d_luis_i
+		}
+		localization_key = GFX_Portrait_Secondary_POR_d_luis_i
+	}
+	text = {
+		trigger = {
+			has_country_flag = fpw_secondary_leader_spr_d_isabel_ii
+		}
+		localization_key = GFX_Portrait_Secondary_SPR_d_isabel_ii
+	}
+	text = {
+		trigger = {
+			has_country_flag = fpw_secondary_leader_bel_leopold_ii
+		}
+		localization_key = GFX_Portrait_Secondary_BEL_leopold_ii
+	}
+	text = {
+		trigger = {
+			has_country_flag = fpw_secondary_leader_hol_willem_iii
+		}
+		localization_key = GFX_Portrait_Secondary_HOL_willem_iii
+	}
+	text = {
+		trigger = {
 		}
 		localization_key = GFX_Portrait_Secondary_Vacant
 	}
@@ -163,6 +187,30 @@ defined_text = {
 			has_country_flag = fpw_secondary_leader_fra_emile_ollivier_pm
 		}
 		localization_key = fpw_secondary_leader_fra_emile_ollivier_pm
+	}
+	text = {
+		trigger = {
+			has_country_flag = fpw_secondary_leader_por_d_luis_i
+		}
+		localization_key = fpw_secondary_leader_por_d_luis_i
+	}
+	text = {
+		trigger = {
+			has_country_flag = fpw_secondary_leader_spr_d_isabel_ii
+		}
+		localization_key = fpw_secondary_leader_spr_d_isabel_ii
+	}
+	text = {
+		trigger = {
+			has_country_flag = fpw_secondary_leader_bel_leopold_ii
+		}
+		localization_key = fpw_secondary_leader_bel_leopold_ii
+	}
+	text = {
+		trigger = {
+			has_country_flag = fpw_secondary_leader_hol_willem_iii
+		}
+		localization_key = fpw_secondary_leader_hol_willem_iii
 	}
 	text = {
 		localization_key = no_secondary_leader

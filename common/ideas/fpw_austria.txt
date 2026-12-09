@@ -131,11 +131,11 @@ ideas = {
 		AUS_modern_army = {
 			picture = AUS_empire_restored
 			modifier = {
-				army_org_factor = 0.15
-				army_morale_factor = 0.10
+				army_org_factor = 0.10
+				army_morale_factor = 0.05
 				army_defence_factor = 0.10
 				army_attack_factor = 0.05
-				breakthrough_factor = 0.15
+				breakthrough_factor = 0.10
             }
 		}
 
@@ -153,6 +153,8 @@ ideas = {
 				production_speed_arms_factory_factor = 0.10
             }
 		}
+
+
 
 		AUS_cutting_corners = {
 			picture = AUS_empire_restored
@@ -237,6 +239,20 @@ ideas = {
 				political_power_factor = 0.25
 				stability_factor = -0.10
             }
+		}
+		AUS_landwehr_unpopular = {
+			picture = generic_neglected_military
+			modifier = {
+				stability_factor = -0.10
+				political_power_factor = -0.05
+
+            }
+			equipment_bonus = {
+				infantry_equipment = {
+					build_cost_ic = 0.10
+					instant = yes
+				}
+			}
 		}
 	}
 
