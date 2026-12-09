@@ -32,6 +32,10 @@ spriteTypes = {
 		name = "GFX_focus_generic_deport_hungarians"
 		texturefile = "gfx/interface/goals/focus_generic_deport_hungarians.dds"
 	}
+	spriteType = {
+		name = "GFX_focus_generic_learn_bruderkrieg"
+		texturefile = "gfx/interface/goals/focus_generic_learn_bruderkrieg.dds"
+	}
 }
 # SPAIN #
 spriteTypes = {
