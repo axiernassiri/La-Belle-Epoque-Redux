@@ -2,9 +2,9 @@ add_namespace = news_papal
 
 news_event = {
 	id = news_papal.1
-	title = "[PAP.GetNameDefCap] Denounces Italian Unification!"
+	title = "[PAP.GetNameDefCap] Denounces Itlaian Unification!"
 	desc = news_papal.1.d
-	picture = GFX_news_event_generic_sign_treaty1
+	picture = GFX_news_event_gathering_protest
 
 	is_triggered_only = yes
 
@@ -22,7 +22,7 @@ news_event = {
 	}
 
 	option = {
-		name = "They need to hear it"
+		name = "They Need to Hear it"
 		trigger = {
 			original_tag = PAP
 		}
@@ -45,7 +45,7 @@ news_event = {
 	id = news_papal.2
 	title = "[PAP.GetNameDefCap] Embargoes [ITA.GetNameDef]!"
 	desc = news_papal.2.d
-	picture = GFX_news_event_generic_sign_treaty1
+	picture = GFX_news_event_gathering_protest
 
 	is_triggered_only = yes
 
@@ -86,7 +86,7 @@ news_event = {
 
 
 	option = {
-		name = ""
+		name = "Just let me play!"
 	}
 }
 news_event = {
@@ -100,82 +100,5 @@ news_event = {
 
 	option = {
 		name = "Shocking."
-	}
-}
-news_event = {
-	id = news_papal.5
-	title = "The Papal Army"
-	desc = news_papal.5.d
-	picture = GFX_news_event_023
-
-	is_triggered_only = yes
-
-
-	option = {
-		name = "Okay"
-	}
-}
-news_event = {
-	id = news_papal.6
-	title = "[PAP.GetNameDefCap] Betrays [AUS.GetNameDef]!"
-	desc = news_papal.6.d #need
-	picture = GFX_news_event_german_soldiers
-
-	is_triggered_only = yes
-
-
-	option = {
-		name = "Interesting."
-		trigger = {
-			NOT = {
-				OR = {
-					original_tag = PAP
-					original_tag = ITA
-				}
-			}
-		}
-	}
-
-	option = {
-		name = "They won't stand a chance."
-		trigger = {
-			original_tag = PAP
-		}
-	}
-
-	option = {
-		name = "How dare they!"
-		trigger = {
-			original_tag = AUS
-		}
-		add_opinion_modifier = {
-			target = PAP
-			modifier = betrayed_alliance
-		}
-	}
-}
-news_event = {
-	id = news_papal.7
-	title = "The Papal States Revives the Holy Roman Empire"
-	desc = news_papal.7.d #need
-	picture = GFX_news_event_generic_read_write
-
-	is_triggered_only = yes
-
-
-	option = {
-		name = "Shocking."
-		trigger = {
-			NOT = {
-				original_tag = PAP
-			}
-		}
-	}
-
-	option = {
-		name = "The rightful successor."
-		trigger = {
-			original_tag = PAP
-		}
 	}
 }

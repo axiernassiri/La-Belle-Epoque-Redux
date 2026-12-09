@@ -1914,6 +1914,7 @@ FRA_modernization_of_paris_cat = {
 		
 			}
 			has_country_flag = fra_completed_second_phase_of_modernization
+			has_war = no
 		}
 		#Failed
 		timeout_effect = {
@@ -5914,78 +5915,7 @@ FRA_bop_blue_bonapartistes_category = {
 
 FPC_economic_recovery_cat = {
 
-	FPC_confiscate_the_property_of_all_emigrants_and_rebels = {
-
-		icon = GFX_decision_gre_paying_ifc_debt
-	
-		allowed = {
-			tag = FPC
-		}
-
-		available = {
-			#has_completed_focus = SPA_preparatives_for_new_offensives
-			
-		} 
-
-		visible = { 
-			#has_completed_focus = SPA_preparatives_for_new_offensives
-			
-		}
-		days_re_enable = 90
-
-		days_remove = 120
-
-		modifier = {
-			political_power_gain = -0.1
-			consumer_goods_factor = 0.1
-		}
-		
-		remove_effect = {
-			if = {
-				limit = {
-					has_idea = FPC_the_cost_of_victory_5
-				}
-				remove_ideas = FPC_the_cost_of_victory_5
-			}
-			if = {
-				limit = {
-					has_idea = FPC_the_cost_of_victory_4
-				}
-				swap_ideas = {
-					remove_idea = FPC_the_cost_of_victory_4
-					add_idea = FPC_the_cost_of_victory_5
-				}
-			}
-			if = {
-				limit = {
-					has_idea = FPC_the_cost_of_victory_3
-				}
-				swap_ideas = {
-					remove_idea = FPC_the_cost_of_victory_3
-					add_idea = FPC_the_cost_of_victory_4
-				}
-			}
-			if = {
-				limit = {
-					has_idea = FPC_the_cost_of_victory_2
-				}
-				swap_ideas = {
-					remove_idea = FPC_the_cost_of_victory_2
-					add_idea = FPC_the_cost_of_victory_3
-				}
-			}
-			if = {
-				limit = {
-					has_idea = FPC_the_cost_of_victory
-				}
-				swap_ideas = {
-					remove_idea = FPC_the_cost_of_victory
-					add_idea = FPC_the_cost_of_victory_2
-				}
-			}
-		}
-	}
-	FPC_increase_taxes = {
+	FPC_ = {
 
 		icon = GFX_decision_gre_paying_ifc_debt
 	
@@ -6004,189 +5934,10 @@ FPC_economic_recovery_cat = {
 		}
 
 		fire_only_once = yes
-		cost = 75
+
+		cost = 35
 		
 		complete_effect = {
-			add_stability = -0.1
-			if = {
-				limit = {
-					has_idea = FPC_the_cost_of_victory_5
-				}
-				remove_ideas = FPC_the_cost_of_victory_5
-			}
-			if = {
-				limit = {
-					has_idea = FPC_the_cost_of_victory_4
-				}
-				swap_ideas = {
-					remove_idea = FPC_the_cost_of_victory_4
-					add_idea = FPC_the_cost_of_victory_5
-				}
-			}
-			if = {
-				limit = {
-					has_idea = FPC_the_cost_of_victory_3
-				}
-				swap_ideas = {
-					remove_idea = FPC_the_cost_of_victory_3
-					add_idea = FPC_the_cost_of_victory_4
-				}
-			}
-			if = {
-				limit = {
-					has_idea = FPC_the_cost_of_victory_2
-				}
-				swap_ideas = {
-					remove_idea = FPC_the_cost_of_victory_2
-					add_idea = FPC_the_cost_of_victory_3
-				}
-			}
-			if = {
-				limit = {
-					has_idea = FPC_the_cost_of_victory
-				}
-				swap_ideas = {
-					remove_idea = FPC_the_cost_of_victory
-					add_idea = FPC_the_cost_of_victory_2
-				}
-			}
-		}
-	}
-	FPC_invest_in_reconstruction_plans = {
-
-		icon = GFX_decision_gre_paying_ifc_debt
-	
-		allowed = {
-			tag = FPC
-		}
-
-		available = {
-			#has_completed_focus = SPA_preparatives_for_new_offensives
-			
-		} 
-
-		visible = { 
-			#has_completed_focus = SPA_preparatives_for_new_offensives
-			
-		}
-		days_re_enable = 30
-
-		days_remove = 90
-
-		modifier = {
-			consumer_goods_factor = 0.05
-			industry_free_repair_factor = 0.25
-		}
-		
-		remove_effect = {
-			if = {
-				limit = {
-					has_idea = FPC_the_cost_of_victory_5
-				}
-				remove_ideas = FPC_the_cost_of_victory_5
-			}
-			if = {
-				limit = {
-					has_idea = FPC_the_cost_of_victory_4
-				}
-				swap_ideas = {
-					remove_idea = FPC_the_cost_of_victory_4
-					add_idea = FPC_the_cost_of_victory_5
-				}
-			}
-			if = {
-				limit = {
-					has_idea = FPC_the_cost_of_victory_3
-				}
-				swap_ideas = {
-					remove_idea = FPC_the_cost_of_victory_3
-					add_idea = FPC_the_cost_of_victory_4
-				}
-			}
-			if = {
-				limit = {
-					has_idea = FPC_the_cost_of_victory_2
-				}
-				swap_ideas = {
-					remove_idea = FPC_the_cost_of_victory_2
-					add_idea = FPC_the_cost_of_victory_3
-				}
-			}
-			if = {
-				limit = {
-					has_idea = FPC_the_cost_of_victory
-				}
-				swap_ideas = {
-					remove_idea = FPC_the_cost_of_victory
-					add_idea = FPC_the_cost_of_victory_2
-				}
-			}
-		}
-	}
-	FPC_centralisation_of_credits_and_banks = {
-
-		icon = GFX_decision_gre_paying_ifc_debt
-	
-		allowed = {
-			tag = FPC
-		}
-
-		available = {
-			#has_completed_focus = SPA_preparatives_for_new_offensives
-			
-		} 
-
-		visible = { 
-			#has_completed_focus = SPA_preparatives_for_new_offensives
-			
-		}
-
-		fire_only_once = yes
-		cost = 75
-		
-		complete_effect = {
-			if = {
-				limit = {
-					has_idea = FPC_the_cost_of_victory_5
-				}
-				remove_ideas = FPC_the_cost_of_victory_5
-			}
-			if = {
-				limit = {
-					has_idea = FPC_the_cost_of_victory_4
-				}
-				swap_ideas = {
-					remove_idea = FPC_the_cost_of_victory_4
-					add_idea = FPC_the_cost_of_victory_5
-				}
-			}
-			if = {
-				limit = {
-					has_idea = FPC_the_cost_of_victory_3
-				}
-				swap_ideas = {
-					remove_idea = FPC_the_cost_of_victory_3
-					add_idea = FPC_the_cost_of_victory_4
-				}
-			}
-			if = {
-				limit = {
-					has_idea = FPC_the_cost_of_victory_2
-				}
-				swap_ideas = {
-					remove_idea = FPC_the_cost_of_victory_2
-					add_idea = FPC_the_cost_of_victory_3
-				}
-			}
-			if = {
-				limit = {
-					has_idea = FPC_the_cost_of_victory
-				}
-				swap_ideas = {
-					remove_idea = FPC_the_cost_of_victory
-					add_idea = FPC_the_cost_of_victory_2
-				}
-			}
 		}
 	}
 }
@@ -6210,8 +5961,11 @@ FPC_restore_order_in_the_state = {
 		icon = generic_civil_support
 
 		available = {
+			FROM = {
+				compliance > 30
+			}
 			has_equipment = {
-			    infantry_equipment > 1500
+			    infantry_equipment > 1200
 			}
 		}
 
@@ -6246,7 +6000,7 @@ FPC_restore_order_in_the_state = {
 		complete_effect = {
 			add_equipment_to_stockpile = {
 			    type = infantry_equipment
-			    amount = -1500
+			    amount = -1200
 			}
 		}
 

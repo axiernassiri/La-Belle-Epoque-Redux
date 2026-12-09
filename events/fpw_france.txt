@@ -2003,7 +2003,6 @@ country_event = { # declaration to the french people
 
 	option = { # 
 		name = french_commune_events.1.a
-		add_ideas = FPC_declaration_to_the_french_people
 	}
 }
 country_event = { # aftermath of the SFR, leads to the economic crisis and the FLN mechanic
@@ -2047,52 +2046,22 @@ country_event = { # the federative election, who wins
 	option = { # PH
 		name = french_commune_events.4.a
 		set_country_flag = fra_proudhonists_win
-		hidden_effect = {
-			news_event = {
-				id = lbe_france_news.13
-				days = 2
-			}
-		}
 	}
 	option = { # IN
 		name = french_commune_events.4.b
 		set_country_flag = fra_internationale_win
-		hidden_effect = {
-			news_event = {
-				id = lbe_france_news.15
-				days = 2
-			}
-		}
 	}
 	option = { # J
 		name = french_commune_events.4.c
 		set_country_flag = fra_jacobins_win
-		hidden_effect = {
-			news_event = {
-				id = lbe_france_news.14
-				days = 2
-			}
-		}
 	}
 	option = { # B
 		name = french_commune_events.4.d
 		set_country_flag = fra_blanquists_win
-		hidden_effect = {
-			news_event = {
-				id = lbe_france_news.16
-				days = 2
-			}
-		}
 	}
 	option = { # RS
 		name = french_commune_events.4.e
 		set_country_flag = fra_rep_socialists_win
-		hidden_effect = {
-			news_event = {
-				id = lbe_france_news.17
-				days = 2
-			}
-		}
 	}
 }
 country_event = { # larp about the proudhonist ideology and their two leader factions

@@ -62,7 +62,7 @@ focus_tree = {
 	}
 	focus = {
 		id = TUR_lessons_from_apw
-		icon = GFX_focus_generic_learn_bruderkrieg
+		icon = focus_PRS_congo_confrence
 
 		search_filters = { FOCUS_FILTER_HISTORICAL }
 		search_filters = { FOCUS_FILTER_POLITICAL }
@@ -1347,134 +1347,6 @@ focus_tree = {
 			#########
 		}
 	}
-	focus = {
-		id = TUR_cretian_revolt
-		icon = GFX_focus_RAJ_bathe_in_hellfire
-
-		search_filters = { FOCUS_FILTER_HISTORICAL }
-		search_filters = { FOCUS_FILTER_POLITICAL }
-		search_filters = { FOCUS_FILTER_MANPOWER }
-
-		x = 28
-		y = 2
-
-		cost = 10
-
-		ai_will_do = {
-			factor = 1
-		}
-		
-		available_if_capitulated = yes
-		relative_position_id = TUR_vilayet_law
-		prerequisite = {
-			focus = TUR_vilayet_law
-		}
-		available = {
-			has_global_flag = TUR_cretan_revolt
-		}
-		
-
-		completion_reward = {
-			add_stability = -0.02
-		}
-	}
-	focus = {
-		id = TUR_prevent_foreign_intervention
-		icon = GFX_focus_PER_limit_foreign_influence
-
-		search_filters = { FOCUS_FILTER_HISTORICAL }
-		search_filters = { FOCUS_FILTER_POLITICAL }
-		search_filters = { FOCUS_FILTER_MANPOWER }
-
-		x = 28
-		y = 4
-
-		cost = 10
-
-		ai_will_do = {
-			factor = 1
-		}
-		
-		available_if_capitulated = yes
-		relative_position_id = TUR_vilayet_law
-		prerequisite = {
-			focus = TUR_cretian_revolt
-		}
-		
-		
-
-		completion_reward = {
-			
-		}
-	}
-	focus = {
-		id = TUR_pacify_crete
-		icon = GFX_focus_spr_crush_the_revolution
-
-		search_filters = { FOCUS_FILTER_HISTORICAL }
-		search_filters = { FOCUS_FILTER_POLITICAL }
-		search_filters = { FOCUS_FILTER_MANPOWER }
-
-		x = 28
-		y = 6
-
-		cost = 10
-
-		ai_will_do = {
-			factor = 1
-		}
-		
-		available_if_capitulated = yes
-		relative_position_id = TUR_vilayet_law
-		prerequisite = {
-			focus = TUR_prevent_foreign_intervention
-		}
-		
-		
-
-		completion_reward = {
-			remove_ideas = fpw_TUR_revolt_in_crete
-			182 = {
-				set_demilitarized_zone = no
-			}
-		}
-	}
-	focus = {
-		id = TUR_girit_nizamnamesi
-		icon = GFX_focus_hol_the_foundations_of_defense
-
-		search_filters = { FOCUS_FILTER_HISTORICAL }
-		search_filters = { FOCUS_FILTER_POLITICAL }
-		search_filters = { FOCUS_FILTER_MANPOWER }
-
-		x = 28
-		y = 8
-
-		cost = 10
-
-		ai_will_do = {
-			factor = 1
-		}
-		
-		available_if_capitulated = yes
-		relative_position_id = TUR_vilayet_law
-		prerequisite = {
-			focus = TUR_pacify_crete
-		}
-		
-		
-
-		completion_reward = {
-			add_timed_idea = {
-				idea = fpw_TUR_girit_nizamnamesi
-				days = 190
-			}
-		}
-	}
-
-
-
-
 
 	focus = {
 		id = TUR_support_constitutionalists
@@ -1894,7 +1766,7 @@ focus_tree = {
 	}
 	focus = {
 		id = TUR_power_to_padishah
-		icon = GFX_focus_TUR_pivot_to_the_past
+		icon = GFX_focus_NOR_empower_sivorg
 
 		search_filters = { FOCUS_FILTER_HISTORICAL }
 		search_filters = { FOCUS_FILTER_POLITICAL }
@@ -1956,7 +1828,7 @@ focus_tree = {
 	}
 	focus = {
 		id = TUR_promote_loyal_pashas
-		icon = GFX_focus_AFG_contact_rural_loyalists
+		icon = GFX_focus_NOR_empower_sivorg
 
 		search_filters = { FOCUS_FILTER_HISTORICAL }
 		search_filters = { FOCUS_FILTER_POLITICAL }
@@ -1986,7 +1858,7 @@ focus_tree = {
 	}
 	focus = {
 		id = TUR_loyalty_of_the_army
-		icon = GFX_focus_generic_manpower
+		icon = GFX_focus_NOR_empower_sivorg
 
 		search_filters = { FOCUS_FILTER_HISTORICAL }
 		search_filters = { FOCUS_FILTER_POLITICAL }
@@ -2016,174 +1888,13 @@ focus_tree = {
 			
 		}
 	}
-	focus = {
-		id = TUR_develop_western_rumelia
-		icon = GFX_goal_generic_construct_civ_factory
-
-		search_filters = { FOCUS_FILTER_HISTORICAL }
-		search_filters = { FOCUS_FILTER_POLITICAL }
-		search_filters = { FOCUS_FILTER_MANPOWER }
-
-		x = 2
-		y = 8
-
-		cost = 5
-
-		ai_will_do = {
-			factor = 1
-		}
-		
-		available_if_capitulated = yes
-		relative_position_id = TUR_vilayet_law
-		
-		prerequisite = {
-			focus = TUR_loyalty_of_the_army
-		}
-        
-
-
-		completion_reward = {
-			
-		}
-	}
-	focus = {
-		id = TUR_develop_eastern_rumelia
-		icon = GFX_goal_generic_construction2
-
-		search_filters = { FOCUS_FILTER_HISTORICAL }
-		search_filters = { FOCUS_FILTER_POLITICAL }
-		search_filters = { FOCUS_FILTER_MANPOWER }
-
-		x = 4
-		y = 8
-
-		cost = 5
-
-		ai_will_do = {
-			factor = 1
-		}
-		
-		available_if_capitulated = yes
-		relative_position_id = TUR_vilayet_law
-		
-		prerequisite = {
-			focus = TUR_loyalty_of_the_army
-		}
-        
-
-
-		completion_reward = {
-			
-		}
-	}
-	focus = {
-		id = TUR_endorsements_from_the_patriarchs
-		icon = GFX_focus_IRQ_refuge_for_the_grand_mufti
-
-		search_filters = { FOCUS_FILTER_HISTORICAL }
-		search_filters = { FOCUS_FILTER_POLITICAL }
-		search_filters = { FOCUS_FILTER_MANPOWER }
-
-		x = 3
-		y = 9
-
-		cost = 5
-
-		ai_will_do = {
-			factor = 1
-		}
-		
-		available_if_capitulated = yes
-		relative_position_id = TUR_vilayet_law
-		
-		prerequisite = {
-			focus = TUR_develop_western_rumelia
-		}
-		prerequisite = {
-			focus = TUR_develop_eastern_rumelia
-		}
-        
-
-
-		completion_reward = {
-			
-		}
-	}
-	focus = {
-		id = TUR_centralisation_of_power
-		icon = GFX_focus_INS_akademi_angkatan_laut
-
-		search_filters = { FOCUS_FILTER_HISTORICAL }
-		search_filters = { FOCUS_FILTER_POLITICAL }
-		search_filters = { FOCUS_FILTER_MANPOWER }
-
-		x = 3
-		y = 10	
-
-		cost = 5
-
-		ai_will_do = {
-			factor = 1
-		}
-		
-		available_if_capitulated = yes
-		relative_position_id = TUR_vilayet_law
-		
-		prerequisite = {
-			focus = TUR_endorsements_from_the_patriarchs
-		}
-		
-        
-
-
-		completion_reward = {
-			
-		}
-	}
-	focus = {
-		id = TUR_homeless_shelters
-		icon = GFX_focus_PHI_rebuild_sakdalistas
-
-		search_filters = { FOCUS_FILTER_HISTORICAL }
-		search_filters = { FOCUS_FILTER_POLITICAL }
-		search_filters = { FOCUS_FILTER_MANPOWER }
-
-		x = 5
-		y = 9
-
-		cost = 5
-
-		ai_will_do = {
-			factor = 1
-		}
-		
-		available_if_capitulated = yes
-		relative_position_id = TUR_vilayet_law
-		
-		prerequisite = {
-			focus = TUR_develop_western_rumelia
-			focus = TUR_develop_mesopotamia
-		}
-		prerequisite = {
-			focus = TUR_develop_eastern_rumelia
-			focus = TUR_develop_the_levant
-		}
-        
-
-
-		completion_reward = {
-			
-		}
-	}
-
-
-
 
 
 
 	focus = {
 		id = TUR_prioritise_islamic_roots
-		icon = GFX_focus_TUR_turanist_ambition
+		icon = GFX_focus_NOR_empower_sivorg
+
 		search_filters = { FOCUS_FILTER_HISTORICAL }
 		search_filters = { FOCUS_FILTER_POLITICAL }
 		search_filters = { FOCUS_FILTER_MANPOWER }
@@ -2214,7 +1925,7 @@ focus_tree = {
 	}
 	focus = {
 		id = TUR_gifts_to_the_sheikh_of_mecca
-		icon = GFX_focus_generic_diplomatic_treaty
+		icon = GFX_focus_NOR_empower_sivorg
 
 		search_filters = { FOCUS_FILTER_HISTORICAL }
 		search_filters = { FOCUS_FILTER_POLITICAL }
@@ -2244,7 +1955,7 @@ focus_tree = {
 	}
 	focus = {
 		id = TUR_islamic_teachings_in_european_schools
-		icon = GFX_focus_generic_education
+		icon = GFX_focus_NOR_empower_sivorg
 
 		search_filters = { FOCUS_FILTER_HISTORICAL }
 		search_filters = { FOCUS_FILTER_POLITICAL }
@@ -2274,7 +1985,7 @@ focus_tree = {
 	}
 	focus = {
 		id = TUR_elevate_the_seyhulislam
-		icon = GFX_focus_RAJ_the_legacy_of_babur
+		icon = GFX_focus_NOR_empower_sivorg
 
 		search_filters = { FOCUS_FILTER_HISTORICAL }
 		search_filters = { FOCUS_FILTER_POLITICAL }
@@ -2304,102 +2015,6 @@ focus_tree = {
 			
 		}
 	}
-	focus = {
-		id = TUR_develop_the_levant
-		icon = GFX_focus_generic_industral_devlopment_bucket
-
-		search_filters = { FOCUS_FILTER_HISTORICAL }
-		search_filters = { FOCUS_FILTER_POLITICAL }
-		search_filters = { FOCUS_FILTER_MANPOWER }
-
-		x = 6
-		y = 8
-
-		cost = 5
-
-		ai_will_do = {
-			factor = 1
-		}
-		
-		available_if_capitulated = yes
-		relative_position_id = TUR_vilayet_law
-		
-		prerequisite = {
-			focus = TUR_elevate_the_seyhulislam
-		}
-        
-
-
-		completion_reward = {
-			
-		}
-	}
-	focus = {
-		id = TUR_develop_mesopotamia
-		icon = GFX_focus_generic_land_reclamation
-
-		search_filters = { FOCUS_FILTER_HISTORICAL }
-		search_filters = { FOCUS_FILTER_POLITICAL }
-		search_filters = { FOCUS_FILTER_MANPOWER }
-
-		x = 8
-		y = 8
-
-		cost = 5
-
-		ai_will_do = {
-			factor = 1
-		}
-		
-		available_if_capitulated = yes
-		relative_position_id = TUR_vilayet_law
-		
-		prerequisite = {
-			focus = TUR_elevate_the_seyhulislam
-		}
-        
-
-
-		completion_reward = {
-			
-		}
-	}
-	focus = {
-		id = TUR_endorsement_from_local_imams
-		icon = GFX_focus_AFG_savior_of_the_holy_lands
-
-		search_filters = { FOCUS_FILTER_HISTORICAL }
-		search_filters = { FOCUS_FILTER_POLITICAL }
-		search_filters = { FOCUS_FILTER_MANPOWER }
-
-		x = 7
-		y = 9
-
-		cost = 5
-
-		ai_will_do = {
-			factor = 1
-		}
-		
-		available_if_capitulated = yes
-		relative_position_id = TUR_vilayet_law
-		
-		prerequisite = {
-			focus = TUR_develop_mesopotamia
-		}
-		prerequisite = {
-			focus = TUR_develop_the_levant
-		}
-        
-
-
-		completion_reward = {
-			
-		}
-	}
-
-
-
 
 
 
@@ -2587,7 +2202,7 @@ focus_tree = {
 	}
 	focus = {
 		id = TUR_endorse_karl_marx
-		icon = GFX_focus_spr_unify_the_london_bureau
+		icon = GFX_focus_eng_liberate_the_home_of_marx
 
 		search_filters = { FOCUS_FILTER_HISTORICAL }
 		search_filters = { FOCUS_FILTER_POLITICAL }
@@ -2755,7 +2370,7 @@ focus_tree = {
 	}
 	focus = {
 		id = TUR_contact_pashas
-		icon = GFX_focus_SWE_socialist_reforms
+		icon = GFX_focus_ETH_re-convene_the_parliament
 
 		search_filters = { FOCUS_FILTER_HISTORICAL }
 		search_filters = { FOCUS_FILTER_POLITICAL }
@@ -2792,15 +2407,15 @@ focus_tree = {
 		}
 	}
 	focus = {
-		id = TUR_ignite_the_revolution
-		icon = GFX_focus_PRC_revolutionary_war_of_the_masses
+		id = TUR_first_trade_union
+		icon = GFX_focus_ETH_re-convene_the_parliament
 
 		search_filters = { FOCUS_FILTER_HISTORICAL }
 		search_filters = { FOCUS_FILTER_POLITICAL }
 		search_filters = { FOCUS_FILTER_MANPOWER }
 
 		x = 23
-		y = 9
+		y = 7
 
 		cost = 5
 
@@ -3111,43 +2726,8 @@ focus_tree = {
 		}
 	}
 	focus = {
-		id = TUR_tour_of_europe
-		icon = GFX_focus_GER_european_confederation
-
-		search_filters = { FOCUS_FILTER_HISTORICAL }
-		search_filters = { FOCUS_FILTER_POLITICAL }
-		search_filters = { FOCUS_FILTER_MANPOWER }
-
-		x = 10
-		y = 5
-
-		cost = 5
-
-		ai_will_do = {
-			factor = 1
-		}
-		
-		available_if_capitulated = yes
-		relative_position_id = TUR_vilayet_law
-		prerequisite = {
-			focus = TUR_prevent_conservative_policies
-		}
-		prerequisite = {
-			focus = TUR_satisfy_sultan
-		}
-       
-
-
-		completion_reward = {
-			182 = {
-				set_demilitarized_zone = no
-			}
-		}
-	}
-	
-	focus = {
 		id = TUR_prevent_conservative_policies
-		icon = GFX_focus_PER_state_atheism
+		icon = GFX_focus_generic_monarchy_1
 
 		search_filters = { FOCUS_FILTER_HISTORICAL }
 		search_filters = { FOCUS_FILTER_POLITICAL }
@@ -3178,7 +2758,7 @@ focus_tree = {
 	}
 	focus = {
 		id = TUR_satisfy_sultan
-		icon = GFX_focus_spa_no_compromise_on_carlist_ideals
+		icon = GFX_focus_generic_monarchy_1
 
 		search_filters = { FOCUS_FILTER_HISTORICAL }
 		search_filters = { FOCUS_FILTER_POLITICAL }
@@ -3209,14 +2789,14 @@ focus_tree = {
 	}
 	focus = {
 		id = TUR_a_steady_course	
-		icon = GFX_goal_generic_occupy_states_coastal
+		icon = GFX_focus_generic_monarchy_1
 
 		search_filters = { FOCUS_FILTER_HISTORICAL }
 		search_filters = { FOCUS_FILTER_POLITICAL }
 		search_filters = { FOCUS_FILTER_MANPOWER }
 
 		x = 10	
-		y = 9
+		y = 5
 
 		cost = 5
 
@@ -3227,128 +2807,10 @@ focus_tree = {
 		available_if_capitulated = yes
 		relative_position_id = TUR_vilayet_law
 		prerequisite = {
-			focus = TUR_tour_of_europe
-		}
-		
-       
-
-
-		completion_reward = {
-			182 = {
-				set_demilitarized_zone = no
-			}
-		}
-	}
-
-
-
-
-
-	focus = {
-		id = TUR_control_over_emirates
-		icon = GFX_focus_GER_total_control_over_domestic_affairs
-
-		search_filters = { FOCUS_FILTER_HISTORICAL }
-		search_filters = { FOCUS_FILTER_POLITICAL }
-		search_filters = { FOCUS_FILTER_MANPOWER }
-
-		x = 37
-		y = 14	
-
-		cost = 5
-
-		ai_will_do = {
-			factor = 1
-		}
-		
-		available_if_capitulated = yes
-		
-		prerequisite = {
-			focus = TUR_restore_the_empire
-			
-		}
-		
-       
-
-
-		completion_reward = {
-			182 = {
-				set_demilitarized_zone = no
-			}
-		}
-	}
-
-
-
-
-
-	focus = {
-		id = TUR_our_place_in_the_world
-		icon = GFX_focus_GER_total_control_over_domestic_affairs
-
-		search_filters = { FOCUS_FILTER_HISTORICAL }
-		search_filters = { FOCUS_FILTER_POLITICAL }
-		search_filters = { FOCUS_FILTER_MANPOWER }
-
-		x = 16
-		y = -1
-
-		cost = 5
-
-		ai_will_do = {
-			factor = 1
-		}
-		
-		available_if_capitulated = yes
-		relative_position_id = TUR_control_over_emirates
-		prerequisite = {
-			focus = TUR_endorsements_from_the_patriarchs
-			focus = TUR_endorsement_from_local_imams
-			focus = TUR_establish_first_parliament
-			
-			focus = TUR_ignite_the_revolution
-		}
-		
-       
-
-
-		completion_reward = {
-			182 = {
-				set_demilitarized_zone = no
-			}
-		}
-	}
-	focus = {
-		id = TUR_stand_up_to_russia
-		icon = GFX_focus_attack_russia
-
-		search_filters = { FOCUS_FILTER_HISTORICAL }
-		search_filters = { FOCUS_FILTER_POLITICAL }
-		search_filters = { FOCUS_FILTER_MANPOWER }
-
-		x = 12
-		y = 0
-
-		cost = 5
-
-		ai_will_do = {
-			factor = 1
-		}
-		
-		available_if_capitulated = yes
-		relative_position_id = TUR_control_over_emirates
-		prerequisite = {
-			focus = TUR_a_steady_course
-			
-			focus = TUR_endorsements_from_the_patriarchs
-			focus = TUR_ignite_the_revolution
-			focus = TUR_endorsement_from_local_imams
+			focus = TUR_prevent_conservative_policies
 		}
 		prerequisite = {
-			focus = TUR_our_place_in_the_world
-		}
-		mutually_exclusive = {
-			focus = TUR_a_deal_with_the_devil
+			focus = TUR_satisfy_sultan
 		}
        
 
@@ -3360,15 +2822,15 @@ focus_tree = {
 		}
 	}
 	focus = {
-		id = TUR_a_deal_with_the_devil
-		icon = GFX_focus_PRS_russian_friendship
+		id = TUR_
+		icon = GFX_focus_generic_monarchy_1
 
 		search_filters = { FOCUS_FILTER_HISTORICAL }
 		search_filters = { FOCUS_FILTER_POLITICAL }
 		search_filters = { FOCUS_FILTER_MANPOWER }
 
-		x = 14
-		y = 0
+		x = 10	
+		y = 8
 
 		cost = 5
 
@@ -3377,90 +2839,13 @@ focus_tree = {
 		}
 		
 		available_if_capitulated = yes
-		relative_position_id = TUR_control_over_emirates
+		relative_position_id = TUR_vilayet_law
 		prerequisite = {
-			focus = TUR_a_steady_course
-			focus = TUR_establish_first_parliament
-			
-			focus = TUR_ignite_the_revolution
-			
+			focus = TUR_prevent_conservative_policies
 		}
 		prerequisite = {
-			focus = TUR_our_place_in_the_world
+			focus = TUR_satisfy_sultan
 		}
-		mutually_exclusive = {
-			focus = TUR_stand_up_to_russia
-		}
-       
-
-
-		completion_reward = {
-			182 = {
-				set_demilitarized_zone = no
-			}
-		}
-	}
-	focus = {
-		id = TUR_maintain_neautrality
-		icon = GFX_focus_IRQ_attempted_assasination_of_sidqi
-
-		search_filters = { FOCUS_FILTER_HISTORICAL }
-		search_filters = { FOCUS_FILTER_POLITICAL }
-		search_filters = { FOCUS_FILTER_MANPOWER }
-
-		x = 8
-		y = -1
-
-		cost = 5
-
-		ai_will_do = {
-			factor = 1
-		}
-		
-		available_if_capitulated = yes
-		relative_position_id = TUR_control_over_emirates
-		prerequisite = {
-			
-			focus = TUR_a_steady_course
-			
-		}
-		
-       
-
-
-		completion_reward = {
-			182 = {
-				set_demilitarized_zone = no
-			}
-		}
-	}
-	focus = {
-		id = TUR_restore_the_empire
-		icon = GFX_focus_AFG_quami
-
-		search_filters = { FOCUS_FILTER_HISTORICAL }
-		search_filters = { FOCUS_FILTER_POLITICAL }
-		search_filters = { FOCUS_FILTER_MANPOWER }
-
-		x = 3	
-		y = -1
-
-		cost = 5
-
-		ai_will_do = {
-			factor = 1
-		}
-		
-		available_if_capitulated = yes
-		relative_position_id = TUR_control_over_emirates
-		prerequisite = {
-			focus = TUR_endorsements_from_the_patriarchs
-			focus = TUR_endorsement_from_local_imams
-			focus = TUR_establish_first_parliament
-			
-			focus = TUR_ignite_the_revolution
-		}
-		
        
 
 

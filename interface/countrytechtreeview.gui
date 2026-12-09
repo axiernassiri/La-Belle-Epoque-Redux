@@ -5211,7 +5211,7 @@ guiTypes = {
 				name = "size_filler"
 				position = { x=0 y=0 }
 				size = {
-					width = 2200 height = 1400
+					width = 710 height = 1100
 					min = { width= 100%% height = 100%% }
 				}
 
@@ -5344,7 +5344,7 @@ guiTypes = {
 
 				instantTextBoxType = {
 					name = "electronic_eng_subtitle"
-					position = { x = 721 y = 100 }
+					position = { x = 190 y = 100 }
 					font = "hoi_22tech"
 					borderSize = {x = 0 y = 4}
 					text = "TITLE_ELECTRONIC_SUBTITLE"
@@ -5356,7 +5356,7 @@ guiTypes = {
 
 				instantTextBoxType = {
 					name = "fortification_eng_subtitle"
-					position = { x = 1726 y = 100 }
+					position = { x = 670 y = 100 }
 					font = "hoi_22tech"
 					borderSize = {x = 0 y = 4}
 					text = "TITLE_FORTIFICATION_SUBTITLE"
@@ -5368,8 +5368,8 @@ guiTypes = {
 
 			gridboxtype = {
 				name = "electronic_mechanical_engineering_tree"
-				position = { x=-60 y=172 }
-				size = { width = 1300 height = 1200 }
+				position = { x=0 y=172 }
+				size = { width = 680 height = 800 }
 				slotsize = { width=60 height= 60 }
 				format = "UP"
 			}
@@ -5377,14 +5377,14 @@ guiTypes = {
 			iconType = {
 				name = "highlight_engineering_1"
 				spriteType = "GFX_tutorial_research_small_item_icon_glow"
-				position = { x=785 y=172}
+				position = { x=305 y=172}
 				hide = yes
 				alwaystransparent = yes
 			}
 
 			gridboxtype = {
 				name = "basic_fortification_tech_tree"
-				position = { x=1450 y=172 }
+				position = { x=400 y=172 }
 				size = { width = 680 height = 800 }
 				slotsize = { width=60 height= 60 }
 				format = "UP"

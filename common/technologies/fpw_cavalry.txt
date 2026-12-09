@@ -75,10 +75,6 @@ technologies = {
 			research_cost_coeff = 1
 		}
 
-		cavalry = {
-			soft_attack = 0.10
-		}
-
 		research_cost = 1.5
 
 		start_year = 1866
@@ -392,11 +388,6 @@ technologies = {
 			leads_to_tech = fpw_light_saddle
 			research_cost_coeff = 1
 		}
-
-		cavalry = {
-			defense = 0.10
-		}
-
 		research_cost = 1.5
 
 		start_year = 1866

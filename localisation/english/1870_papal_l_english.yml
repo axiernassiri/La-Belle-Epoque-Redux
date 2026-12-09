@@ -3,14 +3,13 @@
 #PAPAL
  PAP_catholic_tradition:0 "Maintain Catholic Tradition"
  PAP_catholic_tradition_desc:0 "Our traditions as the catholic headquarters of the world dates back all the way to 756 AD. It has taken us this far, why abandon it?"
- PAP_1866_DESC:0 "After the Risorgimento of 1861, the Papal States stands as the last remaining free Italian nation other than the Kingdom of Italy, even though more than half of our territory was taken from us. Despite our autonomy, Italy still remains as a threat, as there is nothing stopping them from taking further territory from us except France, our closest ally and protector. In the event France gets into a major war, they may not be able to protect us further. We must prepare for such an event by gathering new allies and, if it comes to it, taking the initiative and attacking first."
+ PAP_1866_DESC:0 "After the Risorgimento of 1861, the Papal States stand as the last free Italian state other than the Kingdom of Italy, even though more than half of our territory was taken from us. Despite our autonomy, Italy still remains as a threat, as there is nothing stopping them from taking further territory from us except France, our closest ally and protector. In the event France gets into a major war, they may not be able to protect us further. We must prepare for such an event by gathering new allies and, if it comes to it, taking the initiative and attacking first."
  
  PAP_austria:0 "Secret Pact with the Habsburgs"
  PAP_austria_desc:0 "In order to reclaim our lost lands, we should sign a treaty with [AUS.GetNameDef], who has been having increasingly hostile tensions with [ITA.GetNameDef]. If we play our cards right, we might be able to regain our lost lands, and potentially even more."
  PAP_austrian_volunteers:0 "Austrian Volunteers"
  PAP_fortify_the_border:0 "Fortify the Border"
  PAP_fortify_the_border_tt:0 "Build §G3§! §YLand Fort§! on every province that borders §Y[ITA.GetNameDef]§!"
- PAP_fortify_the_border_2_tt:0 "Build §G1§! §YLand Fort§! on every province that borders §Y[ITA.GetNameDef]§!"
  PAP_distance_from_france:0 "Distance from France"
  PAP_submit_to_austria:0 "Submit to Austria"
  PAP_holy_roman_empire:0 "Revive the Holy Roman Empire"
@@ -33,7 +32,8 @@
  PAP_catholic_traditions_2:0 "Catholic Traditions"
  PAP_undereducated_populace:0 "Undereducated Populace"
  PAP_catholic_hegemon:0 "Catholic Hegemon"
- PAP_papal_zouaves:0 "The Papal Zouaves"
+ 
+ PAP_all_power_to_the_pope:0 "All Power to the Pope"
  
  PAP_industrial_effort:0 "Industrial Effort"
  PAP_industrial_effort_desc:0 "Focus all our political efforts on building up the civilian industry in a great leap forward."
@@ -72,12 +72,8 @@
  PAP_the_papal_army_category:0 "The [PAP.GetAdjective] Army"
  PAP_the_papal_army_category_desc:0 "The army of [PAP.GetNameDef] relies mostly on foreign volunteers from countries like Belgium, France, Switzerland, and many more. These men volunteer to be part of the Papal Zouaves, the guard of the Pope and military force of [PAP.GetNameDef]."
  PAP_foreign_manpower_tt:0 "You will get 75 manpower for each country that accepts."
- PAP_complete_this_and_tt:0 "Complete this focus and §YSeek Support from Catholic Nations§! to unlock §YReach out to Catholic Nations§! decision"
- PAP_complete_this_and_tt_2:0 "Complete this focus and §YInternational Collaberation§! to unlock §YReach out to Catholic Nations§! decision"
- PAP_zouave_research:0 "Zouave Technology Sharing"
- PAP_zouave_research_tt:0 "Research a random military technology from one of these countries:"
- PAP_zouave_country_tt:0 "[SWI.GetFlag]§Y[SWI.GetName]§!, [FRA.GetFlag]§Y[FRA.GetName]§!, [HOL.GetFlag]§Y[HOL.GetName]§!, [BEL.GetFlag]§Y[BEL.GetName]§!."
- PAP_evolving_tt:0 "Unlocks decisions allowing you to edit the §YZuavi Pontifici§! division template."
+ PAP_complete_this_and_tt:0 "Complete this focus and §YSeek Support from Catholic Nations§! to unlock §YPAP_reach_out_to_catholic_nations§! decision"
+ PAP_complete_this_and_tt_2:0 "Complete this focus and §YInternational Collaberation§! to unlock §YPAP_reach_out_to_catholic_nations§! decision"
  
  PAP_diplomatic_authority_of_the_holy_see_category:0 "Diplomatic Authority of the Holy See"
  PAP_diplomatic_authority_of_the_holy_see_category_desc:0 "After the Risorgimento of 1861, [PAP.GetNameDef] stands as the last remaining free Italian nation other than [ITA.GetNameDef], even though more than half of our territory was taken from us. Despite our autonomy, Italy still remains as a threat, as there is nothing stopping them from taking further territory from us except [FRA.GetNameDef], our closest ally and protector. In the event [FRA.GetNameDef] gets into a major war, they may not protect us further. This leaves us vulernable to a potential attack in the future, especially considering growing tensions between [PRS.GetNameDef] and [FRA.GetNameDef]. We must prepare for such an event by gathering new allies and, if it comes to it, taking the initiative and attacking first."
@@ -94,8 +90,9 @@
  PAP_planting_the_seeds_desc:0 "Spreading our religion globally has always been the goal, our recent strategy of gaining influence to promote it has changed. Now, our focus has shifted to sending our focus worldwide to assist in minor or major wars to increase our reputation."
  PAP_seek_international_volunteers:0 "Seek International Volunteers"
  PAP_reach_out_to_catholic_nations:0 "Reach out to Catholic Nations"
- 
- news_papal.5.d:0 "The [PAP.GetAdjective] military currently relies mostly on foreign volunteers from countries like Belgium, France, Switzerland, and many more. These men volunteer to be part of the Papal Zouaves, the guard of the Pope and military force of [PAP.GetNameDef]. However, this current system has a problem. It gets increasingly more difficult to recruit foreign volunteers. At some point, we might reach a point where we are no longer able to recruit members for our military. Additionally, our men have little loyalty to our country, and may be inclined to abandon us in times of war. However, the Zouave system has proven to be convenient for us since losing most of our land. Since our population has gone down, we can't recruit as many men for our own military as we could before. Some argue that we must cut the Zouaves and replace them with a more domestic military, reliant on itself."
+ news_papal.3.t:0 "A Message from the Papal Dev, §GLuckyNumber7§!"
+ news_papal.3.d:0 "If you are reading this, either you are me, another member of LBE, or playing the Papal States! I have a very complex history with LBE, but i will break it down simply. Originally I joined and began to develop Britain, it was going well until another person joined, pointed out my many inaccuracies about the tree (I'm not British and I dont know anything about Britain). I was kicked off britain and then just started doing random stuff like GFX. I did much work on Austria and then I was kicked off the dev team and banned from the server for essentially, argueing too much with the rest of the team over many things, such as the removal of the 1870 start date. This was my project to show them that they were wrong, design the best content I ever have and get back on the team. That is the history of the whole scenario. As I am writing this, it is 3:38 PM on December 29th 2024."
+ news_papal.5.d:0 "The [PAP.GetAdjective] military currently relies mostly on foreign volunteers from countries like Belgium, France, Switzerland, and many more. These men volunteer to be part of the Papal Zouaves, the guard of the Pope and military force of [PAP.GetNameDef]." However, this current system has a problem. It gets increasingly more difficult to recruit foreign volunteers. At some point, we might reach a point where we are no longer able to recruit members for our military. Additionally, our men have little loyalty to our country, and may be inclined to abandon us in times of war. However, the Zouave system has proven to be convenient for us since losing most of our land. Since our population has gone down, we can't recruit as many men for our own military as we could before. Some argue that we must cut the Zouaves and replace them with a more domestic military, reliant on itself.
 
  PAP_request_french_aid:0 "Request French Aid"
  PAP_anti-italian_alliance:0 "Anti-Italian Alliance"
@@ -107,7 +104,6 @@
  PAP_catholic_tradition:0 "Maintain Catholic Tradition"
  PAP_maintain_secular_power:0 "Maintain Secular Power"
  PAP_anti-italian_policies:0 "Anti-Italian Policies"
- PAP_anti-italian_policies_tt:0 "§OIf you complete this focus, you will not be able to complete the §!§YPact of Non-Escalation§!§O focus.§!"
  PAP_help_spain:0 "Help Spain"
  PAP_disunite_italy:0 "Disunite Italy"
  PAP_pact_of_non-escalation:0 "Pact of Non-Escalation"
@@ -115,7 +111,7 @@
  PAP_align_france:0 "Align France"
  PAP_persuade_germany:0 "Persuade [PRS.GetNameDef]"
  PAP_convince_britain:0 "Befriend Britain"
- PAP_seek_support_from_catholic_nations:0 "Anti-Italian Propoganda"
+ PAP_seek_support_from_catholic_nations:0 "Seek Support from Catholic Nations"
  PAP_global_catholicism:0 "Global Catholicism"
  PAP_enlargening_the_roman_church:0 "Enlargening the Roman Church"
  PAP_christs_accord:0 "Christ's Accord"
@@ -129,23 +125,3 @@
  PAP_friends_with_benefits:0 "Friends with Benefits"
  PAP_italian_compromise:0 "The Italian Compromise"
  PAP_attack_italy:0 "Liberating the Homeland"
- 
- PAP_liberal_opposition:0 "Liberal Opposition"
- PAP_use_our_defeat:0 "Use Our Defeat"
- PAP_use_our_defeat_desc:0 "In our effort to empoyer democratic parties, we can use our recent defeat in 1861 as a way to slander the pope to lower public support for him, and enhance it for us."
- PAP_memories_of_1849:0 "Memories of 1849"
- 
- PAP_focus:0 "Utilize Powerful Figures"
- PAP_demand_constitutional_reform:0 "Demand Constitutional Reform"
- PAP_revive_the_roman_republic:0 "Revive the Roman Republic"
- PAP_the_workers_republic:0 "The Worker's Republic"
- PAP_bypass_tt:0 "§CThis focus will be autocompleted after the balance of power ends.§!"
- PAP_the_opposition_category:0 "Rallying the Opposition"
- PAP_spread_propoganda:0 "Spread Propaganda"
- 
- LBER_anti-italian_unification:0 "Opposed to Italian Unification"
- PAP_pope_desc:0 "Giovanni Maria Mastai-Ferretti was born into an Italian noble family in 1792. Raised in a deeply religious household, he pursued a career in the Catholic Church, becoming a priest in 1819 and eventually rising through the ranks to become Pope Pius IX in 1846. Initially supportive of certain political reforms, his views became increasingly conservative following the revolutions of 1848. He became a staunch defender of Catholic authority and the independence of the Papal States, opposing Italian nationalism and unification. Although most of his land has been lost after the Risorgimento of 1861, he remains protective of the Catholic Church and his remaining land."
- 
- news_papal.4.d:0 "In a shocking turn of events, the Papal States have submitted to [ITA.GetNameDef] today. This comes from seemingly out of nowhere, as Pope Pius IX is known to be strongly anti-unification. Some speculate if some other popular figureheads, or if the Italians themselves had something to do with this. [ITA.GetName] has yet to comment on their new territorial gains, and [FRA.GetNameDef] has expressed dissaproval over the matter. Experts are not yet sure how this will shift the balance of power in Europe."
- 
- 

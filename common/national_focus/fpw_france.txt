@@ -584,7 +584,7 @@ focus_tree = {
 		}
 
 
-		icon = GFX_focus_generic_learn_bruderkrieg
+		icon = GFX_SOV_soviet_artillery_ccp_2d_sov_compatibility
 		x = 1
 		y = 1
 		cost = 5
@@ -2001,7 +2001,7 @@ focus_tree = {
 		}
 
 
-		icon = GFX_focus_FRA_imperial_navy_reforms
+		icon = GFX_goal_generic_air_naval_bomber
 		x = 14
 		y = 0
 		cost = 4
@@ -4555,7 +4555,7 @@ focus_tree = {
 		}
 
 
-		icon = GFX_focus_generic_no_icon
+		icon = GFX_
 		x = 2
 		y = 1
 		cost = 5

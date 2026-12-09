@@ -164,23 +164,6 @@ bookmarks = {
 				afg_assume_full_control
 			}
 		}
-		
-		"PAP"={
-            minor = yes
-			history = "PAP_1866_DESC"
-			ideology = neutrality
-            available = { always = yes }
-			ideas = {
-				french_garrison
-				PAP_catholic_traditions
-                PAP_papal_zouaves
-			}
-			focuses = {
-				PAP_global_catholicism
-				PAP_catholic_hegemon
-				PAP_austria
-			}
-		}
 
 		effect = {
 			randomize_weather = 22345 # <- Obligatory in every bookmark !

@@ -545,7 +545,7 @@ guiTypes = {
 
 			instantTextboxType = {
 				name = "title"
-				position = { x = 110 y = -5 }
+				position = { x = 110 y = -2 }
 				font = "hoi_18mbs"
 				text = "POLITICS_NATIONAL_SPIRIT"
 				maxWidth = 200

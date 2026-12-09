@@ -25,13 +25,7 @@
 		x = 12
 		y = 0
 		cost = 5
-		ai_will_do = {
-			base = 10
-			modifier = {
-				add = 50
-				is_historical_focus_on = yes
-			}
-		}
+		ai_will_do = { base = 10 }
 		search_filters = {  FOCUS_FILTER_POLITICAL FOCUS_FILTER_HISTORICAL }
 		
 		available_if_capitulated = yes
@@ -49,7 +43,7 @@
 		id = PAP_maintain_secular_power
 		icon = GFX_goal_generic_neutrality_focus
 		prerequisite = { focus = PAP_catholic_tradition }
-		mutually_exclusive = { focus = PAP_liberal_opposition }
+		mutually_exclusive = { focus = PAP_all_power_to_the_pope }
 		available = {
 			
 		}
@@ -57,13 +51,7 @@
 		y = 1
 		relative_position_id = PAP_catholic_tradition
 		cost = 6
-		ai_will_do = {
-			base = 10
-			modifier = {
-				add = 50
-				is_historical_focus_on = yes
-			}
-		}
+		ai_will_do = { base = 10 }
 		search_filters = {  FOCUS_FILTER_POLITICAL FOCUS_FILTER_HISTORICAL }
 		
 		available_if_capitulated = no
@@ -75,7 +63,7 @@
 	}
 	focus = {
 		id = PAP_anti-italian_policies
-		icon = GFX_focus_PAP_anti_italian_policies
+		icon = GFX_focus_generic_italy_propaganda
 		prerequisite = { focus = PAP_maintain_secular_power }
 		available = {
 			
@@ -93,19 +81,6 @@
 			#unlocks cool decisions
 			unlock_decision_tooltip = PAP_edict_on_unification
 			unlock_decision_tooltip = PAP_embargo_italy
-			add_ai_strategy = {
-				type = antagonize
-				id = ITA
-				value = -100
-			}
-			ITA = {
-				add_ai_strategy = {
-				type = antagonize
-				id = PAP
-				value = -100
-				}
-			}
-			custom_effect_tooltip = PAP_anti-italian_policies_tt
 		}
 	}
 	focus = {
@@ -113,13 +88,9 @@
 		icon = GFX_focus_generic_befriend_nationalist_spain_focus
 		prerequisite = { focus = PAP_anti-italian_policies }
 		available = {
-			41 = {
-				owner = {
-					has_opinion = {
-						target = PAP
-						value > 39
-					}
-				}
+			has_opinion = {
+				target = SPR
+				value > 39
 			}
 		}
 		x = -1
@@ -135,20 +106,20 @@
 			41 = {
 				owner = {
 					custom_effect_tooltip = PAP_convince_britain_tt
-					add_ai_strategy = {
+					ai_strategy = {
 						type = support
 						id = PREV
 						value = 50
 					}
 					reverse_add_opinion_modifier = {
 						target = PREV
-						modifier = medium_increase
+						modifier = small_increase
 					}
 					add_opinion_modifier = {
 						target = PREV
-						modifier = small_increase
+						modifier = medium_increase
 					}
-					add_ai_strategy = {
+					ai_strategy = {
 						type = befriend
 						id = PREV
 						value = 100
@@ -188,14 +159,11 @@
 	focus = {
 		id = PAP_pact_of_non-escalation
 		icon = GFX_focus_befriend_italy
+		prerequisite = { focus = PAP_anti-italian_policies }
 		prerequisite = { focus = PAP_pro-french_policies }
 		prerequisite = { focus = PAP_enlargening_the_roman_church }
 		mutually_exclusive = { focus = PAP_disunite_italy }
 		available = {
-			NOT = {
-				has_completed_focus = PAP_anti-italian_policies 
-				has_completed_focus = PAP_seek_support_from_catholic_nations
-			}
 			has_opinion = {
 				target = ITA
 				value > 49
@@ -237,7 +205,7 @@
 				target = FRA
 				modifier = medium_increase
 			}
-			add_ai_strategy = {
+			ai_strategy = {
 				type = alliance
 				id = FRA
 				value = -100
@@ -250,17 +218,15 @@
 		prerequisite = { focus = PAP_pro-french_policies }
 		available = {
 			is_subject = no
-			FRA = {
-				has_opinion = {
-					target = PAP
-					value > 39
-				}
+			has_opinion = {
+				target = FRA
+				value > 39
 			}
 		}
 		x = 1
 		y = 1
 		relative_position_id = PAP_pro-french_policies
-		cost = 10
+		cost = 6
 		ai_will_do = { base = 10 }
 		search_filters = {  FOCUS_FILTER_POLITICAL }
 		
@@ -270,7 +236,7 @@
 			custom_effect_tooltip = PAP_align_france_tt
 			custom_effect_tooltip = PAP_align_france_tt_3
 			FRA = {
-				add_ai_strategy = {
+				ai_strategy = {
 					type = support
 					id = PAP
 					value = 200
@@ -283,11 +249,9 @@
 		icon = GFX_focus_befriend_prussia
 		prerequisite = { focus = PAP_maintain_secular_power }
 		available = {
-			PRS = {
-				has_opinion = {
-					target = PAP
-					value > 39
-				}
+			has_opinion = {
+				target = PRS
+				value > 39
 			}
 		}
 		x = -1
@@ -302,12 +266,12 @@
 		completion_reward = {
 			custom_effect_tooltip = PAP_persuade_germany_tt
 			PRS = {
-				add_ai_strategy = {
+				ai_strategy = {
 					type = ignore
 					id = ITA
 					value = 1000
 				}
-				add_ai_strategy = {
+				ai_strategy = {
 					type = dont_join_wars_with
 					id = ITA
 					value = 99999
@@ -325,11 +289,9 @@
 		icon = GFX_focus_chi_british_cooperation
 		prerequisite = { focus = PAP_maintain_secular_power }
 		available = {
-			ENG = {
-				has_opinion = {
-					target = PAP
-					value > 39
-				}
+			has_opinion = {
+				target = ENG
+				value > 39
 			}
 		}
 		x = 1
@@ -344,7 +306,7 @@
 		completion_reward = {
 			ENG = {
 				custom_effect_tooltip = PAP_convince_britain_tt
-				add_ai_strategy = {
+				ai_strategy = {
 					type = support
 					id = PAP
 					value = 100
@@ -358,7 +320,7 @@
 	}
 	focus = {
 		id = PAP_seek_support_from_catholic_nations
-		icon = GFX_focus_PAP_anti_italian_propoganda
+		icon = GFX_goal_generic_major_alliance
 		prerequisite = { focus = PAP_convince_britain }
 		prerequisite = { focus = PAP_pro-french_policies }
 		x = 1
@@ -371,14 +333,12 @@
 		available_if_capitulated = yes
 
 		completion_reward = {
-			#custom_effect_tooltip = PAP_complete_this_and_tt_2
-			add_war_support = 0.1
-			custom_effect_tooltip = PAP_anti-italian_policies_tt
+			custom_effect_tooltip = PAP_complete_this_and_tt_2
 		}
 	}
 	focus = {
 		id = PAP_global_catholicism
-		icon = GFX_focus_generic_global_policy
+		icon = GFX_goal_generic_military_sphere
 		prerequisite = { focus = PAP_persuade_germany }
 		prerequisite = { focus = PAP_anti-italian_policies }
 		available = {
@@ -422,7 +382,6 @@
 				ideology = neutrality
 				popularity = 0.05
 			}
-			2 = { add_extra_state_shared_building_slots = 1 }
 		}
 	}
 	focus = {
@@ -466,10 +425,7 @@
 		available_if_capitulated = yes
 
 		completion_reward = {
-			swap_ideas = {
-				remove_idea = PAP_catholic_traditions_2
-				add_idea = PAP_catholic_hegemon
-			}
+			add_ideas = PAP_catholic_hegemon
 			if = {
 				limit = {
 					has_dlc = "No Compromise, No Surrender"
@@ -480,8 +436,8 @@
 		}
 	}
 	focus = {
-		id = PAP_liberal_opposition
-		icon = GFX_goal_support_democracy
+		id = PAP_all_power_to_the_pope
+		icon = GFX_focus_unknown
 		prerequisite = { focus = PAP_catholic_tradition }
 		mutually_exclusive = { focus = PAP_maintain_secular_power }
 		available = {
@@ -490,207 +446,14 @@
 		x = -4
 		y = 1
 		relative_position_id = PAP_catholic_tradition
-		cost = 6
-		ai_will_do = {
-			base = 0
-			modifier = {
-				add = 10
-				is_historical_focus_on = no
-			}
-		}
+		cost = 5
+		ai_will_do = { base = 10 }
 		search_filters = {  FOCUS_FILTER_POLITICAL }
 		
 		available_if_capitulated = yes
 
 		completion_reward = {
-			unlock_decision_category_tooltip = PAP_the_opposition_category
-		}
-	}
-	focus = {
-		id = PAP_use_our_defeat
-		icon = GFX_goal_generic_propaganda
-		prerequisite = { focus = PAP_liberal_opposition }
-		available = {
 			
-		}
-		x = 1
-		y = 1
-		relative_position_id = PAP_liberal_opposition
-		cost = 6
-		ai_will_do = {
-			base = 10
-		}
-		search_filters = { FOCUS_FILTER_POLITICAL }
-		
-		available_if_capitulated = yes
-
-		completion_reward = {
-			unlock_decision_tooltip = PAP_spread_propoganda
-		}
-	}
-	focus = {
-		id = PAP_focus
-		icon = GFX_focus_generic_support_the_left_right
-		prerequisite = { focus = PAP_use_our_defeat }
-		available = {
-			
-		}
-		x = 1
-		y = 2
-		relative_position_id = PAP_liberal_opposition
-		cost = 6
-		ai_will_do = {
-			base = 10
-		}
-		search_filters = { FOCUS_FILTER_POLITICAL }
-		
-		available_if_capitulated = yes
-
-		completion_reward = {
-			add_popularity = {
-				ideology = communism
-				popularity = 0.03
-			}
-			add_popularity = {
-				ideology = fascism
-				popularity = 0.03
-			}
-			add_popularity = {
-				ideology = democratic
-				popularity = 0.03
-			}
-		}
-	}
-	focus = {
-		id = PAP_memories_of_1849
-		icon = GFX_focus_PAP_memories_of_1849
-		prerequisite = { focus = PAP_liberal_opposition }
-		available = {
-			
-		}
-		x = -1
-		y = 1
-		relative_position_id = PAP_liberal_opposition
-		cost = 6
-		ai_will_do = {
-			base = 10
-		}
-		search_filters = { FOCUS_FILTER_POLITICAL }
-		
-		available_if_capitulated = yes
-
-		completion_reward = {
-			add_ideas = PAP_memories_of_1849
-		}
-	}
-	focus = {
-		id = PAP_focus_2
-		icon = GFX_focus_generic_wip
-		prerequisite = { focus = PAP_memories_of_1849 }
-		available = {
-			
-		}
-		x = -1
-		y = 2
-		relative_position_id = PAP_liberal_opposition
-		cost = 6
-		ai_will_do = {
-			base = 10
-		}
-		search_filters = { FOCUS_FILTER_POLITICAL }
-		
-		available_if_capitulated = yes
-
-		completion_reward = {
-			add_popularity = {
-				ideology = communism
-				popularity = 0.03
-			}
-			add_popularity = {
-				ideology = fascism
-				popularity = 0.03
-			}
-			add_popularity = {
-				ideology = democratic
-				popularity = 0.03
-			}
-		}
-	}
-	focus = {
-		id = PAP_demand_constitutional_reform
-		icon = GFX_focus_PAP_demand_constitutional_reforms
-		prerequisite = { focus = PAP_focus }
-		prerequisite = { focus = PAP_focus_2 }
-		available = {
-			
-		}
-		x = 0
-		y = 3
-		relative_position_id = PAP_liberal_opposition
-		cost = 6
-		ai_will_do = {
-			base = 10
-		}
-		search_filters = { FOCUS_FILTER_POLITICAL }
-		
-		available_if_capitulated = yes
-
-		completion_reward = {
-			
-		}
-	}
-	focus = {
-		id = PAP_revive_the_roman_republic
-		icon = GFX_goal_support_democracy
-		prerequisite = { focus = PAP_demand_constitutional_reform }
-		mutually_exclusive = { focus = PAP_the_workers_republic }
-		available = {
-			
-		}
-		x = -2
-		y = 1
-		relative_position_id = PAP_demand_constitutional_reform
-		cost = 6
-		ai_will_do = {
-			base = 10
-		}
-		search_filters = { FOCUS_FILTER_POLITICAL }
-		
-		available_if_capitulated = yes
-
-		completion_reward = {
-			set_politics = {
-				ruling_party = democratic
-				elections_allowed = yes
-				election_frequency = 72
-			}
-		}
-	}
-	focus = {
-		id = PAP_the_workers_republic
-		icon = GFX_focus_generic_social_democracy
-		prerequisite = { focus = PAP_demand_constitutional_reform }
-		mutually_exclusive = { focus = PAP_revive_the_roman_republic }
-		available = {
-			
-		}
-		x = 2
-		y = 1
-		relative_position_id = PAP_demand_constitutional_reform
-		cost = 6
-		ai_will_do = {
-			base = 10
-		}
-		search_filters = { FOCUS_FILTER_POLITICAL }
-		
-		available_if_capitulated = yes
-
-		completion_reward = {
-			set_politics = {
-				ruling_party = communism
-				elections_allowed = yes
-				election_frequency = 72
-			}
 		}
 	}
 	focus = {
@@ -704,12 +467,12 @@
 		x = 14
 		y = 0
 		relative_position_id = PAP_catholic_tradition
-		cost = 6
+		cost = 10
 		ai_will_do = {
 			base = 0
 			modifier = {
-				add = 10
-				is_historical_focus_on = no
+				factor = 3
+				is_historical_focus_on = yes
 			}
 		}
 		search_filters = {  FOCUS_FILTER_POLITICAL }
@@ -746,7 +509,6 @@
 					id = PAP
 					value = 200
 				}
-				country_event = papal.17
 			}
 		}
 	}
@@ -757,7 +519,7 @@
 		x = 2
 		y = 1
 		relative_position_id = PAP_austria
-		cost = 6
+		cost = 10
 		ai_will_do = { base = 2 }
 		
 		available_if_capitulated = yes
@@ -779,7 +541,7 @@
 		x = -2
 		y = 1
 		relative_position_id = PAP_austria
-		cost = 6
+		cost = 10
 		ai_will_do = { base = 2 }
 		
 		available_if_capitulated = yes
@@ -979,16 +741,6 @@
                 type = puppet_wargoal_focus
             }
 			add_war_support = 0.1
-			hidden_effect = {
-				every_country = {
-					news_event = {
-						id = news_papal.6
-						days = 1
-						random_hours = 12
-						random_days = 2
-					}
-				}
-			}
 		}
 	}
 	focus = {
@@ -1062,7 +814,7 @@
 		available_if_capitulated = yes
 
 		completion_reward = {
-			create_faction = PAP_faction
+			create_faction_from_template = faction_template_lbe_pap_faction
 		}
 	}
 	focus = {
@@ -1142,11 +894,8 @@
 		available_if_capitulated = yes
 
 		completion_reward = {
-			swap_ideas = {
-				remove_idea = PAP_catholic_traditions
-				add_idea = PAP_catholic_hegemon
-			}
-			create_faction = PAP_faction
+			add_ideas = PAP_catholic_hegemon
+			create_faction_from_template = faction_template_lbe_pap_faction
 		}
 	}
 	focus = {
@@ -1160,8 +909,8 @@
 		ai_will_do = {
 			base = 0
 			modifier = {
-				add = 2
-				is_historical_focus_on = no
+				factor = 1
+				is_historical_focus_on = yes
 			}
 		}
 		search_filters = {  FOCUS_FILTER_POLITICAL }
@@ -1209,11 +958,28 @@
 				uses = 1
 				category = industry
 			}
-			2 = { add_extra_state_shared_building_slots = 1 }
 		}
 
 		ai_will_do = {
 			factor = 5
+			modifier = {
+				factor = 0
+				date < 1939.1.1
+				OR = { 
+					# we dont want chinese minors to go crazy on slots early since they get eaten
+					tag = GXC 
+					tag = YUN
+					tag = SHX
+					tag = XSM
+					tag = BEL
+					tag = LUX
+					tag = HOL
+					tag = DEN
+
+					# we also dont want tiny nations to go crazy with slots right away
+					num_of_controlled_states < 2
+				}				
+			}
 		}
 	}
 
@@ -1911,13 +1677,13 @@
 		#relative_position_id = PAP_extra_tech_slot
 		cost = 6
 
-		search_filters = { FOCUS_FILTER_HISTORICAL } 
+		search_filters = { FOCUS_FILTER_ARMY_XP FOCUS_FILTER_HISTORICAL } 
 		
 		available_if_capitulated = yes
 
 		completion_reward = {
 			news_event = news_papal.5
-			activate_advisor = PAP_hermann_kanzler
+			army_experience = 10
 		}
 	}
 	focus = {
@@ -1925,14 +1691,10 @@
 		icon = GFX_focus_BRA_reach_out_to_military_dem
 		prerequisite = { focus = PAP_the_papal_army }
 		available = {
-			NOT = { has_completed_focus = PAP_liberal_opposition }
+			
 		}
 		ai_will_do = {
 			base = 10
-			modifier = {
-				add = 50
-				is_historical_focus_on = yes
-			}
 		}
 		cancel_if_invalid = no
 		continue_if_invalid = yes
@@ -1942,7 +1704,7 @@
 		mutually_exclusive = { focus = PAP_cut_the_zouaves }
 		cost = 5
 
-		search_filters = { FOCUS_FILTER_MANPOWER FOCUS_FILTER_HISTORICAL } 
+		search_filters = { FOCUS_FILTER_ARMY_XP FOCUS_FILTER_HISTORICAL } 
 		
 		available_if_capitulated = yes
 
@@ -1967,132 +1729,13 @@
 		relative_position_id = PAP_maintain_reliance_on_foreign_support
 		cost = 6
 
-		search_filters = { FOCUS_FILTER_HISTORICAL } 
+		search_filters = { FOCUS_FILTER_ARMY_XP FOCUS_FILTER_HISTORICAL } 
 		
 		available_if_capitulated = yes
 
 		completion_reward = {
+			army_experience = 20
 			custom_effect_tooltip = PAP_complete_this_and_tt
-		}
-	}
-	focus = {
-		id = PAP_zouave_research
-		icon = GFX_focus_research2
-		prerequisite = { focus = PAP_international_collaberation }
-		available = {
-			
-		}
-		ai_will_do = {
-			base = 10
-		}
-		cancel_if_invalid = no
-		continue_if_invalid = yes
-		x = 3
-		y = 1
-		relative_position_id = PAP_international_collaberation
-		cost = 6
-
-		search_filters = { FOCUS_FILTER_RESEARCH FOCUS_FILTER_HISTORICAL } 
-		
-		available_if_capitulated = yes
-
-		completion_reward = {
-			custom_effect_tooltip = PAP_zouave_research_tt
-			custom_effect_tooltip = PAP_zouave_country_tt
-			random_country = {
-				limit = {
-					tag = SWI
-					tag = FRA
-					tag = BEL
-					tag = HOL
-				}
-				steal_random_tech_bonus = {
-					folder = artillery_folder
-					folder = infantry_folder
-					folder = support_folder
-					bonus = 3.0
-					dynamic = yes
-					instant = yes
-					name = PAP_zouave_research
-					target = PREV
-					uses = 1
-				}
-			}
-		}
-	}
-	focus = {
-		id = PAP_backup_plans
-		icon = GFX_focus_generic_military_mission
-		prerequisite = { focus = PAP_international_collaberation }
-		available = {
-			
-		}
-		ai_will_do = {
-			base = 10
-		}
-		cancel_if_invalid = no
-		continue_if_invalid = yes
-		x = 1
-		y = 1
-		relative_position_id = PAP_international_collaberation
-		cost = 6
-
-		search_filters = { FOCUS_FILTER_RESEARCH FOCUS_FILTER_HISTORICAL } 
-		
-		available_if_capitulated = yes
-
-		completion_reward = {
-			add_ideas = operational_reserve_spirit
-		}
-	}
-	focus = {
-		id = PAP_staff_headquarters
-		icon = GFX_focus_generic_full_social_mobilization
-		prerequisite = { focus = PAP_backup_plans }
-		available = {
-			
-		}
-		ai_will_do = {
-			base = 10
-		}
-		cancel_if_invalid = no
-		continue_if_invalid = yes
-		x = 1
-		y = 2
-		relative_position_id = PAP_international_collaberation
-		cost = 6
-
-		search_filters = { FOCUS_FILTER_RESEARCH FOCUS_FILTER_HISTORICAL } 
-		
-		available_if_capitulated = yes
-
-		completion_reward = {
-			add_ideas = quick_improvisation_spirit
-		}
-	}
-	focus = {
-		id = PAP_evolving
-		icon = GFX_focus_CHI_popular_army
-		prerequisite = { focus = PAP_staff_headquarters }
-		available = {
-			
-		}
-		ai_will_do = {
-			base = 10
-		}
-		cancel_if_invalid = no
-		continue_if_invalid = yes
-		x = 1
-		y = 3
-		relative_position_id = PAP_international_collaberation
-		cost = 6
-
-		search_filters = { } 
-		
-		available_if_capitulated = yes
-
-		completion_reward = {
-			custom_effect_tooltip = PAP_evolving_tt
 		}
 	}
 	focus = {
@@ -2104,18 +1747,6 @@
 		}
 		ai_will_do = {
 			base = 0
-			modifier = {
-				add = 10
-				is_historical_focus_on = no
-			}
-			modifier = {
-				add = -10
-				is_at_war = yes
-			}
-			modifier = {
-				add = -6
-				num_divisions < 3
-			}
 		}
 		cancel_if_invalid = no
 		continue_if_invalid = yes
@@ -2130,7 +1761,6 @@
 		available_if_capitulated = yes
 
 		completion_reward = {
-			remove_ideas = PAP_papal_zouaves
 			delete_unit_template_and_units = {
 				division_template = "Zuavi Pontifici"
 				disband = yes #will refund equipment and manpower
@@ -2152,9 +1782,10 @@
 		x = 0
 		y = 1
 		relative_position_id = PAP_cut_the_zouaves
+		mutually_exclusive = { focus = PAP_maintain_reliance_on_foreign_support }
 		cost = 4
 
-		search_filters = { FOCUS_FILTER_RESEARCH } 
+		search_filters = { FOCUS_FILTER_ARMY_XP } 
 		
 		available_if_capitulated = yes
 
@@ -2185,139 +1816,6 @@
 				support = {
 
 				}
-			}
-		}
-	}
-	focus = {
-		id = PAP_kickstart_arms_industry
-		icon = GFX_focus_generic_military_industry
-		prerequisite = { focus = PAP_blueprints }
-		available = {
-			
-		}
-		ai_will_do = {
-			base = 10
-		}
-		cancel_if_invalid = yes
-		continue_if_invalid = no
-		x = -3
-		y = 1
-		relative_position_id = PAP_blueprints
-		cost = 10
-
-		search_filters = { FOCUS_FILTER_INDUSTRY } 
-		
-		available_if_capitulated = yes
-
-		completion_reward = {
-			2 = {
-				add_extra_state_shared_building_slots = 1
-				add_building_construction = {
-					type = arms_factory
-					level = 1
-					instant_build = yes
-				}
-			}
-			add_timed_idea = {
-				idea = PAP_military_industry_injection
-				days = 365
-			}
-		}
-	}
-	focus = {
-		id = PAP_our_doctrines
-		icon = GFX_goal_generic_army_doctrines
-		prerequisite = { focus = PAP_blueprints }
-		available = {
-			
-		}
-		ai_will_do = {
-			base = 10
-		}
-		cancel_if_invalid = yes
-		continue_if_invalid = no
-		x = -1
-		y = 1
-		relative_position_id = PAP_blueprints
-		cost = 6
-
-		search_filters = { FOCUS_FILTER_INDUSTRY } 
-		
-		available_if_capitulated = yes
-
-		completion_reward = {
-			add_doctrine_cost_reduction = {
-				cost_reduction = 0.5
-				uses = 2
-				category = land_doctrine
-			}
-		}
-	}
-	focus = {
-		id = PAP_army_excercise_program
-		icon = GFX_focus_generic_mountain_training
-		prerequisite = { focus = PAP_our_doctrines }
-		available = {
-			
-		}
-		ai_will_do = {
-			base = 10
-		}
-		cancel_if_invalid = yes
-		continue_if_invalid = no
-		x = 0
-		y = 1
-		relative_position_id = PAP_our_doctrines
-		cost = 6
-
-		search_filters = { FOCUS_FILTER_ARMY_XP } 
-		
-		available_if_capitulated = yes
-
-		completion_reward = {
-			army_experience = 30
-		}
-	}
-	focus = {
-		id = PAP_fortify_the_border_2
-		icon = GFX_goal_generic_construct_military
-		prerequisite = { focus = PAP_blueprints focus = PAP_international_collaberation }
-		available = {
-			
-		}
-		ai_will_do = {
-			base = 10
-		}
-		cancel_if_invalid = yes
-		continue_if_invalid = no
-		x = 0
-		y = 3
-		relative_position_id = PAP_the_papal_army
-		cost = 10
-
-		search_filters = { FOCUS_FILTER_RESEARCH } 
-		
-		available_if_capitulated = yes
-
-		completion_reward = {
-			custom_effect_tooltip = PAP_fortify_the_border_2_tt
-			hidden_effect = {
-				2 = {
-					add_building_construction = {
-						type = bunker
-						level = 1
-						instant_build = yes
-						province = {
-							all_provinces = yes
-							limit_to_border = yes
-						}
-					}
-				}
-			}
-			add_tech_bonus = {
-				bonus = 1
-				uses = 2
-				category = cat_fortification
 			}
 		}
 	}

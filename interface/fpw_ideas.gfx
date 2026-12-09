@@ -124,8 +124,8 @@ spriteTypes = {
 		texturefile = "gfx/interface/ideas/ENG/ENG_raes.png"
 	}
 	SpriteType = {
-		name = "GFX_idea_victors_of_the_crimean_war"
-		texturefile = "gfx/interface/ideas/idea_victors_of_the_crimean_war.dds"
+		name = "GFX_idea_victor_of_crimean_war"
+		texturefile = "gfx/interface/ideas/prestige_modifiers/WIP.dds"
 	}
 	SpriteType = {
 		name = "GFX_idea_ENG_matthew_arnold"
@@ -212,13 +212,5 @@ spriteTypes = {
 	SpriteType = {
 		name = "GFX_idea_generic_manifest_destiny"
 		texturefile = "gfx/interface/ideas/idea_generic_manifest_destiny.dds"
-	}
-	SpriteType = {
-		name = "GFX_idea_catholicism"
-		texturefile = "gfx/interface/ideas/catholicism.png"
-	}
-	SpriteType = {
-		name = "GFX_idea_stupid_people"
-		texturefile = "gfx/interface/ideas/stupid_people.png"
 	}
 }

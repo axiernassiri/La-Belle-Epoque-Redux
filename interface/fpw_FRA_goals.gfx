@@ -56,10 +56,6 @@ spriteTypes = {
 		texturefile = "gfx/interface/goals/FRA/FRA_imperial_army_reforms.png"
 	}
 	spriteType = {
-		name = "GFX_focus_FRA_imperial_navy_reforms"
-		texturefile = "gfx/interface/goals/FRA/FRA_imperial_navy_reforms.dds"
-	}
-	spriteType = {
 		name = "GFX_focus_FRA_latin_monetary_union"
 		texturefile = "gfx/interface/goals/FRA/FRA_latin_monetary_union.png"
 	}

@@ -347,7 +347,7 @@ country_event = {
 	option = {
 		name = "Excellent!"
 		add_equipment_to_stockpile = {
-			type = infantry_equipment
+			type = cavalry_equipment
 			amount = 100
 			producer = FRA
 		}
@@ -371,23 +371,5 @@ country_event = {
 	}
 	option = {
 		name = "No"
-	}
-}
-country_event = {
-	id = papal.17
-	title = "[PAP.GetNameDefCap] Wishes for Military Cooperation"
-	desc = papal.17.d
-	
-	is_triggered_only = yes
-	
-	option = {
-		name = "This will be helpful to us"
-		effect_tooltip = {
-			diplomatic_relation = {
-				country = PAP
-				relation = guarantee
-				active = no
-			}
-		}
 	}
 }

@@ -573,10 +573,5 @@ leader_traits = {
 		democratic_drift = 0.10
 		research_speed_factor = 0.075
 	}
-	LBER_anti-italian_unification = { # Pius IX
-		random = no
-		
-		ai_badass_factor = 1
-		army_core_defence_factor = 0.15
-	}
+	
 }
