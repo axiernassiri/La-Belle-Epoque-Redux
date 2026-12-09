@@ -91,6 +91,10 @@ on_actions = {
 			calculate_prestige = yes
 			TRB = {
 				set_variable = { THIS.country_prestige = 0 }
+				add_ideas = fpw_unclaimed_wilderness
+				set_stability = 0
+				set_war_support = 0
+				load_focus_tree = trb_empty_focus
 			}
 			update_position = yes
 
@@ -249,6 +253,10 @@ on_actions = {
 			calculate_prestige = yes
 			TRB = {
 				set_variable = { THIS.country_prestige = 0 }
+				add_ideas = fpw_unclaimed_wilderness
+				set_stability = 0
+				set_war_support = 0
+				load_focus_tree = trb_empty_focus
 			}
 			update_position = yes
 		}

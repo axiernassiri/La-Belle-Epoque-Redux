@@ -93,7 +93,7 @@ fpw_german_unification_category = {
 
 			prussian_surrender = yes
 			if = {
-				limit = { ITA = { has_completed_focus = ITA_ally_prussia } }
+				limit = { ITA = { has_completed_focus = ITA_alliance_with_prussia } }
 				ITA = { country_event = austro_prussian_fpw.5 }
 			}
 			clr_global_flag = fpw_austria_victory
@@ -131,7 +131,7 @@ fpw_german_unification_category = {
 
 			austrian_surrender = yes
 			if = {
-				limit = { ITA = { has_completed_focus = ITA_ally_prussia } }
+				limit = { ITA = { has_completed_focus = ITA_alliance_with_prussia } }
 				ITA = { country_event = austro_prussian_fpw.4 }
 			}
 			clr_global_flag = fpw_koniggratz_victory
@@ -188,7 +188,7 @@ fpw_german_unification_category = {
 				limit = {
 					ITA = {
 						OR = {
-							has_completed_focus = ITA_ally_prussia
+							has_completed_focus = ITA_alliance_with_prussia
 							AND = {
 								has_completed_focus = ITA_venice_for_support
 								NOT = { owns_state = 160 }

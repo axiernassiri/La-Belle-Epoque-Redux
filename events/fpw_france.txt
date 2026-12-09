@@ -646,7 +646,7 @@ country_event = { # LATIN MONETARY UNION
 		}
 	}
 	option = { # No
-		name = french_empire_events.3.b
+		name = french_empire_events.34.b
 		FRA = {
 			country_event = {
 				id = french_empire_events.36

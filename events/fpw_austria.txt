@@ -635,7 +635,6 @@ country_event = {
 	}
 }
 
-### France gives Venice to italy
 country_event = {
 	id = fpw_austria.21
 	title = fpw_austria.21.t
@@ -643,21 +642,11 @@ country_event = {
 	picture = GFX_report_event_gathering_protest
 	is_triggered_only = yes
 
-
-
 	option = {
 		name = fpw_austria.21.a
 		ai_chance = { factor = 401 }
-		160 = {
-			transfer_state_to = ITA
-		}
+		# Transfer is handled by ITA_complete_veneto_french_cession
 	}
-
-
-	#option = {
-		##ai_chance = { factor = 400 }
-		
-	#}
 }
 
 
