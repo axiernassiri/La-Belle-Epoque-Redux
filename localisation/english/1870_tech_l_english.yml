@@ -18,6 +18,8 @@
  fpw_cavalry_equipment_0_short:0 "Cavalry Eq."
  fpw_cavalry_equipment_0_desc:0 ""
 
+ ARMOR_DIRECTORY: "Cavalry Module" # designer_l_english 
+
   fpw_horse:0 "Basic Horse Equipment Upgrade"
   fpw_horse_desc:0 ""
   fpw_light_tack:0 "Light Tack"

@@ -1,0 +1,52 @@
+# befriend
+# conquer
+# antagonize
+# build_ship
+# build_army
+# unit_ratio
+# build_building
+# research_tech
+# garrison
+# protect
+# influence
+
+
+PAP_complete_focuses = {
+	allowed = { original_tag = PAP }
+	enable = {
+		has_completed_focus = PAP_maintain_secular_power
+	}
+
+	abort = {
+		has_completed_focus = PAP_help_spain
+		has_completed_focus = PAP_persuade_germany
+		has_completed_focus = PAP_convince_britain
+		has_completed_focus = PAP_align_france
+	}
+
+	ai_strategy = {
+		type = diplo_action_desire
+		id = PRS
+		target = improve_relation
+		value = 200
+	}
+	ai_strategy = {
+		type = diplo_action_desire
+		id = ENG
+		target = improve_relation
+		value = 200
+	}
+	ai_strategy = {
+		type = diplo_action_desire
+		id = SPR
+		target = improve_relation
+		value = 200
+	}
+	ai_strategy = {
+		type = diplo_action_desire
+		id = FRA
+		target = improve_relation
+		value = 200
+	}
+}
+

@@ -1,20 +1,3 @@
-
-
-
-
-####POSSIBLE EFFECTS######
-#
-#
-#
-#
-#
-#
-#
-#
-#
-
-
-
 ideas = {
 	country = {
 		fpw_TUR_multi_ethnic_state = {
@@ -260,7 +243,7 @@ ideas = {
 			picture = GER_recovering_economy
 
 			modifier = {
-				political_power_factor = 0.10
+				political_power_factor = 0.25
 				consumer_goods_factor = 0.05
 				production_speed_buildings_factor = 0.10
 				industrial_capacity_factory = -0.10
@@ -675,67 +658,9 @@ ideas = {
 			picture = ARG_civilian_economy_boost
 
 			modifier = {
-				consumer_goods_factor = -0.2
-				industrial_capacity_factory = 0.02
+				consumer_goods_factor = -0.10
+				industrial_capacity_factory = 0.05
 			}
-		}
-
-		fpw_TUR_disorganised_legislature = {
-			allowed = {
-				tag = TUR
-			}
-
-			allowed_civil_war = {
-				always = yes
-			}
-
-			removal_cost = -1
-
-			picture = department_education
-
-			modifier = {
-				stability_factor = -0.1
-				conscription = -0.005
-				production_speed_buildings_factor = -0.15
-			}
-		}
-
-		fpw_TUR_discredit_abdulaziz = {
-			allowed = {
-				tag = TUR
-			}
-
-			allowed_civil_war = {
-				always = yes
-			}
-
-			removal_cost = -1
-
-			picture = generic_fascism_drift_bonus
-
-			modifier = {
-				fascism_drift = 0.10
-				neutrality_drift = -0.10
-			}
-		}
-		fpw_TUR_socialism_on_the_rise = {
-			allowed = {
-				tag = TUR
-			}
-
-			allowed_civil_war = {
-				always = yes
-			}
-
-			removal_cost = -1
-
-			picture = generic_communism_drift_bonus
-
-			modifier = {
-				communism_drift = 0.4
-				
-			}
-			
 		}
 
 }

@@ -2134,7 +2134,7 @@
 	focus = {
 		id = AUS_army_reforms_begin
 		icon = GFX_focus_generic_advanced_military_studies
-		x = 32
+		x = 28
 		y = 0
 		cost = 5
 		available = {
@@ -2148,7 +2148,7 @@
 	focus = {
 		id = AUS_lessons_from_konigratz
 		icon = GFX_focus_AUS_legitimistische_studentenverbindung
-		x = 3
+		x = 2
 		y = 2
 		relative_position_id = AUS_army_reforms_begin
 		prerequisite = { focus =  AUS_army_reforms_begin }
@@ -2239,7 +2239,7 @@
 	focus = {
 		id = AUS_apline_warefare
 		icon = GFX_focus_GRE_a_land_of_mountains
-		x = 0
+		x = -2
 		y = 1
 		relative_position_id = AUS_army_reforms_begin
 		prerequisite = { focus =  AUS_army_reforms_begin }
@@ -2675,9 +2675,8 @@
 	focus = {
 		id = AUS_rebuild_imperial_treasury
 		icon = GFX_focus_usa_reestablish_the_gold_standard
-		x = 12
+		x = 44
 		y = 0
-		relative_position_id = AUS_army_reforms_begin
 		cost = 5
 		available = {
 			OR = {
@@ -4394,7 +4393,7 @@
 
 	focus = {
 		id = AUS_settle_austrians_into_hungary
-		icon = GFX_focus_generic_immigration
+		icon = GFX_focus_generic_deport_hungarians
 		x = -2
 		y = 1
 		relative_position_id = AUS_germanification
