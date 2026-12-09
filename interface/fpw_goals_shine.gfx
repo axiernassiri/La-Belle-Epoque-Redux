@@ -777,7 +777,6 @@ spriteTypes = {
 	}
 	SpriteType = {
 		name = "GFX_focus_PAP_catholic_hegemon_shine"
-		texturefile = "gfx/interface/goals/GFX_focus_PAP_catholic_hegemon.png"
 		texturefile = "gfx/interface/goals/PAP_catholic_hegemon.png"
 		effectFile = "gfx/FX/buttonstate.lua"
 		animation = {

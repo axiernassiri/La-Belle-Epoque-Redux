@@ -789,6 +789,7 @@ spriteTypes = {
 		name = "GFX_portrait_PAP_pope"
 		texturefile = "gfx/leaders/PAP/Portrait_PAP_pope.dds"
 	}
+	spriteType = {
 		name = "GFX_Portrait_PAP_general"
 		texturefile = "gfx/leaders/PAP/Portrait_PAP_general.dds"
 	}

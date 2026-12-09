@@ -208,6 +208,7 @@ spriteTypes = {
 		name = "GFX_idea_generic_manifest_destiny"
 		texturefile = "gfx/interface/ideas/idea_generic_manifest_destiny.dds"
 	}
+	SpriteType = {
 		name = "GFX_idea_catholicism"
 		texturefile = "gfx/interface/ideas/catholicism.png"
 	}
