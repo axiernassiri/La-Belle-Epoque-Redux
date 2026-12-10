@@ -109,6 +109,18 @@ FRA_france_debug_stuff_cat = {
 		has_debug = yes
 	}
 }
+FRA_bop_blue_bonapartistes_category = {
+
+	icon = GFX_decision_category_gre_paying_ifc_debt
+	priority = 99999
+	#picture = GFX_decision_cat_picture_ARG_international_loan_decisions
+	allowed = {
+		tag = FRA
+	}
+	visible = {
+		has_country_flag = fra_begin_bop_blue_bonapartistes
+	}
+}
 
 FPC_restoring_the_order_cat = {
 

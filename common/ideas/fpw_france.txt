@@ -726,7 +726,7 @@ ideas = {
 				army_core_attack_factor = -0.1
 				army_core_defence_factor = -0.1
 				conscription_factor = -0.1
-				power_balance_weekly = -0.0015
+				power_balance_weekly = -0.005
 				custom_modifier_tooltip = fra_threat_rev_tt
 			}
 		}
