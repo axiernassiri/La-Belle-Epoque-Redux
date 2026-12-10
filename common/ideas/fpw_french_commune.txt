@@ -361,6 +361,28 @@ ideas = {
 				justify_war_goal_time = -0.1
 			}
 		}
+		FPC_fraternite = {
+
+			picture = FRA_factory_strikes
+
+			allowed = {
+				original_tag = FPC
+			}
+
+			modifier = {
+				#political_power_factor = 0.15
+				stability_factor = 0.1
+				army_attack_factor = 0.1
+				army_defence_factor = 0.05
+				drift_defence_factor = 0.35
+				war_support_factor = 0.25
+				#industrial_capacity_factory = 0.15
+				#industrial_capacity_dockyard = 0.15
+				#production_speed_buildings_factor = 0.05
+				non_core_manpower = 0.05
+				justify_war_goal_time = -0.25
+			}
+		}
 		FPC_collectivization_reform = {
 
 			picture = FRA_factory_strikes
@@ -430,6 +452,611 @@ ideas = {
 				production_speed_arms_factory_factor = 0.1
 				industrial_capacity_factory = 0.1
 				industrial_capacity_dockyard = 0.1
+			}
+		}
+		FPC_montagnard_model = {
+
+			picture = FRA_factory_strikes
+
+			allowed = {
+				original_tag = FPC
+			}
+
+			modifier = {
+				political_power_gain = 0.15
+				stability_factor = 0.05
+				war_support_factor = 0.1
+				production_factory_max_efficiency_factor = 0.1
+				consumer_goods_factor = -0.1
+				industrial_capacity_factory = 0.05
+				industrial_capacity_dockyard = 0.05
+				resistance_target = -0.1
+				economy_laws_cost_factor = -0.15
+			}
+		}
+		FPC_cult_of_robespierre = {
+
+			picture = FRA_factory_strikes
+
+			allowed = {
+				original_tag = FPC
+			}
+
+			modifier = {
+				political_power_gain = 0.15
+				stability_factor = -0.1
+				war_support_factor = 0.05
+				surrender_limit = 0.05
+				mobilization_laws_cost_factor = -0.15
+				drift_defence_factor = 0.15
+				communism_drift = 0.02
+			}
+		}
+		FPC_cult_of_robespierre_2 = {
+			name = FPC_cult_of_robespierre
+
+			picture = FRA_factory_strikes
+
+			allowed = {
+				original_tag = FPC
+			}
+
+			modifier = {
+				political_power_gain = 0.25
+				stability_factor = -0.15
+				war_support_factor = 0.1
+				surrender_limit = 0.05
+				political_advisor_cost_factor = -0.15
+				party_popularity_stability_factor = 0.1
+				mobilization_laws_cost_factor = -0.15
+				drift_defence_factor = 0.3
+				communism_drift = 0.04
+			}
+		}
+		FPC_cult_of_robespierre_3 = {
+			name = FPC_cult_of_robespierre
+
+			picture = FRA_factory_strikes
+
+			allowed = {
+				original_tag = FPC
+			}
+
+			modifier = {
+				political_power_gain = 0.25
+				stability_factor = -0.25
+				war_support_factor = 0.15
+				surrender_limit = 0.1
+				political_advisor_cost_factor = -0.2
+				party_popularity_stability_factor = 0.1
+				mobilization_laws_cost_factor = -0.25
+				drift_defence_factor = 0.4
+				stability_weekly_factor = -0.001
+				communism_drift = 0.06
+			}
+		}
+		FPC_cult_of_robespierre_4 = {
+			name = FPC_cult_of_robespierre
+
+			picture = FRA_factory_strikes
+
+			allowed = {
+				original_tag = FPC
+			}
+
+			modifier = {
+				political_power_gain = 0.3
+				stability_factor = -0.3
+				war_support_factor = 0.2
+				surrender_limit = 0.1
+				political_advisor_cost_factor = -0.2
+				party_popularity_stability_factor = 0.15
+				mobilization_laws_cost_factor = -0.3
+				drift_defence_factor = 0.45
+				stability_weekly_factor = -0.001
+				communism_drift = 0.08
+			}
+		}
+		FPC_cult_of_robespierre_5 = {
+			name = FPC_cult_of_robespierre
+
+			picture = FRA_factory_strikes
+
+			allowed = {
+				original_tag = FPC
+			}
+
+			modifier = {
+				political_power_gain = 0.4
+				stability_factor = -0.35
+				war_support_factor = 0.25
+				surrender_limit = 0.15
+				political_advisor_cost_factor = -0.25
+				party_popularity_stability_factor = 0.2
+				mobilization_laws_cost_factor = -0.45
+				drift_defence_factor = 0.5
+				stability_weekly_factor = -0.002
+				communism_drift = 0.1
+			}
+		}
+		FPC_revolutionary_wars_spirit = {
+
+			picture = FRA_factory_strikes
+
+			allowed = {
+				original_tag = FPC
+			}
+
+			modifier = {
+				political_power_gain = -0.1
+				war_support_factor = 0.1
+				army_attack_factor = 0.05
+				army_core_defence_factor = 0.1
+			}
+		}
+		FPC_revolutionary_wars_spirit_2 = {
+			name = FPC_revolutionary_wars_spirit
+
+			picture = FRA_factory_strikes
+
+			allowed = {
+				original_tag = FPC
+			}
+
+			modifier = {
+				political_power_gain = -0.15
+				war_support_factor = 0.15
+				army_attack_factor = 0.1
+				army_core_defence_factor = 0.1
+				justify_war_goal_time = -0.15
+				conscription = 0.03
+			}
+		}
+		FPC_revolutionary_wars_spirit_3 = {
+			name = FPC_revolutionary_wars_spirit
+
+			picture = FRA_factory_strikes
+
+			allowed = {
+				original_tag = FPC
+			}
+
+			modifier = {
+				defensive_war_stability_factor = 0.1
+				political_power_gain = -0.15
+				war_support_factor = 0.15
+				army_attack_factor = 0.1
+				army_core_defence_factor = 0.15
+				justify_war_goal_time = -0.15
+				conscription = 0.05
+				mobilization_speed = 0.2
+			}
+		}
+		FPC_revolutionary_wars_spirit_4 = {
+			name = FPC_revolutionary_wars_spirit
+
+			picture = FRA_factory_strikes
+
+			allowed = {
+				original_tag = FPC
+			}
+
+			modifier = {
+				defensive_war_stability_factor = 0.1
+				stability_factor = -0.15
+				political_power_gain = -0.2
+				war_support_factor = 0.2
+				army_attack_factor = 0.1
+				army_core_defence_factor = 0.15
+				justify_war_goal_time = -0.15
+				conscription = 0.075
+				mobilization_speed = 0.35
+			}
+			equipment_bonus = {
+				infantry_equipment = {
+					instant = yes
+					build_cost_ic = -0.15
+				}
+			}
+		}
+		FPC_revolutionary_wars_spirit_5 = {
+			name = FPC_revolutionary_wars_spirit
+
+			picture = FRA_factory_strikes
+
+			allowed = {
+				original_tag = FPC
+			}
+
+			modifier = {
+				defensive_war_stability_factor = 0.2
+				stability_factor = -0.2
+				political_power_gain = -0.25
+				war_support_factor = 0.25
+				army_attack_factor = 0.1
+				army_core_defence_factor = 0.2
+				justify_war_goal_time = -0.35
+				conscription = 0.075
+				mobilization_speed = 0.35
+			}
+			equipment_bonus = {
+				infantry_equipment = {
+					instant = yes
+					build_cost_ic = -0.15
+				}
+			}
+		}
+		
+		FPC_blanquist_doctrine = {
+
+			picture = FRA_factory_strikes
+
+			allowed = {
+				original_tag = FPC
+			}
+
+			modifier = {
+				political_power_gain = -0.1
+				war_support_factor = 0.1
+				army_core_defence_factor = 0.05
+				communism_drift = 0.02
+			}
+		}
+		
+		FPC_blanquist_doctrine_2 = {
+			name = FPC_blanquist_doctrine
+
+			picture = FRA_factory_strikes
+
+			allowed = {
+				original_tag = FPC
+			}
+
+			modifier = {
+				political_power_gain = -0.15
+				stability_factor = 0.05
+				war_support_factor = 0.1
+				army_core_defence_factor = 0.05
+				communism_drift = 0.05
+				industrial_capacity_factory = 0.05
+				industrial_capacity_dockyard = 0.05
+				consumer_goods_factor = -0.1
+			}
+		}
+		FPC_blanquist_doctrine_3 = {
+			name = FPC_blanquist_doctrine
+
+			picture = FRA_factory_strikes
+
+			allowed = {
+				original_tag = FPC
+			}
+
+			modifier = {
+				political_power_gain = -0.2
+				stability_factor = 0.05
+				war_support_factor = 0.15
+				army_core_attack_factor = 0.1
+				army_core_defence_factor = 0.1
+				communism_drift = 0.05
+				conscription_factor = 0.1
+				industrial_capacity_factory = 0.05
+				industrial_capacity_dockyard = 0.05
+				consumer_goods_factor = -0.1
+			}
+		}
+		FPC_blanquist_doctrine_4 = {
+			name = FPC_blanquist_doctrine
+
+			picture = FRA_factory_strikes
+
+			allowed = {
+				original_tag = FPC
+			}
+
+			modifier = {
+				political_power_gain = -0.25
+				stability_factor = 0.1
+				war_support_factor = 0.2
+				army_core_attack_factor = 0.1
+				army_core_defence_factor = 0.1
+				communism_drift = 0.1
+				conscription_factor = 0.2
+				industrial_capacity_factory = 0.05
+				industrial_capacity_dockyard = 0.05
+				consumer_goods_factor = -0.15
+			}
+		}
+		FPC_blanquist_doctrine_5 = {
+			name = FPC_blanquist_doctrine
+
+			picture = FRA_factory_strikes
+
+			allowed = {
+				original_tag = FPC
+			}
+
+			modifier = {
+				political_power_gain = -0.35
+				stability_factor = 0.1
+				war_support_factor = 0.25
+				army_core_attack_factor = 0.15
+				army_core_defence_factor = 0.2
+				communism_drift = 0.1
+				conscription_factor = 0.25
+				industrial_capacity_factory = 0.1
+				industrial_capacity_dockyard = 0.1
+				consumer_goods_factor = -0.15
+			}
+		}
+		
+		FPC_revolutionary_patriotism = {
+
+			picture = FRA_factory_strikes
+
+			allowed = {
+				original_tag = FPC
+			}
+
+			modifier = {
+				war_support_factor = 0.1
+				army_core_defence_factor = 0.1
+				conscription = 0.025
+				mobilization_speed = 0.15
+			}
+		}
+		FPC_la_patrie_en_danger = {
+
+			picture = FRA_factory_strikes
+
+			allowed = {
+				original_tag = FPC
+			}
+
+			modifier = {
+				war_support_factor = 0.2
+				army_core_defence_factor = 0.15
+				dig_in_speed_factor = 0.25
+				pocket_penalty = -0.15
+				army_morale_factor = 0.1
+				max_dig_in_factor = 0.15
+				conscription = 0.05
+				mobilization_speed = 0.35
+			}
+		}
+		
+		FPC_communards_oppose_hugos_action = {
+
+			picture = MEX_revolutionary_army
+
+			allowed = {
+				original_tag = FRA
+			}
+
+
+			modifier = {
+				political_power_factor = -0.2
+				stability_factor = -0.2
+				consumer_goods_factor = 0.2
+				drift_defence_factor = -0.25
+			}
+		}
+		
+		FPC_socialist_republic_constitution = {
+
+			picture = FRA_factory_strikes
+
+			allowed = {
+				original_tag = FPC
+			}
+
+			modifier = {
+				political_power_factor = 0.1
+				stability_factor = 0.1
+				political_advisor_cost_factor = -0.15
+				communism_drift = 0.03
+			}
+		}
+		FPC_socialist_republic_constitution_hugo = {
+			name = FPC_socialist_republic_constitution
+
+			picture = FRA_factory_strikes
+
+			allowed = {
+				original_tag = FPC
+			}
+
+			modifier = {
+				political_power_factor = 0.1
+				stability_factor = 0.15
+				consumer_goods_factor = -0.1
+				monthly_population = 0.25
+				political_advisor_cost_factor = -0.15
+				communism_drift = 0.05
+			}
+		}
+		FPC_socialist_republic_constitution_hugo_2 = {
+			name = FPC_socialist_republic_constitution
+
+			picture = FRA_factory_strikes
+
+			allowed = {
+				original_tag = FPC
+			}
+
+			modifier = {
+				#political_power_factor = 0.1
+				stability_factor = 0.2
+				consumer_goods_factor = -0.1
+				monthly_population = 0.25
+				political_advisor_cost_factor = -0.2
+				communism_drift = 0.08
+				war_support_factor = 0.1
+				conscription_factor = 0.1
+			}
+		}
+		FPC_socialist_republic_constitution_hugo_3 = {
+			name = FPC_socialist_republic_constitution
+
+			picture = FRA_factory_strikes
+
+			allowed = {
+				original_tag = FPC
+			}
+
+			modifier = {
+				army_attack_factor = 0.05
+				political_power_factor = -0.1
+				stability_factor = 0.2
+				consumer_goods_factor = -0.1
+				monthly_population = 0.25
+				political_advisor_cost_factor = -0.2
+				communism_drift = 0.1
+				war_support_factor = 0.15
+				conscription_factor = 0.15
+				justify_war_goal_time = -0.2
+			}
+		}
+		FPC_socialist_republic_constitution_blanc = {
+			name = FPC_socialist_republic_constitution
+
+			picture = FRA_factory_strikes
+
+			allowed = {
+				original_tag = FPC
+			}
+
+			modifier = {
+				political_power_factor = 0.15
+				stability_factor = 0.15
+				army_morale_factor = 0.05
+				drift_defence_factor = 0.15
+				political_advisor_cost_factor = -0.25
+				communism_drift = 0.05
+			}
+		}
+		FPC_socialist_republic_constitution_blanc_2 = {
+			name = FPC_socialist_republic_constitution
+
+			picture = FRA_factory_strikes
+
+			allowed = {
+				original_tag = FPC
+			}
+
+			modifier = {
+				political_power_factor = 0.2
+				stability_factor = 0.2
+				army_morale_factor = 0.05
+				drift_defence_factor = 0.3
+				conscription_factor = 0.05
+				army_advisor_cost_factor = -0.15
+				navy_advisor_cost_factor = -0.15
+				political_advisor_cost_factor = -0.35
+				communism_drift = 0.08
+			}
+		}
+		FPC_socialist_republic_constitution_blanc_3 = {
+			name = FPC_socialist_republic_constitution
+
+			picture = FRA_factory_strikes
+
+			allowed = {
+				original_tag = FPC
+			}
+
+			modifier = {
+				political_power_factor = 0.25
+				stability_factor = 0.25
+				army_morale_factor = 0.15
+				drift_defence_factor = 0.3
+				conscription_factor = 0.1
+				army_advisor_cost_factor = -0.2
+				navy_advisor_cost_factor = -0.2
+				political_advisor_cost_factor = -0.4
+				communism_drift = 0.1
+			}
+		}
+		FPC_ateliers_sociaux_project = {
+
+			picture = FRA_factory_strikes
+
+			allowed = {
+				original_tag = FPC
+			}
+
+
+			modifier = {
+				political_power_factor = 0.05
+				production_factory_efficiency_gain_factor = 0.05
+				industrial_capacity_factory = 0.05
+				industrial_capacity_dockyard = 0.05
+				consumer_goods_factor = -0.1
+			}
+		}
+		FPC_ateliers_sociaux_project_2 = {
+			name = FPC_ateliers_sociaux_project
+
+			picture = FRA_factory_strikes
+
+			allowed = {
+				original_tag = FPC
+			}
+
+
+			modifier = {
+				political_power_factor = 0.1
+				economy_cost_factor = -0.15
+				production_speed_industrial_complex_factor = 0.1
+				production_speed_arms_factory_factor = -0.1
+				production_factory_efficiency_gain_factor = 0.1
+				industrial_capacity_factory = 0.1
+				industrial_capacity_dockyard = 0.05
+				consumer_goods_factor = -0.15
+			}
+		}
+		FPC_ateliers_sociaux_project_3 = {
+			name = FPC_ateliers_sociaux_project
+
+			picture = FRA_factory_strikes
+
+			allowed = {
+				original_tag = FPC
+			}
+
+
+			modifier = {
+				political_power_factor = 0.15
+				economy_cost_factor = -0.15
+				production_speed_industrial_complex_factor = 0.05
+				production_speed_arms_factory_factor = -0.05
+				production_factory_efficiency_gain_factor = 0.1
+				production_lack_of_resource_penalty_factor = -0.1
+				industrial_capacity_factory = 0.15
+				industrial_capacity_dockyard = 0.1
+				consumer_goods_factor = -0.2
+			}
+		}
+		FPC_ateliers_sociaux_project_4 = {
+			name = FPC_ateliers_sociaux_project
+
+			picture = FRA_factory_strikes
+
+			allowed = {
+				original_tag = FPC
+			}
+
+
+			modifier = {
+				political_power_factor = 0.2
+				economy_cost_factor = -0.25
+				production_speed_industrial_complex_factor = -0.1
+				production_speed_arms_factory_factor = 0.1
+				production_factory_efficiency_gain_factor = 0.1
+				production_lack_of_resource_penalty_factor = -0.1
+				industrial_capacity_factory = 0.15
+				industrial_capacity_dockyard = 0.15
+				consumer_goods_factor = -0.25
 			}
 		}
 

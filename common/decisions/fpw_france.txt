@@ -6991,6 +6991,7 @@ FPC_uniting_europe_cat = {
 		cost = 35
 		
 		complete_effect = {
+			drop_cosmetic_tag = yes
 			set_cosmetic_tag = FPC_union_of_socialist_european_republics
 		}
 	}

@@ -715,7 +715,7 @@ focus_tree = {
 		relative_position_id = FPC_reconstituting_the_party_of_the_revolution
 
 		available = {
-			
+			has_completed_focus = FPC_following_the_steps_of_our_father
 		}
 
 		bypass = {
@@ -741,8 +741,7 @@ focus_tree = {
 	}
 	focus = {
 		id = FPC_liberte
-		prerequisite = { focus = FPC_libertarian_mutualism }
-		prerequisite = { focus = FPC_for_a_free_world_from_tyranny }
+		prerequisite = { focus = FPC_libertarian_mutualism focus = FPC_for_a_free_world_from_tyranny }
 		relative_position_id = FPC_for_a_free_world_from_tyranny
 
 		available = {
@@ -772,7 +771,7 @@ focus_tree = {
 	}
 	focus = {
 		id = FPC_collectivization_reform
-		prerequisite = { focus = FPC_internationale_victory focus = FPC_blanquists_victory }
+		prerequisite = { focus = FPC_proudhonists_victory focus = FPC_jacobins_victory focus = FPC_internationale_victory focus = FPC_blanquists_victory focus = FPC_republican_socialists_victory  }
 		relative_position_id = FPC_internationale_victory
 
 		available = {
@@ -1078,6 +1077,13 @@ focus_tree = {
 				id = lbe_france_news.15
 				days = 2
 			}
+			custom_effect_tooltip = generic_skip_one_line_tt
+			set_party_name = {
+				ideology = communism
+				long_name = FPC_ait_long
+				name = FPC_ait
+			}
+			
 			
 		}
 	}
@@ -1471,6 +1477,7 @@ focus_tree = {
 				days = 2
 			}
 			custom_effect_tooltip = generic_skip_one_line_tt
+			drop_cosmetic_tag = yes
 			set_cosmetic_tag = FPC_jacobin_france
 			set_party_name = {
 				ideology = communism
@@ -1500,6 +1507,7 @@ focus_tree = {
 
 		search_filters = {}
 		completion_reward = {
+			add_ideas = FPC_montagnard_model
 			
 		}
 	}
@@ -1523,7 +1531,13 @@ focus_tree = {
 
 		search_filters = {}
 		completion_reward = {
-			
+			add_political_power = 50
+			add_popularity = {
+				ideology = communism
+				popularity = 0.05
+			}
+			custom_effect_tooltip = generic_skip_one_line_tt
+			add_ideas = FPC_cult_of_robespierre
 		}
 	}
 	focus = {
@@ -1547,6 +1561,11 @@ focus_tree = {
 
 		search_filters = {}
 		completion_reward = {
+			add_political_power = 100
+			add_popularity = {
+				ideology = communism
+				popularity = 0.1
+			}
 			custom_effect_tooltip = generic_skip_one_line_tt
 			swap_ideas = {
 				remove_idea = FRA_concerning_support_from_the_republicans_2
@@ -1575,7 +1594,8 @@ focus_tree = {
 
 		search_filters = {}
 		completion_reward = {
-			
+			add_manpower = 200000
+			add_ideas = FPC_revolutionary_wars_spirit
 		}
 	}
 	focus = {
@@ -1598,7 +1618,16 @@ focus_tree = {
 
 		search_filters = {}
 		completion_reward = {
-			
+			add_political_power = 50
+			add_popularity = {
+				ideology = communism
+				popularity = 0.1
+			}
+			custom_effect_tooltip = generic_skip_one_line_tt
+			swap_ideas = {
+				remove_idea = FPC_cult_of_robespierre
+				add_idea = FPC_cult_of_robespierre_2
+			}
 		}
 	}
 	focus = {
@@ -1622,7 +1651,16 @@ focus_tree = {
 
 		search_filters = {}
 		completion_reward = {
+			add_political_power = -75
+			add_popularity = {
+				ideology = communism
+				popularity = 0.1
+			}
 			custom_effect_tooltip = generic_skip_one_line_tt
+			swap_ideas = {
+				remove_idea = FPC_cult_of_robespierre_2
+				add_idea = FPC_cult_of_robespierre_3
+			}
 			remove_ideas = FRA_concerning_support_from_the_republicans
 			
 		}
@@ -1648,6 +1686,10 @@ focus_tree = {
 
 		search_filters = {}
 		completion_reward = {
+			swap_ideas = {
+				remove_idea = FPC_revolutionary_wars_spirit
+				add_idea = FPC_revolutionary_wars_spirit_2
+			}
 			
 		}
 	}
@@ -1658,6 +1700,7 @@ focus_tree = {
 		relative_position_id = FPC_france_only_for_jacobins
 
 		available = {
+			has_completed_focus = FPC_warmonger_thought
 		}
 
 		bypass = {
@@ -1672,6 +1715,11 @@ focus_tree = {
 
 		search_filters = {}
 		completion_reward = {
+			add_manpower = 250000
+			swap_ideas = {
+				remove_idea = FPC_revolutionary_wars_spirit_2
+				add_idea = FPC_revolutionary_wars_spirit_3
+			}
 			
 		}
 	}
@@ -1697,6 +1745,12 @@ focus_tree = {
 
 		search_filters = {}
 		completion_reward = {
+			add_political_power = 50
+			custom_effect_tooltip = generic_skip_one_line_tt
+			swap_ideas = {
+				remove_idea = FPC_cult_of_robespierre_3
+				add_idea = FPC_cult_of_robespierre_4
+			}
 			
 		}
 	}
@@ -1720,6 +1774,10 @@ focus_tree = {
 
 		search_filters = {}
 		completion_reward = {
+			swap_ideas = {
+				remove_idea = FPC_revolutionary_wars_spirit_3
+				add_idea = FPC_revolutionary_wars_spirit_4
+			}
 			
 		}
 	}
@@ -1729,6 +1787,7 @@ focus_tree = {
 		relative_position_id = FPC_strengthen_the_cult_of_robespierre
 
 		available = {
+			has_completed_focus = FPC_reenact_the_levee_en_masse
 		}
 
 		bypass = {
@@ -1743,6 +1802,10 @@ focus_tree = {
 
 		search_filters = {}
 		completion_reward = {
+			swap_ideas = {
+				remove_idea = FPC_revolutionary_wars_spirit_4
+				add_idea = FPC_revolutionary_wars_spirit_5
+			}
 			
 		}
 	}
@@ -1767,6 +1830,12 @@ focus_tree = {
 
 		search_filters = {}
 		completion_reward = {
+			add_political_power = 250
+			custom_effect_tooltip = generic_skip_one_line_tt
+			swap_ideas = {
+				remove_idea = FPC_cult_of_robespierre_4
+				add_idea = FPC_cult_of_robespierre_5
+			}
 			
 		}
 	}
@@ -1902,7 +1971,15 @@ focus_tree = {
 
 		search_filters = {}
 		completion_reward = {
-			
+			add_political_power = 100
+			add_popularity = {
+				ideology = communism
+				popularity = 0.1
+			}
+			add_manpower = 100000
+			custom_effect_tooltip = generic_skip_one_line_tt
+			add_ideas = FPC_blanquist_doctrine
+
 		}
 	}
 	focus = {
@@ -1931,6 +2008,7 @@ focus_tree = {
 		completion_reward = {
 			remove_ideas = FRA_concerning_support_from_the_republicans
 			custom_effect_tooltip = generic_skip_one_line_tt
+			drop_cosmetic_tag = yes
 			set_cosmetic_tag = FPC_third_french_republic
 		}
 	}
@@ -1954,7 +2032,7 @@ focus_tree = {
 
 		search_filters = {}
 		completion_reward = {
-			
+			add_ideas = FPC_revolutionary_patriotism
 		}
 	}
 	focus = {
@@ -2001,6 +2079,16 @@ focus_tree = {
 
 		search_filters = {}
 		completion_reward = {
+			add_political_power = 50
+			add_popularity = {
+				ideology = communism
+				popularity = 0.1
+			}
+			custom_effect_tooltip = generic_skip_one_line_tt
+			swap_ideas = {
+				remove_idea = FPC_blanquist_doctrine
+				add_idea = FPC_blanquist_doctrine_2
+			}
 			
 		}
 	}
@@ -2011,6 +2099,7 @@ focus_tree = {
 		relative_position_id = FPC_the_hebertist_thought
 
 		available = {
+			has_completed_focus = FPC_egalitarian_communism
 		}
 
 		bypass = {
@@ -2025,6 +2114,10 @@ focus_tree = {
 
 		search_filters = {}
 		completion_reward = {
+			swap_ideas = {
+				remove_idea = FPC_blanquist_doctrine_2
+				add_idea = FPC_blanquist_doctrine_3
+			}
 			
 		}
 	}
@@ -2049,6 +2142,10 @@ focus_tree = {
 
 		search_filters = {}
 		completion_reward = {
+			swap_ideas = {
+				remove_idea = FPC_blanquist_doctrine_3
+				add_idea = FPC_blanquist_doctrine_4
+			}
 			
 		}
 	}
@@ -2072,6 +2169,10 @@ focus_tree = {
 
 		search_filters = {}
 		completion_reward = {
+			swap_ideas = {
+				remove_idea = FPC_blanquist_doctrine_4
+				add_idea = FPC_blanquist_doctrine_5
+			}
 			
 		}
 	}
@@ -2081,6 +2182,8 @@ focus_tree = {
 		relative_position_id = FPC_revolutionary_patriotism
 
 		available = {
+			has_war_with_major = yes
+			surrender_progress > 0.2
 		}
 
 		bypass = {
@@ -2095,7 +2198,10 @@ focus_tree = {
 
 		search_filters = {}
 		completion_reward = {
-			
+			swap_ideas = {
+				remove_idea = FPC_revolutionary_patriotism
+				add_idea = FPC_la_patrie_en_danger
+			}
 		}
 	}
 
@@ -2162,7 +2268,22 @@ focus_tree = {
 
 		search_filters = {}
 		completion_reward = {
+			add_political_power = 75
+			add_stability = 0.05
 			
+			add_popularity = {
+				ideology = democratic
+				popularity = 0.1
+			}
+			add_popularity = {
+				ideology = communism
+				popularity = 0.1
+			}
+			set_party_name = {
+				ideology = democratic
+				long_name = FRA_democratic_party_long
+				name = FRA_democratic_party
+			}
 		}
 	}
 	focus = {
@@ -2185,6 +2306,13 @@ focus_tree = {
 
 		search_filters = {}
 		completion_reward = {
+			add_political_power = 50
+			add_stability = 0.05
+			add_popularity = {
+				ideology = communism
+				popularity = 0.1
+			}
+			country_event = french_commune_events.6
 			
 		}
 	}
@@ -2214,12 +2342,16 @@ focus_tree = {
 		completion_reward = {
 			remove_ideas = FRA_concerning_support_from_the_republicans
 			custom_effect_tooltip = generic_skip_one_line_tt
+			drop_cosmetic_tag = yes
 			set_cosmetic_tag = FPC_third_french_republic
 			
 		}
 	}
 	focus = {
 		id = FPC_the_romanticist_secures_power
+		mutually_exclusive = {
+			focus = FPC_blanc_secures_power
+		}
 		prerequisite = { focus = FPC_secure_the_radical_party }
 		prerequisite = { focus = FPC_unholy_alliance }
 		relative_position_id = FPC_secure_the_radical_party
@@ -2265,7 +2397,15 @@ focus_tree = {
 
 		search_filters = {}
 		completion_reward = {
+			add_political_power = 50
+			add_stability = -0.25
+			add_ideas = FPC_communards_oppose_hugos_action
+			add_popularity = {
+				ideology = neutrality
+				popularity = 0.15
+			}
 			custom_effect_tooltip = generic_skip_one_line_tt
+			drop_cosmetic_tag = yes
 			set_cosmetic_tag = FPC_hugos_socialist_empire
 			
 		}
@@ -2293,7 +2433,14 @@ focus_tree = {
 
 		search_filters = {}
 		completion_reward = {
-			
+			add_political_power = 75
+			add_stability = 0.05
+			add_popularity = {
+				ideology = communism
+				popularity = 0.1
+			}
+			custom_effect_tooltip = generic_skip_one_line_tt
+			add_ideas = FPC_socialist_republic_constitution
 		}
 	}
 	focus = {
@@ -2317,7 +2464,10 @@ focus_tree = {
 
 		search_filters = {}
 		completion_reward = {
-			
+			swap_ideas = {
+				remove_idea = FPC_socialist_republic_constitution
+				add_idea = FPC_socialist_republic_constitution_hugo
+			}	
 		}
 	}
 	focus = {
@@ -2340,6 +2490,10 @@ focus_tree = {
 
 		search_filters = {}
 		completion_reward = {
+			swap_ideas = {
+				remove_idea = FPC_socialist_republic_constitution_hugo
+				add_idea = FPC_socialist_republic_constitution_hugo_2
+			}	
 			
 		}
 	}
@@ -2349,6 +2503,7 @@ focus_tree = {
 		relative_position_id = FPC_the_fight_against_poverty
 
 		available = {
+			has_completed_focus = FPC_return_to_the_old_roots_with_new_ways
 		}
 
 		bypass = {
@@ -2363,13 +2518,20 @@ focus_tree = {
 
 		search_filters = {}
 		completion_reward = {
+			add_political_power = 50
+			add_stability = -0.05
+			add_popularity = {
+				ideology = communism
+				popularity = 0.15
+			}
+			custom_effect_tooltip = generic_skip_one_line_tt
+			remove_ideas = FPC_communards_oppose_hugos_action
 			
 		}
 	}
 	focus = {
 		id = FPC_dreams_of_a_united_europe
-		prerequisite = { focus = FPC_hugos_speech }
-		prerequisite = { focus = FPC_grant_women_rights }
+		prerequisite = { focus = FPC_hugos_speech focus = FPC_grant_women_rights }
 		relative_position_id = FPC_hugos_speech
 
 		available = {
@@ -2387,11 +2549,18 @@ focus_tree = {
 
 		search_filters = {}
 		completion_reward = {
-			unlock_decision_category_tooltip = FPC_dreams_of_a_united_europe_cat
+			swap_ideas = {
+				remove_idea = FPC_socialist_republic_constitution_hugo_2
+				add_idea = FPC_socialist_republic_constitution_hugo_3
+			}	
+			unlock_decision_category_tooltip = FPC_uniting_europe_cat
 		}
 	}
 	focus = {
 		id = FPC_blanc_secures_power
+		mutually_exclusive = {
+			focus = FPC_the_romanticist_secures_power
+		}
 		prerequisite = { focus = FPC_secure_the_radical_party }
 		relative_position_id = FPC_secure_the_radical_party
 
@@ -2434,7 +2603,7 @@ focus_tree = {
 
 		search_filters = {}
 		completion_reward = {
-			
+			add_ideas = FPC_ateliers_sociaux_project
 		}
 	}
 	focus = {
@@ -2458,6 +2627,10 @@ focus_tree = {
 
 		search_filters = {}
 		completion_reward = {
+			swap_ideas = {
+				remove_idea = FPC_socialist_republic_constitution
+				add_idea = FPC_socialist_republic_constitution_blanc
+			}
 			
 		}
 	}
@@ -2482,7 +2655,10 @@ focus_tree = {
 
 		search_filters = {}
 		completion_reward = {
-			
+			swap_ideas = {
+				remove_idea = FPC_ateliers_sociaux_project
+				add_idea = FPC_ateliers_sociaux_project_2
+			}
 		}
 	}
 	focus = {
@@ -2506,6 +2682,10 @@ focus_tree = {
 
 		search_filters = {}
 		completion_reward = {
+			swap_ideas = {
+				remove_idea = FPC_socialist_republic_constitution_blanc
+				add_idea = FPC_socialist_republic_constitution_blanc_2
+			}
 			
 		}
 	}
@@ -2531,6 +2711,10 @@ focus_tree = {
 
 		search_filters = {}
 		completion_reward = {
+			swap_ideas = {
+				remove_idea = FPC_ateliers_sociaux_project_2
+				add_idea = FPC_ateliers_sociaux_project_3
+			}
 			
 		}
 	}
@@ -2556,6 +2740,14 @@ focus_tree = {
 
 		search_filters = {}
 		completion_reward = {
+			swap_ideas = {
+				remove_idea = FPC_socialist_republic_constitution_blanc_2
+				add_idea = FPC_socialist_republic_constitution_blanc_3
+			}
+			swap_ideas = {
+				remove_idea = FPC_ateliers_sociaux_project_3
+				add_idea = FPC_ateliers_sociaux_project_4
+			}
 			
 		}
 	}
@@ -2580,7 +2772,7 @@ focus_tree = {
 
 		search_filters = {}
 		completion_reward = {
-			
+			add_ideas = FPC_fraternite
 		}
 	}
 	focus = {
