@@ -25,6 +25,10 @@ spriteTypes = {
 		name = "GFX_fpw_russell_resigns"
 		texturefile = "gfx/event_pictures/fpw_russell_resigns.dds"
 	}
+	spriteType = {
+		name = "GFX_fpw_italy_event"
+		texturefile = "gfx/event_pictures/fpw_generic_italy_event.png"
+	}
 
 	spriteType = {
 		name = "GFX_fpw_bavaria"

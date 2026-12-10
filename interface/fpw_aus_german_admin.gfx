@@ -1,0 +1,135 @@
+spriteTypes = {
+	### Austria: Administer the Fatherland map (generated from map/provinces.bmp)
+	spriteType = {
+		name = "GFX_aus_german_admin_map"
+		texturefile = "gfx/interface/aus_german_admin_gui/german_admin_map.dds"
+	}
+	spriteType = {
+		name = "GFX_aus_german_admin_prussia_map_1"
+		texturefile = "gfx/interface/aus_german_admin_gui/german_admin_prussia_map_1.dds"
+	}
+	spriteType = {
+		name = "GFX_aus_german_admin_prussia_map_2"
+		texturefile = "gfx/interface/aus_german_admin_gui/german_admin_prussia_map_2.dds"
+	}
+	spriteType = {
+		name = "GFX_aus_german_admin_prussia_map_3"
+		texturefile = "gfx/interface/aus_german_admin_gui/german_admin_prussia_map_3.dds"
+	}
+	spriteType = {
+		name = "GFX_aus_german_admin_prussia_map_4"
+		texturefile = "gfx/interface/aus_german_admin_gui/german_admin_prussia_map_4.dds"
+	}
+	spriteType = {
+		name = "GFX_aus_german_admin_hanover_map_1"
+		texturefile = "gfx/interface/aus_german_admin_gui/german_admin_hanover_map_1.dds"
+	}
+	spriteType = {
+		name = "GFX_aus_german_admin_hanover_map_2"
+		texturefile = "gfx/interface/aus_german_admin_gui/german_admin_hanover_map_2.dds"
+	}
+	spriteType = {
+		name = "GFX_aus_german_admin_hanover_map_3"
+		texturefile = "gfx/interface/aus_german_admin_gui/german_admin_hanover_map_3.dds"
+	}
+	spriteType = {
+		name = "GFX_aus_german_admin_hanover_map_4"
+		texturefile = "gfx/interface/aus_german_admin_gui/german_admin_hanover_map_4.dds"
+	}
+	spriteType = {
+		name = "GFX_aus_german_admin_north_map_1"
+		texturefile = "gfx/interface/aus_german_admin_gui/german_admin_north_map_1.dds"
+	}
+	spriteType = {
+		name = "GFX_aus_german_admin_north_map_2"
+		texturefile = "gfx/interface/aus_german_admin_gui/german_admin_north_map_2.dds"
+	}
+	spriteType = {
+		name = "GFX_aus_german_admin_north_map_3"
+		texturefile = "gfx/interface/aus_german_admin_gui/german_admin_north_map_3.dds"
+	}
+	spriteType = {
+		name = "GFX_aus_german_admin_north_map_4"
+		texturefile = "gfx/interface/aus_german_admin_gui/german_admin_north_map_4.dds"
+	}
+	spriteType = {
+		name = "GFX_aus_german_admin_rhine_map_1"
+		texturefile = "gfx/interface/aus_german_admin_gui/german_admin_rhine_map_1.dds"
+	}
+	spriteType = {
+		name = "GFX_aus_german_admin_rhine_map_2"
+		texturefile = "gfx/interface/aus_german_admin_gui/german_admin_rhine_map_2.dds"
+	}
+	spriteType = {
+		name = "GFX_aus_german_admin_rhine_map_3"
+		texturefile = "gfx/interface/aus_german_admin_gui/german_admin_rhine_map_3.dds"
+	}
+	spriteType = {
+		name = "GFX_aus_german_admin_rhine_map_4"
+		texturefile = "gfx/interface/aus_german_admin_gui/german_admin_rhine_map_4.dds"
+	}
+	spriteType = {
+		name = "GFX_aus_german_admin_hesse_map_1"
+		texturefile = "gfx/interface/aus_german_admin_gui/german_admin_hesse_map_1.dds"
+	}
+	spriteType = {
+		name = "GFX_aus_german_admin_hesse_map_2"
+		texturefile = "gfx/interface/aus_german_admin_gui/german_admin_hesse_map_2.dds"
+	}
+	spriteType = {
+		name = "GFX_aus_german_admin_hesse_map_3"
+		texturefile = "gfx/interface/aus_german_admin_gui/german_admin_hesse_map_3.dds"
+	}
+	spriteType = {
+		name = "GFX_aus_german_admin_hesse_map_4"
+		texturefile = "gfx/interface/aus_german_admin_gui/german_admin_hesse_map_4.dds"
+	}
+	spriteType = {
+		name = "GFX_aus_german_admin_saxony_map_1"
+		texturefile = "gfx/interface/aus_german_admin_gui/german_admin_saxony_map_1.dds"
+	}
+	spriteType = {
+		name = "GFX_aus_german_admin_saxony_map_2"
+		texturefile = "gfx/interface/aus_german_admin_gui/german_admin_saxony_map_2.dds"
+	}
+	spriteType = {
+		name = "GFX_aus_german_admin_saxony_map_3"
+		texturefile = "gfx/interface/aus_german_admin_gui/german_admin_saxony_map_3.dds"
+	}
+	spriteType = {
+		name = "GFX_aus_german_admin_saxony_map_4"
+		texturefile = "gfx/interface/aus_german_admin_gui/german_admin_saxony_map_4.dds"
+	}
+	spriteType = {
+		name = "GFX_aus_german_admin_bavaria_map_1"
+		texturefile = "gfx/interface/aus_german_admin_gui/german_admin_bavaria_map_1.dds"
+	}
+	spriteType = {
+		name = "GFX_aus_german_admin_bavaria_map_2"
+		texturefile = "gfx/interface/aus_german_admin_gui/german_admin_bavaria_map_2.dds"
+	}
+	spriteType = {
+		name = "GFX_aus_german_admin_bavaria_map_3"
+		texturefile = "gfx/interface/aus_german_admin_gui/german_admin_bavaria_map_3.dds"
+	}
+	spriteType = {
+		name = "GFX_aus_german_admin_bavaria_map_4"
+		texturefile = "gfx/interface/aus_german_admin_gui/german_admin_bavaria_map_4.dds"
+	}
+	spriteType = {
+		name = "GFX_aus_german_admin_swabia_map_1"
+		texturefile = "gfx/interface/aus_german_admin_gui/german_admin_swabia_map_1.dds"
+	}
+	spriteType = {
+		name = "GFX_aus_german_admin_swabia_map_2"
+		texturefile = "gfx/interface/aus_german_admin_gui/german_admin_swabia_map_2.dds"
+	}
+	spriteType = {
+		name = "GFX_aus_german_admin_swabia_map_3"
+		texturefile = "gfx/interface/aus_german_admin_gui/german_admin_swabia_map_3.dds"
+	}
+	spriteType = {
+		name = "GFX_aus_german_admin_swabia_map_4"
+		texturefile = "gfx/interface/aus_german_admin_gui/german_admin_swabia_map_4.dds"
+	}
+}

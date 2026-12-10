@@ -1,0 +1,335 @@
+###########################################################
+# AUSTRIA (AUS) - Industrial Concerns
+# Timeline: 1866 / 1870 starts (Belle Epoque)
+#
+# Focus-locked concerns:
+#   Wiener Bankverein                 - AUS_encourage_private_entreprise
+#   Oesterreichisch-ungarische Bank   - AUS_rebuild_imperial_treasury (replaces the National-Bank)
+#   Witkowitzer Eisenwerke            - AUS_czech_iron_works
+#   Gebrueder Boehler & Co.           - AUS_salzburg_tungsten_mine
+#   Alpine Montangesellschaft         - AUS_austrian_coal_mining
+#   Suedbahn-Gesellschaft             - AUS_reorganize_imperial_railroads
+#   Ganz & Co.                        - AUS_the_ausgleich
+# Wiener Baugesellschaft still unlocks by date (1869) or flag AUS_wiener_baugesellschaft_unlocked.
+# Creditanstalt, National-Bank, Lloyd and Dreher are available from the start.
+###########################################################
+
+ideas = {
+	industrial_concern = {
+
+		# k.k. priv. Oesterreichische Credit-Anstalt fuer Handel und Gewerbe (1855, Rothschild)
+		AUS_creditanstalt_concern = {
+			picture = AUS_creditanstalt
+
+			allowed = {
+				original_tag = AUS
+			}
+			available = {
+			}
+			visible = {
+			}
+
+			research_bonus = {
+				industry = 0.05
+			}
+
+			traits = { industrial_investment_bank }
+
+			modifier = {
+				production_speed_arms_factory_factor = 0.05
+			}
+
+			ai_will_do = {
+				factor = 1
+			}
+		}
+
+		# Privilegirte oesterreichische National-Bank (1816);
+		# reorganised as the Oesterreichisch-ungarische Bank in 1878.
+		AUS_nationalbank_concern = {
+			picture = CZE_national_bank_of_czechoslovakia
+
+			allowed = {
+				original_tag = AUS
+			}
+			available = {
+			}
+			visible = {
+				# replaced by the Austro-Hungarian Bank once it is founded
+				OR = {
+					has_idea = AUS_nationalbank_concern
+					NOT = { has_completed_focus = AUS_rebuild_imperial_treasury }
+				}
+			}
+
+			traits = { central_bank }
+
+			modifier = {
+				consumer_goods_factor = -0.05
+				stability_factor = 0.03
+			}
+
+			ai_will_do = {
+				factor = 1
+			}
+		}
+
+		AUS_austro_hungarian_bank_concern = {
+			picture = CZE_national_bank_of_czechoslovakia
+
+			allowed = {
+				original_tag = AUS
+			}
+			available = {
+				has_completed_focus = AUS_rebuild_imperial_treasury
+			}
+			visible = {
+				has_completed_focus = AUS_rebuild_imperial_treasury
+			}
+
+			traits = { central_bank }
+
+			modifier = {
+				consumer_goods_factor = -0.08
+				stability_factor = 0.05
+				political_power_factor = 0.05
+			}
+
+			ai_will_do = {
+				factor = 2
+			}
+		}
+
+		# Wiener Bankverein (1869)
+		AUS_wiener_bankverein_concern = {
+			picture = AUS_bankverein
+
+			allowed = {
+				original_tag = AUS
+			}
+			available = {
+				has_completed_focus = AUS_encourage_private_entreprise
+			}
+			visible = {
+			}
+
+			traits = { commercial_bank }
+
+			ai_will_do = {
+				factor = 1
+			}
+		}
+
+		# Allgemeine oesterreichische Baugesellschaft (1869) - Ringstrasse building boom
+		AUS_wiener_baugesellschaft_concern = {
+			picture = generic_industrial_concern_1
+
+			allowed = {
+				original_tag = AUS
+			}
+			available = {
+				OR = {
+					has_country_flag = AUS_wiener_baugesellschaft_unlocked
+					date > 1869.1.1
+				}
+			}
+			visible = {
+			}
+
+			traits = { construction_company }
+
+			modifier = {
+				production_speed_industrial_complex_factor = 0.05
+			}
+
+			ai_will_do = {
+				factor = 1
+			}
+		}
+
+		# k.k. priv. Suedbahn-Gesellschaft (1858) - Vienna-Semmering-Trieste
+		AUS_suedbahn_concern = {
+			picture = generic_railroads
+
+			allowed = {
+				original_tag = AUS
+			}
+			available = {
+				controls_state = 4
+				controls_state = 736
+				has_completed_focus = AUS_reorganize_imperial_railroads
+			}
+			visible = {
+			}
+
+			traits = { railway_company }
+
+			modifier = {
+				production_speed_infrastructure_factor = 0.05
+			}
+
+			ai_will_do = {
+				factor = 1
+			}
+		}
+
+		# Witkowitzer Bergbau- und Eisenhuetten-Gewerkschaft, Moravian Ostrava
+		AUS_witkowitz_concern = {
+			picture = CZE_trinec_ironworks
+
+			allowed = {
+				original_tag = AUS
+			}
+			available = {
+				controls_state = 74
+				has_completed_focus = AUS_czech_iron_works
+			}
+			visible = {
+			}
+
+			traits = { steelworks_and_machining_trait }
+
+			research_bonus = {
+				industry = 0.05
+			}
+
+			ai_will_do = {
+				factor = 1
+			}
+		}
+
+		# Gebrueder Boehler & Co. (Vienna 1870; Kapfenberg works 1894) - crucible / tool steel
+		AUS_boehler_concern = {
+			picture = generic_industrial_concern_2
+
+			allowed = {
+				original_tag = AUS
+			}
+			available = {
+				controls_state = 4
+				has_completed_focus = AUS_salzburg_tungsten_mine
+			}
+			visible = {
+			}
+
+			traits = { industrial_steel_mills_trait }
+
+			research_bonus = {
+				industry = 0.05
+			}
+
+			modifier = {
+				production_factory_efficiency_gain_factor = 0.05
+			}
+
+			ai_will_do = {
+				factor = 1
+			}
+		}
+
+		# Oesterreichisch-Alpine Montangesellschaft (1881) - Styrian Erzberg iron ore
+		AUS_alpine_montan_concern = {
+			picture = generic_industrial_concern_3
+
+			allowed = {
+				original_tag = AUS
+			}
+			available = {
+				controls_state = 4
+				has_completed_focus = AUS_austrian_coal_mining
+			}
+			visible = {
+			}
+
+			traits = { mining_company }
+
+			modifier = {
+				country_resource_steel = 4
+			}
+
+			ai_will_do = {
+				factor = 1
+			}
+		}
+
+		# Ganz & Co., Buda (1844) - chilled-cast railway wheels, roller mills, electrical works
+		AUS_ganz_concern = {
+			picture = generic_industrial_concern_2
+
+			allowed = {
+				original_tag = AUS
+			}
+			available = {
+				controls_state = 43
+				has_completed_focus = AUS_the_ausgleich
+			}
+			visible = {
+			}
+
+			traits = { industrial_conglomerate }
+
+			research_bonus = {
+				industry = 0.05
+				electronics = 0.05
+			}
+
+			modifier = {
+				production_speed_rail_way_factor = 0.05
+			}
+
+			ai_will_do = {
+				factor = 1
+			}
+		}
+
+		# Oesterreichischer Lloyd, Trieste (1833) - the Monarchy's merchant line
+		AUS_lloyd_concern = {
+			picture = generic_naval_manufacturer_1
+
+			allowed = {
+				original_tag = AUS
+			}
+			available = {
+				controls_state = 736
+			}
+			visible = {
+			}
+
+			traits = { merchant_marine_manufacturer }
+
+			modifier = {
+				production_speed_dockyard_factor = 0.05
+				trade_opinion_factor = 0.05
+			}
+
+			ai_will_do = {
+				factor = 1
+			}
+		}
+
+		# Brauerei Anton Dreher, Klein-Schwechat - Vienna lager since 1841
+		AUS_dreher_concern = {
+			picture = generic_industrial_concern_1
+
+			allowed = {
+				original_tag = AUS
+			}
+			available = {
+				controls_state = 4
+			}
+			visible = {
+			}
+
+			traits = { brewery }
+
+			modifier = {
+				stability_factor = 0.03
+				consumer_goods_factor = -0.03
+			}
+
+			ai_will_do = {
+				factor = 0.5
+			}
+		}
+	}
+}

@@ -1241,3 +1241,74 @@ country_event = {
 		}
 	}
 }
+
+### Hanover: Austria demands vassalage (AUS_GER_demand_hanover)
+country_event = {
+	id = fpw_austria.44
+	title = fpw_austria.44.t
+	desc = fpw_austria.44.d
+	picture = GFX_report_event_gathering_protest
+	is_triggered_only = yes
+
+	### accept
+	option = {
+		name = fpw_austria.44.a
+		ai_chance = {
+			factor = 50
+			modifier = {
+				factor = 2
+				has_war = yes
+			}
+		}
+		AUS = {
+			puppet = {
+				target = HNV
+				end_wars = no
+			}
+			if = {
+				limit = { is_faction_leader = yes }
+				add_to_faction = HNV
+			}
+			country_event = fpw_austria.45
+		}
+	}
+	### refuse
+	option = {
+		name = fpw_austria.44.b
+		ai_chance = { factor = 50 }
+		AUS = {
+			create_wargoal = {
+				type = puppet_wargoal_focus
+				target = HNV
+			}
+			country_event = fpw_austria.46
+		}
+	}
+}
+
+### Austria: Hanover accepts vassalage
+country_event = {
+	id = fpw_austria.45
+	title = fpw_austria.45.t
+	desc = fpw_austria.45.d
+	picture = GFX_report_event_gathering_protest
+	is_triggered_only = yes
+
+	option = {
+		name = fpw_austria.45.a
+		hidden_effect = { AUS_GER_update_integration = yes }
+	}
+}
+
+### Austria: Hanover refuses vassalage
+country_event = {
+	id = fpw_austria.46
+	title = fpw_austria.46.t
+	desc = fpw_austria.46.d
+	picture = GFX_report_event_gathering_protest
+	is_triggered_only = yes
+
+	option = {
+		name = fpw_austria.46.a
+	}
+}

@@ -185,4 +185,14 @@ on_actions = {
 			}
 		}
 	}
+
+	### Administer the Fatherland: keep the German region map up to date
+	on_weekly_AUS = {
+		effect = {
+			if = {
+				limit = { has_completed_focus = AUS_to_adminster_the_fatherland }
+				AUS_GER_update_integration = yes
+			}
+		}
+	}
 }
