@@ -284,6 +284,11 @@ focus_tree = {
 
 		search_filters = {}
 		completion_reward = {
+			news_event = {
+				id = lbe_france_news.13
+				days = 2
+			}
+			custom_effect_tooltip = generic_skip_one_line_tt
 			country_event = french_commune_events.5
 			custom_effect_tooltip = generic_skip_one_line_tt
 			set_party_name = {
@@ -455,6 +460,7 @@ focus_tree = {
 
 		search_filters = {}
 		completion_reward = {
+			add_ideas = FPC_proudhonist_social_reforms
 		}
 	}
 	focus = {
@@ -508,6 +514,14 @@ focus_tree = {
 
 		search_filters = {}
 		completion_reward = {
+			add_political_power = 100
+			add_stability = 0.05
+			add_manpower = 250000
+			custom_effect_tooltip = generic_skip_one_line_tt
+			swap_ideas = {
+				remove_idea = FRA_concerning_support_from_the_republicans_2
+				add_idea = FRA_concerning_support_from_the_republicans
+			}
 		}
 	}
 	focus = {
@@ -538,6 +552,11 @@ focus_tree = {
 					add = lber_fra_the_russian_proudhon_2
 					ideology = social_anarchism
 				}
+			}
+			custom_effect_tooltip = generic_skip_one_line_tt
+			swap_ideas = {
+				remove_idea = FRA_concerning_support_from_the_republicans_2
+				add_idea = FRA_concerning_support_from_the_republicans
 			}
 		}
 	}
@@ -594,6 +613,10 @@ focus_tree = {
 
 		search_filters = {}
 		completion_reward = {
+			swap_ideas = {
+				remove_idea = FPC_proudhonist_social_reforms
+				add_idea = FPC_proudhonist_social_reforms_2
+			}
 		}
 	}
 	focus = {
@@ -603,6 +626,7 @@ focus_tree = {
 		relative_position_id = FPC_humanity_no_longer_wants_war
 
 		available = {
+			has_completed_focus = FPC_workers_democracy
 			
 		}
 
@@ -618,6 +642,12 @@ focus_tree = {
 
 		search_filters = {}
 		completion_reward = {
+			swap_ideas = {
+				remove_idea = FPC_proudhonist_social_reforms_3
+				add_idea = FPC_proudhonist_social_reforms_4
+			}
+			remove_ideas = FRA_concerning_support_from_the_republicans
+		
 		}
 	}
 	focus = {
@@ -627,7 +657,7 @@ focus_tree = {
 		relative_position_id = FPC_humanity_no_longer_wants_war
 
 		available = {
-			
+			has_completed_focus = FPC_on_the_federal_principle
 		}
 
 		bypass = {
@@ -642,6 +672,10 @@ focus_tree = {
 
 		search_filters = {}
 		completion_reward = {
+			swap_ideas = {
+				remove_idea = FPC_proudhonist_social_reforms_2
+				add_idea = FPC_proudhonist_social_reforms_3
+			}
 		}
 	}
 	focus = {
@@ -667,6 +701,10 @@ focus_tree = {
 
 		search_filters = {}
 		completion_reward = {
+			swap_ideas = {
+				remove_idea = FPC_proudhonist_social_reforms_4
+				add_idea = FPC_proudhonist_social_reforms_5
+			}
 		}
 	}
 	focus = {
@@ -723,6 +761,13 @@ focus_tree = {
 
 		search_filters = {}
 		completion_reward = {
+			add_political_power = 100
+			add_stability = 0.1
+			custom_effect_tooltip = generic_skip_one_line_tt
+			swap_ideas = {
+				remove_idea = FPC_proudhonist_social_reforms_5
+				add_idea = FPC_liberte
+			}
 		}
 	}
 	focus = {
@@ -746,7 +791,246 @@ focus_tree = {
 
 		search_filters = {}
 		completion_reward = {
+			add_ideas = FPC_collectivization_reform
+		}
+	}
+	focus = {
+		id = FPC_develop_the_military_industry
+		prerequisite = { focus = FPC_collectivization_reform }
+		relative_position_id = FPC_collectivization_reform
+		available = {
+
+		}
+
+		bypass = {
 			
+		}
+
+
+		icon = GFX_
+		x = 1
+		y = 1
+		cost = 8
+
+		search_filters = {  }
+		completion_reward = {
+			swap_ideas = {
+				remove_idea = FPC_collectivization_reform
+				add_idea = FPC_collectivization_reform_2
+			}
+			random_owned_controlled_state = {
+				limit = {
+					is_in_home_area = yes
+				}
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = arms_factory
+					level = 2
+					instant_build = yes
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					is_in_home_area = yes
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					is_in_home_area = yes
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					is_in_home_area = yes
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+			}
+		}
+	}
+	
+	focus = {
+		id = FPC_expand_the_northern_industries
+		prerequisite = { focus = FPC_collectivization_reform }
+		relative_position_id = FPC_collectivization_reform
+		available = {
+			has_completed_focus = FPC_develop_the_military_industry
+		}
+
+		bypass = {
+			
+		}
+
+
+		icon = GFX_
+		x = -1
+		y = 1
+		cost = 8
+
+		search_filters = {  }
+		completion_reward = {
+			swap_ideas = {
+				remove_idea = FPC_collectivization_reform_2
+				add_idea = FPC_collectivization_reform_3
+			}
+			random_owned_controlled_state = {
+				limit = {
+					is_in_home_area = yes
+					region = 20
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					is_in_home_area = yes
+					region = 20
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					is_in_home_area = yes
+					region = 20
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					is_in_home_area = yes
+					region = 20
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					is_in_home_area = yes
+					region = 20
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+			}
+		}
+	}
+	focus = {
+		id = FRA_renovate_the_socialist_economy
+		prerequisite = { focus = FPC_expand_the_northern_industries }
+		prerequisite = { focus = FPC_develop_the_military_industry }
+		relative_position_id = FPC_develop_the_military_industry
+		available = {
+
+		}
+
+		bypass = {
+			
+		}
+
+
+		icon = GFX_
+		x = -1
+		y = 1
+		cost = 10
+
+		search_filters = {  }
+		completion_reward = {
+			swap_ideas = {
+				remove_idea = FPC_collectivization_reform_3
+				add_idea = FPC_collectivization_reform_4
+			}
+			random_owned_controlled_state = {
+				limit = {
+					is_in_home_area = yes
+				}
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = industrial_complex
+					level = 2
+					instant_build = yes
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					is_in_home_area = yes
+				}
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = industrial_complex
+					level = 2
+					instant_build = yes
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					is_in_home_area = yes
+				}
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = industrial_complex
+					level = 2
+					instant_build = yes
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					is_in_home_area = yes
+				}
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = industrial_complex
+					level = 2
+					instant_build = yes
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					is_in_home_area = yes
+				}
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = industrial_complex
+					level = 2
+					instant_build = yes
+				}
+			}
 		}
 	}
 
@@ -790,6 +1074,10 @@ focus_tree = {
 
 		search_filters = {}
 		completion_reward = {
+			news_event = {
+				id = lbe_france_news.15
+				days = 2
+			}
 			
 		}
 	}
@@ -897,6 +1185,7 @@ focus_tree = {
 		relative_position_id = FPC_faith_to_the_revolution
 
 		available = {
+			has_completed_focus = FPC_tolain_is_not_fading_away
 		}
 
 		bypass = {
@@ -911,6 +1200,11 @@ focus_tree = {
 
 		search_filters = {}
 		completion_reward = {
+			custom_effect_tooltip = generic_skip_one_line_tt
+			swap_ideas = {
+				remove_idea = FRA_concerning_support_from_the_republicans_2
+				add_idea = FRA_concerning_support_from_the_republicans
+			}
 			
 		}
 	}
@@ -966,6 +1260,7 @@ focus_tree = {
 		relative_position_id = FPC_convene_the_first_internationale
 
 		available = {
+			has_completed_focus = FPC_tolain_is_fading_away
 		}
 
 		bypass = {
@@ -980,6 +1275,11 @@ focus_tree = {
 
 		search_filters = {}
 		completion_reward = {
+			custom_effect_tooltip = generic_skip_one_line_tt
+			swap_ideas = {
+				remove_idea = FRA_concerning_support_from_the_republicans_2
+				add_idea = FRA_concerning_support_from_the_republicans
+			}
 			
 		}
 	}
@@ -1012,6 +1312,10 @@ focus_tree = {
 		relative_position_id = FPC_convene_the_first_internationale
 
 		available = {
+			OR = {
+				has_completed_focus = FPC_the_manifesto_of_the_sixty
+				has_completed_focus = FPC_to_fight_against_authoritarianism
+			}
 		}
 
 		bypass = {
@@ -1026,7 +1330,7 @@ focus_tree = {
 
 		search_filters = {}
 		completion_reward = {
-			
+			remove_ideas = FRA_concerning_support_from_the_republicans
 		}
 	}
 	focus = {
@@ -1162,6 +1466,17 @@ focus_tree = {
 
 		search_filters = {}
 		completion_reward = {
+			news_event = {
+				id = lbe_france_news.14
+				days = 2
+			}
+			custom_effect_tooltip = generic_skip_one_line_tt
+			set_cosmetic_tag = FPC_jacobin_france
+			set_party_name = {
+				ideology = communism
+				long_name = FPC_comite_de_salut_public_long
+				name = FPC_comite_de_salut_public
+			}
 			
 		}
 	}
@@ -1232,6 +1547,11 @@ focus_tree = {
 
 		search_filters = {}
 		completion_reward = {
+			custom_effect_tooltip = generic_skip_one_line_tt
+			swap_ideas = {
+				remove_idea = FRA_concerning_support_from_the_republicans_2
+				add_idea = FRA_concerning_support_from_the_republicans
+			}
 			
 		}
 	}
@@ -1302,6 +1622,8 @@ focus_tree = {
 
 		search_filters = {}
 		completion_reward = {
+			custom_effect_tooltip = generic_skip_one_line_tt
+			remove_ideas = FRA_concerning_support_from_the_republicans
 			
 		}
 	}
@@ -1495,6 +1817,16 @@ focus_tree = {
 
 		search_filters = {}
 		completion_reward = {
+			news_event = {
+				id = lbe_france_news.16
+				days = 2
+			}
+			custom_effect_tooltip = generic_skip_one_line_tt
+			set_party_name = {
+				ideology = communism
+				long_name = FPC_comite_de_salut_public_long
+				name = FPC_comite_de_salut_public
+			}
 			
 		}
 	}
@@ -1518,6 +1850,11 @@ focus_tree = {
 
 		search_filters = {}
 		completion_reward = {
+			custom_effect_tooltip = generic_skip_one_line_tt
+			swap_ideas = {
+				remove_idea = FRA_concerning_support_from_the_republicans_2
+				add_idea = FRA_concerning_support_from_the_republicans
+			}
 			
 		}
 	}
@@ -1570,6 +1907,9 @@ focus_tree = {
 	}
 	focus = {
 		id = FPC_establish_the_new_socialist_republic
+		mutually_exclusive = {
+			focus = FPC_a_light_shine_of_hope
+		}
 		prerequisite = { focus = FPC_long_live_the_father_of_the_revolution }
 		prerequisite = { focus = FPC_l_union_sacree }
 		relative_position_id = FPC_long_live_the_father_of_the_revolution
@@ -1589,7 +1929,9 @@ focus_tree = {
 
 		search_filters = {}
 		completion_reward = {
-			
+			remove_ideas = FRA_concerning_support_from_the_republicans
+			custom_effect_tooltip = generic_skip_one_line_tt
+			set_cosmetic_tag = FPC_third_french_republic
 		}
 	}
 	focus = {
@@ -1787,6 +2129,16 @@ focus_tree = {
 
 		search_filters = {}
 		completion_reward = {
+			news_event = {
+				id = lbe_france_news.17
+				days = 2
+			}
+			custom_effect_tooltip = generic_skip_one_line_tt
+			set_party_name = {
+				ideology = communism
+				long_name = FPC_parti_radical_long
+				name = FPC_parti_radical
+			}
 			
 		}
 	}
@@ -1838,6 +2190,9 @@ focus_tree = {
 	}
 	focus = {
 		id = FPC_a_light_shine_of_hope
+		mutually_exclusive = {
+			focus = FPC_establish_the_new_socialist_republic
+		}
 		prerequisite = { focus = FPC_unholy_alliance }
 		prerequisite = { focus = FPC_l_union_sacree }
 		relative_position_id = FPC_unholy_alliance
@@ -1857,6 +2212,9 @@ focus_tree = {
 
 		search_filters = {}
 		completion_reward = {
+			remove_ideas = FRA_concerning_support_from_the_republicans
+			custom_effect_tooltip = generic_skip_one_line_tt
+			set_cosmetic_tag = FPC_third_french_republic
 			
 		}
 	}
@@ -1907,6 +2265,8 @@ focus_tree = {
 
 		search_filters = {}
 		completion_reward = {
+			custom_effect_tooltip = generic_skip_one_line_tt
+			set_cosmetic_tag = FPC_hugos_socialist_empire
 			
 		}
 	}
@@ -2027,7 +2387,7 @@ focus_tree = {
 
 		search_filters = {}
 		completion_reward = {
-			
+			unlock_decision_category_tooltip = FPC_dreams_of_a_united_europe_cat
 		}
 	}
 	focus = {

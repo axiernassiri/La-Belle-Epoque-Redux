@@ -374,4 +374,74 @@ characters = {
 			logistics_skill = 1
 		}
 	}
+
+	ITA_giovanni_lanza = {
+		name = "Giovanni Lanza"
+		portraits = {
+			civilian = {
+				large = GFX_portrait_ITA_bettino_ricasoli
+			}
+		}
+		country_leader = {
+			ideology = conservative_constitutional_monarchism
+			expire = "1956.1.1.1"
+			id = -1
+		}
+	}
+	ITA_marco_minghetti = {
+		name = "Marco Minghetti"
+		portraits = {
+			civilian = {
+				large = GFX_portrait_ITA_bettino_ricasoli
+			}
+		}
+		country_leader = {
+			ideology = conservative_constitutional_monarchism
+			expire = "1956.1.1.1"
+			id = -1
+		}
+	}
+	ITA_agostino_depretis = {
+		name = "Agostino Depretis"
+		portraits = {
+			civilian = {
+				large = GFX_portrait_ITA_giuseppe_mazzini
+			}
+		}
+		country_leader = {
+			ideology = liberalism
+			expire = "1956.1.1.1"
+			id = -1
+		}
+	}
+	ITA_urbano_rattazzi = {
+		name = "Urbano Rattazzi"
+		portraits = {
+			civilian = {
+				large = GFX_portrait_ITA_giuseppe_mazzini
+			}
+		}
+		country_leader = {
+			ideology = liberalism
+			expire = "1956.1.1.1"
+			id = -1
+		}
+	}
+	ITA_quintino_sella = {
+		name = "Quintino Sella"
+		portraits = {
+			civilian = {
+				large = GFX_portrait_ITA_bettino_ricasoli
+			}
+		}
+		advisor = {
+			cost = 100
+			slot = political_advisor
+			idea_token = ITA_quintino_sella
+			allowed = {
+				original_tag = ITA
+			}
+			traits = { captain_of_industry }
+		}
+	}
 }

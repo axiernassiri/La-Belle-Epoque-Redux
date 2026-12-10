@@ -1,11 +1,15 @@
 set_technology = {
-    fpw_cavalry_equipment = 1
+	fpw_cavalry_equipment = 1
 }
 
 capital = 837
 
+set_stability = 0
+set_war_support = 0
 
-add_manpower = 15000
+add_ideas = {
+	fpw_unclaimed_wilderness
+}
 
 set_politics = {
 	ruling_party = fascism
@@ -18,5 +22,3 @@ set_popularities = {
 }
 
 recruit_character = TRB_local_tribes
-
-add_ideas = disarmed_nation

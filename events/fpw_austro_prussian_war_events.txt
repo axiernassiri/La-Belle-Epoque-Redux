@@ -79,7 +79,7 @@ country_event = {
 
 	option = {
 		name = austro_prussian_fpw.4.a
-		complete_national_focus = ITA_w
+		set_country_flag = ITA_won_1866_war
 	}
 }
 
@@ -106,6 +106,6 @@ country_event = {
 
 	option = {
 		name = austro_prussian_fpw.5.a
-		complete_national_focus = ITA_l
+		set_country_flag = ITA_lost_1866_war
 	}
 }

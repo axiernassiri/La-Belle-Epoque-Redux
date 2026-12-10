@@ -46,6 +46,11 @@ spriteTypes = {
 	}
 
 	SpriteType = {
+		name = "GFX_idea_ITA_the_spirit_of_Garibaldi"
+		texturefile = "gfx/interface/ideas/prestige_modifiers/idea_ita_the_spirit_of_garibaldi.dds"
+	}
+
+	SpriteType = {
 		name = "GFX_idea_wilhelm_i"
 		texturefile = "gfx/interface/ideas/idea_kaiser_wilhelm.dds"
 	}

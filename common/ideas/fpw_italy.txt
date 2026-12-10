@@ -2,7 +2,7 @@ ideas = {
 
 	country = {
 		fpw_ITA_italian_general_staff_idea = {
-			picture = gfx
+			picture = generic_army_war_college
 			allowed = {
 				original_tag = ITA
 			}
@@ -17,8 +17,239 @@ ideas = {
 				army_leader_cost_factor = -0.1
 			}
 		}
+		fpw_ITA_incomplete_unification = {
+			picture = generic_disjointed_gov
+			allowed = {
+				original_tag = ITA
+			}
+			removal_cost = -1
+			modifier = {
+				stability_factor = -0.05
+				political_power_factor = -0.05
+				consumer_goods_factor = 0.02
+			}
+		}
+		fpw_ITA_fiscal_strain = {
+			picture = great_depression
+			allowed = {
+				original_tag = ITA
+			}
+			removal_cost = -1
+			modifier = {
+				consumer_goods_factor = 0.08
+				stability_factor = -0.03
+				production_speed_buildings_factor = -0.05
+			}
+		}
+		fpw_ITA_naval_humiliation = {
+			picture = generic_navy_bonus
+			allowed = {
+				original_tag = ITA
+			}
+			removal_cost = -1
+			modifier = {
+				naval_morale_factor = -0.1
+				experience_gain_navy_factor = -0.15
+				navy_org_factor = -0.05
+			}
+		}
+		fpw_ITA_naval_reform = {
+			picture = generic_navy_bonus
+			allowed = {
+				original_tag = ITA
+			}
+			removal_cost = -1
+			modifier = {
+				experience_gain_navy_factor = 0.1
+				naval_doctrine_cost_factor = -0.1
+				navy_org_factor = 0.05
+			}
+		}
+		fpw_ITA_united_italy = {
+			picture = generic_victors_of_ww1
+			allowed = {
+				original_tag = ITA
+			}
+			removal_cost = -1
+			modifier = {
+				stability_factor = 0.08
+				political_power_factor = 0.05
+				war_support_factor = 0.05
+			}
+		}
+		fpw_ITA_rome_capital = {
+			picture = generic_pp_unity_bonus
+			allowed = {
+				original_tag = ITA
+			}
+			removal_cost = -1
+			modifier = {
+				political_power_factor = 0.05
+				production_speed_buildings_factor = 0.05
+				stability_factor = 0.03
+			}
+		}
+		fpw_ITA_law_of_guarantees = {
+			picture = generic_constitutional_guarantee
+			allowed = {
+				original_tag = ITA
+			}
+			removal_cost = -1
+			modifier = {
+				political_power_factor = 0.08
+				stability_factor = -0.02
+				drift_defence_factor = 0.1
+			}
+		}
+		fpw_ITA_bilancio_in_pareggio = {
+			picture = generic_economic_increase
+			allowed = {
+				original_tag = ITA
+			}
+			removal_cost = -1
+			modifier = {
+				consumer_goods_factor = -0.08
+				stability_factor = 0.05
+				political_power_factor = 0.05
+			}
+		}
+		fpw_ITA_alpini = {
+			picture = generic_mountain_warfare
+			allowed = {
+				original_tag = ITA
+			}
+			removal_cost = -1
+			modifier = {
+				special_forces_cap = 0.05
+				army_core_defence_factor = 0.05
+				winter_attrition_factor = -0.1
+			}
+		}
+		fpw_ITA_autonomist_state = {
+			picture = generic_local_self_management
+			allowed = {
+				original_tag = ITA
+			}
+			removal_cost = -1
+			modifier = {
+				stability_factor = 0.05
+				political_power_factor = -0.05
+				production_speed_infrastructure_factor = 0.1
+				compliance_growth = 0.05
+			}
+		}
+		fpw_ITA_centralised_prefectures = {
+			picture = generic_intel_bonus
+			allowed = {
+				original_tag = ITA
+			}
+			removal_cost = -1
+			modifier = {
+				political_power_factor = 0.08
+				stability_factor = -0.02
+				resistance_target = -0.05
+			}
+		}
+		fpw_ITA_continental_priority = {
+			picture = generic_manpower_bonus
+			allowed = {
+				original_tag = ITA
+			}
+			removal_cost = -1
+			modifier = {
+				production_speed_arms_factory_factor = 0.1
+				land_doctrine_cost_factor = -0.1
+				production_speed_dockyard_factor = -0.1
+				industrial_capacity_dockyard = -0.05
+			}
+		}
+		fpw_ITA_maritime_priority = {
+			picture = generic_navy_bonus
+			allowed = {
+				original_tag = ITA
+			}
+			removal_cost = -1
+			modifier = {
+				production_speed_dockyard_factor = 0.15
+				industrial_capacity_dockyard = 0.1
+				naval_doctrine_cost_factor = -0.1
+				production_speed_arms_factory_factor = -0.05
+			}
+		}
+		fpw_ITA_investment_drive = {
+			picture = generic_production_bonus
+			allowed = {
+				original_tag = ITA
+			}
+			removal_cost = -1
+			modifier = {
+				production_speed_buildings_factor = 0.12
+				consumer_goods_factor = 0.06
+				industrial_capacity_factory = 0.05
+			}
+		}
+		fpw_ITA_austerity_programme = {
+			picture = generic_goods_red_bonus
+			allowed = {
+				original_tag = ITA
+			}
+			removal_cost = -1
+			modifier = {
+				consumer_goods_factor = -0.05
+				production_speed_buildings_factor = -0.05
+				political_power_factor = 0.05
+			}
+		}
+		fpw_ITA_integrated_economy = {
+			picture = generic_exploit_mines
+			allowed = {
+				original_tag = ITA
+			}
+			removal_cost = -1
+			modifier = {
+				production_speed_infrastructure_factor = 0.1
+				industrial_capacity_factory = 0.05
+				consumer_goods_factor = -0.03
+			}
+		}
+		fpw_ITA_army_for_italy = {
+			picture = generic_army_reform
+			allowed = {
+				original_tag = ITA
+			}
+			removal_cost = -1
+			modifier = {
+				army_org_factor = 0.05
+				training_time_factor = -0.1
+				experience_gain_army_factor = 0.1
+			}
+		}
+		fpw_ITA_garibaldian_spirit = {
+			picture = generic_morale_bonus
+			allowed = {
+				original_tag = ITA
+			}
+			removal_cost = -1
+			modifier = {
+				war_support_factor = 0.1
+				army_morale_factor = 0.05
+				fascism_drift = 0.05
+				stability_factor = -0.03
+			}
+		}
+		fpw_ITA_venetian_trade_concessions = {
+			picture = generic_goods_red_bonus
+			allowed = {
+				original_tag = ITA
+			}
+			removal_cost = -1
+			modifier = {
+				consumer_goods_factor = 0.05
+				trade_opinion_factor = 0.15
+			}
+		}
 		fpw_ITA_venices_wine = {
-			picture = gfx
+			picture = generic_agrarian_society
 			allowed = {
 				original_tag = ITA
 			}

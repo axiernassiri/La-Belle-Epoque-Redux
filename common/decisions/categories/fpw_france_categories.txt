@@ -144,3 +144,14 @@ FPC_economic_recovery_cat = {
 		has_completed_focus = FPC_vive_la_commune
 	}
 }
+FPC_uniting_europe_cat = {
+
+	icon = GFX_decision_category_gre_paying_ifc_debt
+	priority = 1500
+	allowed = {
+		tag = FPC
+	}
+	visible = {
+		has_completed_focus = FPC_dreams_of_a_united_europe
+	}
+}
