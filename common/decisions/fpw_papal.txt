@@ -317,6 +317,46 @@ PAP_diplomatic_authority_of_the_holy_see_category = {
 			}
 		}
 	}
+	PAP_request_extend_garrison = {
+		priority = 5
+		
+		icon = GFX_decision_generic_prepare_civil_war
+
+		allowed = {
+			original_tag = PAP
+		}
+		
+		ai_will_do = {
+			base = 0
+			modifier = {
+				add = 50
+				is_historical_focus_on = yes
+			}
+		}
+
+		visible = {
+			always = yes
+		}
+
+		available = {
+			has_completed_focus = PAP_align_france
+		}
+
+		fire_only_once = yes
+		
+		cost = 100
+
+		complete_effect = {
+			FRA = {
+				country_event = {
+					id = papal.19
+					days = 3
+					random_hours = 12
+					random_days = 10
+				}
+			}
+		}
+	}
 }
 
 PAP_the_papal_army_category = {

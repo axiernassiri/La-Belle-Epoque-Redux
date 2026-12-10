@@ -19,3 +19,4 @@ set_popularities = {
 
 recruit_character = TRB_local_tribes
 
+add_ideas = disarmed_nation

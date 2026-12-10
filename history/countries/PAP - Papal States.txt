@@ -3,21 +3,34 @@ oob = "PAP_1866"
 set_cosmetic_tag = PAP_neutrality
 recruit_character = PAP_pope
 recruit_character = PAP_general
+recruit_character = PAP_hermann_kanzler
+recruit_character = PAP_giacomo_antonelli
 
 set_research_slots = 3
-set_stability = 0.6
-set_war_support = 0.13
+set_stability = 0.45
+set_war_support = 0.4
 
 # Starting tech
 set_technology = {
 	fpw_infantry_weapons = 1
 	fpw_infantry_weapons1 = 1
 	fpw_cannon_artillery = 1
+	fpw_howitzer_artillery = 1
 	fpw_basic_train = 1
     tech_support = 1
+	fpw_cavalry_equipment = 1
 }
 
+add_ideas = french_garrison
+add_ideas = PAP_undereducated_populace
+add_ideas = PAP_catholic_traditions
+add_ideas = PAP_papal_zouaves
 
+country_lock_all_division_template = {
+	is_locked = yes
+	desc = PAP_papal_zouaves_cannot_train_desc
+}
+	
 if = {
 	limit = {
 		has_dlc = "Battle for the Bosporus"
@@ -50,10 +63,10 @@ set_politics = {
 	elections_allowed = no
 }
 set_popularities = {
-	democratic = 15
-	fascism = 10
-	communism = 0
-	neutrality = 75
+	democratic = 34
+	fascism = 15
+	communism = 1
+	neutrality = 50
 }
 
 
