@@ -1,0 +1,272 @@
+guiTypes = {
+	containerWindowType = {
+		name = "aus_german_admin_gui_window"
+		position = { x = 0 y = 0 }
+		size = { width = 100% height = 300 }
+
+		iconType = {
+			name = "gui_aus_german_admin_map"
+			spriteType = "GFX_aus_german_admin_map"
+			position = { x = 158 y = 8 }
+		}
+
+		# Prussia
+		iconType = {
+			name = "gui_aus_german_admin_prussia_map_1"
+			spriteType = "GFX_aus_german_admin_prussia_map_1"
+			position = { x = 256 y = 11 }
+		}
+		iconType = {
+			name = "gui_aus_german_admin_prussia_map_2"
+			spriteType = "GFX_aus_german_admin_prussia_map_2"
+			position = { x = 256 y = 11 }
+		}
+		iconType = {
+			name = "gui_aus_german_admin_prussia_map_3"
+			spriteType = "GFX_aus_german_admin_prussia_map_3"
+			position = { x = 256 y = 11 }
+		}
+		iconType = {
+			name = "gui_aus_german_admin_prussia_map_4"
+			spriteType = "GFX_aus_german_admin_prussia_map_4"
+			position = { x = 256 y = 11 }
+		}
+
+		# Hanover & the Hanse
+		iconType = {
+			name = "gui_aus_german_admin_hanover_map_1"
+			spriteType = "GFX_aus_german_admin_hanover_map_1"
+			position = { x = 178 y = 57 }
+		}
+		iconType = {
+			name = "gui_aus_german_admin_hanover_map_2"
+			spriteType = "GFX_aus_german_admin_hanover_map_2"
+			position = { x = 178 y = 57 }
+		}
+		iconType = {
+			name = "gui_aus_german_admin_hanover_map_3"
+			spriteType = "GFX_aus_german_admin_hanover_map_3"
+			position = { x = 178 y = 57 }
+		}
+		iconType = {
+			name = "gui_aus_german_admin_hanover_map_4"
+			spriteType = "GFX_aus_german_admin_hanover_map_4"
+			position = { x = 178 y = 57 }
+		}
+
+		# Schleswig-Holstein & Mecklenburg
+		iconType = {
+			name = "gui_aus_german_admin_north_map_1"
+			spriteType = "GFX_aus_german_admin_north_map_1"
+			position = { x = 209 y = 24 }
+		}
+		iconType = {
+			name = "gui_aus_german_admin_north_map_2"
+			spriteType = "GFX_aus_german_admin_north_map_2"
+			position = { x = 209 y = 24 }
+		}
+		iconType = {
+			name = "gui_aus_german_admin_north_map_3"
+			spriteType = "GFX_aus_german_admin_north_map_3"
+			position = { x = 209 y = 24 }
+		}
+		iconType = {
+			name = "gui_aus_german_admin_north_map_4"
+			spriteType = "GFX_aus_german_admin_north_map_4"
+			position = { x = 209 y = 24 }
+		}
+
+		# Rhineland & Westphalia
+		iconType = {
+			name = "gui_aus_german_admin_rhine_map_1"
+			spriteType = "GFX_aus_german_admin_rhine_map_1"
+			position = { x = 161 y = 103 }
+		}
+		iconType = {
+			name = "gui_aus_german_admin_rhine_map_2"
+			spriteType = "GFX_aus_german_admin_rhine_map_2"
+			position = { x = 161 y = 103 }
+		}
+		iconType = {
+			name = "gui_aus_german_admin_rhine_map_3"
+			spriteType = "GFX_aus_german_admin_rhine_map_3"
+			position = { x = 161 y = 103 }
+		}
+		iconType = {
+			name = "gui_aus_german_admin_rhine_map_4"
+			spriteType = "GFX_aus_german_admin_rhine_map_4"
+			position = { x = 161 y = 103 }
+		}
+
+		# Hesse & the Main
+		iconType = {
+			name = "gui_aus_german_admin_hesse_map_1"
+			spriteType = "GFX_aus_german_admin_hesse_map_1"
+			position = { x = 195 y = 127 }
+		}
+		iconType = {
+			name = "gui_aus_german_admin_hesse_map_2"
+			spriteType = "GFX_aus_german_admin_hesse_map_2"
+			position = { x = 195 y = 127 }
+		}
+		iconType = {
+			name = "gui_aus_german_admin_hesse_map_3"
+			spriteType = "GFX_aus_german_admin_hesse_map_3"
+			position = { x = 195 y = 127 }
+		}
+		iconType = {
+			name = "gui_aus_german_admin_hesse_map_4"
+			spriteType = "GFX_aus_german_admin_hesse_map_4"
+			position = { x = 195 y = 127 }
+		}
+
+		# Saxony & Thuringia
+		iconType = {
+			name = "gui_aus_german_admin_saxony_map_1"
+			spriteType = "GFX_aus_german_admin_saxony_map_1"
+			position = { x = 244 y = 111 }
+		}
+		iconType = {
+			name = "gui_aus_german_admin_saxony_map_2"
+			spriteType = "GFX_aus_german_admin_saxony_map_2"
+			position = { x = 244 y = 111 }
+		}
+		iconType = {
+			name = "gui_aus_german_admin_saxony_map_3"
+			spriteType = "GFX_aus_german_admin_saxony_map_3"
+			position = { x = 244 y = 111 }
+		}
+		iconType = {
+			name = "gui_aus_german_admin_saxony_map_4"
+			spriteType = "GFX_aus_german_admin_saxony_map_4"
+			position = { x = 244 y = 111 }
+		}
+
+		# Bavaria
+		iconType = {
+			name = "gui_aus_german_admin_bavaria_map_1"
+			spriteType = "GFX_aus_german_admin_bavaria_map_1"
+			position = { x = 188 y = 149 }
+		}
+		iconType = {
+			name = "gui_aus_german_admin_bavaria_map_2"
+			spriteType = "GFX_aus_german_admin_bavaria_map_2"
+			position = { x = 188 y = 149 }
+		}
+		iconType = {
+			name = "gui_aus_german_admin_bavaria_map_3"
+			spriteType = "GFX_aus_german_admin_bavaria_map_3"
+			position = { x = 188 y = 149 }
+		}
+		iconType = {
+			name = "gui_aus_german_admin_bavaria_map_4"
+			spriteType = "GFX_aus_german_admin_bavaria_map_4"
+			position = { x = 188 y = 149 }
+		}
+
+		# Swabia & Baden
+		iconType = {
+			name = "gui_aus_german_admin_swabia_map_1"
+			spriteType = "GFX_aus_german_admin_swabia_map_1"
+			position = { x = 193 y = 181 }
+		}
+		iconType = {
+			name = "gui_aus_german_admin_swabia_map_2"
+			spriteType = "GFX_aus_german_admin_swabia_map_2"
+			position = { x = 193 y = 181 }
+		}
+		iconType = {
+			name = "gui_aus_german_admin_swabia_map_3"
+			spriteType = "GFX_aus_german_admin_swabia_map_3"
+			position = { x = 193 y = 181 }
+		}
+		iconType = {
+			name = "gui_aus_german_admin_swabia_map_4"
+			spriteType = "GFX_aus_german_admin_swabia_map_4"
+			position = { x = 193 y = 181 }
+		}
+
+		# Text
+		instantTextBoxType = {
+			name = "aus_german_admin_text"
+			position = { x = 12 y = 4 }
+			font = "hoi_16mbs"
+			text = "AUS_german_admin_text"
+			format = left
+			maxWidth = 145
+			maxHeight = 240
+		}
+		instantTextBoxType = {
+			name = "aus_german_admin_prussia_text"
+			position = { x = 12 y = 252 }
+			font = "hoi_16mbs"
+			text = "AUS_german_admin_prussia_text"
+			format = left
+			maxWidth = 490
+			maxHeight = 44
+		}
+		instantTextBoxType = {
+			name = "aus_german_admin_hanover_text"
+			position = { x = 12 y = 252 }
+			font = "hoi_16mbs"
+			text = "AUS_german_admin_hanover_text"
+			format = left
+			maxWidth = 490
+			maxHeight = 44
+		}
+		instantTextBoxType = {
+			name = "aus_german_admin_north_text"
+			position = { x = 12 y = 252 }
+			font = "hoi_16mbs"
+			text = "AUS_german_admin_north_text"
+			format = left
+			maxWidth = 490
+			maxHeight = 44
+		}
+		instantTextBoxType = {
+			name = "aus_german_admin_rhine_text"
+			position = { x = 12 y = 252 }
+			font = "hoi_16mbs"
+			text = "AUS_german_admin_rhine_text"
+			format = left
+			maxWidth = 490
+			maxHeight = 44
+		}
+		instantTextBoxType = {
+			name = "aus_german_admin_hesse_text"
+			position = { x = 12 y = 252 }
+			font = "hoi_16mbs"
+			text = "AUS_german_admin_hesse_text"
+			format = left
+			maxWidth = 490
+			maxHeight = 44
+		}
+		instantTextBoxType = {
+			name = "aus_german_admin_saxony_text"
+			position = { x = 12 y = 252 }
+			font = "hoi_16mbs"
+			text = "AUS_german_admin_saxony_text"
+			format = left
+			maxWidth = 490
+			maxHeight = 44
+		}
+		instantTextBoxType = {
+			name = "aus_german_admin_bavaria_text"
+			position = { x = 12 y = 252 }
+			font = "hoi_16mbs"
+			text = "AUS_german_admin_bavaria_text"
+			format = left
+			maxWidth = 490
+			maxHeight = 44
+		}
+		instantTextBoxType = {
+			name = "aus_german_admin_swabia_text"
+			position = { x = 12 y = 252 }
+			font = "hoi_16mbs"
+			text = "AUS_german_admin_swabia_text"
+			format = left
+			maxWidth = 490
+			maxHeight = 44
+		}
+	}
+}

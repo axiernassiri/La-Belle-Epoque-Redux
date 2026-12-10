@@ -437,6 +437,7 @@
 		}
 
 		completion_reward = {
+			unlock_military_industrial_organization_tooltip = AUS_whitehead_organization
 			add_ideas = {
 				fpw_idea_austria_superior_navy
 			}
@@ -666,6 +667,7 @@
 			}
 		}
 		completion_reward = {
+			show_ideas_tooltip = AUS_ganz_concern
 			add_political_power = -100
 			add_stability = 0.10
 			release_autonomy = {
@@ -1862,6 +1864,7 @@
 			owns_state = 978
 		}
 		completion_reward = {
+			unlock_military_industrial_organization_tooltip = AUS_skoda_organization
 			# civ factories in bohemian states
 			9 = {
 				add_extra_state_shared_building_slots = 2
@@ -2154,6 +2157,10 @@
 		prerequisite = { focus =  AUS_army_reforms_begin }
 		cost = 5
 		available = {
+			OR = {
+				has_completed_focus = AUS_peace_of_prague
+				has_completed_focus = AUS_peace_of_vienna
+			}
 		}
 		completion_reward = {
 			add_doctrine_cost_reduction = {
@@ -2199,6 +2206,7 @@
 		available = {
 		}
 		completion_reward = {
+			unlock_military_industrial_organization_tooltip = AUS_georg_roth_organization
 			### this guy is an advisor make him locked behind this
 			custom_effect_tooltip = available_political_advisor
 			show_ideas_tooltip = josef_werndl
@@ -2266,6 +2274,10 @@
 		prerequisite = { focus =  AUS_apline_warefare }
 		cost = 3
 		available = {
+			OR = {
+				has_completed_focus = AUS_peace_of_prague
+				has_completed_focus = AUS_peace_of_vienna
+			}
 		}
 		completion_reward = {
 			## this focus will counteract the outdated military spirit
@@ -2665,6 +2677,7 @@
 		available = {
 		}
 		completion_reward = {
+			unlock_military_industrial_organization_tooltip = AUS_lohner_organization
 			
 		}
 	}
@@ -2686,6 +2699,7 @@
 			
 		}
 		completion_reward = {
+			show_ideas_tooltip = AUS_austro_hungarian_bank_concern
 			add_political_power = 25
 			add_timed_idea = {
 				idea = AUS_rebuilding_imperial_treasury
@@ -2706,6 +2720,7 @@
 			has_completed_focus = AUS_rebuild_imperial_treasury
 		}
 		completion_reward = {
+			show_ideas_tooltip = AUS_suedbahn_concern
 			4 = {
 				add_extra_state_shared_building_slots = 1
 				add_building_construction = {
@@ -2752,6 +2767,7 @@
 		available = {
 		}
 		completion_reward = {
+			show_ideas_tooltip = AUS_witkowitz_concern
 			69 = {
 				add_resource = {
 		            type = steel
@@ -2783,6 +2799,9 @@
 		prerequisite = { focus = AUS_reorganize_imperial_railroads }
 		prerequisite = { focus = AUS_austrian_coal_mining }
 		available = {
+			owns_state = 69
+			owns_state = 9
+			owns_state = 978
 		}
 		completion_reward = {
 			69 = {
@@ -2802,7 +2821,6 @@
 				}
 			}
 			978 = {
-				limit = { owns_state = 978 }
 				add_extra_state_shared_building_slots = 1
 				add_building_construction = {
 					type = industrial_complex
@@ -2824,6 +2842,7 @@
 		available = {
 		}
 		completion_reward = {
+			show_ideas_tooltip = AUS_wiener_bankverein_concern
 			add_stability = 0.05
 			random_core_state = {
 				add_extra_state_shared_building_slots = 1
@@ -2874,6 +2893,7 @@
 			owns_state = 152
 		}
 		completion_reward = {
+			show_ideas_tooltip = AUS_boehler_concern
 			152 = {
 				add_resource = {
 					type = tungsten
@@ -2988,6 +3008,7 @@
 		}
 
 		completion_reward = {
+			unlock_military_industrial_organization_tooltip = AUS_mezohegyes_organization
 			add_tech_bonus = {
     			bonus = 0.25
     			uses = 5
@@ -3052,6 +3073,7 @@
 		available = {
 		}
 		completion_reward = {
+			show_ideas_tooltip = AUS_alpine_montan_concern
 			4 = {
 				add_resource = {
 		            type = coal
@@ -3283,10 +3305,10 @@
 		y = 4
 		relative_position_id = AUS_demand_saxon_integration_into_the_german_confederation
 		cost = 1
-		prerequisite = { focus = AUS_invite_swisterland }
-		prerequisite = { focus = AUS_strong_arm_prussia }
+		prerequisite = { focus = AUS_to_unite_germany }
 		available = {
-			always = no
+			### the war for Germany must be over
+			NOT = { has_war_with = PRS }
 		}
 		completion_reward = {
 			###  asks the status of the princes
@@ -3294,6 +3316,11 @@
 			### relating to german princes not anything else
 			### you get two options, keep the status quo with the emporer and princes strictly under puppet status
 			### centralize, however this will incur heavy debuffs to the point where it would be better to keep the princes
+			### -> implemented as the German region map: core states, annex (mediatize) or tighten control over the princes, invest
+			custom_effect_tooltip = AUS_to_adminster_the_fatherland_summary_tt
+			unlock_decision_category_tooltip = AUS_german_administration_cat
+			add_political_power = 100
+			hidden_effect = { AUS_GER_update_integration = yes }
 		}
 	}
 
