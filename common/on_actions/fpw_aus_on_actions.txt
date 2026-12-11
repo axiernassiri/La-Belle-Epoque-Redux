@@ -126,7 +126,6 @@ on_actions = {
 						}
 					}
 					has_completed_focus = AUS_to_secure_italy
-					has_war_with = ITA
 				}
 				AUS = {
 					country_event = fpw_austria.37
@@ -192,6 +191,24 @@ on_actions = {
 			if = {
 				limit = { has_completed_focus = AUS_to_adminster_the_fatherland }
 				AUS_GER_update_integration = yes
+			}
+		}
+	}
+	### Otto
+	on_daily_AUS = {
+		effect = {
+			if = {
+				limit = {
+					AUS = {
+						has_completed_focus = AUS_call_for_the_dissolution_of_the_ottoman_empire
+					}
+					TUR = {
+						has_capitulated = yes
+					}
+				}
+				AUS = {
+					country_event = fpw_austria.40
+				}
 			}
 		}
 	}

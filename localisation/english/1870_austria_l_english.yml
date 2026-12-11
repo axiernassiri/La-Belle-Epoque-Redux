@@ -413,7 +413,10 @@
  AUS_cutting_corners_desc: "In times of crisis, Austria may be forced to cut corners to maintain its position, but this approach comes with risks."
  AUS_improved_production_methods_id: "Improved Production Methods"
  AUS_improved_production_methods_id_desc: "New production methods can enhance the efficiency and output of Austria's industries, strengthening the economy and supporting military needs."
-
+ AUS_influence_over_the_cabinet: "Influence over the cabinet"
+ AUS_kuhns_reforms: "Kuhn's Reforms"
+ AUS_alberchts_reforms: "Archduke's Reforms"
+ AUS_unified_conscription: "Unified Conscription"
   # Dynamic state modifiers?
  AUS_anti_ottoman_protests: "Austrian-Backed Agitation"
  AUS_anti_ottoman_protests_desc: "Austrian agents are stirring anti-Ottoman protests in this region."
@@ -809,7 +812,7 @@
  AUS_subjagate_romania: "Subjugate Romania"
 
 
- #Settling
+ # settling
  AUS_settling_austria: "Settling in the Empire"
  AUS_settling_hungary: "Settling Hungary"
  AUS_settling_illyria: "Settling Illyria"
@@ -817,7 +820,7 @@
  AUS_settling_greece: "Settling Greece"
  AUS_settling_bulgaria: "Settling Bulgaria"
 
-#Administer the Fatherland: German region map
+# administer the fatherland map thing
  AUS_to_adminster_the_fatherland_desc: "Prussia is beaten and the German princes look to Vienna. Now the hard part begins: turning a patchwork of kingdoms, duchies and free cities into lands that answer to the Emperor."
  AUS_to_adminster_the_fatherland_summary_tt: "§YWe take up the administration of Germany.§!\nUnlocks the §YAdminister the Fatherland§! decisions: a map of the §Y8§! regions of Germany. Click a region to §Ycore§! the states we own there, §Yannex§! the princes we hold as subjects, §Ytighten control§! over them, or §Yinvest§! in the region."
  AUS_german_administration_cat: "Administer the Fatherland"
@@ -960,7 +963,7 @@
  AUS_GER_invest_swabia_trigger_tt: "We own an §YAustrian core§! state in §YSwabia & Baden§!."
  AUS_GER_invest_swabia_tt: "A random §YAustrian core§! state we own in §YSwabia & Baden§! gets §G+1§! building slot, a §G+1 civilian factory§! and §G+1 infrastructure§!."
 
-#Administer the Fatherland: demand Hanover's vassalage
+# administer the fatherland demand hannover
  AUS_GER_demand_hanover: "Demand Hanover's Vassalage"
  AUS_GER_demand_hanover_desc: "The Guelph king in Hanover has always looked to London as much as to Vienna. It is time he chose: rule as the Emperor's vassal, or not at all."
  AUS_GER_demand_hanover_tt: "[HNV.GetNameDef] will be asked to become our §Yvassal§!.\nIf it §Gaccepts§!, it becomes our subject and joins our faction.\nIf it §Rrefuses§!, we get a §Rwar goal§! to make it our vassal by force."
@@ -975,6 +978,6 @@
  fpw_austria.46.d: "The King of Hanover has rejected our demands. If Hanover will not submit willingly, our army will make it submit."
  fpw_austria.46.a: "Then it will be war."
 
-#Landwehr cavalry squadrons
+# idk where the ideas go sooooooooooooo
  AUS_landwehr_cavalry_squadrons_idea: "Landwehr Cavalry Squadrons"
  AUS_landwehr_cavalry_squadrons_idea_desc: "The Landwehr Law gave the reserve its own mounted squadrons: dragoons and mounted rifles raised in every crown land, able to screen our borders and scout ahead of the line while the regular cavalry concentrates for the decisive blow."

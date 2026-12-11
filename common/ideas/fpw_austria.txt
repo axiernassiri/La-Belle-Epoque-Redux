@@ -190,8 +190,8 @@ ideas = {
 		AUS_austrian_culture_triumphant = {
 			#picture = AUS_empire_restored
 			modifier = {
-				stability_factor = 0.25
-				war_support_factor = 0.25
+				stability_factor = 0.30
+				war_support_factor = 0.30
 				### maybe some prestige thing
             }
 		}
@@ -261,6 +261,41 @@ ideas = {
 				recon_factor = 0.10
             }
 		}
+		AUS_unified_conscription = {
+			picture = eng_imperial_conscription
+			modifier = {
+				conscription = 0.025
+            }
+		}
+		AUS_alberchts_reforms = {
+			picture = eng_imperial_conscription
+			modifier = {
+				artillery_equipment = {
+					build_cost_ic = -0.10
+					soft_attack = 0.10
+					instant = yes
+				}
+				conscription = -0.01
+				industrial_capacity_factory = 0.10
+            }
+			
+		}
+		AUS_kuhns_reforms = {
+			picture = eng_imperial_conscription
+			modifier = {
+				research_speed_factor = 0.10
+				conscription = 0.005
+				army_defence_factor = 0.0025
+            }
+		}
+		AUS_influence_over_the_cabinet = {
+			picture = eng_imperial_conscription
+			modifier = {
+				max_planning_factor = 0.10
+				planning_speed = 0.25
+				command_power_gain_mult = 0.10
+            }
+		}
 	}
 
 	hidden_ideas = {
@@ -310,9 +345,9 @@ ideas = {
 			modifier = {
 				stability_factor = -0.05
 				consumer_goods_factor = -0.25
-				industrial_capacity_factory = 0.20
+				industrial_capacity_factory = 0.15
 				industrial_capacity_dockyard = 0.15
-				production_speed_buildings_factor = 0.15
+				production_speed_buildings_factor = 0.10
             }
 		}
 		AUS_czech_loyal = {

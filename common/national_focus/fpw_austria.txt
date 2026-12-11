@@ -2478,7 +2478,7 @@ focus_tree = {
 
 	focus = {
 		id = AUS_landwehr_law_of_1869
-		icon = GFX
+		icon = GFX_focus_generic_military_mission
 		x = -1
 		y = 1
 		relative_position_id = AUS_landwehr
@@ -2495,7 +2495,7 @@ focus_tree = {
 
 	focus = {
 		id = AUS_landstrum_law
-		icon = GFX
+		icon = GFX_focus_generic_advanced_military_studies
 		x = 1
 		y = 1
 		relative_position_id = AUS_landwehr
@@ -2512,7 +2512,7 @@ focus_tree = {
 
 	focus = {
 		id = AUS_franz_joseph_academy_reform
-		icon = GFX
+		icon = GFX_focus_AUS_legitimistische_studentenverbindung
 		x = 1
 		y = 1
 		relative_position_id = AUS_landwehr_law_of_1869
@@ -2529,7 +2529,7 @@ focus_tree = {
 
 	focus = {
 		id = AUS_landwehr_calavlry_squadrons
-		icon = GFX
+		icon = GFX_focus_generic_horse_studs
 		x = -1
 		y = 1
 		relative_position_id = AUS_landwehr_law_of_1869
@@ -2574,14 +2574,17 @@ focus_tree = {
 		cost = 5
 
 		available = {
+			NOT = {
+				has_completed_focus = AUS_unified_conscription
+			}
 		}
 		completion_reward = {
-			
+			add_stability = 0.15
 		}
 	}
 	focus = {
 		id = AUS_war_ministry_centralization
-		icon = GFX
+		icon = GFX_focus_AUS_strengthen_legitimistische_corps
 		x = -1
 		y = 2
 		relative_position_id = AUS_modernized_austrian_military
@@ -2590,15 +2593,20 @@ focus_tree = {
 		cost = 5
 
 		available = {
+			AUS_franz_kuhnenfeld = {
+				is_character_slot = high_command
+			}
 		}
 		completion_reward = {
 			### KUHN
+			add_ideas = AUS_kuhns_reforms
+			
 		}
 	}
 
 	focus = {
 		id = AUS_defense_act
-		icon = GFX
+		icon = GFX_goal_generic_defence
 		x = -1
 		y = 3
 		relative_position_id = AUS_modernized_austrian_military
@@ -2609,15 +2617,18 @@ focus_tree = {
 		cost = 5
 
 		available = {
+			NOT = {
+				has_completed_focus = AUS_act_xli
+			}
 		}
 		completion_reward = {
-			### dual army structure, lowered efficieny 
+			add_ideas = AUS_unified_conscription
 		}
 	}
 
 	focus = {
 		id = AUS_generalinspekteur_circle
-		icon = GFX
+		icon = GFX_focus_AUS_legitimistische_jugend
 		x = 1
 		y = 2
 		relative_position_id = AUS_modernized_austrian_military
@@ -2626,15 +2637,19 @@ focus_tree = {
 		cost = 5
 		search_filters = {FOCUS_FILTER_HISTORICAL}
 		available = {
+			AUS_archduke_albrecht = {
+				is_character_slot = high_command
+			}
 		}
 		completion_reward = {
 			### ALBERT
+			add_ideas = AUS_alberchts_reforms
 		}
 	}
 
 	focus = {
 		id = AUS_territoral_ministers
-		icon = GFX
+		icon = GFX_focus_PRC_invite_soviet_general
 		x = 1
 		y = 3
 		relative_position_id = AUS_modernized_austrian_military
@@ -2646,13 +2661,13 @@ focus_tree = {
 		available = {
 		}
 		completion_reward = {
-			### dual army structure, lowered efficieny 
+			add_ideas = AUS_influence_over_the_cabinet
 		}
 	}
 
 	focus = {
 		id = AUS_hungarian_artillery_question
-		icon = GFX
+		icon = GFX_goal_generic_army_artillery2
 		x = 5
 		y = 2
 		relative_position_id = AUS_modernized_austrian_military
@@ -2669,7 +2684,7 @@ focus_tree = {
 	}
 	focus = {
 		id = AUS_arms_granted
-		icon = GFX
+		icon = GFX_goal_generic_army_artillery
 		x = -1
 		y = 1
 		relative_position_id = AUS_hungarian_artillery_question
@@ -2709,12 +2724,12 @@ focus_tree = {
 
 	focus = {
 		id = AUS_mobilization_protocal
-		icon = GFX
+		icon = GFX_focus_generic_railroad
 		x = 7
 		y = 2
 		relative_position_id = AUS_modernized_austrian_military
 		prerequisite = { focus =  AUS_honved }
-		cost = 5
+		cost = 2
 
 		available = {
 		}
@@ -4635,6 +4650,31 @@ focus_tree = {
 	}
 
 	focus = {
+		id = AUS_czech_germanification
+		icon = GFX_focus_generic_attack_czechoslovakia
+		x = 2
+		y = 2
+		relative_position_id = AUS_germanification
+		cost = 10
+		search_filters = {FOCUS_FILTER_INTERNAL_AFFAIRS}
+		prerequisite = { focus = AUS_polish_crackdown }
+		available = {
+		}
+		completion_reward = {
+			add_ideas = AUS_czech_germanified
+			add_stability = -0.05
+			hidden_effect = {
+				remove_ideas = {
+					AUS_czech_hostile
+					AUS_czech_neutral
+					AUS_czech_friendly
+					AUS_czech_loyal
+				}
+			}
+		}
+	}
+
+	focus = {
 		id = AUS_harsh_integration_of_slovenia_into_austria
 		icon = GFX_focus_generic_attack_slovenia
 		x = 2
@@ -4747,7 +4787,7 @@ focus_tree = {
 		cost = 10
 		prerequisite = { focus = AUS_illyrians_pacified }
 		prerequisite = { focus = AUS_hungarians_pacified }
-		prerequisite = { focus = AUS_polish_crackdown }
+		prerequisite = { focus = AUS_czech_germanification }
 		search_filters = {FOCUS_FILTER_STABILITY}
 		available = {
 		}
@@ -4784,7 +4824,7 @@ focus_tree = {
 		y = 4
 		relative_position_id = AUS_criminilize_culture
 		cost = 3
-		prerequisite = { focus = AUS_one_people_one_empire_one_emporer }
+		prerequisite = { focus = AUS_influencing_greece }
 		search_filters = {FOCUS_FILTER_INTERNAL_AFFAIRS}
 		available = {
 			### requires the ottoman branch to be completed
