@@ -19,6 +19,10 @@ focus_tree = {
 	
 	country = {
 		factor = 1
+		modifier = {
+			factor = 0
+			original_tag = TRB
+		}
 	}
 	
 	default = yes

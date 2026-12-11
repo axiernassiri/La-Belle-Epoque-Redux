@@ -62,7 +62,7 @@ focus_tree = {
 	}
 	focus = {
 		id = TUR_lessons_from_apw
-		icon = focus_PRS_congo_confrence
+		icon = GFX_focus_generic_learn_bruderkrieg
 
 		search_filters = { FOCUS_FILTER_HISTORICAL }
 		search_filters = { FOCUS_FILTER_POLITICAL }

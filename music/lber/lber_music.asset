@@ -1,0 +1,28 @@
+music = {
+	name = "british_grenadiers"
+	file = "british_grenadiers.ogg"
+}
+music = {
+	name = "genc_osman"
+	file = "genc_osman.ogg"
+}
+music = {
+	name = "god_tsar"
+	file = "god_tsar.ogg"
+}
+music = {
+	name = "marcia_reale"
+	file = "marcia_reale.ogg"
+}
+music = {
+	name = "pas_accelere"
+	file = "pas_accelere.ogg"
+}
+music = {
+	name = "prinz_eugen"
+	file = "prinz_eugen.ogg"
+}
+music = {
+	name = "radetzkymarsch"
+	file = "radetzkymarsch.ogg"
+}

@@ -32,9 +32,7 @@ bookmarks = {
 			}
 		}
 		
-		##
-		
-		## MINOR SELECTION
+########## MINOR SELECTION
 		
 		"CHI"={
             history = "CHI_1866_DESC"
@@ -64,16 +62,6 @@ bookmarks = {
             }
         }
 
-        "USA"={
-            history = "USA_1866_DESC"
-			minor = yes
-            ideology = democratic
-            ideas = {
-            }
-            focuses = {
-            }
-        }
-		
         "FRA"={
 		    minor = yes
             history = "FRA_1866_DESC"
@@ -106,13 +94,13 @@ bookmarks = {
             available = { always = yes }
             ideas = {
                 vittorio_emanuele
-                fpw_ITA_republican_opposition
-                fpw_ITA_liberal_country
+                fpw_ITA_incomplete_unification
+                fpw_ITA_fiscal_strain
             }
             focuses = {
-                ITA_start
-                ITA_conservative_politics
-                ITA_the_war_with_austria
+                ITA_a_kingdom_to_consolidate
+                ITA_alliance_with_prussia
+                ITA_third_war_of_independence
             }
         }
 

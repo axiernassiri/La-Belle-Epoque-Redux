@@ -142,5 +142,23 @@ FPC_economic_recovery_cat = {
 	}
 	visible = {
 		has_completed_focus = FPC_vive_la_commune
+		OR = {
+			has_idea = FPC_the_cost_of_victory
+			has_idea = FPC_the_cost_of_victory_2
+			has_idea = FPC_the_cost_of_victory_3
+			has_idea = FPC_the_cost_of_victory_4
+			has_idea = FPC_the_cost_of_victory_5
+		}
+	}
+}
+FPC_uniting_europe_cat = {
+
+	icon = GFX_decision_category_gre_paying_ifc_debt
+	priority = 1500
+	allowed = {
+		tag = FPC
+	}
+	visible = {
+		has_completed_focus = FPC_dreams_of_a_united_europe
 	}
 }

@@ -1,0 +1,26 @@
+on_actions = {
+	PAP = {
+		on_war = {
+			effect = {
+				IF = {
+					limit = {
+						FRA = {
+							exists = yes
+							has_capitulated = no
+							num_divisions > 15
+						}
+					}
+					FRA = {
+						country_event = {
+							id = papal.22
+							days = 0
+							random_hours = 12
+							random_days = 1
+						}
+					}
+					custom_effect_tooltip = PAP_on_action_1_tt
+				}
+			}
+		}
+	}
+}

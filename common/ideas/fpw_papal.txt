@@ -23,11 +23,39 @@ ideas = {
 				}
 			}
 			
-			picture = FRA_undividable
+			picture = GFX_idea_french_garrison
 			removal_cost = -1
 			
 			modifier = {
 				army_core_defence_factor = 0.5
+			}
+		}
+		french_garrison_renewed = {
+			allowed = {
+				original_tag = PAP
+			}
+
+			available = {
+				FRA = {
+					exists = yes
+					has_war_with_major = no
+				}
+			}
+
+			cancel = {
+				FRA = {
+					OR = {
+						has_war_with_major = yes
+						exists = no
+					}
+				}
+			}
+			
+			picture = FRA_undividable
+			removal_cost = -1
+			
+			modifier = {
+				army_core_defence_factor = 0.4
 			}
 		}
 		PAP_economic_aid = {
@@ -108,7 +136,7 @@ ideas = {
 				always = yes
 			}
 			
-			picture = idea_stupid_people
+			picture = stupid_people
 			removal_cost = -1
 			
 			modifier = {
@@ -124,7 +152,7 @@ ideas = {
 				always = yes
 			}
 			
-			picture = idea_catholicism
+			picture = idea_PAP_catholic_traditions
 			removal_cost = -1
 			
 			modifier = {
@@ -143,7 +171,7 @@ ideas = {
 				always = yes
 			}
 			
-			picture = idea_catholicism
+			picture = catholicism
 			removal_cost = -1
 			
 			modifier = {
@@ -186,12 +214,62 @@ ideas = {
 				NOT = { has_completed_focus = PAP_cut_the_zouaves }
 			}
 			
-			picture = generic_army_problems
+			picture = idea_papal_zouaves
 			removal_cost = -1
 			
 			modifier = {
-				experience_gain_army_factor = -1
 				recruitable_population = 0.1
+				custom_modifier_tooltip = PAP_idea_papal_zouaves_tt
+			}
+			on_remove = {
+				country_lock_all_division_template = no
+			}
+		}
+		PAP_papal_zouaves_2 = {
+			allowed = {
+				original_tag = PAP
+			}
+
+			available = {
+				NOT = { has_completed_focus = PAP_cut_the_zouaves }
+			}
+			
+			picture = idea_papal_zouaves
+			removal_cost = -1
+			
+			modifier = {
+				recruitable_population = 0.1
+				recon_factor = 0.1
+				recon_factor_while_entrenched = 0.1
+				custom_modifier_tooltip = PAP_idea_papal_zouaves_tt
+			}
+			on_remove = {
+				country_lock_all_division_template = no
+			}
+		}
+		PAP_papal_zouaves_3 = {
+			allowed = {
+				original_tag = PAP
+			}
+
+			available = {
+				NOT = { has_completed_focus = PAP_cut_the_zouaves }
+			}
+			
+			picture = idea_papal_zouaves
+			removal_cost = -1
+			
+			modifier = {
+				recruitable_population = 0.1
+				recon_factor = 0.1
+				recon_factor_while_entrenched = 0.1
+				max_planning_factor = 0.2
+				planning_speed = 0.15
+				initiative_factor = 0.1
+				custom_modifier_tooltip = PAP_idea_papal_zouaves_tt
+			}
+			on_remove = {
+				country_lock_all_division_template = no
 			}
 		}
 		PAP_military_industry_injection = {

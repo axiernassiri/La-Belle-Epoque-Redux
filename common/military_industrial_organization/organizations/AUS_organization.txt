@@ -1,0 +1,1424 @@
+###########################################################
+# AUSTRIA (AUS) - Military Industrial Organizations
+# Timeline: 1866 / 1870 starts (Belle Epoque)
+#
+# Focus-locked organizations:
+#   Skoda-Werke Pilsen            - AUS_bohemian_industrialization
+#   Georg Roth AG                 - AUS_wanzel_and_holeb_rifle
+#   Whitehead & Co.               - AUS_utilize_our_navy
+#   Jacob Lohner & Co.            - AUS_mobilization_protocal
+#   k.k. Militaergestuet Mezohegyes - AUS_cavalry_research
+# Arsenal Wien, OEWG Steyr, STT and Seearsenal Pola are available from the start.
+###########################################################
+
+
+###########################################################
+# ARTILLERY
+###########################################################
+
+# k.k. Artillerie-Arsenal Wien - the state arsenal built 1849-56,
+# home of Franz von Uchatius' steel-bronze guns (M1875).
+AUS_arsenal_wien_organization = {
+	name = AUS_arsenal_wien_organization
+	icon = GFX_idea_generic_artillery_manufacturer_1
+
+	allowed = {
+		original_tag = AUS
+	}
+	available = {
+		FROM = {
+			controls_state = 4
+		}
+	}
+
+	equipment_type = {
+		fpw_cannon_artillery_equipment
+		fpw_howitzer_artillery_equipment
+		fpw_breech_artillery_equipment
+		fpw_muzzle_artillery_equipment
+	}
+	research_categories = { artillery }
+
+	initial_trait = {
+		name = AUS_arsenal_wien_initial_trait
+
+		organization_modifier = {
+			military_industrial_organization_research_bonus = 0.03
+		}
+		equipment_bonus = {
+			soft_attack = 0.02
+			reliability = 0.03
+		}
+	}
+
+	trait = {
+		token = AUS_arsenal_trait_state_workshops
+		name = AUS_arsenal_trait_state_workshops
+		icon = GFX_generic_mio_trait_icon_efficiency_cap
+		position = { x=1 y=0 }
+
+		production_bonus = {
+			production_efficiency_cap_factor = 0.03
+		}
+	}
+
+	trait = {
+		token = AUS_arsenal_trait_rifled_bronze_barrels
+		name = AUS_arsenal_trait_rifled_bronze_barrels
+		icon = GFX_generic_mio_trait_icon_soft_attack
+		position = { x=4 y=0 }
+
+		equipment_bonus = {
+			soft_attack = 0.03
+		}
+	}
+
+	trait = {
+		token = AUS_arsenal_trait_lessons_of_koniggratz
+		name = AUS_arsenal_trait_lessons_of_koniggratz
+		icon = GFX_generic_mio_trait_icon_defense
+		position = { x=7 y=0 }
+
+		equipment_bonus = {
+			defense = 0.04
+			reliability = 0.02
+		}
+	}
+
+	trait = {
+		token = AUS_arsenal_trait_kk_accounting
+		name = AUS_arsenal_trait_kk_accounting
+		icon = GFX_generic_mio_trait_icon_build_cost_ic
+		position = { x=1 y=1 }
+		all_parents = { AUS_arsenal_trait_state_workshops }
+
+		production_bonus = {
+			production_cost_factor = -0.03
+		}
+	}
+
+	trait = {
+		token = AUS_arsenal_trait_uchatius_steel_bronze
+		name = AUS_arsenal_trait_uchatius_steel_bronze
+		icon = GFX_generic_mio_trait_icon_reliability
+		position = { x=3 y=1 }
+		all_parents = { AUS_arsenal_trait_rifled_bronze_barrels }
+		mutually_exclusive = { AUS_arsenal_trait_cast_iron_economy }
+
+		equipment_bonus = {
+			soft_attack = 0.04
+			reliability = 0.04
+			build_cost_ic = 0.03
+		}
+	}
+
+	trait = {
+		token = AUS_arsenal_trait_cast_iron_economy
+		name = AUS_arsenal_trait_cast_iron_economy
+		icon = GFX_generic_mio_trait_icon_build_cost_ic
+		position = { x=5 y=1 }
+		all_parents = { AUS_arsenal_trait_rifled_bronze_barrels }
+		mutually_exclusive = { AUS_arsenal_trait_uchatius_steel_bronze }
+
+		equipment_bonus = {
+			build_cost_ic = -0.05
+			soft_attack = -0.02
+		}
+	}
+
+	trait = {
+		token = AUS_arsenal_trait_mountain_batteries
+		name = AUS_arsenal_trait_mountain_batteries
+		icon = GFX_generic_mio_trait_icon_defense
+		position = { x=7 y=1 }
+		all_parents = { AUS_arsenal_trait_lessons_of_koniggratz }
+
+		equipment_bonus = {
+			defense = 0.05
+			build_cost_ic = -0.02
+		}
+	}
+
+	trait = {
+		token = AUS_arsenal_trait_arsenal_expansion
+		name = AUS_arsenal_trait_arsenal_expansion
+		icon = GFX_generic_mio_trait_icon_production_capacity
+		position = { x=1 y=2 }
+		all_parents = { AUS_arsenal_trait_kk_accounting }
+
+		production_bonus = {
+			production_efficiency_gain_factor = 0.05
+			production_capacity_factor = 0.05
+		}
+	}
+
+	trait = {
+		token = AUS_arsenal_trait_uchatius_ring_shells
+		name = AUS_arsenal_trait_uchatius_ring_shells
+		icon = GFX_generic_mio_trait_icon_breakthrough
+		position = { x=4 y=2 }
+		any_parent = { AUS_arsenal_trait_uchatius_steel_bronze AUS_arsenal_trait_cast_iron_economy }
+
+		equipment_bonus = {
+			soft_attack = 0.05
+			breakthrough = 0.03
+		}
+	}
+
+	trait = {
+		token = AUS_arsenal_trait_feldkanone_m1875
+		name = AUS_arsenal_trait_feldkanone_m1875
+		icon = GFX_generic_mio_trait_icon_hard_attack
+		position = { x=4 y=3 }
+		all_parents = { AUS_arsenal_trait_uchatius_ring_shells }
+		any_parent = { AUS_arsenal_trait_arsenal_expansion AUS_arsenal_trait_mountain_batteries }
+
+		equipment_bonus = {
+			soft_attack = 0.04
+			hard_attack = 0.05
+			reliability = 0.03
+		}
+	}
+}
+
+# Skodovy zavody / Skoda-Werke, Pilsen - founded 1859 by Count Waldstein,
+# bought in 1869 by Emil Skoda (ex-Krupp engineer); the Monarchy's great
+# heavy-gun maker from the 1880s (30.5 cm Moerser M.11).
+AUS_skoda_organization = {
+	name = AUS_skoda_organization
+	icon = GFX_idea_CZE_skoda_artillery
+
+	allowed = {
+		original_tag = AUS
+	}
+	available = {
+		FROM = {
+			controls_state = 9
+			has_completed_focus = AUS_bohemian_industrialization
+		}
+	}
+
+	equipment_type = {
+		fpw_breech_artillery_equipment
+		fpw_howitzer_artillery_equipment
+	}
+	research_categories = { artillery }
+
+	initial_trait = {
+		name = AUS_skoda_initial_trait
+
+		organization_modifier = {
+			military_industrial_organization_research_bonus = 0.05
+		}
+		equipment_bonus = {
+			soft_attack = 0.02
+			hard_attack = 0.03
+		}
+	}
+
+	trait = {
+		token = AUS_skoda_trait_krupp_trained_engineers
+		name = AUS_skoda_trait_krupp_trained_engineers
+		icon = GFX_generic_mio_trait_icon_soft_attack
+		position = { x=1 y=0 }
+
+		equipment_bonus = {
+			soft_attack = 0.03
+			reliability = 0.02
+		}
+	}
+
+	trait = {
+		token = AUS_skoda_trait_pilsen_steelworks
+		name = AUS_skoda_trait_pilsen_steelworks
+		icon = GFX_generic_mio_trait_icon_efficiency_gain
+		position = { x=4 y=0 }
+
+		production_bonus = {
+			production_efficiency_gain_factor = 0.05
+		}
+	}
+
+	trait = {
+		token = AUS_skoda_trait_army_contracts
+		name = AUS_skoda_trait_army_contracts
+		icon = GFX_generic_mio_trait_icon_facilities
+		position = { x=7 y=0 }
+
+		organization_modifier = {
+			military_industrial_organization_funds_gain = 0.10
+		}
+	}
+
+	trait = {
+		token = AUS_skoda_trait_heavy_siege_mortars
+		name = AUS_skoda_trait_heavy_siege_mortars
+		icon = GFX_generic_mio_trait_icon_breakthrough
+		position = { x=0 y=1 }
+		all_parents = { AUS_skoda_trait_krupp_trained_engineers }
+		mutually_exclusive = { AUS_skoda_trait_quick_firing_mountain_guns }
+
+		equipment_bonus = {
+			breakthrough = 0.06
+			soft_attack = 0.03
+			build_cost_ic = 0.05
+		}
+	}
+
+	trait = {
+		token = AUS_skoda_trait_quick_firing_mountain_guns
+		name = AUS_skoda_trait_quick_firing_mountain_guns
+		icon = GFX_generic_mio_trait_icon_reliability
+		position = { x=2 y=1 }
+		all_parents = { AUS_skoda_trait_krupp_trained_engineers }
+		mutually_exclusive = { AUS_skoda_trait_heavy_siege_mortars }
+
+		equipment_bonus = {
+			soft_attack = 0.03
+			reliability = 0.04
+			build_cost_ic = -0.03
+		}
+	}
+
+	trait = {
+		token = AUS_skoda_trait_steel_barrel_forging
+		name = AUS_skoda_trait_steel_barrel_forging
+		icon = GFX_generic_mio_trait_icon_reliability
+		position = { x=4 y=1 }
+		all_parents = { AUS_skoda_trait_pilsen_steelworks }
+
+		equipment_bonus = {
+			soft_attack = 0.03
+			reliability = 0.03
+		}
+	}
+
+	trait = {
+		token = AUS_skoda_trait_export_orders
+		name = AUS_skoda_trait_export_orders
+		icon = GFX_generic_mio_trait_icon_efficiency_cap
+		position = { x=7 y=1 }
+		all_parents = { AUS_skoda_trait_army_contracts }
+
+		production_bonus = {
+			production_cost_factor = -0.03
+			production_efficiency_cap_factor = 0.03
+		}
+	}
+
+	trait = {
+		token = AUS_skoda_trait_recoil_carriages
+		name = AUS_skoda_trait_recoil_carriages
+		icon = GFX_generic_mio_trait_icon_soft_attack
+		position = { x=1 y=2 }
+		any_parent = { AUS_skoda_trait_heavy_siege_mortars AUS_skoda_trait_quick_firing_mountain_guns }
+
+		equipment_bonus = {
+			soft_attack = 0.05
+			breakthrough = 0.03
+		}
+	}
+
+	trait = {
+		token = AUS_skoda_trait_great_skoda_works
+		name = AUS_skoda_trait_great_skoda_works
+		icon = GFX_generic_mio_trait_icon_production_capacity
+		position = { x=6 y=2 }
+		any_parent = { AUS_skoda_trait_steel_barrel_forging AUS_skoda_trait_export_orders }
+
+		production_bonus = {
+			production_capacity_factor = 0.05
+			production_efficiency_cap_factor = 0.05
+		}
+	}
+
+	trait = {
+		token = AUS_skoda_trait_moerser_m11
+		name = AUS_skoda_trait_moerser_m11
+		icon = GFX_generic_mio_trait_icon_hard_attack
+		position = { x=3 y=3 }
+		all_parents = { AUS_skoda_trait_recoil_carriages AUS_skoda_trait_steel_barrel_forging }
+
+		equipment_bonus = {
+			hard_attack = 0.10
+			ap_attack = 0.15
+			breakthrough = 0.05
+			build_cost_ic = 0.05
+		}
+	}
+}
+
+
+###########################################################
+# INFANTRY EQUIPMENT
+###########################################################
+
+# Josef und Franz Werndl & Comp. -> Oesterreichische Waffenfabriks-
+# Gesellschaft (1869), Steyr. Werndl-Holub M1867, Kropatschek, Mannlicher.
+AUS_oewg_organization = {
+	name = AUS_oewg_organization
+	icon = GFX_idea_AUS_steyr
+
+	allowed = {
+		original_tag = AUS
+	}
+	available = {
+		FROM = {
+			controls_state = 152
+		}
+	}
+
+	equipment_type = { fpw_infantry_equipment }
+	research_categories = { infantry_weapons }
+
+	initial_trait = {
+		name = AUS_oewg_initial_trait
+
+		organization_modifier = {
+			military_industrial_organization_research_bonus = 0.05
+		}
+		production_bonus = {
+			production_efficiency_cap_factor = 0.02
+		}
+		equipment_bonus = {
+			soft_attack = 0.02
+			reliability = 0.02
+		}
+	}
+
+	trait = {
+		token = AUS_oewg_trait_water_powered_works
+		name = AUS_oewg_trait_water_powered_works
+		icon = GFX_generic_mio_trait_icon_efficiency_gain
+		position = { x=1 y=0 }
+
+		production_bonus = {
+			production_efficiency_gain_factor = 0.05
+		}
+	}
+
+	trait = {
+		token = AUS_oewg_trait_wanzl_conversion
+		name = AUS_oewg_trait_wanzl_conversion
+		icon = GFX_generic_mio_trait_icon_build_cost_ic
+		position = { x=3 y=0 }
+		mutually_exclusive = { AUS_oewg_trait_werndl_holub_rifle }
+
+		equipment_bonus = {
+			build_cost_ic = -0.06
+			soft_attack = 0.01
+		}
+	}
+
+	trait = {
+		token = AUS_oewg_trait_werndl_holub_rifle
+		name = AUS_oewg_trait_werndl_holub_rifle
+		icon = GFX_generic_mio_trait_icon_soft_attack
+		position = { x=5 y=0 }
+		mutually_exclusive = { AUS_oewg_trait_wanzl_conversion }
+
+		equipment_bonus = {
+			soft_attack = 0.04
+			defense = 0.03
+			build_cost_ic = 0.03
+		}
+	}
+
+	trait = {
+		token = AUS_oewg_trait_foreign_contracts
+		name = AUS_oewg_trait_foreign_contracts
+		icon = GFX_generic_mio_trait_icon_facilities
+		position = { x=7 y=0 }
+
+		organization_modifier = {
+			military_industrial_organization_funds_gain = 0.10
+		}
+		production_bonus = {
+			production_cost_factor = -0.02
+		}
+	}
+
+	trait = {
+		token = AUS_oewg_trait_interchangeable_parts
+		name = AUS_oewg_trait_interchangeable_parts
+		icon = GFX_generic_mio_trait_icon_efficiency_cap
+		position = { x=1 y=1 }
+		all_parents = { AUS_oewg_trait_water_powered_works }
+
+		production_bonus = {
+			production_cost_factor = -0.03
+			production_efficiency_cap_factor = 0.03
+		}
+	}
+
+	trait = {
+		token = AUS_oewg_trait_metal_cartridges
+		name = AUS_oewg_trait_metal_cartridges
+		icon = GFX_generic_mio_trait_icon_reliability
+		position = { x=4 y=1 }
+		any_parent = { AUS_oewg_trait_wanzl_conversion AUS_oewg_trait_werndl_holub_rifle }
+
+		equipment_bonus = {
+			soft_attack = 0.03
+			reliability = 0.03
+		}
+	}
+
+	trait = {
+		token = AUS_oewg_trait_largest_arms_works
+		name = AUS_oewg_trait_largest_arms_works
+		icon = GFX_generic_mio_trait_icon_production_capacity
+		position = { x=7 y=1 }
+		all_parents = { AUS_oewg_trait_foreign_contracts }
+
+		production_bonus = {
+			production_capacity_factor = 0.05
+		}
+	}
+
+	trait = {
+		token = AUS_oewg_trait_kropatschek_repeater
+		name = AUS_oewg_trait_kropatschek_repeater
+		icon = GFX_generic_mio_trait_icon_breakthrough
+		position = { x=3 y=2 }
+		all_parents = { AUS_oewg_trait_metal_cartridges }
+		mutually_exclusive = { AUS_oewg_trait_fruwirth_carbine }
+
+		equipment_bonus = {
+			soft_attack = 0.04
+			breakthrough = 0.03
+		}
+	}
+
+	trait = {
+		token = AUS_oewg_trait_fruwirth_carbine
+		name = AUS_oewg_trait_fruwirth_carbine
+		icon = GFX_generic_mio_trait_icon_defense
+		position = { x=5 y=2 }
+		all_parents = { AUS_oewg_trait_metal_cartridges }
+		mutually_exclusive = { AUS_oewg_trait_kropatschek_repeater }
+
+		equipment_bonus = {
+			defense = 0.04
+			reliability = 0.03
+		}
+	}
+
+	trait = {
+		token = AUS_oewg_trait_mannlicher_straight_pull
+		name = AUS_oewg_trait_mannlicher_straight_pull
+		icon = GFX_generic_mio_trait_icon_soft_attack
+		position = { x=4 y=3 }
+		any_parent = { AUS_oewg_trait_kropatschek_repeater AUS_oewg_trait_fruwirth_carbine }
+
+		equipment_bonus = {
+			soft_attack = 0.05
+			breakthrough = 0.04
+			build_cost_ic = 0.03
+		}
+	}
+
+	trait = {
+		token = AUS_oewg_trait_smokeless_8mm
+		name = AUS_oewg_trait_smokeless_8mm
+		icon = GFX_generic_mio_trait_icon_ap_attack
+		position = { x=4 y=4 }
+		all_parents = { AUS_oewg_trait_mannlicher_straight_pull }
+		any_parent = { AUS_oewg_trait_interchangeable_parts AUS_oewg_trait_largest_arms_works }
+
+		equipment_bonus = {
+			soft_attack = 0.04
+			ap_attack = 0.10
+		}
+	}
+}
+
+# Georg Roth, Vienna (1867) - percussion caps, primers and the metallic
+# cartridges for the Werndl and Mannlicher rifles.
+AUS_georg_roth_organization = {
+	name = AUS_georg_roth_organization
+	icon = GFX_idea_generic_infantry_equipment_manufacturer_1
+
+	allowed = {
+		original_tag = AUS
+	}
+	available = {
+		FROM = {
+			controls_state = 4
+			has_completed_focus = AUS_wanzel_and_holeb_rifle
+		}
+	}
+
+	equipment_type = { fpw_infantry_equipment }
+	research_categories = { infantry_weapons }
+
+	initial_trait = {
+		name = AUS_georg_roth_initial_trait
+
+		organization_modifier = {
+			military_industrial_organization_research_bonus = 0.03
+		}
+		equipment_bonus = {
+			soft_attack = 0.03
+		}
+	}
+
+	trait = {
+		token = AUS_roth_trait_percussion_caps
+		name = AUS_roth_trait_percussion_caps
+		icon = GFX_generic_mio_trait_icon_reliability
+		position = { x=1 y=0 }
+
+		equipment_bonus = {
+			reliability = 0.04
+		}
+	}
+
+	trait = {
+		token = AUS_roth_trait_cartridge_lines
+		name = AUS_roth_trait_cartridge_lines
+		icon = GFX_generic_mio_trait_icon_efficiency_gain
+		position = { x=4 y=0 }
+
+		production_bonus = {
+			production_efficiency_gain_factor = 0.05
+		}
+	}
+
+	trait = {
+		token = AUS_roth_trait_army_ammunition_contracts
+		name = AUS_roth_trait_army_ammunition_contracts
+		icon = GFX_generic_mio_trait_icon_build_cost_ic
+		position = { x=7 y=0 }
+
+		production_bonus = {
+			production_cost_factor = -0.03
+		}
+	}
+
+	trait = {
+		token = AUS_roth_trait_brass_drawing_presses
+		name = AUS_roth_trait_brass_drawing_presses
+		icon = GFX_generic_mio_trait_icon_soft_attack
+		position = { x=2 y=1 }
+		any_parent = { AUS_roth_trait_percussion_caps AUS_roth_trait_cartridge_lines }
+
+		equipment_bonus = {
+			soft_attack = 0.03
+			reliability = 0.02
+		}
+	}
+
+	trait = {
+		token = AUS_roth_trait_standardized_calibres
+		name = AUS_roth_trait_standardized_calibres
+		icon = GFX_generic_mio_trait_icon_efficiency_cap
+		position = { x=6 y=1 }
+		any_parent = { AUS_roth_trait_cartridge_lines AUS_roth_trait_army_ammunition_contracts }
+
+		production_bonus = {
+			production_cost_factor = -0.03
+			production_efficiency_cap_factor = 0.03
+		}
+	}
+
+	trait = {
+		token = AUS_roth_trait_smokeless_cartridges
+		name = AUS_roth_trait_smokeless_cartridges
+		icon = GFX_generic_mio_trait_icon_ap_attack
+		position = { x=2 y=2 }
+		all_parents = { AUS_roth_trait_brass_drawing_presses }
+
+		equipment_bonus = {
+			soft_attack = 0.05
+			ap_attack = 0.10
+		}
+	}
+
+	trait = {
+		token = AUS_roth_trait_pressburg_works
+		name = AUS_roth_trait_pressburg_works
+		icon = GFX_generic_mio_trait_icon_production_capacity
+		position = { x=6 y=2 }
+		all_parents = { AUS_roth_trait_standardized_calibres }
+
+		production_bonus = {
+			production_capacity_factor = 0.05
+		}
+	}
+}
+
+
+###########################################################
+# SUPPLY WAGONS
+###########################################################
+
+# Jacob Lohner & Co., k.u.k. Hof-Wagenfabrik, Vienna-Floridsdorf.
+# Court and army carriage builder; Lohner-Porsche electric drive (1900).
+AUS_lohner_organization = {
+	name = AUS_lohner_organization
+	icon = GFX_idea_generic_motorized_equipment_manufacturer_1
+
+	allowed = {
+		original_tag = AUS
+	}
+	available = {
+		FROM = {
+			controls_state = 4
+			has_completed_focus = AUS_mobilization_protocal
+		}
+	}
+
+	equipment_type = { fpw_supply_wagon_equipment }
+	research_categories = { lbe_supply_wagon_tech }
+
+	initial_trait = {
+		name = AUS_lohner_initial_trait
+
+		organization_modifier = {
+			military_industrial_organization_research_bonus = 0.03
+		}
+		equipment_bonus = {
+			reliability = 0.03
+			maximum_speed = 0.02
+		}
+	}
+
+	trait = {
+		token = AUS_lohner_trait_hof_wagenfabrik
+		name = AUS_lohner_trait_hof_wagenfabrik
+		icon = GFX_generic_mio_trait_icon_reliability
+		position = { x=1 y=0 }
+
+		equipment_bonus = {
+			reliability = 0.04
+		}
+	}
+
+	trait = {
+		token = AUS_lohner_trait_ash_wood_frames
+		name = AUS_lohner_trait_ash_wood_frames
+		icon = GFX_generic_mio_trait_icon_build_cost_ic
+		position = { x=4 y=0 }
+
+		equipment_bonus = {
+			build_cost_ic = -0.04
+		}
+	}
+
+	trait = {
+		token = AUS_lohner_trait_military_train_contracts
+		name = AUS_lohner_trait_military_train_contracts
+		icon = GFX_generic_mio_trait_icon_efficiency_gain
+		position = { x=7 y=0 }
+
+		production_bonus = {
+			production_efficiency_gain_factor = 0.05
+		}
+	}
+
+	trait = {
+		token = AUS_lohner_trait_leaf_spring_suspension
+		name = AUS_lohner_trait_leaf_spring_suspension
+		icon = GFX_generic_mio_trait_icon_maximum_speed
+		position = { x=1 y=1 }
+		all_parents = { AUS_lohner_trait_hof_wagenfabrik }
+
+		equipment_bonus = {
+			maximum_speed = 0.05
+		}
+	}
+
+	trait = {
+		token = AUS_lohner_trait_steel_axles
+		name = AUS_lohner_trait_steel_axles
+		icon = GFX_generic_mio_trait_icon_reliability
+		position = { x=4 y=1 }
+		all_parents = { AUS_lohner_trait_ash_wood_frames }
+
+		equipment_bonus = {
+			reliability = 0.05
+			build_cost_ic = 0.02
+		}
+	}
+
+	trait = {
+		token = AUS_lohner_trait_floridsdorf_works
+		name = AUS_lohner_trait_floridsdorf_works
+		icon = GFX_generic_mio_trait_icon_production_capacity
+		position = { x=7 y=1 }
+		all_parents = { AUS_lohner_trait_military_train_contracts }
+
+		production_bonus = {
+			production_efficiency_cap_factor = 0.03
+			production_cost_factor = -0.03
+		}
+	}
+
+	trait = {
+		token = AUS_lohner_trait_heavy_baggage_wagons
+		name = AUS_lohner_trait_heavy_baggage_wagons
+		icon = GFX_generic_mio_trait_icon_reliability
+		position = { x=3 y=2 }
+		any_parent = { AUS_lohner_trait_leaf_spring_suspension AUS_lohner_trait_steel_axles }
+		mutually_exclusive = { AUS_lohner_trait_light_field_carts }
+
+		equipment_bonus = {
+			reliability = 0.05
+			maximum_speed = -0.03
+		}
+	}
+
+	trait = {
+		token = AUS_lohner_trait_light_field_carts
+		name = AUS_lohner_trait_light_field_carts
+		icon = GFX_generic_mio_trait_icon_maximum_speed
+		position = { x=5 y=2 }
+		any_parent = { AUS_lohner_trait_leaf_spring_suspension AUS_lohner_trait_steel_axles }
+		mutually_exclusive = { AUS_lohner_trait_heavy_baggage_wagons }
+
+		equipment_bonus = {
+			maximum_speed = 0.06
+			reliability = -0.02
+		}
+	}
+
+	trait = {
+		token = AUS_lohner_trait_lohner_porsche_drive
+		name = AUS_lohner_trait_lohner_porsche_drive
+		icon = GFX_generic_mio_trait_icon_maximum_speed
+		position = { x=4 y=3 }
+		any_parent = { AUS_lohner_trait_heavy_baggage_wagons AUS_lohner_trait_light_field_carts }
+
+		equipment_bonus = {
+			maximum_speed = 0.10
+			build_cost_ic = 0.05
+		}
+	}
+}
+
+
+###########################################################
+# CAVALRY
+###########################################################
+
+# k.k. Militaergestuet Mezohegyes - founded 1785 by Joseph II as the army
+# remount stud (Nonius, Gidran, Furioso-North Star lines); passed to the
+# Hungarian state in 1869.
+AUS_mezohegyes_organization = {
+	name = AUS_mezohegyes_organization
+	icon = GFX_idea_generic_tank_manufacturer_1
+
+	allowed = {
+		original_tag = AUS
+	}
+	available = {
+		FROM = {
+			controls_state = 43
+			has_completed_focus = AUS_cavalry_research
+		}
+	}
+
+	equipment_type = { fpw_cavalry_equipment }
+	research_categories = { cavalry }
+
+	initial_trait = {
+		name = AUS_mezohegyes_initial_trait
+
+		organization_modifier = {
+			military_industrial_organization_research_bonus = 0.03
+		}
+		equipment_bonus = {
+			maximum_speed = 0.02
+			reliability = 0.02
+		}
+	}
+
+	trait = {
+		token = AUS_mezohegyes_trait_nonius_line
+		name = AUS_mezohegyes_trait_nonius_line
+		icon = GFX_generic_mio_trait_icon_breakthrough
+		position = { x=1 y=0 }
+
+		equipment_bonus = {
+			breakthrough = 0.04
+		}
+	}
+
+	trait = {
+		token = AUS_mezohegyes_trait_gidran_line
+		name = AUS_mezohegyes_trait_gidran_line
+		icon = GFX_generic_mio_trait_icon_maximum_speed
+		position = { x=4 y=0 }
+
+		equipment_bonus = {
+			maximum_speed = 0.05
+		}
+	}
+
+	trait = {
+		token = AUS_mezohegyes_trait_remount_commission
+		name = AUS_mezohegyes_trait_remount_commission
+		icon = GFX_generic_mio_trait_icon_build_cost_ic
+		position = { x=7 y=0 }
+
+		equipment_bonus = {
+			build_cost_ic = -0.04
+		}
+	}
+
+	trait = {
+		token = AUS_mezohegyes_trait_furioso_north_star
+		name = AUS_mezohegyes_trait_furioso_north_star
+		icon = GFX_generic_mio_trait_icon_reliability
+		position = { x=2 y=1 }
+		any_parent = { AUS_mezohegyes_trait_nonius_line AUS_mezohegyes_trait_gidran_line }
+
+		equipment_bonus = {
+			reliability = 0.04
+			defense = 0.03
+		}
+	}
+
+	trait = {
+		token = AUS_mezohegyes_trait_regimental_breeding_farms
+		name = AUS_mezohegyes_trait_regimental_breeding_farms
+		icon = GFX_generic_mio_trait_icon_efficiency_cap
+		position = { x=7 y=1 }
+		all_parents = { AUS_mezohegyes_trait_remount_commission }
+
+		production_bonus = {
+			production_efficiency_cap_factor = 0.03
+			production_cost_factor = -0.03
+		}
+	}
+
+	trait = {
+		token = AUS_mezohegyes_trait_hussar_mounts
+		name = AUS_mezohegyes_trait_hussar_mounts
+		icon = GFX_generic_mio_trait_icon_maximum_speed
+		position = { x=1 y=2 }
+		all_parents = { AUS_mezohegyes_trait_furioso_north_star }
+		mutually_exclusive = { AUS_mezohegyes_trait_dragoon_mounts }
+
+		equipment_bonus = {
+			maximum_speed = 0.05
+			soft_attack = 0.02
+		}
+	}
+
+	trait = {
+		token = AUS_mezohegyes_trait_dragoon_mounts
+		name = AUS_mezohegyes_trait_dragoon_mounts
+		icon = GFX_generic_mio_trait_icon_soft_attack
+		position = { x=3 y=2 }
+		all_parents = { AUS_mezohegyes_trait_furioso_north_star }
+		mutually_exclusive = { AUS_mezohegyes_trait_hussar_mounts }
+
+		equipment_bonus = {
+			soft_attack = 0.04
+			defense = 0.03
+			maximum_speed = -0.02
+		}
+	}
+
+	trait = {
+		token = AUS_mezohegyes_trait_imperial_stud_book
+		name = AUS_mezohegyes_trait_imperial_stud_book
+		icon = GFX_generic_mio_trait_icon_efficiency_gain
+		position = { x=2 y=3 }
+		any_parent = { AUS_mezohegyes_trait_hussar_mounts AUS_mezohegyes_trait_dragoon_mounts }
+
+		equipment_bonus = {
+			reliability = 0.05
+		}
+		production_bonus = {
+			production_efficiency_gain_factor = 0.05
+		}
+	}
+}
+
+
+###########################################################
+# NAVAL
+###########################################################
+
+# Stabilimento Tecnico Triestino (1857), San Rocco & San Marco yards.
+# Built the ironclads of Lissa and later the Tegetthoff-class dreadnoughts.
+AUS_stt_organization = {
+	name = AUS_stt_organization
+	icon = GFX_idea_AUS_stabilimento_tecnico_triestino
+
+	allowed = {
+		original_tag = AUS
+	}
+	available = {
+		FROM = {
+			controls_state = 736
+		}
+	}
+
+	equipment_type = {
+		mio_cat_eq_all_battleship
+		mio_cat_eq_all_cruiser
+	}
+	research_categories = {
+		mio_cat_tech_all_capital_ship_and_modules
+		mio_cat_tech_all_cruiser_and_modules
+	}
+
+	initial_trait = {
+		name = AUS_stt_initial_trait
+
+		organization_modifier = {
+			military_industrial_organization_research_bonus = 0.03
+		}
+		equipment_bonus = {
+			armor_value = 0.02
+		}
+	}
+
+	trait = {
+		token = AUS_stt_trait_san_rocco_yard
+		name = AUS_stt_trait_san_rocco_yard
+		icon = GFX_generic_mio_trait_icon_efficiency_gain
+		position = { x=1 y=0 }
+
+		production_bonus = {
+			production_efficiency_gain_factor = 0.05
+		}
+	}
+
+	trait = {
+		token = AUS_stt_trait_casemate_ironclads
+		name = AUS_stt_trait_casemate_ironclads
+		icon = GFX_generic_mio_trait_icon_armor_value
+		position = { x=4 y=0 }
+
+		equipment_bonus = {
+			armor_value = 0.04
+		}
+	}
+
+	trait = {
+		token = AUS_stt_trait_lissa_ram_bows
+		name = AUS_stt_trait_lissa_ram_bows
+		icon = GFX_generic_mio_trait_icon_max_strength
+		position = { x=7 y=0 }
+
+		equipment_bonus = {
+			max_strength = 0.04
+		}
+	}
+
+	trait = {
+		token = AUS_stt_trait_san_marco_yard
+		name = AUS_stt_trait_san_marco_yard
+		icon = GFX_generic_mio_trait_icon_production_capacity
+		position = { x=1 y=1 }
+		all_parents = { AUS_stt_trait_san_rocco_yard }
+
+		production_bonus = {
+			production_capacity_factor = 0.05
+		}
+	}
+
+	trait = {
+		token = AUS_stt_trait_central_battery_ships
+		name = AUS_stt_trait_central_battery_ships
+		icon = GFX_generic_mio_trait_icon_hg_attack
+		position = { x=3 y=1 }
+		all_parents = { AUS_stt_trait_casemate_ironclads }
+		mutually_exclusive = { AUS_stt_trait_barbette_ships }
+
+		equipment_bonus = {
+			hg_attack = 0.04
+			armor_value = 0.02
+		}
+	}
+
+	trait = {
+		token = AUS_stt_trait_barbette_ships
+		name = AUS_stt_trait_barbette_ships
+		icon = GFX_generic_mio_trait_icon_naval_speed
+		position = { x=5 y=1 }
+		all_parents = { AUS_stt_trait_casemate_ironclads }
+		mutually_exclusive = { AUS_stt_trait_central_battery_ships }
+
+		equipment_bonus = {
+			hg_attack = 0.03
+			naval_speed = 0.03
+		}
+	}
+
+	trait = {
+		token = AUS_stt_trait_protected_cruisers
+		name = AUS_stt_trait_protected_cruisers
+		icon = GFX_generic_mio_trait_icon_naval_speed
+		position = { x=7 y=1 }
+		all_parents = { AUS_stt_trait_lissa_ram_bows }
+		limit_to_equipment_type = { mio_cat_eq_all_cruiser }
+
+		equipment_bonus = {
+			naval_speed = 0.05
+			naval_range = 0.05
+		}
+	}
+
+	trait = {
+		token = AUS_stt_trait_witkowitz_armour_plate
+		name = AUS_stt_trait_witkowitz_armour_plate
+		icon = GFX_generic_mio_trait_icon_armor_value
+		position = { x=4 y=2 }
+		any_parent = { AUS_stt_trait_central_battery_ships AUS_stt_trait_barbette_ships }
+
+		equipment_bonus = {
+			armor_value = 0.05
+			build_cost_ic = 0.03
+		}
+	}
+
+	trait = {
+		token = AUS_stt_trait_lloyd_arsenal_cooperation
+		name = AUS_stt_trait_lloyd_arsenal_cooperation
+		icon = GFX_generic_mio_trait_icon_build_cost_ic
+		position = { x=1 y=2 }
+		all_parents = { AUS_stt_trait_san_marco_yard }
+
+		production_bonus = {
+			production_cost_factor = -0.03
+			production_efficiency_cap_factor = 0.03
+		}
+	}
+
+	trait = {
+		token = AUS_stt_trait_superfiring_triple_turrets
+		name = AUS_stt_trait_superfiring_triple_turrets
+		icon = GFX_generic_mio_trait_icon_hg_attack
+		position = { x=4 y=3 }
+		all_parents = { AUS_stt_trait_witkowitz_armour_plate }
+		limit_to_equipment_type = { mio_cat_eq_all_battleship }
+
+		equipment_bonus = {
+			hg_attack = 0.06
+			build_cost_ic = 0.05
+		}
+	}
+}
+
+# Stabilimento Tecnico Fiumano -> Torpedo-Fabrik Whitehead & Co., Fiume.
+# Luppis' "Kuestenretter" + Robert Whitehead's torpedo (1866); factory
+# bought by Whitehead in 1875; Obry gyroscope (1895); U-5 class boats (1909).
+AUS_whitehead_organization = {
+	name = AUS_whitehead_organization
+	icon = GFX_idea_generic_naval_manufacturer_2
+
+	allowed = {
+		original_tag = AUS
+	}
+	available = {
+		FROM = {
+			controls_state = 736
+			has_completed_focus = AUS_utilize_our_navy
+		}
+	}
+
+	equipment_type = {
+		screen_ship
+		ship_hull_submarine
+	}
+	research_categories = {
+		mio_cat_tech_all_screen_ship_and_modules
+		mio_cat_tech_all_submarine_and_modules
+	}
+
+	initial_trait = {
+		name = AUS_whitehead_initial_trait
+
+		organization_modifier = {
+			military_industrial_organization_research_bonus = 0.05
+		}
+		equipment_bonus = {
+			torpedo_attack = 0.03
+		}
+	}
+
+	trait = {
+		token = AUS_whitehead_trait_luppis_kuestenretter
+		name = AUS_whitehead_trait_luppis_kuestenretter
+		icon = GFX_generic_mio_trait_icon_torpedo_attack
+		position = { x=1 y=0 }
+
+		equipment_bonus = {
+			torpedo_attack = 0.04
+		}
+	}
+
+	trait = {
+		token = AUS_whitehead_trait_fiume_torpedo_works
+		name = AUS_whitehead_trait_fiume_torpedo_works
+		icon = GFX_generic_mio_trait_icon_efficiency_gain
+		position = { x=4 y=0 }
+
+		production_bonus = {
+			production_efficiency_gain_factor = 0.05
+		}
+	}
+
+	trait = {
+		token = AUS_whitehead_trait_export_licences
+		name = AUS_whitehead_trait_export_licences
+		icon = GFX_generic_mio_trait_icon_facilities
+		position = { x=7 y=0 }
+
+		organization_modifier = {
+			military_industrial_organization_funds_gain = 0.10
+		}
+	}
+
+	trait = {
+		token = AUS_whitehead_trait_the_secret
+		name = AUS_whitehead_trait_the_secret
+		icon = GFX_generic_mio_trait_icon_naval_torpedo_hit_chance_factor
+		position = { x=1 y=1 }
+		all_parents = { AUS_whitehead_trait_luppis_kuestenretter }
+
+		equipment_bonus = {
+			torpedo_attack = 0.05
+		}
+	}
+
+	trait = {
+		token = AUS_whitehead_trait_torpedo_boats
+		name = AUS_whitehead_trait_torpedo_boats
+		icon = GFX_generic_mio_trait_icon_naval_speed
+		position = { x=3 y=1 }
+		all_parents = { AUS_whitehead_trait_fiume_torpedo_works }
+		mutually_exclusive = { AUS_whitehead_trait_torpedo_rams }
+		limit_to_equipment_type = { screen_ship }
+
+		equipment_bonus = {
+			naval_speed = 0.05
+			build_cost_ic = -0.03
+		}
+	}
+
+	trait = {
+		token = AUS_whitehead_trait_torpedo_rams
+		name = AUS_whitehead_trait_torpedo_rams
+		icon = GFX_generic_mio_trait_icon_max_strength
+		position = { x=5 y=1 }
+		all_parents = { AUS_whitehead_trait_fiume_torpedo_works }
+		mutually_exclusive = { AUS_whitehead_trait_torpedo_boats }
+		limit_to_equipment_type = { screen_ship }
+
+		equipment_bonus = {
+			max_strength = 0.05
+			armor_value = 0.03
+		}
+	}
+
+	trait = {
+		token = AUS_whitehead_trait_foreign_navies
+		name = AUS_whitehead_trait_foreign_navies
+		icon = GFX_generic_mio_trait_icon_efficiency_cap
+		position = { x=7 y=1 }
+		all_parents = { AUS_whitehead_trait_export_licences }
+
+		production_bonus = {
+			production_efficiency_cap_factor = 0.03
+			production_cost_factor = -0.03
+		}
+	}
+
+	trait = {
+		token = AUS_whitehead_trait_obry_gyroscope
+		name = AUS_whitehead_trait_obry_gyroscope
+		icon = GFX_generic_mio_trait_icon_naval_torpedo_hit_chance_factor
+		position = { x=2 y=2 }
+		all_parents = { AUS_whitehead_trait_the_secret }
+		any_parent = { AUS_whitehead_trait_torpedo_boats AUS_whitehead_trait_torpedo_rams }
+
+		equipment_bonus = {
+			torpedo_attack = 0.08
+		}
+	}
+
+	trait = {
+		token = AUS_whitehead_trait_heated_torpedoes
+		name = AUS_whitehead_trait_heated_torpedoes
+		icon = GFX_generic_mio_trait_icon_naval_range
+		position = { x=2 y=3 }
+		all_parents = { AUS_whitehead_trait_obry_gyroscope }
+
+		equipment_bonus = {
+			torpedo_attack = 0.05
+			naval_range = 0.05
+		}
+	}
+
+	trait = {
+		token = AUS_whitehead_trait_u5_submarines
+		name = AUS_whitehead_trait_u5_submarines
+		icon = GFX_generic_mio_trait_icon_sub_visibility
+		position = { x=6 y=3 }
+		all_parents = { AUS_whitehead_trait_obry_gyroscope AUS_whitehead_trait_foreign_navies }
+		limit_to_equipment_type = { ship_hull_submarine }
+
+		equipment_bonus = {
+			sub_visibility = -0.05
+			torpedo_attack = 0.05
+		}
+	}
+}
+
+# k.u.k. Seearsenal Pola - the main war harbour and naval arsenal of the
+# Monarchy; Hydrographic Office (1869), floating docks, refits.
+AUS_seearsenal_pola_organization = {
+	name = AUS_seearsenal_pola_organization
+	icon = GFX_idea_generic_naval_manufacturer_1
+
+	allowed = {
+		original_tag = AUS
+	}
+	available = {
+		FROM = {
+			controls_state = 852
+		}
+	}
+
+	equipment_type = {
+		capital_ship
+		screen_ship
+		ship_hull_submarine
+	}
+	research_categories = {
+		naval_equipment
+	}
+
+	initial_trait = {
+		name = AUS_seearsenal_pola_initial_trait
+		limit_to_equipment_type = { capital_ship screen_ship ship_hull_submarine }
+
+		organization_modifier = {
+			military_industrial_organization_research_bonus = 0.02
+		}
+		equipment_bonus = {
+			max_strength = 0.03
+		}
+	}
+
+	trait = {
+		token = AUS_pola_trait_floating_docks
+		name = AUS_pola_trait_floating_docks
+		icon = GFX_generic_mio_trait_icon_max_strength
+		position = { x=1 y=0 }
+
+		equipment_bonus = {
+			max_strength = 0.03
+		}
+	}
+
+	trait = {
+		token = AUS_pola_trait_hydrographic_office
+		name = AUS_pola_trait_hydrographic_office
+		icon = GFX_generic_mio_trait_icon_naval_range
+		position = { x=4 y=0 }
+
+		equipment_bonus = {
+			naval_range = 0.05
+			surface_detection = 0.03
+		}
+	}
+
+	trait = {
+		token = AUS_pola_trait_arsenal_refits
+		name = AUS_pola_trait_arsenal_refits
+		icon = GFX_generic_mio_trait_icon_conversion_speed
+		position = { x=7 y=0 }
+
+		production_bonus = {
+			production_efficiency_gain_factor = 0.05
+		}
+	}
+
+	trait = {
+		token = AUS_pola_trait_armour_refits
+		name = AUS_pola_trait_armour_refits
+		icon = GFX_generic_mio_trait_icon_armor_value
+		position = { x=1 y=1 }
+		all_parents = { AUS_pola_trait_floating_docks }
+
+		equipment_bonus = {
+			armor_value = 0.03
+		}
+	}
+
+	trait = {
+		token = AUS_pola_trait_adriatic_coaling_stations
+		name = AUS_pola_trait_adriatic_coaling_stations
+		icon = GFX_generic_mio_trait_icon_naval_range
+		position = { x=4 y=1 }
+		all_parents = { AUS_pola_trait_hydrographic_office }
+
+		equipment_bonus = {
+			naval_range = 0.05
+			reliability = 0.03
+		}
+	}
+
+	trait = {
+		token = AUS_pola_trait_kriegshafen_workforce
+		name = AUS_pola_trait_kriegshafen_workforce
+		icon = GFX_generic_mio_trait_icon_efficiency_cap
+		position = { x=7 y=1 }
+		all_parents = { AUS_pola_trait_arsenal_refits }
+
+		production_bonus = {
+			production_efficiency_cap_factor = 0.03
+			production_cost_factor = -0.03
+		}
+	}
+
+	trait = {
+		token = AUS_pola_trait_torpedo_bulkheads
+		name = AUS_pola_trait_torpedo_bulkheads
+		icon = GFX_generic_mio_trait_icon_naval_torpedo_damage_reduction_factor
+		position = { x=2 y=2 }
+		any_parent = { AUS_pola_trait_armour_refits AUS_pola_trait_adriatic_coaling_stations }
+
+		equipment_bonus = {
+			naval_torpedo_damage_reduction_factor = 0.05
+			max_strength = 0.03
+		}
+	}
+
+	trait = {
+		token = AUS_pola_trait_naval_gunnery_school
+		name = AUS_pola_trait_naval_gunnery_school
+		icon = GFX_generic_mio_trait_icon_batteries_hit_chance
+		position = { x=6 y=2 }
+		any_parent = { AUS_pola_trait_adriatic_coaling_stations AUS_pola_trait_kriegshafen_workforce }
+
+		equipment_bonus = {
+			lg_attack = 0.03
+			hg_attack = 0.03
+		}
+	}
+
+	trait = {
+		token = AUS_pola_trait_war_harbour_of_the_monarchy
+		name = AUS_pola_trait_war_harbour_of_the_monarchy
+		icon = GFX_generic_mio_trait_icon_production_capacity
+		position = { x=4 y=3 }
+		all_parents = { AUS_pola_trait_torpedo_bulkheads AUS_pola_trait_naval_gunnery_school }
+
+		production_bonus = {
+			production_capacity_factor = 0.05
+		}
+		equipment_bonus = {
+			max_strength = 0.04
+			reliability = 0.03
+		}
+	}
+}
