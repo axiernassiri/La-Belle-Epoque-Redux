@@ -1,0 +1,82 @@
+on_actions = {
+    on_startup = {
+        effect = {
+            if = {
+                limit = {
+                    ENG = {
+                        is_ai = no
+                    }
+                }
+                ENG = {
+                    scoped_play_song = "british_grenadiers"
+                }
+            }
+
+            if = {
+                limit = {
+                    TUR = {
+                        is_ai = no
+                    }
+                }
+                TUR = {
+                    scoped_play_song = "genc_osman"
+                }
+            }
+
+            if = {
+                limit = {
+                    SOV = {
+                        is_ai = no
+                    }
+                }
+                SOV = {
+                    scoped_play_song = "god_tsar"
+                }
+            }
+
+            if = {
+                limit = {
+                    ITA = {
+                        is_ai = no
+                    }
+                }
+                ITA = {
+                    scoped_play_song = "marcia_reale"
+                }
+            }
+
+            if = {
+                limit = {
+                    FRA = {
+                        is_ai = no
+                    }
+                }
+                FRA = {
+                    scoped_play_song = "pas_accelere"
+                }
+            }
+
+            if = {
+                limit = {
+                    PRS = {
+                        is_ai = no
+                    }
+                }
+                PRS = {
+                    scoped_play_song = "prinz_eugen"
+                }
+            }
+
+            if = {
+                limit = {
+                    AUS = {
+                        is_ai = no
+                    }
+                }
+                AUS = {
+                    scoped_play_song = "radetzkymarsch"
+                }
+            }
+        }
+    }
+}

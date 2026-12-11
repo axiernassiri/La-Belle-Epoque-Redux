@@ -138,31 +138,31 @@ guiTypes = {
 
 		instantTextBoxType = {
 			name ="fpw_list_status"
-			position = { x = 220 y = 20 }
+			position = { x = 372 y = 20 }
 			font = "hoi_16mbs"
 			text = [fpw_country_power_rank_loc]
 			format = centre
-			maxWidth = 400
+			maxWidth = 100
 			maxHeight = 25
 		}
 
 		instantTextBoxType = {
 			name ="fpw_list_prestige"
-			position = { x = 100 y = 20 }
+			position = { x = 248 y = 20 }
 			font = "hoi_16mbs"
 			text = [fpw_country_prestige_loc]
 			format = centre
-			maxWidth = 400
+			maxWidth = 100
 			maxHeight = 24
 		}
 
 		instantTextBoxType = {
 			name ="fpw_list_position"
-			position = { x = -25 y = 20 }
+			position = { x = 121 y = 20 }
 			font = "hoi_16mbs"
 			text = [fpw_country_position_loc]
 			format = centre
-			maxWidth = 400
+			maxWidth = 100
 			maxHeight = 24
 		}
 	}

@@ -22,14 +22,12 @@ scripted_gui = {
 			lbe_almanach_close_click = { clr_country_flag = lbe_almanach_open }
 			lbe_almanach_begin_click = { clr_country_flag = lbe_almanach_open }
 			lbe_almanach_tab_nation_btn_click = { set_variable = { lbe_almanach_tab = 0 } }
-			lbe_almanach_tab_world_btn_click = { set_variable = { lbe_almanach_tab = 1 } }
 			lbe_almanach_tab_features_btn_click = { set_variable = { lbe_almanach_tab = 2 } }
 			lbe_almanach_tab_credits_btn_click = { set_variable = { lbe_almanach_tab = 3 } }
 		}
 
 		triggers = {
 			lbe_almanach_tab_nation_on_visible = { NOT = { check_variable = { lbe_almanach_tab > 0 } } }
-			lbe_almanach_tab_world_on_visible = { check_variable = { lbe_almanach_tab = 1 } }
 			lbe_almanach_tab_features_on_visible = { check_variable = { lbe_almanach_tab = 2 } }
 			lbe_almanach_tab_credits_on_visible = { check_variable = { lbe_almanach_tab = 3 } }
 		}
