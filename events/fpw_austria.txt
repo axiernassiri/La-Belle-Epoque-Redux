@@ -1312,3 +1312,23 @@ country_event = {
 		name = fpw_austria.46.a
 	}
 }
+
+country_event = {
+	id = fpw_austria.47
+	title = fpw_austria.47.t
+	desc = fpw_austria.47.d
+	picture = GFX_report_event_gathering_protest
+	is_triggered_only = yes
+
+	option = {
+		name = fpw_austria.47.a
+		complete_national_focus = AUS_arms_granted
+		
+	}
+
+	option = {
+		name = fpw_austria.47.b
+		complete_national_focus = AUS_hold_the_ban
+		
+	}
+}

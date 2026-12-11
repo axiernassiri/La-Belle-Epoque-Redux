@@ -730,7 +730,7 @@
  
  AUS_hungarians_name_text: "Hungarians"
  AUS_hungarian_attitude_tt: "[AUS_get_hungarian_attitude_tt]"
- AUS_hungary_attitude_germanified_tt: "§YGermanified Hungary§! \nPolitical Power Gain: §G+25%§! \nStability: §G+25.00%§! \nWar Support: §G+25.00%§!"
+ AUS_hungary_attitude_germanified_tt: "§YGermanified Hungary§! \nPolitical Power Gain: §G+25%§! \nStability: §R-5.00%§! \nWar Support: §G+25.00%§!"
  AUS_hungary_attitude_loyal_tt: "§YLoyal Hungary§! \nPolitical Power Gain: §G+15%§! \nStability: §G+15.00%§! \nWar Support: §G+15.00%§!"
  AUS_hungary_attitude_friendly_tt: "§YFriendly Hungary§! \nPolitical Power Gain: §G+5%§! \nStability: §G+5.00%§! \nWar Support: §G+5.00%§!"
  AUS_hungary_attitude_neutral_tt: "§YNeutral Hungary§! \nPolitical Power Gain: §R-5%§! \nStability: §R-5.00%§! \nWar Support: §R-5.00%§!"
@@ -738,7 +738,7 @@
  
  AUS_czech_name_text: "Czechs"
  AUS_czech_attitude_tt: "[AUS_get_czech_attitude_tt]"
- AUS_czech_attitude_germanified_tt: "§YGermanified Bohemia§! \nConsumer Goods Factories Factor: §Y-30.%§! \nFactory Output: §G+20.00%§! \nDockyard Output: §G+20.00%§!"
+ AUS_czech_attitude_germanified_tt: "§YGermanified Bohemia§! \nConsumer Goods Factories Factor: §Y-25.%§! \nFactory Output: §G+20.00%§! \nDockyard Output: §G+15.00%§! \nStability: §R-5.00%§!"
  AUS_czech_attitude_loyal_tt: "§YLoyal Bohemia§! \nConsumer Goods Factories Factor: §Y-20.%§! \nFactory Output: §G+10.00%§! \nDockyard Output: §G+10.00%§!"
  AUS_czech_attitude_friendly_tt: "§YFriendly Bohemia§! \nConsumer Goods Factories Factor: §Y-10.%§! \nFactory Output: §G+5.00%§! \nDockyard Output: §G+5.00%§!"
  AUS_czech_attitude_neutral_tt: "§YNeutral Bohemia§! \nConsumer Goods Factories Factor: §Y10.%§! \nFactory Output: §R-5.00%§! \nDockyard Output: §R-5.00%§!"
@@ -746,7 +746,7 @@
  
  AUS_galician_name_text: "Galicians"
  AUS_galician_attitude_tt: "[AUS_get_galician_attitude_tt]"
- AUS_galicia_attitude_germanified_tt: "§YGermanified Galicia§! \nConsumer Goods Factories Factor: §Y-20.%§! \nStability: §G+20.00%§! \nConstruction Speed: §G+25.00%§!"
+ AUS_galicia_attitude_germanified_tt: "§YGermanified Galicia§! \nConsumer Goods Factories Factor: §Y-20.%§! \nConstruction Speed: §G+20.00%§! \nStability: §R-5.00%§!"
  AUS_galicia_attitude_loyal_tt: "§YLoyal Galicia§! \nConsumer Goods Factories Factor: §Y-10.%§! \nStability: §G+10.00%§! \nConstruction Speed: §G+15.00%§!"
  AUS_galicia_attitude_friendly_tt: "§YFriendly Galicia§! \nConsumer Goods Factories Factor: §Y5.%§! \nStability: §G+5.00%§! \nConstruction Speed: §G+5.00%§!"
  AUS_galicia_attitude_neutral_tt: "§YNeutral Galicia§! \nConsumer Goods Factories Factor: §Y10.%§! \nStability: §R-5.00%§! \nConstruction Speed: §R-10.00%§!"
@@ -754,17 +754,17 @@
  
  AUS_illyrian_name_text: "Illyrians"
  AUS_illyrian_attitude_tt: "[AUS_get_illyrian_attitude_tt]"
- AUS_illyria_attitude_germanified_tt: "§YGermanified Illyria§! \nWar Support: §G+20.00%§! \nResistance Target: §G-30%§! \nCompliance Growth Speed: §G+20%§!"
- AUS_illyria_attitude_loyal_tt: "§YLoyal Illyria§! \nWar Support: §G+10.00%§! \nResistance Target: §G-20%§! \nCompliance Growth Speed: §G+10%§!"
- AUS_illyria_attitude_friendly_tt: "§YFriendly Illyria§! \nWar Support: §G+5.00%§! \nResistance Target: §G-10%§! \nCompliance Growth Speed: §G+10%§!"
+ AUS_illyria_attitude_germanified_tt: "§YGermanified Illyria§! \nWar Support: §G+20.00%§! \nResistance Target: §G-30%§! \nCompliance Growth Speed: §G+10%§! \nStability: §R-10.00%§!"
+ AUS_illyria_attitude_loyal_tt: "§YLoyal Illyria§! \nWar Support: §G+10.00%§! \nResistance Target: §G-20%§! \nCompliance Growth Speed: §G+5%§!"
+ AUS_illyria_attitude_friendly_tt: "§YFriendly Illyria§! \nWar Support: §G+5.00%§! \nResistance Target: §G-10%§!"
  AUS_illyria_attitude_neutral_tt: "§YNeutral Illyria§! \nWar Support: §R-5.00%§! \nResistance Target: §R+20%§! \nCompliance Growth Speed: §R-10%§!"
  AUS_illyria_attitude_hostile_tt: "§YHostile Illyria§! \nWar Support: §R-10.00%§! \nResistance Target: §R+40%§! \nCompliance Growth Speed: §R-20%§!"
  
  AUS_balkans_name_text: "Balkans"
  AUS_balkans_attitude_tt: "[AUS_get_balkans_attitude_tt]"
- AUS_balkans_attitude_germanified_tt: "§YGermanified Balkans§! \nPolitical Power Gain: §G+20%§! \nRecruitable Population Factor: §G20%§! \nCompliance Growth Speed: §G+25%§! \nConstruction Speed: §G+20.00%§!"
- AUS_balkans_attitude_loyal_tt: "§YLoyal Balkans§! \nPolitical Power Gain: §G+10%§! \nRecruitable Population Factor: §G10%§! \nCompliance Growth Speed: §G+15%§! \nConstruction Speed: §G+10.00%§!"
- AUS_balkans_attitude_friendly_tt: "§YFriendly Balkans§! \nPolitical Power Gain: §G+5%§! \nCompliance Growth Speed: §G+2.5%§! \nConstruction Speed: §G+2.50%§!"
+ AUS_balkans_attitude_germanified_tt: "§YGermanified Balkans§! \nPolitical Power Gain: §G+20%§! \nRecruitable Population Factor: §G20%§! \nCompliance Growth Speed: §G+10%§! \nConstruction Speed: §G+20.00%§! \nStability: §R-5.00%§!"
+ AUS_balkans_attitude_loyal_tt: "§YLoyal Balkans§! \nPolitical Power Gain: §G+10%§! \nRecruitable Population Factor: §G10%§! \nCompliance Growth Speed: §G+5%§! \nConstruction Speed: §G+10.00%§!"
+ AUS_balkans_attitude_friendly_tt: "§YFriendly Balkans§! \nPolitical Power Gain: §G+5%§! \nConstruction Speed: §G+2.50%§!"
  AUS_balkans_attitude_neutral_tt: "§YNeutral Balkans§! \nPolitical Power Gain: §R-5%§! \nCompliance Growth Speed: §R-5%§! \nConstruction Speed: §R-5%§!"
  AUS_balkans_attitude_hostile_tt: "§YHostile Balkans§! \nPolitical Power Gain: §R-10%§! \nRecruitable Population Factor: §R-10%§! \nCompliance Growth Speed: §R-15%§! \nConstruction Speed: §R-10%§!"
  AUS_balkans_attitude_irrelevant_tt: "§YIrrelevant Balkans§!"
@@ -819,7 +819,7 @@
 
 #Administer the Fatherland: German region map
  AUS_to_adminster_the_fatherland_desc: "Prussia is beaten and the German princes look to Vienna. Now the hard part begins: turning a patchwork of kingdoms, duchies and free cities into lands that answer to the Emperor."
- AUS_to_adminster_the_fatherland_summary_tt: "§YWe take up the administration of Germany.§!\nUnlocks the §YAdminister the Fatherland§! decisions: a map of Germany's §Y8§! regions. Click a region to §Ycore§! the states we own there, §Yannex§! the princes we hold as subjects, §Ytighten control§! over them, or §Yinvest§! in the region."
+ AUS_to_adminster_the_fatherland_summary_tt: "§YWe take up the administration of Germany.§!\nUnlocks the §YAdminister the Fatherland§! decisions: a map of the §Y8§! regions of Germany. Click a region to §Ycore§! the states we own there, §Yannex§! the princes we hold as subjects, §Ytighten control§! over them, or §Yinvest§! in the region."
  AUS_german_administration_cat: "Administer the Fatherland"
  AUS_german_administration_cat_desc: "Click a region on the map to see its decisions. Each region is coloured by how firmly it is held:\n- §gGrey§!: none of it is ours or our princes'\n- §HPale gold§!: some of it is ours or our princes'\n- §YGold§!: all of it is ours or our princes', but not all of it is cored\n- §RRed§!: all of it is ours and Austrian cores"
  AUS_german_admin_text: "§YGerman lands§!\n§gAustrian cores / states§!\n§YPrussia§!: §G[?AUS_GER_prussia_cored]§!/[?AUS_GER_prussia_total]\n§YHanover§!: §G[?AUS_GER_hanover_cored]§!/[?AUS_GER_hanover_total]\n§YThe North§!: §G[?AUS_GER_north_cored]§!/[?AUS_GER_north_total]\n§YRhineland§!: §G[?AUS_GER_rhine_cored]§!/[?AUS_GER_rhine_total]\n§YHesse§!: §G[?AUS_GER_hesse_cored]§!/[?AUS_GER_hesse_total]\n§YSaxony§!: §G[?AUS_GER_saxony_cored]§!/[?AUS_GER_saxony_total]\n§YBavaria§!: §G[?AUS_GER_bavaria_cored]§!/[?AUS_GER_bavaria_total]\n§YSwabia§!: §G[?AUS_GER_swabia_cored]§!/[?AUS_GER_swabia_total]\n\n§gClick a region to show its decisions.§!"
@@ -974,3 +974,7 @@
  fpw_austria.46.t: "Hanover Refuses"
  fpw_austria.46.d: "The King of Hanover has rejected our demands. If Hanover will not submit willingly, our army will make it submit."
  fpw_austria.46.a: "Then it will be war."
+
+#Landwehr cavalry squadrons
+ AUS_landwehr_cavalry_squadrons_idea: "Landwehr Cavalry Squadrons"
+ AUS_landwehr_cavalry_squadrons_idea_desc: "The Landwehr Law gave the reserve its own mounted squadrons: dragoons and mounted rifles raised in every crown land, able to screen our borders and scout ahead of the line while the regular cavalry concentrates for the decisive blow."
