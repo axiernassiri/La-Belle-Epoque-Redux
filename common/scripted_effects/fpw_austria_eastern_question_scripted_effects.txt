@@ -1267,6 +1267,14 @@ AUS_russian_peace = {
 		transfer_state_to = AUS
 	}
 
+	every_state = {
+		limit = {
+			is_owned_by = SOV
+			state = 78
+		}
+		transfer_state_to = AUS
+	}
+
 	### Ukraine is released as an Austrian puppet
 	every_state = {
 		limit = {
@@ -1281,6 +1289,42 @@ AUS_russian_peace = {
 		AUS = {
 			puppet = {
 				target = UKR
+				end_wars = no
+			}
+		}
+	}
+
+	every_state = {
+		limit = {
+			is_owned_by = SOV
+			is_core_of = POL
+		}
+		remove_dynamic_modifier = { modifier = AUS_ukrainian_unrest }
+		transfer_state_to = POL
+	}
+	if = {
+		limit = { POL = { exists = yes } }
+		AUS = {
+			puppet = {
+				target = POL
+				end_wars = no
+			}
+		}
+	}
+
+	every_state = {
+		limit = {
+			is_owned_by = SOV
+			is_core_of = BLR
+		}
+		remove_dynamic_modifier = { modifier = AUS_ukrainian_unrest }
+		transfer_state_to = BLR
+	}
+	if = {
+		limit = { BLR = { exists = yes } }
+		AUS = {
+			puppet = {
+				target = BLR
 				end_wars = no
 			}
 		}

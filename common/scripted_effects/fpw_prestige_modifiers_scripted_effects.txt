@@ -294,14 +294,14 @@ give_prestige_modifiers = {
 			NOT = {
 				ITA = {		
 					has_dynamic_modifier = {
-						modifier = fpw_ITA_legacy_of_1861
+						modifier = fpw_ITA_the_spirit_of_Garibaldi
 					}
 				}
 			}
 		}
 		ITA = {
 			add_dynamic_modifier = { 
-				modifier = fpw_ITA_legacy_of_1861 
+				modifier = fpw_ITA_the_spirit_of_Garibaldi 
 			}
 		}
 	}
@@ -555,7 +555,7 @@ apply_prestige_modifier_effetcs = {
 			limit = {
 				THIS = {		
 					has_dynamic_modifier = {
-						modifier = fpw_ITA_legacy_of_1861
+						modifier = fpw_ITA_the_spirit_of_Garibaldi
 					}
 				}
 			}

@@ -199,7 +199,7 @@ ideas = {
 		AUS_italy_secured = {
 			#picture = AUS_empire_restored
 			modifier = {
-				stability_factor = 0.15
+				stability_factor = 0.05
 				political_power_factor = 0.20
 				army_morale_factor = 0.10
 				### maybe some prestige thing
@@ -211,15 +211,6 @@ ideas = {
 			modifier = {
 				winter_attrition_factor = -0.25
 				acclimatization_cold_climate_gain_factor = 0.5
-            }
-		}
-
-		AUS_heir_to_the_porte = {
-			#picture = AUS_empire_restored
-			modifier = {
-				stability_factor = 0.10
-				political_power_factor = 0.15
-				war_support_factor = 0.05
             }
 		}
 
@@ -254,6 +245,57 @@ ideas = {
 				}
 			}
 		}
+		AUS_landstrum_law_idea = {
+			picture = generic_neglected_military
+			modifier = {
+				conscription = 0.015
+            }
+		}
+
+		AUS_landwehr_cavalry_squadrons_idea = {
+			picture = HABSBURG_cavalry
+			modifier = {
+				cavalry_defence_factor = 0.10
+				cavalry_attack_factor = 0.05
+				modifier_army_sub_unit_cavalry_speed_factor = 0.05
+				recon_factor = 0.10
+            }
+		}
+		AUS_unified_conscription = {
+			picture = eng_imperial_conscription
+			modifier = {
+				conscription = 0.025
+            }
+		}
+		AUS_alberchts_reforms = {
+			picture = eng_imperial_conscription
+			modifier = {
+				artillery_equipment = {
+					build_cost_ic = -0.10
+					soft_attack = 0.10
+					instant = yes
+				}
+				conscription = -0.01
+				industrial_capacity_factory = 0.10
+            }
+			
+		}
+		AUS_kuhns_reforms = {
+			picture = eng_imperial_conscription
+			modifier = {
+				research_speed_factor = 0.10
+				conscription = 0.005
+				army_defence_factor = 0.0025
+            }
+		}
+		AUS_influence_over_the_cabinet = {
+			picture = eng_imperial_conscription
+			modifier = {
+				max_planning_factor = 0.10
+				planning_speed = 0.25
+				command_power_gain_mult = 0.10
+            }
+		}
 	}
 
 	hidden_ideas = {
@@ -262,7 +304,7 @@ ideas = {
 			#picture = HUN_hungarian_monarchy
 			modifier = {
 				political_power_factor = 0.25
-				stability_factor = 0.25
+				stability_factor = -0.05
 				war_support_factor = 0.25
             }
 		}
@@ -301,10 +343,11 @@ ideas = {
 		AUS_czech_germanified = {
 			#picture = CZE_skoda_works
 			modifier = {
-				consumer_goods_factor = -0.30
-				industrial_capacity_factory = 0.25
-				industrial_capacity_dockyard = 0.20
-				production_speed_buildings_factor = 0.20
+				stability_factor = -0.05
+				consumer_goods_factor = -0.25
+				industrial_capacity_factory = 0.15
+				industrial_capacity_dockyard = 0.15
+				production_speed_buildings_factor = 0.10
             }
 		}
 		AUS_czech_loyal = {
@@ -343,9 +386,9 @@ ideas = {
 		AUS_galicia_germanified = {
 			#picture = POL_looming_peasants_strike
 			modifier = {
-				stability_factor = 0.20
+				stability_factor = -0.05
 				consumer_goods_factor = -0.20
-				production_speed_buildings_factor = 0.25
+				production_speed_buildings_factor = 0.20
             }
 		}
 		AUS_galicia_loyal = {
@@ -383,6 +426,7 @@ ideas = {
 		AUS_illyria_germanified = {
 			#picture = ROM_balkans_dominance
 			modifier = {
+				stability_factor = -0.10
 				war_support_factor = 0.20
 				resistance_target = -0.30
 				compliance_growth = 0.30
@@ -423,9 +467,10 @@ ideas = {
 		AUS_balkans_germanified = {
 			#picture = ROM_balkans_dominance
 			modifier = {
+				stability_factor = -0.10
 				political_power_factor = 0.20
         		recruitable_population_factor = 0.20
-        		compliance_growth = 0.25
+        		compliance_growth = 0.10
         		production_speed_buildings_factor = 0.20
             }
 		}
@@ -434,7 +479,7 @@ ideas = {
 			modifier = {
 				political_power_factor = 0.10
         		recruitable_population_factor = 0.10
-        		compliance_growth = 0.15
+        		compliance_growth = 0.5
         		production_speed_buildings_factor = 0.10
             }
 		}
@@ -442,7 +487,6 @@ ideas = {
 			#picture = ROM_balkans_dominance
 			modifier = {
 				political_power_factor = 0.05
-        		compliance_growth = 0.025
         		production_speed_buildings_factor = 0.0025
             }
 		}

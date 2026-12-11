@@ -73,7 +73,7 @@ country_event = {
 
 		ITA = {
 			activate_mission = conquer_venice
-			complete_national_focus = ITA_the_war_with_austria
+			set_country_flag = ITA_third_war_committed
 		}
 	}
 }
@@ -920,6 +920,8 @@ country_event = {
 		
 		add_stability = 0.01
 		add_political_power = 10
+		set_country_flag = ITA_venetia_secured
+		set_country_flag = ITA_won_1866_war
 		
 		AUS = {
 			set_cosmetic_tag = AUS_austrian_empire
@@ -1141,7 +1143,371 @@ country_event = {
 		}
 		
 		custom_effect_tooltip = generic_skip_one_line_tt
+		set_country_flag = ITA_alfonso_resigned
+	}
+}
+# Austro-Prussian war aftermath flavour (called from austro_prussian_fpw.4/5)
+country_event = {
+	id = italy_fpw.26
+	title = italy_fpw.26.t
+	desc = italy_fpw.26.d
+	picture = GFX_report_event_generic_handshake
 
-		complete_national_focus = ITA_resignation_of_alfonso
+	is_triggered_only = yes
+
+	option = {
+		name = italy_fpw.26.a
+		add_political_power = 25
+	}
+}
+
+# Mentana crisis flavour
+country_event = {
+	id = italy_fpw.27
+	title = italy_fpw.27.t
+	desc = italy_fpw.27.d
+	picture = GFX_report_event_generic_rally
+
+	is_triggered_only = yes
+
+	option = {
+		name = italy_fpw.27.a
+		add_stability = -0.05
+		add_war_support = 0.05
+		set_country_flag = ITA_mentana_crisis
+	}
+}
+
+# Rome secured acknowledgement (for focus/event contract)
+country_event = {
+	id = italy_fpw.28
+	title = italy_fpw.28.t
+	desc = italy_fpw.28.d
+	picture = GFX_report_event_generic_city
+
+	is_triggered_only = yes
+
+	option = {
+		name = italy_fpw.28.a
+		set_country_flag = ITA_rome_secured
+		add_stability = 0.05
+		add_political_power = 50
+	}
+}
+
+# Historical annexation of Rome / Papal States (1870)
+# Independent of the focus tree; focuses only recognise the outcome.
+country_event = {
+	id = italy_fpw.29
+	title = italy_fpw.29.t
+	desc = italy_fpw.29.d
+	picture = GFX_report_event_generic_city
+
+	fire_only_once = yes
+
+	trigger = {
+		tag = ITA
+		date > 1870.9.20
+		country_exists = PAP
+		NOT = { owns_state = 2 }
+		OR = {
+			has_global_flag = fpw_franco_prussian_war_flag
+			date > 1870.10.1
+		}
+	}
+
+	mean_time_to_happen = {
+		days = 3
+	}
+
+	option = {
+		name = italy_fpw.29.a
+		annex_country = {
+			target = PAP
+			transfer_troops = no
+		}
+		every_owned_state = {
+			limit = { is_core_of = PAP }
+			add_core_of = ITA
+		}
+		set_country_flag = ITA_rome_secured
+		add_stability = 0.05
+		add_political_power = 50
+		add_war_support = 0.05
+	}
+}
+
+# Venetian diplomacy - France acknowledges Italian approach
+country_event = {
+	id = italy_fpw.30
+	title = italy_fpw.30.t
+	desc = italy_fpw.30.d
+	picture = GFX_report_event_generic_handshake
+	is_triggered_only = yes
+	option = {
+		name = italy_fpw.30.a
+		add_political_power = 10
+	}
+}
+
+# Venetian diplomacy - Austria notes Italian overtures
+country_event = {
+	id = italy_fpw.31
+	title = italy_fpw.31.t
+	desc = italy_fpw.31.d
+	picture = GFX_report_event_generic_handshake
+	is_triggered_only = yes
+	option = {
+		name = italy_fpw.31.a
+		add_political_power = -5
+	}
+}
+
+# French mediation request
+country_event = {
+	id = italy_fpw.32
+	title = italy_fpw.32.t
+	desc = italy_fpw.32.d
+	picture = GFX_report_event_generic_handshake
+	is_triggered_only = yes
+	option = {
+		name = italy_fpw.32.a
+		ai_chance = { base = 70 }
+		AUS = {
+			country_event = { id = italy_fpw.33 days = 5 }
+		}
+		ITA = {
+			add_to_variable = { ITA_venetian_leverage = 10 }
+			country_event = { id = italy_fpw.36 days = 1 }
+		}
+	}
+	option = {
+		name = italy_fpw.32.b
+		ai_chance = { base = 30 }
+		ITA = {
+			country_event = { id = italy_fpw.37 days = 1 }
+		}
+	}
+}
+
+# Austrian response to Venetia settlement / French pressure
+country_event = {
+	id = italy_fpw.33
+	title = italy_fpw.33.t
+	desc = italy_fpw.33.d
+	picture = GFX_report_event_generic_handshake
+	is_triggered_only = yes
+	option = {
+		name = italy_fpw.33.a
+		ai_chance = {
+			base = 40
+			modifier = {
+				factor = 2
+				ITA = { check_variable = { ITA_venetian_leverage > 74 } }
+			}
+			modifier = {
+				factor = 1.5
+				has_war_with = PRS
+			}
+			modifier = {
+				factor = 0.4
+				NOT = { has_war = yes }
+				ITA = { check_variable = { ITA_venetian_leverage < 50 } }
+			}
+		}
+		ITA = {
+			transfer_state = 160
+			if = {
+				limit = { check_variable = { ITA_venetian_leverage > 79 } }
+				if = {
+					limit = { AUS = { owns_state = 850 } }
+					transfer_state = 850
+				}
+			}
+			add_state_core = 160
+			set_country_flag = ITA_diplomatic_venetia
+			set_country_flag = ITA_venetia_secured
+			country_event = { id = italy_fpw.38 days = 1 }
+		}
+	}
+	option = {
+		name = italy_fpw.33.b
+		ai_chance = {
+			base = 60
+			modifier = {
+				factor = 0.5
+				ITA = { check_variable = { ITA_venetian_leverage > 74 } }
+			}
+			modifier = {
+				factor = 0.3
+				has_war_with = PRS
+			}
+		}
+		ITA = {
+			country_event = { id = italy_fpw.39 days = 1 }
+		}
+	}
+}
+
+# Papal reaction to early guarantees
+country_event = {
+	id = italy_fpw.34
+	title = italy_fpw.34.t
+	desc = italy_fpw.34.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = {
+		name = italy_fpw.34.a
+		ai_chance = { base = 80 }
+		add_political_power = 15
+	}
+	option = {
+		name = italy_fpw.34.b
+		ai_chance = { base = 20 }
+		ITA = {
+			add_to_variable = { ITA_roman_leverage = -5 }
+		}
+	}
+}
+
+# France pressed on Roman garrison
+country_event = {
+	id = italy_fpw.35
+	title = italy_fpw.35.t
+	desc = italy_fpw.35.d
+	picture = GFX_report_event_generic_military_talks
+	is_triggered_only = yes
+	option = {
+		name = italy_fpw.35.a
+		ai_chance = {
+			base = 55
+			modifier = {
+				factor = 2
+				has_global_flag = fpw_franco_prussian_war_flag
+			}
+		}
+		ITA = {
+			add_to_variable = { ITA_roman_leverage = 15 }
+			set_country_flag = ITA_french_garrison_withdrawing
+			country_event = { id = italy_fpw.40 days = 1 }
+		}
+	}
+	option = {
+		name = italy_fpw.35.b
+		ai_chance = { base = 45 }
+		ITA = {
+			country_event = { id = italy_fpw.41 days = 1 }
+		}
+	}
+}
+
+# France agrees to mediate
+country_event = {
+	id = italy_fpw.36
+	title = italy_fpw.36.t
+	desc = italy_fpw.36.d
+	picture = GFX_report_event_generic_handshake
+	is_triggered_only = yes
+	option = {
+		name = italy_fpw.36.a
+		custom_effect_tooltip = ITA_venetian_leverage_gain_tt
+	}
+}
+
+# France refuses mediation
+country_event = {
+	id = italy_fpw.37
+	title = italy_fpw.37.t
+	desc = italy_fpw.37.d
+	picture = GFX_report_event_generic_sign_treaty2
+	is_triggered_only = yes
+	option = {
+		name = italy_fpw.37.a
+		add_political_power = -25
+		add_to_variable = { ITA_venetian_leverage = -5 }
+	}
+}
+
+# Diplomatic Venetia success
+country_event = {
+	id = italy_fpw.38
+	title = italy_fpw.38.t
+	desc = italy_fpw.38.d
+	picture = GFX_report_event_generic_city
+	is_triggered_only = yes
+	option = {
+		name = italy_fpw.38.a
+		add_stability = 0.05
+		add_political_power = 50
+		add_war_support = -0.05
+	}
+}
+
+# Austria rejects settlement
+country_event = {
+	id = italy_fpw.39
+	title = italy_fpw.39.t
+	desc = italy_fpw.39.d
+	picture = GFX_report_event_generic_sign_treaty2
+	is_triggered_only = yes
+	option = {
+		name = italy_fpw.39.a
+		add_political_power = -30
+		add_war_support = 0.05
+		add_to_variable = { ITA_venetian_leverage = -10 }
+		custom_effect_tooltip = ITA_diplomacy_failed_war_hint_tt
+	}
+}
+
+# French garrison withdrawing
+country_event = {
+	id = italy_fpw.40
+	title = italy_fpw.40.t
+	desc = italy_fpw.40.d
+	picture = GFX_report_event_generic_military_talks
+	is_triggered_only = yes
+	option = {
+		name = italy_fpw.40.a
+		add_political_power = 40
+		custom_effect_tooltip = ITA_roman_leverage_gain_tt
+	}
+}
+
+# France keeps garrison
+country_event = {
+	id = italy_fpw.41
+	title = italy_fpw.41.t
+	desc = italy_fpw.41.d
+	picture = GFX_report_event_generic_sign_treaty2
+	is_triggered_only = yes
+	option = {
+		name = italy_fpw.41.a
+		add_political_power = -20
+		add_to_variable = { ITA_roman_leverage = -5 }
+	}
+}
+
+country_event = {
+	id = italy_fpw.42
+	title = italy_fpw.42.t
+	desc = italy_fpw.42.d
+	picture = GFX_report_event_generic_sign_treaty1
+	is_triggered_only = yes
+	option = {
+		name = italy_fpw.42.a
+		custom_effect_tooltip = ITA_veneto_handover_pending_tt
+	}
+}
+
+country_event = {
+	id = italy_fpw.43
+	title = italy_fpw.43.t
+	desc = italy_fpw.43.d
+	picture = GFX_report_event_generic_peaceful_annexation
+	is_triggered_only = yes
+	option = {
+		name = italy_fpw.43.a
+		add_political_power = 50
+		add_stability = 0.05
 	}
 }

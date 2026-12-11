@@ -20,9 +20,9 @@ fpw_ITA_disorganised_army = {
 	breakthrough_factor = ITA_breakthrough_factor
 }
 
-fpw_ITA_legacy_of_1861 = {
+fpw_ITA_the_spirit_of_Garibaldi = {
 	enable = { always = yes }
-	icon = GFX_idea
+	icon = GFX_idea_ITA_the_spirit_of_Garibaldi
 
 	custom_modifier_tooltip = prestige_modifier_cultural_heritage
 }

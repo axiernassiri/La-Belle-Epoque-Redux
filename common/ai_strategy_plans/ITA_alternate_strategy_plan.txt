@@ -1,5 +1,51 @@
-ITA_habsburg = {
-	name = "Italian alternate habsburg plan"
+ITA_diplomatic_venetia = {
+	name = "Italian diplomatic Venetia plan"
+	desc = ""
+
+	allowed = {
+		original_tag = ITA
+	}
+	enable = {
+		OR = {
+			has_game_rule = {
+				rule = ITA_ai_behavior
+				option = DEMOCRATIC
+			}
+			has_completed_focus = ITA_diplomatic_road_to_venetia
+		}
+	}
+	abort = {
+		has_completed_focus = ITA_national_mobilisation
+	}
+
+	ai_national_focuses = {
+		ITA_a_kingdom_to_consolidate
+		ITA_alliance_with_prussia
+		ITA_diplomatic_road_to_venetia
+		ITA_court_the_powers
+		ITA_a_diplomatic_settlement
+		ITA_peace_of_vienna
+		ITA_venetian_plebiscite
+		ITA_integrate_new_provinces
+		ITA_negotiate_the_roman_question
+		ITA_roman_diplomatic_patience
+		ITA_franco_prussian_war_opportunity
+		ITA_end_of_french_protection
+		ITA_completion_of_national_unity
+	}
+
+	focus_factors = {
+		ITA_national_mobilisation = 0
+		ITA_the_roman_question = 0
+	}
+
+	weight = {
+		factor = 1.0
+	}
+}
+
+ITA_investment_path = {
+	name = "Italian investment and maritime plan"
 	desc = ""
 
 	allowed = {
@@ -11,31 +57,31 @@ ITA_habsburg = {
 				rule = ITA_ai_behavior
 				option = HABSBURG
 			}
-			has_completed_focus = ITA_w
+			has_completed_focus = ITA_path_investment
 		}
 	}
 	abort = {
-		has_completed_focus = ITA_l
+		has_completed_focus = ITA_path_austerity
 	}
 
 	ai_national_focuses = {
-		ITA_start
-		ITA_venice_for_support
-		ITA_formalise_habsburg_alliance
-		ITA_w
-		ITA_seek_allies
-		ITA_ally_germany
-		ITA_expansionism
-		ITA_franco_prussian_war
-		ITA_take_the_capital
-		ITA_claim_the_french_coast
-		ITA_colonial_empire
-		ITA_establish_the_african_colonies
-		ITA_establish_italian_east_asia
-		ITA_conquer_dai_nam
-		ITA_claim_french_colonies
-		ITA_attack_ethiopia
-		ITA_proclaim_empire
+		ITA_a_kingdom_to_consolidate
+		ITA_alliance_with_prussia
+		ITA_national_mobilisation
+		ITA_third_war_of_independence
+		ITA_lessons_of_custoza_and_lissa
+		ITA_peace_of_vienna
+		ITA_integrate_new_provinces
+		ITA_unify_national_market
+		ITA_expand_railway_network
+		ITA_lessons_of_lissa
+		ITA_reorganise_regia_marina
+		ITA_arsenal_of_la_spezia
+		ITA_path_investment
+		ITA_maritime_influence_priority
+		ITA_accelerate_public_works
+		ITA_industrial_credit_expansion
+		ITA_italys_maritime_ambitions
 	}
 
 	research = {
@@ -49,8 +95,6 @@ ITA_habsburg = {
 		
 	}
 
-	# Keep small, as it is used as a factor for some things (such as research needs)
-	# Recommended around 1.0. Useful for relation between plans
 	weight = {
 		factor = 1.0
 		modifier = {
@@ -76,7 +120,7 @@ ITA_democratic = {
 				rule = ITA_ai_behavior
 				option = DEMOCRATIC
 			}
-			has_completed_focus = ITA_l
+			has_completed_focus = ITA_democratic_opposition
 		}
 	}
 	abort = {
@@ -84,27 +128,18 @@ ITA_democratic = {
 	}
 
 	ai_national_focuses = {
-		ITA_start
-		ITA_ally_prussia
-		ITA_prussian_military_cooperation
-		ITA_the_war_with_austria	
-		ITA_venice_offensive
-		ITA_l
-		ITA_proclaim_empire
-		ITA_presidential_election
-		ITA_ban_monarchism
-		ITA_bastion_of_democracy
-		ITA_navy
-		ITA_borrow_ideas_from_uk
-		ITA_artillery_focus
-		ITA_cavalry_focus
-		ITA_rifle_focus
-		ITA_doctrine_effort
-		ITA_special_forces
-		ITA_united_against_prussia
-		ITA_mto
-		ITA_destroy_french_empire
-
+		ITA_a_kingdom_to_consolidate
+		ITA_alliance_with_prussia
+		ITA_third_war_of_independence
+		ITA_lessons_of_custoza_and_lissa
+		ITA_the_roman_question
+		ITA_crisis_of_mentana
+		ITA_ministerial_crisis_1867
+		ITA_democratic_opposition
+		ITA_garibaldian_movement
+		ITA_a_new_italy
+		ITA_reform_the_royal_army
+		ITA_lessons_of_lissa
 	}
 
 	research = {
@@ -118,8 +153,6 @@ ITA_democratic = {
 		
 	}
 
-	# Keep small, as it is used as a factor for some things (such as research needs)
-	# Recommended around 1.0. Useful for relation between plans
 	weight = {
 		factor = 1.0
 		modifier = {
@@ -132,8 +165,8 @@ ITA_democratic = {
 	}
 }
 
-ITA_roman = {
-	name = "Italian alternate roman plan"
+ITA_autonomist = {
+	name = "Italian autonomist plan"
 	desc = ""
 
 	allowed = {
@@ -145,33 +178,24 @@ ITA_roman = {
 				rule = ITA_ai_behavior
 				option = ROMAN
 			}
-			has_completed_focus = ITA_w
+			has_completed_focus = ITA_autonomist_path
 		}
 	}
 	abort = {
-		
+		has_completed_focus = ITA_strengthen_prefectures
 	}
 
 	ai_national_focuses = {
-		ITA_start
-		ITA_ally_prussia
-		ITA_prussian_military_cooperation
-		ITA_the_war_with_austria	
-		ITA_venice_offensive
-		ITA_w
-		ITA_expansionism
-		ITA_focus_on_the_mediterranean
-		ITA_take_the_capital
-		ITA_betray_the_habsburgs
-		ITA_plotting_against_the_ottomans
-		ITA_roman_ambition
-		ITA_push_to_the_danube
-		ITA_attack_istanbul
-		ITA_conquer_turkey_and_levant
-		ITA_take_care_of_iberia
-		ITA_revive_the_empire
-		ITA_finish_egypt
-		ITA_finish_morocco
+		ITA_a_kingdom_to_consolidate
+		ITA_consolidate_constitutional_monarchy
+		ITA_destra_storica
+		ITA_autonomist_path
+		ITA_reform_of_the_provinces
+		ITA_unify_national_market
+		ITA_expand_railway_network
+		ITA_mezzogiorno_infrastructure
+		ITA_alliance_with_prussia
+		ITA_third_war_of_independence
 	}
 
 	research = {
@@ -185,8 +209,6 @@ ITA_roman = {
 		
 	}
 
-	# Keep small, as it is used as a factor for some things (such as research needs)
-	# Recommended around 1.0. Useful for relation between plans
 	weight = {
 		factor = 1.0
 		modifier = {

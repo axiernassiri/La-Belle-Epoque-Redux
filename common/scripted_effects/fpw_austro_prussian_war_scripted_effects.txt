@@ -451,13 +451,7 @@ austrian_surrender = {
 				transfer_state_to = FRA
 				remove_core_of = AUS
 			}
-			FRA = {
-				country_event = {
-					id = fpw_austria.21
-					days = 50
-				}
-			}
-
+			ITA_handle_veneto_french_cession = yes
 		}
 	}
 	SOV = {
@@ -782,4 +776,97 @@ austrian_surrender_3 = {
 		add_ideas = fpw_disorganised_industry
 	}
 	set_global_flag = fpw_won_prusso_austrian_war
+}
+
+# if the war ends before 4/11/1866 veneto goes to france, otherwise, italy
+# if the war ends before 4/11/1866, starts a countdown for france to transfer it to italy
+ITA_handle_veneto_french_cession = {
+	if = {
+		limit = {
+			date < 1866.11.4
+		}
+		ITA = {
+			set_country_flag = ITA_awaiting_veneto_handover
+			activate_mission = ITA_veneto_french_handover
+			ITA_set_veneto_handover_timeout = yes
+			country_event = italy_fpw.42
+		}
+	}
+	else = {
+		ITA_complete_veneto_french_cession = yes
+	}
+}
+
+ITA_set_veneto_handover_timeout = {
+	if = {
+		limit = { date < 1866.6.16 }
+		add_days_mission_timeout = { mission = ITA_veneto_french_handover days = 140 }
+	}
+	else_if = {
+		limit = { date < 1866.7.1 }
+		add_days_mission_timeout = { mission = ITA_veneto_french_handover days = 125 }
+	}
+	else_if = {
+		limit = { date < 1866.7.16 }
+		add_days_mission_timeout = { mission = ITA_veneto_french_handover days = 110 }
+	}
+	else_if = {
+		limit = { date < 1866.8.1 }
+		add_days_mission_timeout = { mission = ITA_veneto_french_handover days = 95 }
+	}
+	else_if = {
+		limit = { date < 1866.8.16 }
+		add_days_mission_timeout = { mission = ITA_veneto_french_handover days = 80 }
+	}
+	else_if = {
+		limit = { date < 1866.9.1 }
+		add_days_mission_timeout = { mission = ITA_veneto_french_handover days = 65 }
+	}
+	else_if = {
+		limit = { date < 1866.9.16 }
+		add_days_mission_timeout = { mission = ITA_veneto_french_handover days = 49 }
+	}
+	else_if = {
+		limit = { date < 1866.10.1 }
+		add_days_mission_timeout = { mission = ITA_veneto_french_handover days = 34 }
+	}
+	else_if = {
+		limit = { date < 1866.10.16 }
+		add_days_mission_timeout = { mission = ITA_veneto_french_handover days = 19 }
+	}
+	else_if = {
+		limit = { date < 1866.11.1 }
+		add_days_mission_timeout = { mission = ITA_veneto_french_handover days = 3 }
+	}
+	else_if = {
+		limit = { date < 1866.11.4 }
+		add_days_mission_timeout = { mission = ITA_veneto_french_handover days = 0 }
+	}
+}
+
+ITA_complete_veneto_french_cession = {
+	if = {
+		limit = {
+			160 = { is_owned_by = FRA }
+		}
+		ITA = {
+			transfer_state = 160
+		}
+	}
+	else_if = {
+		limit = {
+			160 = { is_owned_by = AUS }
+		}
+		ITA = {
+			transfer_state = 160
+		}
+	}
+	ITA = {
+		set_country_flag = ITA_venetia_secured
+		clr_country_flag = ITA_awaiting_veneto_handover
+		country_event = italy_fpw.43
+	}
+	FRA = {
+		country_event = fpw_austria.21
+	}
 }
