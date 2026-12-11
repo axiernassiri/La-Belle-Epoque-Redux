@@ -12,15 +12,28 @@
  fpw_TUR_discredit_abdulaziz_desc:0 "The campaign against the Sultan is steadily increasing support for the liberal movement."
  fpw_TUR_socialism_on_the_rise:0 "Socialism on the Rise"
  fpw_TUR_socialism_on_the_rise_desc:0 ""
+ fpw_TUR_girit_nizamnamesi:0 "Girit Nizamnâmesi"
+ fpw_TUR_girit_nizamnamesi_desc:0 ""
+ fpw_TUR_obtain_funds_from_ummah:0 "Obtain Funds from the Ummah"
+ fpw_TUR_obtain_funds_from_ummah_desc:0 ""
+###country flags
+ TUR_crete_is_lost:0 "Crete is lost!  "
+
+
+
  ### events
+ ottoman_fpw.1.t: "The Cretian Revolt"
+ ottoman_fpw.1.d: "Crete has been a a part of the empire for centuries. Ever since we seized the island from Venice, the Greek-majority population has been relatively docile and compliant. With the uncontrollable rise of nationalism accross Europe, the push for Enosis with Greece has reached a climax and has resulted in the loss of most of the island to Greek rebels."
+ fpw_ottoman.1.a: "Send in the Troops!"
  ottoman_fpw.4.t: "Select a new candidate for the Throne"
  ottoman_fpw.4.d: "Abdulaziz's authoritarian stance has been a burden on the state for far too long. The backward system of an absolute monarchy has been outdated in Europe for many a decade. After the successful coup, we must carefully select a ruler that will abide by our constitutionalist reforms."
  fpw_ottoman.4.a: "Sehzade Mehmed"
  fpw_ottoman.4.b: "Sehzade Murad"
  ottoman_fpw.5.t: "Sehzade Yusuf Izzeddin leaves for France"
  ottoman_fpw.5.d: "Sehzade Yusuf Izzeddin has departed from Constantinople to France for exile. This is to ensure that his unwavering conservative ideology will not interfere with our wider plans."
-
-
+ ottoman_fpw.6.t: "Crete is lost!"
+ ottoman_fpw.6.d: "The Great Powers have once again stepped in to our domestic affairs. Warships from Britian, France and Russia have encircled Crete while they deliberate on the future of the island. They have collectively agreed that Crete will be handed over to the Kingdom of Greece as a result of our weakness and the success of local Greek coordination on the island."
+ fpw_ottoman.6.a: "There is nothing we can do..."
 
 
 

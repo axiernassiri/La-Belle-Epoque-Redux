@@ -15,6 +15,7 @@ ideologies = {
 			}
 
 			ultra_conservatism = {
+				color = { 24 71 29 }
 			}
 
 			conservative_semi_constitutional_monarchism = {
@@ -30,6 +31,7 @@ ideologies = {
 				can_be_randomly_selected = no
 				color = { 0 0 139 }
 			}
+
 		}
 
 		dynamic_faction_names = {
@@ -277,9 +279,6 @@ ideologies = {
 			}
 			orleanist = {
 				color = { 131 85 145 }
-				can_be_randomly_selected = no
-			}
-			legitimists = {
 				can_be_randomly_selected = no
 			}
 			jap_tokugawa = {

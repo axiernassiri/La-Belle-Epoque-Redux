@@ -21,7 +21,7 @@ fpw_tanzimat_era = {
 
 
 		icon = mission_icon
-		cost = 50
+		cost = 100
 		complete_effect = {
 			random_owned_state = {
 				limit = {
@@ -607,4 +607,23 @@ fpw_TUR_restoring_legitimacy = {
 		}
 	}
 }
-
+fpw_the_cretian_revolt = {
+	fpw_foriegn_intervention = {
+		icon = GFX_decision_eng_propaganda_campaigns
+		days_mission_timeout = 90
+		selectable_mission = no
+		fire_only_once = yes
+		activation = {
+			has_completed_focus = TUR_cretian_revolt
+		}
+		available = {
+			always = no
+		}
+		cancel_trigger = {
+			has_completed_focus = TUR_prevent_foreign_intervention
+		}
+		timeout_effect = {
+			country_event = fpw_ottoman.6
+		}
+	}
+}
