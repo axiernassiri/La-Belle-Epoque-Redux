@@ -13,12 +13,16 @@ on_actions = {
 				}
 				AUS_ottoman_dissolution_peace = yes
 			}
+		}
+	}
+	on_daily_AUS = {
+		effect = {
 			if = {
 				limit = {
-					ROOT = { original_tag = SOV }
 					AUS = {
 						has_country_flag = AUS_russian_war
 						has_war_with = SOV
+						controls_province = 6380 ### Moscow
 					}
 				}
 				AUS_russian_peace = yes

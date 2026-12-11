@@ -26,7 +26,9 @@ AUS_arsenal_wien_organization = {
 		original_tag = AUS
 	}
 	available = {
-		controls_state = 4
+		FROM = {
+			controls_state = 4
+		}
 	}
 
 	equipment_type = {
@@ -190,8 +192,10 @@ AUS_skoda_organization = {
 		original_tag = AUS
 	}
 	available = {
-		controls_state = 9
-		has_completed_focus = AUS_bohemian_industrialization
+		FROM = {
+			controls_state = 9
+			has_completed_focus = AUS_bohemian_industrialization
+		}
 	}
 
 	equipment_type = {
@@ -359,7 +363,9 @@ AUS_oewg_organization = {
 		original_tag = AUS
 	}
 	available = {
-		controls_state = 152
+		FROM = {
+			controls_state = 152
+		}
 	}
 
 	equipment_type = { fpw_infantry_equipment }
@@ -537,8 +543,10 @@ AUS_georg_roth_organization = {
 		original_tag = AUS
 	}
 	available = {
-		controls_state = 4
-		has_completed_focus = AUS_wanzel_and_holeb_rifle
+		FROM = {
+			controls_state = 4
+			has_completed_focus = AUS_wanzel_and_holeb_rifle
+		}
 	}
 
 	equipment_type = { fpw_infantry_equipment }
@@ -655,8 +663,10 @@ AUS_lohner_organization = {
 		original_tag = AUS
 	}
 	available = {
-		controls_state = 4
-		has_completed_focus = AUS_mobilization_protocal
+		FROM = {
+			controls_state = 4
+			has_completed_focus = AUS_mobilization_protocal
+		}
 	}
 
 	equipment_type = { fpw_supply_wagon_equipment }
@@ -803,8 +813,10 @@ AUS_mezohegyes_organization = {
 		original_tag = AUS
 	}
 	available = {
-		controls_state = 43
-		has_completed_focus = AUS_cavalry_research
+		FROM = {
+			controls_state = 43
+			has_completed_focus = AUS_cavalry_research
+		}
 	}
 
 	equipment_type = { fpw_cavalry_equipment }
@@ -941,7 +953,9 @@ AUS_stt_organization = {
 		original_tag = AUS
 	}
 	available = {
-		controls_state = 736
+		FROM = {
+			controls_state = 736
+		}
 	}
 
 	equipment_type = {
@@ -1103,8 +1117,10 @@ AUS_whitehead_organization = {
 		original_tag = AUS
 	}
 	available = {
-		controls_state = 736
-		has_completed_focus = AUS_utilize_our_navy
+		FROM = {
+			controls_state = 736
+			has_completed_focus = AUS_utilize_our_navy
+		}
 	}
 
 	equipment_type = {
@@ -1266,7 +1282,9 @@ AUS_seearsenal_pola_organization = {
 		original_tag = AUS
 	}
 	available = {
-		controls_state = 852
+		FROM = {
+			controls_state = 852
+		}
 	}
 
 	equipment_type = {
