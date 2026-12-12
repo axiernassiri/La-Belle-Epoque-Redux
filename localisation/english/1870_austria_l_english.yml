@@ -882,6 +882,22 @@
  AUS_russian_peace_tt: "The war with Russia is over."
  AUS_ten_year_settlement_tt: "Unlocks custom settlement decisions"
 
+   #trigger tooltips (Germanification)
+ AUS_all_illyria_cored_tt: "Every §YIllyrian§! state we own is an §YAustrian core§!."
+ AUS_all_hungary_cored_tt: "Every §YHungarian§! state we own is an §YAustrian core§!."
+ AUS_all_balkans_cored_tt: "Every §YBalkan§! state (Serbian, Bulgarian, Croatian, Bosnian, Greek, Albanian and Romanian cores) is an §YAustrian core§!."
+
+   #modifier tooltips
+ aus_ethnicities_question_tt: "This spirit will be removed when the matter of ethnicities is resolved."
+
+   #Italian war capture focus triggers
+ AUS_capture_of_genoa_trigger_tt: "Completes automatically when we §Ycontrol Genova§! during the war with [ITA.GetNameDef]."
+ AUS_capture_of_naples_trigger_tt: "Completes automatically when we §Ycontrol Napoli§! during the war with [ITA.GetNameDef]."
+ AUS_capture_of_sardinia_trigger_tt: "Completes automatically when we §Ycontrol Cagliari§! during the war with [ITA.GetNameDef]."
+ AUS_capture_of_sicily_trigger_tt: "Completes automatically when we §Ycontrol Palermo§! during the war with [ITA.GetNameDef]."
+ AUS_capture_of_florence_trigger_tt: "Completes automatically when we §Ycontrol Firenze§! during the war with [ITA.GetNameDef]."
+
+
 #Characters
  AUS_von_beust: "Friedrich von Beust"
  AUS_anselm_rothschild: "Anselm von Rothschild"
@@ -963,21 +979,6 @@
  AUS_balkans_attitude_hostile_tt: "§YHostile Balkans§! \nPolitical Power Gain: §R-10%§! \nRecruitable Population Factor: §R-10%§! \nCompliance Growth Speed: §R-15%§! \nConstruction Speed: §R-10%§!"
  AUS_balkans_attitude_irrelevant_tt: "§YIrrelevant Balkans§!"
  
-#trigger tooltips (Germanification)
- AUS_all_illyria_cored_tt: "Every §YIllyrian§! state we own is an §YAustrian core§!."
- AUS_all_hungary_cored_tt: "Every §YHungarian§! state we own is an §YAustrian core§!."
- AUS_all_balkans_cored_tt: "Every §YBalkan§! state (Serbian, Bulgarian, Croatian, Bosnian, Greek, Albanian and Romanian cores) is an §YAustrian core§!."
-
-#modifier tooltips
- aus_ethnicities_question_tt: "This spirit will be removed when the matter of ethnicities is resolved."
-
-#Italian war capture focus triggers
- AUS_capture_of_genoa_trigger_tt: "Completes automatically when we §Ycontrol Genova§! during the war with [ITA.GetNameDef]."
- AUS_capture_of_naples_trigger_tt: "Completes automatically when we §Ycontrol Napoli§! during the war with [ITA.GetNameDef]."
- AUS_capture_of_sardinia_trigger_tt: "Completes automatically when we §Ycontrol Cagliari§! during the war with [ITA.GetNameDef]."
- AUS_capture_of_sicily_trigger_tt: "Completes automatically when we §Ycontrol Palermo§! during the war with [ITA.GetNameDef]."
- AUS_capture_of_florence_trigger_tt: "Completes automatically when we §Ycontrol Firenze§! during the war with [ITA.GetNameDef]."
-
 #opinion modifiers
  fpw_rejected_congress_of_berlin: "Rejected Congress of Berlin"
 
