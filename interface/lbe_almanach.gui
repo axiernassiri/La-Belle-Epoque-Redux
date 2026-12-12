@@ -140,13 +140,13 @@ guiTypes = {
 		}
 	}
 
-	# Button that reopens the window, left of the map-mode column in the lower right
-	# (vanilla MapmodesInterface_Ingame sits at lower_right -631,-244 with its column at x 549).
+	# Button that reopens the window: top right, just left of the whole time bar, on its row
+	# (topbar.gui: time_control_window upper_right -378,7; its leftmost piece, the "-" / date background, starts at x -322).
 	containerWindowType = {
 		name = "lbe_almanach_reopen_container"
-		position = { x = -355 y = -1077 }
+		position = { x = -356 y = 8 }
 		size = { width = 28 height = 28 }
-		orientation = lower_right
+		orientation = upper_right
 		buttonType = {
 			name = "lbe_almanach_reopen"
 			position = { x = 0 y = 0 }
