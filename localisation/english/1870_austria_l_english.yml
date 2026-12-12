@@ -780,6 +780,7 @@
  fpw_austria.43.a: "All is failing."
 
 #Custom tt
+   #Populations of the Empire tt
  AUS_hungary_loyal_triger_tt: "§YHungarian§! attitude is at least: §GLoyal§!"
  AUS_czech_loyal_triger_tt: "§YBohemian§! attitude is at least: §GLoyal§!"
  AUS_galicia_loyal_triger_tt: "§YGalician§! attitude is at least: §GLoyal§!"
