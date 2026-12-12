@@ -143,7 +143,7 @@
  russia_fpw.41.t: "[AUS.GetName]屈服"
  russia_fpw.41.d: ""
  russia_fpw.41.a: "啊，胜利！"
- russia_fpw.42.t: "[ENG.GetName]拒绝"
+ russia_fpw.42.t: "[AUS.GetName]拒绝"
  russia_fpw.42.d: ""
  russia_fpw.42.a: "可惜"
  peace_poland_uprising_tt: "§Y波兰§!赢得了起义并获得了§Y独立§!。"

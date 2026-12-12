@@ -2103,7 +2103,7 @@ country_event = {
 		
 		SOV = {
 			country_event = {
-				id = russia_fpw.41
+				id = russia_fpw.42
 				days = 1
 			}
 		}
