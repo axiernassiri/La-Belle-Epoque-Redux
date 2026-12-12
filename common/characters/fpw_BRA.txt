@@ -8,6 +8,7 @@ characters={
 			}
 		}
 		country_leader={
+			desc = "BRA_dom_pedro_ii_leader_desc"
 			ideology=conservative_constitutional_monarchism
 			traits = {
 			    fpw_bra_wise_emperor

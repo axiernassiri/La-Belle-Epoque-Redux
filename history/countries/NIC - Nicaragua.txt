@@ -18,6 +18,7 @@ set_convoys = 10
 
 
 
+recruit_character = NIC_tomas_martinez
 set_politics = {
 	ruling_party = neutrality
 	last_election = "1934.11.8"

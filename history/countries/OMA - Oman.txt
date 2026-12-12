@@ -8,6 +8,7 @@ set_technology = {
 	fpw_infantry_weapons = 1
 }
 
+recruit_character = OMA_thuwaini_bin_said
 set_politics = {
 	ruling_party = neutrality
 	last_election = "1936.1.1"

@@ -8,6 +8,7 @@ characters = {
 			}
 		}
 		country_leader = {
+			desc = "BAV_ludwig_ii_leader_desc"
 			ideology = liberal_constitutional_monarchism
 			expire = "1956.01.01.01"
 			traits = {
@@ -16,6 +17,7 @@ characters = {
 			id = -1
 		}
 		country_leader = {
+			desc = "BAV_ludwig_ii_leader_desc"
 			ideology = conservative_constitutional_monarchism
 			traits = {
 				lbe_the_swan_king
@@ -24,6 +26,7 @@ characters = {
 			id = -1
 		}
 		country_leader = {
+			desc = "BAV_ludwig_ii_leader_desc"
 			ideology = aboslute_monarchy
 			traits = {
 				lbe_the_swan_king

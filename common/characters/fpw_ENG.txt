@@ -8,6 +8,7 @@ characters={
 			}
 		}
 		country_leader={
+			desc = "ENG_victoria_leader_desc"
 			ideology=aboslute_monarchy
 			expire="1956.01.01.01"
 			traits = { popular_queen }
@@ -23,6 +24,7 @@ characters={
 			}
 		}
 		country_leader={
+			desc = "ENG_george_odger_leader_desc"
 			ideology=communism_subideology
 			expire="1956.01.01.01"
 			id=-1
@@ -37,6 +39,7 @@ characters={
 			}
 		}
 		country_leader={
+			desc = "ENG_karl_marx_leader_desc"
 			ideology=communism_subideology
 			expire="1956.01.01.01"
 			id=-1
@@ -51,6 +54,7 @@ characters={
 			}
 		}
 		country_leader={
+			desc = "ENG_john_russell_leader_desc"
 			ideology=liberal_constitutional_monarchism
 			expire="1956.01.01.01"
 			id=-1
@@ -65,6 +69,7 @@ characters={
 			}
 		}
 		country_leader={
+			desc = "ENG_edward_smith-stanley_leader_desc"
 			ideology=conservative_constitutional_monarchism
 			expire="1956.01.01.01"
 			id=-1
@@ -79,6 +84,7 @@ characters={
 			}
 		}
 		country_leader={
+			desc = "ENG_william_gladstone_leader_desc"
 			ideology=liberal_constitutional_monarchism
 			expire="1956.01.01.01"
 			id=-1

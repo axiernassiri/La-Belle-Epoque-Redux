@@ -8,6 +8,7 @@ characters={
 			}
 		}
 		country_leader={
+			desc = "NIA_wenguang_leader_desc"
 			ideology=social_anarchism
 			expire="1956.01.01.01"
 			id=-1

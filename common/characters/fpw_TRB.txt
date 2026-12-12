@@ -8,6 +8,7 @@ characters={
 			}
 		}
 		country_leader={
+			desc = "TRB_local_tribes_leader_desc"
 			ideology=anarchism
 			expire="1956.01.01.01"
 			id=-1

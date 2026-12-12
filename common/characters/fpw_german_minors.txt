@@ -8,6 +8,7 @@ characters={
 			}
 		}
 		country_leader={
+			desc = "ANH_leopold_iv_leader_desc"
 			ideology=liberal_constitutional_monarchism
 			expire="1956.01.01.01"
 			id=-1
@@ -22,6 +23,7 @@ characters={
 			}
 		}
 		country_leader={
+			desc = "BAD_frederick_i_leader_desc"
 			ideology=liberal_constitutional_monarchism
 			expire="1956.01.01.01"
 			id=-1
@@ -36,6 +38,7 @@ characters={
 			}
 		}
 		country_leader={
+			desc = "BRU_william_leader_desc"
 			ideology=liberal_constitutional_monarchism
 			expire="1956.01.01.01"
 			id=-1
@@ -50,6 +53,7 @@ characters={
 			}
 		}
 		country_leader={
+			desc = "LIP_leopold_iii_leader_desc"
 			ideology=conservative_constitutional_monarchism
 			expire="1956.01.01.01"
 			id=-1
@@ -64,6 +68,7 @@ characters={
 			}
 		}
 		country_leader={
+			desc = "HES_louis_iii_leader_desc"
 			ideology=liberal_constitutional_monarchism
 			expire="1956.01.01.01"
 			id=-1
@@ -78,6 +83,7 @@ characters={
 			}
 		}
 		country_leader={
+			desc = "HNV_george_v_leader_desc"
 			ideology=monarchism
 			expire="1956.01.01.01"
 			id=-1
@@ -92,6 +98,7 @@ characters={
 			}
 		}
 		country_leader={
+			desc = "MCK_frederick_francis_ii_leader_desc"
 			ideology=liberal_constitutional_monarchism
 			expire="1956.01.01.01"
 			id=-1
@@ -99,13 +106,14 @@ characters={
 	}
 
 	SCG_leopold={
-		name="Prince Leopold"
+		name="Ernst II"
 		portraits={
 			civilian={
 				large=GFX_portrait_SCG_leopold
 			}
 		}
 		country_leader={
+			desc = "SCG_leopold_leader_desc"
 			ideology=liberal_constitutional_monarchism
 			expire="1956.01.01.01"
 			id=-1
@@ -120,6 +128,7 @@ characters={
 			}
 		}
 		country_leader={
+			desc = "SXM_bernhard_ii_leader_desc"
 			ideology=liberal_constitutional_monarchism
 			expire="1956.01.01.01"
 			id=-1
@@ -134,6 +143,7 @@ characters={
 			}
 		}
 		country_leader={
+			desc = "SXW_charles_alexander_leader_desc"
 			ideology=liberal_constitutional_monarchism
 			expire="1956.01.01.01"
 			id=-1
@@ -148,6 +158,7 @@ characters={
 			}
 		}
 		country_leader={
+			desc = "SXY_john_i_leader_desc"
 			ideology=liberal_constitutional_monarchism
 			expire="1956.01.01.01"
 			id=-1
@@ -162,6 +173,7 @@ characters={
 			}
 		}
 		country_leader={
+			desc = "SBG_friedrich_guenther_leader_desc"
 			ideology=conservative_constitutional_monarchism
 			expire="1956.01.01.01"
 			id=-1
@@ -176,6 +188,7 @@ characters={
 			}
 		}
 		country_leader={
+			desc = "WLD_goerge_victor_leader_desc"
 			ideology=liberal_constitutional_monarchism
 			expire="1956.01.01.01"
 			id=-1
@@ -190,6 +203,7 @@ characters={
 			}
 		}
 		country_leader={
+			desc = "OLD_peter_ii_leader_desc"
 			ideology=conservative_constitutional_monarchism
 			expire="1956.01.01.01"
 			id=-1
@@ -204,6 +218,7 @@ characters={
 			}
 		}
 		country_leader={
+			desc = "SBL_adolf_i_leader_desc"
 			ideology=liberal_constitutional_monarchism
 			expire="1956.01.01.01"
 			id=-1
@@ -218,6 +233,7 @@ characters={
 			}
 		}
 		country_leader={
+			desc = "MKS_frederick_william_leader_desc"
 			ideology=liberal_constitutional_monarchism
 			expire="1956.01.01.01"
 			id=-1
@@ -232,6 +248,7 @@ characters={
 			}
 		}
 		country_leader={
+			desc = "WRT_karl_friedrich_august_leader_desc"
 			ideology=liberal_constitutional_monarchism
 			expire="1956.01.01.01"
 			id=-1
@@ -246,6 +263,7 @@ characters={
 			}
 		}
 		country_leader={
+			desc = "HEK_friedrich_wilhelm_leader_desc"
 			ideology=liberal_constitutional_monarchism
 			expire="1956.01.01.01"
 			id=-1
@@ -260,6 +278,7 @@ characters={
 			}
 		}
 		country_leader={
+			desc = "BRE_arnold_duckwitz_leader_desc"
 			ideology=liberalism
 			expire="1956.01.01.01"
 			id=-1
@@ -274,6 +293,7 @@ characters={
 			}
 		}
 		country_leader={
+			desc = "FRK_karl_konstanz_viktor_fellner_leader_desc"
 			ideology=conservatism
 			expire="1956.01.01.01"
 			id=-1
@@ -288,6 +308,7 @@ characters={
 			}
 		}
 		country_leader={
+			desc = "HAM_senate_leader_desc"
 			ideology=liberalism
 			expire="1956.01.01.01"
 			id=-1
@@ -295,13 +316,14 @@ characters={
 	}
 
 	NAS_august_ludwig={
-		name="August Ludwig"
+		name="Adolphe"
 		portraits={
 			civilian={
 				large=GFX_portrait_NAS_august_ludwig
 			}
 		}
 		country_leader={
+			desc = "NAS_august_ludwig_leader_desc"
 			ideology=liberal_constitutional_monarchism
 			expire="1956.01.01.01"
 			id=-1
@@ -316,6 +338,7 @@ characters={
 			}
 		}
 		country_leader={
+			desc = "LUE_heinrich_brehmer_leader_desc"
 			ideology=liberal_constitutional_monarchism
 			expire="1956.01.01.01"
 			id=-1
@@ -330,6 +353,7 @@ characters={
 			}
 		}
 		country_leader={
+			desc = "LUX_victor_de_tornaco_leader_desc"
 			ideology=conservatism
 			expire="1956.01.01.01"
 			id=-1

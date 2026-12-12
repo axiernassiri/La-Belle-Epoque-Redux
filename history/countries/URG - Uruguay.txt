@@ -36,6 +36,7 @@ set_convoys = 5
 
 
 
+recruit_character = URG_venancio_flores
 set_politics = {
 	ruling_party = democratic
 	last_election = "1934.4.19"

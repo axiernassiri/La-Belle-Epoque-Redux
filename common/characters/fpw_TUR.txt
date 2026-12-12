@@ -8,6 +8,7 @@ characters={
 			}
 		}
 		country_leader={
+			desc = "TUR_murad_v_leader_desc"
 			ideology=liberal_constitutional_monarchism
 			expire="1956.01.01.01"
 			id=-1
@@ -22,6 +23,7 @@ characters={
 			}
 		}
 		country_leader={
+			desc = "TUR_abdulaziz_leader_desc"
 			ideology=aboslute_monarchy
 			expire="1956.01.01.01"
 			id=-1
@@ -37,6 +39,7 @@ characters={
 			}
 		}
 		country_leader={
+			desc = "TUR_mehmed_resad_leader_desc"
 			ideology=liberal_constitutional_monarchism
 			expire="1956.01.01.01"
 			id=-1
@@ -51,6 +54,7 @@ characters={
 			}
 		}
 		country_leader={
+			desc = "TUR_midhat_pasha_leader_desc"
 			ideology=liberal_constitutional_monarchism
 			expire="1956.01.01.01"
 			id=-1

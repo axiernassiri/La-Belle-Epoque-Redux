@@ -15,6 +15,7 @@ set_convoys = 5
 
 
 
+recruit_character = HAI_fabre_geffrard
 set_politics = {
 	ruling_party = democratic
 	last_election = "1936.1.1"

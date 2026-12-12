@@ -12,6 +12,7 @@ set_technology = {
 set_convoys = 5
 
 
+recruit_character = KUW_sabah_ii
 set_politics = {
 	ruling_party = democratic
 	last_election = "1936.1.1"

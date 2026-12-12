@@ -37,6 +37,7 @@ set_convoys = 10
 
 
 set_convoys = 5
+recruit_character = COL_manuel_murillo_toro
 set_politics = {
 	ruling_party = democratic
 	last_election = "1934.2.11"

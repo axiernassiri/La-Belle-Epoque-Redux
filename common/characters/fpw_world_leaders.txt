@@ -1,0 +1,365 @@
+# Starting country leaders (1 January 1866) for countries outside Africa that had none.
+# No portraits yet: the game shows its default silhouette. Recruited in each history/countries file.
+characters={
+
+	GRE_george_i={
+		name="George I"
+		country_leader={
+			desc = "GRE_george_i_leader_desc"
+			ideology=monarchism
+			expire="1956.01.01.01"
+			id=-1
+		}
+	}
+
+	SWE_charles_xv={
+		name="Charles XV"
+		country_leader={
+			desc = "SWE_charles_xv_leader_desc"
+			ideology=conservative_constitutional_monarchism
+			expire="1956.01.01.01"
+			id=-1
+		}
+	}
+
+	SWI_josef_martin_knusel={
+		name="Josef Martin Knüsel"
+		country_leader={
+			desc = "SWI_josef_martin_knusel_leader_desc"
+			ideology=conservatism
+			expire="1956.01.01.01"
+			id=-1
+		}
+	}
+
+	BOL_mariano_melgarejo={
+		name="Mariano Melgarejo"
+		country_leader={
+			desc = "BOL_mariano_melgarejo_leader_desc"
+			ideology=autocratic_republic
+			expire="1956.01.01.01"
+			id=-1
+		}
+	}
+
+	COL_manuel_murillo_toro={
+		name="Manuel Murillo Toro"
+		country_leader={
+			desc = "COL_manuel_murillo_toro_leader_desc"
+			ideology=conservatism
+			expire="1956.01.01.01"
+			id=-1
+		}
+	}
+
+	COS_jesus_jimenez={
+		name="Jesús Jiménez Zamora"
+		country_leader={
+			desc = "COS_jesus_jimenez_leader_desc"
+			ideology=conservatism
+			expire="1956.01.01.01"
+			id=-1
+		}
+	}
+
+	DOM_buenaventura_baez={
+		name="Buenaventura Báez"
+		country_leader={
+			desc = "DOM_buenaventura_baez_leader_desc"
+			ideology=autocratic_republic
+			expire="1956.01.01.01"
+			id=-1
+		}
+	}
+
+	ECU_jeronimo_carrion={
+		name="Jerónimo Carrión"
+		country_leader={
+			desc = "ECU_jeronimo_carrion_leader_desc"
+			ideology=conservatism
+			expire="1956.01.01.01"
+			id=-1
+		}
+	}
+
+	ELS_francisco_duenas={
+		name="Francisco Dueñas"
+		country_leader={
+			desc = "ELS_francisco_duenas_leader_desc"
+			ideology=autocratic_republic
+			expire="1956.01.01.01"
+			id=-1
+		}
+	}
+
+	GUA_vicente_cerna={
+		name="Vicente Cerna"
+		country_leader={
+			desc = "GUA_vicente_cerna_leader_desc"
+			ideology=autocratic_republic
+			expire="1956.01.01.01"
+			id=-1
+		}
+	}
+
+	HAI_fabre_geffrard={
+		name="Fabre Geffrard"
+		country_leader={
+			desc = "HAI_fabre_geffrard_leader_desc"
+			ideology=conservatism
+			expire="1956.01.01.01"
+			id=-1
+		}
+	}
+
+	HON_jose_maria_medina={
+		name="José María Medina"
+		country_leader={
+			desc = "HON_jose_maria_medina_leader_desc"
+			ideology=conservatism
+			expire="1956.01.01.01"
+			id=-1
+		}
+	}
+
+	NIC_tomas_martinez={
+		name="Tomás Martínez"
+		country_leader={
+			desc = "NIC_tomas_martinez_leader_desc"
+			ideology=autocratic_republic
+			expire="1956.01.01.01"
+			id=-1
+		}
+	}
+
+	PRU_mariano_ignacio_prado={
+		name="Mariano Ignacio Prado"
+		country_leader={
+			desc = "PRU_mariano_ignacio_prado_leader_desc"
+			ideology=autocratic_republic
+			expire="1956.01.01.01"
+			id=-1
+		}
+	}
+
+	URG_venancio_flores={
+		name="Venancio Flores"
+		country_leader={
+			desc = "URG_venancio_flores_leader_desc"
+			ideology=conservatism
+			expire="1956.01.01.01"
+			id=-1
+		}
+	}
+
+	VEN_juan_crisostomo_falcon={
+		name="Juan Crisóstomo Falcón"
+		country_leader={
+			desc = "VEN_juan_crisostomo_falcon_leader_desc"
+			ideology=autocratic_republic
+			expire="1956.01.01.01"
+			id=-1
+		}
+	}
+
+	BRM_mindon_min={
+		name="Mindon Min"
+		country_leader={
+			desc = "BRM_mindon_min_leader_desc"
+			ideology=conservative_semi_constitutional_monarchism
+			expire="1956.01.01.01"
+			id=-1
+		}
+	}
+
+	SIA_mongkut={
+		name="Mongkut"
+		country_leader={
+			desc = "SIA_mongkut_leader_desc"
+			ideology=aboslute_monarchy
+			expire="1956.01.01.01"
+			id=-1
+		}
+	}
+
+	NEP_surendra={
+		name="Surendra Bikram Shah"
+		country_leader={
+			desc = "NEP_surendra_leader_desc"
+			ideology=aboslute_monarchy
+			expire="1956.01.01.01"
+			id=-1
+		}
+	}
+
+	BUK_muzaffar={
+		name="Muzaffar bin Nasrullah"
+		country_leader={
+			desc = "BUK_muzaffar_leader_desc"
+			ideology=aboslute_monarchy
+			expire="1956.01.01.01"
+			id=-1
+		}
+	}
+
+	KHI_muhammad_rahim_ii={
+		name="Muhammad Rahim Khan II"
+		country_leader={
+			desc = "KHI_muhammad_rahim_ii_leader_desc"
+			ideology=aboslute_monarchy
+			expire="1956.01.01.01"
+			id=-1
+		}
+	}
+
+	PER_naser_al_din_shah={
+		name="Naser al-Din Shah"
+		country_leader={
+			desc = "PER_naser_al_din_shah_leader_desc"
+			ideology=aboslute_monarchy
+			expire="1956.01.01.01"
+			id=-1
+		}
+	}
+
+	KUW_sabah_ii={
+		name="Sabah II Al-Sabah"
+		country_leader={
+			desc = "KUW_sabah_ii_leader_desc"
+			ideology=conservative_semi_constitutional_monarchism
+			expire="1956.01.01.01"
+			id=-1
+		}
+	}
+
+	OMA_thuwaini_bin_said={
+		name="Thuwaini bin Said"
+		country_leader={
+			desc = "OMA_thuwaini_bin_said_leader_desc"
+			ideology=aboslute_monarchy
+			expire="1956.01.01.01"
+			id=-1
+		}
+	}
+
+	SAU_abdullah_bin_faisal={
+		name="Abdullah bin Faisal"
+		country_leader={
+			desc = "SAU_abdullah_bin_faisal_leader_desc"
+			ideology=aboslute_monarchy
+			expire="1956.01.01.01"
+			id=-1
+		}
+	}
+
+	JAB_talal_bin_abdullah={
+		name="Talal bin Abdullah"
+		country_leader={
+			desc = "JAB_talal_bin_abdullah_leader_desc"
+			ideology=aboslute_monarchy
+			expire="1956.01.01.01"
+			id=-1
+		}
+	}
+
+	CAN_viscount_monck={
+		name="Viscount Monck"
+		country_leader={
+			desc = "CAN_viscount_monck_leader_desc"
+			ideology=conservatism
+			expire="1956.01.01.01"
+			id=-1
+		}
+	}
+
+	BRC_frederick_seymour={
+		name="Frederick Seymour"
+		country_leader={
+			desc = "BRC_frederick_seymour_leader_desc"
+			ideology=conservatism
+			expire="1956.01.01.01"
+			id=-1
+		}
+	}
+
+	NBR_arthur_hamilton_gordon={
+		name="Arthur Hamilton-Gordon"
+		country_leader={
+			desc = "NBR_arthur_hamilton_gordon_leader_desc"
+			ideology=conservatism
+			expire="1956.01.01.01"
+			id=-1
+		}
+	}
+
+	NOV_william_fenwick_williams={
+		name="Sir William Fenwick Williams"
+		country_leader={
+			desc = "NOV_william_fenwick_williams_leader_desc"
+			ideology=conservatism
+			expire="1956.01.01.01"
+			id=-1
+		}
+	}
+
+	PEI_george_dundas={
+		name="George Dundas"
+		country_leader={
+			desc = "PEI_george_dundas_leader_desc"
+			ideology=conservatism
+			expire="1956.01.01.01"
+			id=-1
+		}
+	}
+
+	REU_william_mactavish={
+		name="William Mactavish"
+		country_leader={
+			desc = "REU_william_mactavish_leader_desc"
+			ideology=conservatism
+			expire="1956.01.01.01"
+			id=-1
+		}
+	}
+
+	RAJ_john_lawrence={
+		name="Sir John Lawrence"
+		country_leader={
+			desc = "RAJ_john_lawrence_leader_desc"
+			ideology=oligarchism
+			expire="1956.01.01.01"
+			id=-1
+		}
+	}
+
+	INS_sloet_van_de_beele={
+		name="Ludolph Sloet van de Beele"
+		country_leader={
+			desc = "INS_sloet_van_de_beele_leader_desc"
+			ideology=oligarchism
+			expire="1956.01.01.01"
+			id=-1
+		}
+	}
+
+	PHI_juan_de_lara={
+		name="Juan de Lara e Irigoyen"
+		country_leader={
+			desc = "PHI_juan_de_lara_leader_desc"
+			ideology=conservatism
+			expire="1956.01.01.01"
+			id=-1
+		}
+	}
+
+	CUB_domingo_dulce={
+		name="Domingo Dulce"
+		country_leader={
+			desc = "CUB_domingo_dulce_leader_desc"
+			ideology=conservatism
+			expire="1956.01.01.01"
+			id=-1
+		}
+	}
+
+}

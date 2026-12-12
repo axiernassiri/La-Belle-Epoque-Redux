@@ -8,6 +8,7 @@ characters={
 			}
 		}
 		country_leader={
+			desc = "fpw_heungseon_daewongun_leader_desc"
 			ideology=monarchism
 			expire="1956.01.01.01"
 			id=-1
@@ -25,6 +26,7 @@ characters={
 			}
 		}
 		country_leader={
+			desc = "fpw_gojong_older_leader_desc"
 			ideology=monarchism
 			expire="1956.01.01.01"
 			id=-1

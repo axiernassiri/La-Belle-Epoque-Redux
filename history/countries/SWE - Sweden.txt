@@ -12,6 +12,7 @@ set_cosmetic_tag = SWE_norway_union
 
 set_research_slots = 3
 
+recruit_character = SWE_charles_xv
 set_politics = {
 	ruling_party = democratic
 	last_election = "1932.9.18"
