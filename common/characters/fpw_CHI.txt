@@ -8,6 +8,7 @@ characters={
 			}
 		}
 		country_leader={
+			desc = "CHI_tongzhi_leader_desc"
 			ideology=despotism
 			expire="1956.01.01.01"
 			id=-1
@@ -22,6 +23,7 @@ characters={
 			}
 		}
 		country_leader={
+			desc = "CHI_cixi_leader_desc"
 			ideology=despotism
 			expire="1956.01.01.01"
 			id=-1

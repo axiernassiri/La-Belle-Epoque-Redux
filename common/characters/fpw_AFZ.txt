@@ -8,6 +8,7 @@ characters={
 			}
 		}
 		country_leader={
+			desc = "AFZ_mohammad_afzal_khan_leader_desc"
 			ideology= monarchism
 			expire="1956.01.01.01"
 			traits = { fpw_self_proclaimed_emir }

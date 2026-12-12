@@ -1,0 +1,691 @@
+scripted_gui = {
+	AUS_german_admin_gui = {
+		window_name = "aus_german_admin_gui_window"
+		context_type = decision_category
+
+		triggers = {
+			# Prussia
+			aus_german_admin_prussia_text_visible = {
+				has_country_flag = AUS_GER_prussia_selected
+			}
+			gui_aus_german_admin_prussia_map_1_visible = {
+				check_variable = { AUS_GER_prussia_level = 1 }
+			}
+			gui_aus_german_admin_prussia_map_2_visible = {
+				check_variable = { AUS_GER_prussia_level = 2 }
+			}
+			gui_aus_german_admin_prussia_map_3_visible = {
+				check_variable = { AUS_GER_prussia_level = 3 }
+			}
+			gui_aus_german_admin_prussia_map_4_visible = {
+				check_variable = { AUS_GER_prussia_level = 4 }
+			}
+			# Hanover & the Hanse
+			aus_german_admin_hanover_text_visible = {
+				has_country_flag = AUS_GER_hanover_selected
+			}
+			gui_aus_german_admin_hanover_map_1_visible = {
+				check_variable = { AUS_GER_hanover_level = 1 }
+			}
+			gui_aus_german_admin_hanover_map_2_visible = {
+				check_variable = { AUS_GER_hanover_level = 2 }
+			}
+			gui_aus_german_admin_hanover_map_3_visible = {
+				check_variable = { AUS_GER_hanover_level = 3 }
+			}
+			gui_aus_german_admin_hanover_map_4_visible = {
+				check_variable = { AUS_GER_hanover_level = 4 }
+			}
+			# Schleswig-Holstein & Mecklenburg
+			aus_german_admin_north_text_visible = {
+				has_country_flag = AUS_GER_north_selected
+			}
+			gui_aus_german_admin_north_map_1_visible = {
+				check_variable = { AUS_GER_north_level = 1 }
+			}
+			gui_aus_german_admin_north_map_2_visible = {
+				check_variable = { AUS_GER_north_level = 2 }
+			}
+			gui_aus_german_admin_north_map_3_visible = {
+				check_variable = { AUS_GER_north_level = 3 }
+			}
+			gui_aus_german_admin_north_map_4_visible = {
+				check_variable = { AUS_GER_north_level = 4 }
+			}
+			# Rhineland & Westphalia
+			aus_german_admin_rhine_text_visible = {
+				has_country_flag = AUS_GER_rhine_selected
+			}
+			gui_aus_german_admin_rhine_map_1_visible = {
+				check_variable = { AUS_GER_rhine_level = 1 }
+			}
+			gui_aus_german_admin_rhine_map_2_visible = {
+				check_variable = { AUS_GER_rhine_level = 2 }
+			}
+			gui_aus_german_admin_rhine_map_3_visible = {
+				check_variable = { AUS_GER_rhine_level = 3 }
+			}
+			gui_aus_german_admin_rhine_map_4_visible = {
+				check_variable = { AUS_GER_rhine_level = 4 }
+			}
+			# Hesse & the Main
+			aus_german_admin_hesse_text_visible = {
+				has_country_flag = AUS_GER_hesse_selected
+			}
+			gui_aus_german_admin_hesse_map_1_visible = {
+				check_variable = { AUS_GER_hesse_level = 1 }
+			}
+			gui_aus_german_admin_hesse_map_2_visible = {
+				check_variable = { AUS_GER_hesse_level = 2 }
+			}
+			gui_aus_german_admin_hesse_map_3_visible = {
+				check_variable = { AUS_GER_hesse_level = 3 }
+			}
+			gui_aus_german_admin_hesse_map_4_visible = {
+				check_variable = { AUS_GER_hesse_level = 4 }
+			}
+			# Saxony & Thuringia
+			aus_german_admin_saxony_text_visible = {
+				has_country_flag = AUS_GER_saxony_selected
+			}
+			gui_aus_german_admin_saxony_map_1_visible = {
+				check_variable = { AUS_GER_saxony_level = 1 }
+			}
+			gui_aus_german_admin_saxony_map_2_visible = {
+				check_variable = { AUS_GER_saxony_level = 2 }
+			}
+			gui_aus_german_admin_saxony_map_3_visible = {
+				check_variable = { AUS_GER_saxony_level = 3 }
+			}
+			gui_aus_german_admin_saxony_map_4_visible = {
+				check_variable = { AUS_GER_saxony_level = 4 }
+			}
+			# Bavaria
+			aus_german_admin_bavaria_text_visible = {
+				has_country_flag = AUS_GER_bavaria_selected
+			}
+			gui_aus_german_admin_bavaria_map_1_visible = {
+				check_variable = { AUS_GER_bavaria_level = 1 }
+			}
+			gui_aus_german_admin_bavaria_map_2_visible = {
+				check_variable = { AUS_GER_bavaria_level = 2 }
+			}
+			gui_aus_german_admin_bavaria_map_3_visible = {
+				check_variable = { AUS_GER_bavaria_level = 3 }
+			}
+			gui_aus_german_admin_bavaria_map_4_visible = {
+				check_variable = { AUS_GER_bavaria_level = 4 }
+			}
+			# Swabia & Baden
+			aus_german_admin_swabia_text_visible = {
+				has_country_flag = AUS_GER_swabia_selected
+			}
+			gui_aus_german_admin_swabia_map_1_visible = {
+				check_variable = { AUS_GER_swabia_level = 1 }
+			}
+			gui_aus_german_admin_swabia_map_2_visible = {
+				check_variable = { AUS_GER_swabia_level = 2 }
+			}
+			gui_aus_german_admin_swabia_map_3_visible = {
+				check_variable = { AUS_GER_swabia_level = 3 }
+			}
+			gui_aus_german_admin_swabia_map_4_visible = {
+				check_variable = { AUS_GER_swabia_level = 4 }
+			}
+		}
+		effects = {
+			gui_aus_german_admin_prussia_map_1_click = {
+				clr_country_flag = AUS_GER_hanover_selected
+				clr_country_flag = AUS_GER_north_selected
+				clr_country_flag = AUS_GER_rhine_selected
+				clr_country_flag = AUS_GER_hesse_selected
+				clr_country_flag = AUS_GER_saxony_selected
+				clr_country_flag = AUS_GER_bavaria_selected
+				clr_country_flag = AUS_GER_swabia_selected
+				if = {
+					limit = { has_country_flag = AUS_GER_prussia_selected }
+					clr_country_flag = AUS_GER_prussia_selected
+				}
+				else = {
+					set_country_flag = AUS_GER_prussia_selected
+				}
+				AUS_GER_update_integration = yes
+			}
+			gui_aus_german_admin_prussia_map_2_click = {
+				clr_country_flag = AUS_GER_hanover_selected
+				clr_country_flag = AUS_GER_north_selected
+				clr_country_flag = AUS_GER_rhine_selected
+				clr_country_flag = AUS_GER_hesse_selected
+				clr_country_flag = AUS_GER_saxony_selected
+				clr_country_flag = AUS_GER_bavaria_selected
+				clr_country_flag = AUS_GER_swabia_selected
+				if = {
+					limit = { has_country_flag = AUS_GER_prussia_selected }
+					clr_country_flag = AUS_GER_prussia_selected
+				}
+				else = {
+					set_country_flag = AUS_GER_prussia_selected
+				}
+				AUS_GER_update_integration = yes
+			}
+			gui_aus_german_admin_prussia_map_3_click = {
+				clr_country_flag = AUS_GER_hanover_selected
+				clr_country_flag = AUS_GER_north_selected
+				clr_country_flag = AUS_GER_rhine_selected
+				clr_country_flag = AUS_GER_hesse_selected
+				clr_country_flag = AUS_GER_saxony_selected
+				clr_country_flag = AUS_GER_bavaria_selected
+				clr_country_flag = AUS_GER_swabia_selected
+				if = {
+					limit = { has_country_flag = AUS_GER_prussia_selected }
+					clr_country_flag = AUS_GER_prussia_selected
+				}
+				else = {
+					set_country_flag = AUS_GER_prussia_selected
+				}
+				AUS_GER_update_integration = yes
+			}
+			gui_aus_german_admin_prussia_map_4_click = {
+				clr_country_flag = AUS_GER_hanover_selected
+				clr_country_flag = AUS_GER_north_selected
+				clr_country_flag = AUS_GER_rhine_selected
+				clr_country_flag = AUS_GER_hesse_selected
+				clr_country_flag = AUS_GER_saxony_selected
+				clr_country_flag = AUS_GER_bavaria_selected
+				clr_country_flag = AUS_GER_swabia_selected
+				if = {
+					limit = { has_country_flag = AUS_GER_prussia_selected }
+					clr_country_flag = AUS_GER_prussia_selected
+				}
+				else = {
+					set_country_flag = AUS_GER_prussia_selected
+				}
+				AUS_GER_update_integration = yes
+			}
+			gui_aus_german_admin_hanover_map_1_click = {
+				clr_country_flag = AUS_GER_prussia_selected
+				clr_country_flag = AUS_GER_north_selected
+				clr_country_flag = AUS_GER_rhine_selected
+				clr_country_flag = AUS_GER_hesse_selected
+				clr_country_flag = AUS_GER_saxony_selected
+				clr_country_flag = AUS_GER_bavaria_selected
+				clr_country_flag = AUS_GER_swabia_selected
+				if = {
+					limit = { has_country_flag = AUS_GER_hanover_selected }
+					clr_country_flag = AUS_GER_hanover_selected
+				}
+				else = {
+					set_country_flag = AUS_GER_hanover_selected
+				}
+				AUS_GER_update_integration = yes
+			}
+			gui_aus_german_admin_hanover_map_2_click = {
+				clr_country_flag = AUS_GER_prussia_selected
+				clr_country_flag = AUS_GER_north_selected
+				clr_country_flag = AUS_GER_rhine_selected
+				clr_country_flag = AUS_GER_hesse_selected
+				clr_country_flag = AUS_GER_saxony_selected
+				clr_country_flag = AUS_GER_bavaria_selected
+				clr_country_flag = AUS_GER_swabia_selected
+				if = {
+					limit = { has_country_flag = AUS_GER_hanover_selected }
+					clr_country_flag = AUS_GER_hanover_selected
+				}
+				else = {
+					set_country_flag = AUS_GER_hanover_selected
+				}
+				AUS_GER_update_integration = yes
+			}
+			gui_aus_german_admin_hanover_map_3_click = {
+				clr_country_flag = AUS_GER_prussia_selected
+				clr_country_flag = AUS_GER_north_selected
+				clr_country_flag = AUS_GER_rhine_selected
+				clr_country_flag = AUS_GER_hesse_selected
+				clr_country_flag = AUS_GER_saxony_selected
+				clr_country_flag = AUS_GER_bavaria_selected
+				clr_country_flag = AUS_GER_swabia_selected
+				if = {
+					limit = { has_country_flag = AUS_GER_hanover_selected }
+					clr_country_flag = AUS_GER_hanover_selected
+				}
+				else = {
+					set_country_flag = AUS_GER_hanover_selected
+				}
+				AUS_GER_update_integration = yes
+			}
+			gui_aus_german_admin_hanover_map_4_click = {
+				clr_country_flag = AUS_GER_prussia_selected
+				clr_country_flag = AUS_GER_north_selected
+				clr_country_flag = AUS_GER_rhine_selected
+				clr_country_flag = AUS_GER_hesse_selected
+				clr_country_flag = AUS_GER_saxony_selected
+				clr_country_flag = AUS_GER_bavaria_selected
+				clr_country_flag = AUS_GER_swabia_selected
+				if = {
+					limit = { has_country_flag = AUS_GER_hanover_selected }
+					clr_country_flag = AUS_GER_hanover_selected
+				}
+				else = {
+					set_country_flag = AUS_GER_hanover_selected
+				}
+				AUS_GER_update_integration = yes
+			}
+			gui_aus_german_admin_north_map_1_click = {
+				clr_country_flag = AUS_GER_prussia_selected
+				clr_country_flag = AUS_GER_hanover_selected
+				clr_country_flag = AUS_GER_rhine_selected
+				clr_country_flag = AUS_GER_hesse_selected
+				clr_country_flag = AUS_GER_saxony_selected
+				clr_country_flag = AUS_GER_bavaria_selected
+				clr_country_flag = AUS_GER_swabia_selected
+				if = {
+					limit = { has_country_flag = AUS_GER_north_selected }
+					clr_country_flag = AUS_GER_north_selected
+				}
+				else = {
+					set_country_flag = AUS_GER_north_selected
+				}
+				AUS_GER_update_integration = yes
+			}
+			gui_aus_german_admin_north_map_2_click = {
+				clr_country_flag = AUS_GER_prussia_selected
+				clr_country_flag = AUS_GER_hanover_selected
+				clr_country_flag = AUS_GER_rhine_selected
+				clr_country_flag = AUS_GER_hesse_selected
+				clr_country_flag = AUS_GER_saxony_selected
+				clr_country_flag = AUS_GER_bavaria_selected
+				clr_country_flag = AUS_GER_swabia_selected
+				if = {
+					limit = { has_country_flag = AUS_GER_north_selected }
+					clr_country_flag = AUS_GER_north_selected
+				}
+				else = {
+					set_country_flag = AUS_GER_north_selected
+				}
+				AUS_GER_update_integration = yes
+			}
+			gui_aus_german_admin_north_map_3_click = {
+				clr_country_flag = AUS_GER_prussia_selected
+				clr_country_flag = AUS_GER_hanover_selected
+				clr_country_flag = AUS_GER_rhine_selected
+				clr_country_flag = AUS_GER_hesse_selected
+				clr_country_flag = AUS_GER_saxony_selected
+				clr_country_flag = AUS_GER_bavaria_selected
+				clr_country_flag = AUS_GER_swabia_selected
+				if = {
+					limit = { has_country_flag = AUS_GER_north_selected }
+					clr_country_flag = AUS_GER_north_selected
+				}
+				else = {
+					set_country_flag = AUS_GER_north_selected
+				}
+				AUS_GER_update_integration = yes
+			}
+			gui_aus_german_admin_north_map_4_click = {
+				clr_country_flag = AUS_GER_prussia_selected
+				clr_country_flag = AUS_GER_hanover_selected
+				clr_country_flag = AUS_GER_rhine_selected
+				clr_country_flag = AUS_GER_hesse_selected
+				clr_country_flag = AUS_GER_saxony_selected
+				clr_country_flag = AUS_GER_bavaria_selected
+				clr_country_flag = AUS_GER_swabia_selected
+				if = {
+					limit = { has_country_flag = AUS_GER_north_selected }
+					clr_country_flag = AUS_GER_north_selected
+				}
+				else = {
+					set_country_flag = AUS_GER_north_selected
+				}
+				AUS_GER_update_integration = yes
+			}
+			gui_aus_german_admin_rhine_map_1_click = {
+				clr_country_flag = AUS_GER_prussia_selected
+				clr_country_flag = AUS_GER_hanover_selected
+				clr_country_flag = AUS_GER_north_selected
+				clr_country_flag = AUS_GER_hesse_selected
+				clr_country_flag = AUS_GER_saxony_selected
+				clr_country_flag = AUS_GER_bavaria_selected
+				clr_country_flag = AUS_GER_swabia_selected
+				if = {
+					limit = { has_country_flag = AUS_GER_rhine_selected }
+					clr_country_flag = AUS_GER_rhine_selected
+				}
+				else = {
+					set_country_flag = AUS_GER_rhine_selected
+				}
+				AUS_GER_update_integration = yes
+			}
+			gui_aus_german_admin_rhine_map_2_click = {
+				clr_country_flag = AUS_GER_prussia_selected
+				clr_country_flag = AUS_GER_hanover_selected
+				clr_country_flag = AUS_GER_north_selected
+				clr_country_flag = AUS_GER_hesse_selected
+				clr_country_flag = AUS_GER_saxony_selected
+				clr_country_flag = AUS_GER_bavaria_selected
+				clr_country_flag = AUS_GER_swabia_selected
+				if = {
+					limit = { has_country_flag = AUS_GER_rhine_selected }
+					clr_country_flag = AUS_GER_rhine_selected
+				}
+				else = {
+					set_country_flag = AUS_GER_rhine_selected
+				}
+				AUS_GER_update_integration = yes
+			}
+			gui_aus_german_admin_rhine_map_3_click = {
+				clr_country_flag = AUS_GER_prussia_selected
+				clr_country_flag = AUS_GER_hanover_selected
+				clr_country_flag = AUS_GER_north_selected
+				clr_country_flag = AUS_GER_hesse_selected
+				clr_country_flag = AUS_GER_saxony_selected
+				clr_country_flag = AUS_GER_bavaria_selected
+				clr_country_flag = AUS_GER_swabia_selected
+				if = {
+					limit = { has_country_flag = AUS_GER_rhine_selected }
+					clr_country_flag = AUS_GER_rhine_selected
+				}
+				else = {
+					set_country_flag = AUS_GER_rhine_selected
+				}
+				AUS_GER_update_integration = yes
+			}
+			gui_aus_german_admin_rhine_map_4_click = {
+				clr_country_flag = AUS_GER_prussia_selected
+				clr_country_flag = AUS_GER_hanover_selected
+				clr_country_flag = AUS_GER_north_selected
+				clr_country_flag = AUS_GER_hesse_selected
+				clr_country_flag = AUS_GER_saxony_selected
+				clr_country_flag = AUS_GER_bavaria_selected
+				clr_country_flag = AUS_GER_swabia_selected
+				if = {
+					limit = { has_country_flag = AUS_GER_rhine_selected }
+					clr_country_flag = AUS_GER_rhine_selected
+				}
+				else = {
+					set_country_flag = AUS_GER_rhine_selected
+				}
+				AUS_GER_update_integration = yes
+			}
+			gui_aus_german_admin_hesse_map_1_click = {
+				clr_country_flag = AUS_GER_prussia_selected
+				clr_country_flag = AUS_GER_hanover_selected
+				clr_country_flag = AUS_GER_north_selected
+				clr_country_flag = AUS_GER_rhine_selected
+				clr_country_flag = AUS_GER_saxony_selected
+				clr_country_flag = AUS_GER_bavaria_selected
+				clr_country_flag = AUS_GER_swabia_selected
+				if = {
+					limit = { has_country_flag = AUS_GER_hesse_selected }
+					clr_country_flag = AUS_GER_hesse_selected
+				}
+				else = {
+					set_country_flag = AUS_GER_hesse_selected
+				}
+				AUS_GER_update_integration = yes
+			}
+			gui_aus_german_admin_hesse_map_2_click = {
+				clr_country_flag = AUS_GER_prussia_selected
+				clr_country_flag = AUS_GER_hanover_selected
+				clr_country_flag = AUS_GER_north_selected
+				clr_country_flag = AUS_GER_rhine_selected
+				clr_country_flag = AUS_GER_saxony_selected
+				clr_country_flag = AUS_GER_bavaria_selected
+				clr_country_flag = AUS_GER_swabia_selected
+				if = {
+					limit = { has_country_flag = AUS_GER_hesse_selected }
+					clr_country_flag = AUS_GER_hesse_selected
+				}
+				else = {
+					set_country_flag = AUS_GER_hesse_selected
+				}
+				AUS_GER_update_integration = yes
+			}
+			gui_aus_german_admin_hesse_map_3_click = {
+				clr_country_flag = AUS_GER_prussia_selected
+				clr_country_flag = AUS_GER_hanover_selected
+				clr_country_flag = AUS_GER_north_selected
+				clr_country_flag = AUS_GER_rhine_selected
+				clr_country_flag = AUS_GER_saxony_selected
+				clr_country_flag = AUS_GER_bavaria_selected
+				clr_country_flag = AUS_GER_swabia_selected
+				if = {
+					limit = { has_country_flag = AUS_GER_hesse_selected }
+					clr_country_flag = AUS_GER_hesse_selected
+				}
+				else = {
+					set_country_flag = AUS_GER_hesse_selected
+				}
+				AUS_GER_update_integration = yes
+			}
+			gui_aus_german_admin_hesse_map_4_click = {
+				clr_country_flag = AUS_GER_prussia_selected
+				clr_country_flag = AUS_GER_hanover_selected
+				clr_country_flag = AUS_GER_north_selected
+				clr_country_flag = AUS_GER_rhine_selected
+				clr_country_flag = AUS_GER_saxony_selected
+				clr_country_flag = AUS_GER_bavaria_selected
+				clr_country_flag = AUS_GER_swabia_selected
+				if = {
+					limit = { has_country_flag = AUS_GER_hesse_selected }
+					clr_country_flag = AUS_GER_hesse_selected
+				}
+				else = {
+					set_country_flag = AUS_GER_hesse_selected
+				}
+				AUS_GER_update_integration = yes
+			}
+			gui_aus_german_admin_saxony_map_1_click = {
+				clr_country_flag = AUS_GER_prussia_selected
+				clr_country_flag = AUS_GER_hanover_selected
+				clr_country_flag = AUS_GER_north_selected
+				clr_country_flag = AUS_GER_rhine_selected
+				clr_country_flag = AUS_GER_hesse_selected
+				clr_country_flag = AUS_GER_bavaria_selected
+				clr_country_flag = AUS_GER_swabia_selected
+				if = {
+					limit = { has_country_flag = AUS_GER_saxony_selected }
+					clr_country_flag = AUS_GER_saxony_selected
+				}
+				else = {
+					set_country_flag = AUS_GER_saxony_selected
+				}
+				AUS_GER_update_integration = yes
+			}
+			gui_aus_german_admin_saxony_map_2_click = {
+				clr_country_flag = AUS_GER_prussia_selected
+				clr_country_flag = AUS_GER_hanover_selected
+				clr_country_flag = AUS_GER_north_selected
+				clr_country_flag = AUS_GER_rhine_selected
+				clr_country_flag = AUS_GER_hesse_selected
+				clr_country_flag = AUS_GER_bavaria_selected
+				clr_country_flag = AUS_GER_swabia_selected
+				if = {
+					limit = { has_country_flag = AUS_GER_saxony_selected }
+					clr_country_flag = AUS_GER_saxony_selected
+				}
+				else = {
+					set_country_flag = AUS_GER_saxony_selected
+				}
+				AUS_GER_update_integration = yes
+			}
+			gui_aus_german_admin_saxony_map_3_click = {
+				clr_country_flag = AUS_GER_prussia_selected
+				clr_country_flag = AUS_GER_hanover_selected
+				clr_country_flag = AUS_GER_north_selected
+				clr_country_flag = AUS_GER_rhine_selected
+				clr_country_flag = AUS_GER_hesse_selected
+				clr_country_flag = AUS_GER_bavaria_selected
+				clr_country_flag = AUS_GER_swabia_selected
+				if = {
+					limit = { has_country_flag = AUS_GER_saxony_selected }
+					clr_country_flag = AUS_GER_saxony_selected
+				}
+				else = {
+					set_country_flag = AUS_GER_saxony_selected
+				}
+				AUS_GER_update_integration = yes
+			}
+			gui_aus_german_admin_saxony_map_4_click = {
+				clr_country_flag = AUS_GER_prussia_selected
+				clr_country_flag = AUS_GER_hanover_selected
+				clr_country_flag = AUS_GER_north_selected
+				clr_country_flag = AUS_GER_rhine_selected
+				clr_country_flag = AUS_GER_hesse_selected
+				clr_country_flag = AUS_GER_bavaria_selected
+				clr_country_flag = AUS_GER_swabia_selected
+				if = {
+					limit = { has_country_flag = AUS_GER_saxony_selected }
+					clr_country_flag = AUS_GER_saxony_selected
+				}
+				else = {
+					set_country_flag = AUS_GER_saxony_selected
+				}
+				AUS_GER_update_integration = yes
+			}
+			gui_aus_german_admin_bavaria_map_1_click = {
+				clr_country_flag = AUS_GER_prussia_selected
+				clr_country_flag = AUS_GER_hanover_selected
+				clr_country_flag = AUS_GER_north_selected
+				clr_country_flag = AUS_GER_rhine_selected
+				clr_country_flag = AUS_GER_hesse_selected
+				clr_country_flag = AUS_GER_saxony_selected
+				clr_country_flag = AUS_GER_swabia_selected
+				if = {
+					limit = { has_country_flag = AUS_GER_bavaria_selected }
+					clr_country_flag = AUS_GER_bavaria_selected
+				}
+				else = {
+					set_country_flag = AUS_GER_bavaria_selected
+				}
+				AUS_GER_update_integration = yes
+			}
+			gui_aus_german_admin_bavaria_map_2_click = {
+				clr_country_flag = AUS_GER_prussia_selected
+				clr_country_flag = AUS_GER_hanover_selected
+				clr_country_flag = AUS_GER_north_selected
+				clr_country_flag = AUS_GER_rhine_selected
+				clr_country_flag = AUS_GER_hesse_selected
+				clr_country_flag = AUS_GER_saxony_selected
+				clr_country_flag = AUS_GER_swabia_selected
+				if = {
+					limit = { has_country_flag = AUS_GER_bavaria_selected }
+					clr_country_flag = AUS_GER_bavaria_selected
+				}
+				else = {
+					set_country_flag = AUS_GER_bavaria_selected
+				}
+				AUS_GER_update_integration = yes
+			}
+			gui_aus_german_admin_bavaria_map_3_click = {
+				clr_country_flag = AUS_GER_prussia_selected
+				clr_country_flag = AUS_GER_hanover_selected
+				clr_country_flag = AUS_GER_north_selected
+				clr_country_flag = AUS_GER_rhine_selected
+				clr_country_flag = AUS_GER_hesse_selected
+				clr_country_flag = AUS_GER_saxony_selected
+				clr_country_flag = AUS_GER_swabia_selected
+				if = {
+					limit = { has_country_flag = AUS_GER_bavaria_selected }
+					clr_country_flag = AUS_GER_bavaria_selected
+				}
+				else = {
+					set_country_flag = AUS_GER_bavaria_selected
+				}
+				AUS_GER_update_integration = yes
+			}
+			gui_aus_german_admin_bavaria_map_4_click = {
+				clr_country_flag = AUS_GER_prussia_selected
+				clr_country_flag = AUS_GER_hanover_selected
+				clr_country_flag = AUS_GER_north_selected
+				clr_country_flag = AUS_GER_rhine_selected
+				clr_country_flag = AUS_GER_hesse_selected
+				clr_country_flag = AUS_GER_saxony_selected
+				clr_country_flag = AUS_GER_swabia_selected
+				if = {
+					limit = { has_country_flag = AUS_GER_bavaria_selected }
+					clr_country_flag = AUS_GER_bavaria_selected
+				}
+				else = {
+					set_country_flag = AUS_GER_bavaria_selected
+				}
+				AUS_GER_update_integration = yes
+			}
+			gui_aus_german_admin_swabia_map_1_click = {
+				clr_country_flag = AUS_GER_prussia_selected
+				clr_country_flag = AUS_GER_hanover_selected
+				clr_country_flag = AUS_GER_north_selected
+				clr_country_flag = AUS_GER_rhine_selected
+				clr_country_flag = AUS_GER_hesse_selected
+				clr_country_flag = AUS_GER_saxony_selected
+				clr_country_flag = AUS_GER_bavaria_selected
+				if = {
+					limit = { has_country_flag = AUS_GER_swabia_selected }
+					clr_country_flag = AUS_GER_swabia_selected
+				}
+				else = {
+					set_country_flag = AUS_GER_swabia_selected
+				}
+				AUS_GER_update_integration = yes
+			}
+			gui_aus_german_admin_swabia_map_2_click = {
+				clr_country_flag = AUS_GER_prussia_selected
+				clr_country_flag = AUS_GER_hanover_selected
+				clr_country_flag = AUS_GER_north_selected
+				clr_country_flag = AUS_GER_rhine_selected
+				clr_country_flag = AUS_GER_hesse_selected
+				clr_country_flag = AUS_GER_saxony_selected
+				clr_country_flag = AUS_GER_bavaria_selected
+				if = {
+					limit = { has_country_flag = AUS_GER_swabia_selected }
+					clr_country_flag = AUS_GER_swabia_selected
+				}
+				else = {
+					set_country_flag = AUS_GER_swabia_selected
+				}
+				AUS_GER_update_integration = yes
+			}
+			gui_aus_german_admin_swabia_map_3_click = {
+				clr_country_flag = AUS_GER_prussia_selected
+				clr_country_flag = AUS_GER_hanover_selected
+				clr_country_flag = AUS_GER_north_selected
+				clr_country_flag = AUS_GER_rhine_selected
+				clr_country_flag = AUS_GER_hesse_selected
+				clr_country_flag = AUS_GER_saxony_selected
+				clr_country_flag = AUS_GER_bavaria_selected
+				if = {
+					limit = { has_country_flag = AUS_GER_swabia_selected }
+					clr_country_flag = AUS_GER_swabia_selected
+				}
+				else = {
+					set_country_flag = AUS_GER_swabia_selected
+				}
+				AUS_GER_update_integration = yes
+			}
+			gui_aus_german_admin_swabia_map_4_click = {
+				clr_country_flag = AUS_GER_prussia_selected
+				clr_country_flag = AUS_GER_hanover_selected
+				clr_country_flag = AUS_GER_north_selected
+				clr_country_flag = AUS_GER_rhine_selected
+				clr_country_flag = AUS_GER_hesse_selected
+				clr_country_flag = AUS_GER_saxony_selected
+				clr_country_flag = AUS_GER_bavaria_selected
+				if = {
+					limit = { has_country_flag = AUS_GER_swabia_selected }
+					clr_country_flag = AUS_GER_swabia_selected
+				}
+				else = {
+					set_country_flag = AUS_GER_swabia_selected
+				}
+				AUS_GER_update_integration = yes
+			}
+		}
+
+		visible = {
+			always = yes
+		}
+
+		ai_enabled = {
+			always = no
+		}
+	}
+}

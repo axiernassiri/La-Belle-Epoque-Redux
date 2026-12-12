@@ -99,3 +99,18 @@ AUS_anti_ottoman_agitation = {
 		NOT = { has_completed_focus = AUS_victory_against_the_ottomans }
 	}
 }
+
+### Administer the Fatherland: German region map (common/scripted_guis/AUS_german_admin_scripted_gui.txt)
+AUS_german_administration_cat = {
+	priority = 600
+	icon = GFX_decision_category_generic_foreign_policy
+	scripted_gui = AUS_german_admin_gui
+	### the decisions only appear once a region is clicked on the map, so the tab must show while empty
+	visible_when_empty = yes
+	allowed = {
+		original_tag = AUS
+	}
+	visible = {
+		has_completed_focus = AUS_to_adminster_the_fatherland
+	}
+}

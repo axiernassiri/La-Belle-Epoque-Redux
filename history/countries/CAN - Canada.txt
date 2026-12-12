@@ -57,6 +57,7 @@ if = {
 
 
 
+recruit_character = CAN_viscount_monck
 set_politics = {
 	ruling_party = democratic
 	last_election = "1935.10.14"

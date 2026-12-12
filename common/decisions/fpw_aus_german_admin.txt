@@ -1,0 +1,1398 @@
+### Austria: Administer the Fatherland. Region decisions, shown when the region is selected on the map.
+AUS_german_administration_cat = {
+
+	######## Prussia ########
+
+	### core the states we own
+	AUS_GER_core_prussia = {
+		icon = GFX_decision_generic_political_rally
+		allowed = { original_tag = AUS }
+		visible = {
+			has_completed_focus = AUS_to_adminster_the_fatherland
+			has_country_flag = AUS_GER_prussia_selected
+		}
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = AUS_GER_core_prussia_trigger_tt
+				any_state = {
+					AUS_GER_is_prussia_state = yes
+					is_owned_by = ROOT
+					NOT = { is_core_of = ROOT }
+				}
+			}
+		}
+		cost = 75
+		days_remove = 60
+		fire_only_once = no
+		ai_will_do = { factor = 1 }
+		complete_effect = {
+			custom_effect_tooltip = AUS_GER_core_prussia_tt
+		}
+		remove_effect = {
+			every_state = {
+				limit = {
+					AUS_GER_is_prussia_state = yes
+					is_owned_by = ROOT
+					NOT = { is_core_of = ROOT }
+				}
+				add_core_of = ROOT
+			}
+			hidden_effect = { AUS_GER_update_integration = yes }
+		}
+	}
+
+	### annex the princes (subjects) who hold states here
+	AUS_GER_annex_prussia = {
+		icon = GFX_decision_generic_protection
+		allowed = { original_tag = AUS }
+		visible = {
+			has_completed_focus = AUS_to_adminster_the_fatherland
+			has_country_flag = AUS_GER_prussia_selected
+		}
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = AUS_GER_annex_prussia_trigger_tt
+				any_country = {
+					is_subject_of = ROOT
+					any_owned_state = { AUS_GER_is_prussia_state = yes }
+				}
+			}
+			has_war = no
+		}
+		cost = 100
+		fire_only_once = no
+		ai_will_do = { factor = 1 }
+		complete_effect = {
+			custom_effect_tooltip = AUS_GER_annex_prussia_tt
+			add_stability = -0.05
+			hidden_effect = {
+				every_country = {
+					limit = {
+						is_subject_of = ROOT
+						any_owned_state = { AUS_GER_is_prussia_state = yes }
+					}
+					ROOT = {
+						annex_country = {
+							target = PREV
+							transfer_troops = yes
+						}
+					}
+				}
+				AUS_GER_update_integration = yes
+			}
+		}
+	}
+
+	### tighten control over the princes without annexing them
+	AUS_GER_control_prussia = {
+		icon = GFX_decision_generic_political_discourse
+		allowed = { original_tag = AUS }
+		visible = {
+			has_completed_focus = AUS_to_adminster_the_fatherland
+			has_country_flag = AUS_GER_prussia_selected
+		}
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = AUS_GER_annex_prussia_trigger_tt
+				any_country = {
+					is_subject_of = ROOT
+					any_owned_state = { AUS_GER_is_prussia_state = yes }
+				}
+			}
+		}
+		cost = 35
+		fire_only_once = no
+		days_re_enable = 90
+		ai_will_do = { factor = 1 }
+		complete_effect = {
+			custom_effect_tooltip = AUS_GER_control_prussia_tt
+			hidden_effect = {
+				every_country = {
+					limit = {
+						is_subject_of = ROOT
+						any_owned_state = { AUS_GER_is_prussia_state = yes }
+					}
+					add_autonomy_ratio = {
+						value = -0.15
+						localization = AUS_german_administration_cat
+					}
+					add_opinion_modifier = {
+						target = ROOT
+						modifier = medium_decrease
+					}
+				}
+			}
+		}
+	}
+
+	### invest in a cored state of the region
+	AUS_GER_invest_prussia = {
+		icon = GFX_decision_generic_consumer_goods
+		allowed = { original_tag = AUS }
+		visible = {
+			has_completed_focus = AUS_to_adminster_the_fatherland
+			has_country_flag = AUS_GER_prussia_selected
+		}
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = AUS_GER_invest_prussia_trigger_tt
+				any_state = {
+					AUS_GER_is_prussia_state = yes
+					is_owned_by = ROOT
+					is_core_of = ROOT
+				}
+			}
+		}
+		cost = 75
+		fire_only_once = no
+		days_re_enable = 120
+		ai_will_do = { factor = 1 }
+		complete_effect = {
+			custom_effect_tooltip = AUS_GER_invest_prussia_tt
+			hidden_effect = {
+				random_state = {
+					limit = {
+						AUS_GER_is_prussia_state = yes
+						is_owned_by = ROOT
+						is_core_of = ROOT
+					}
+					add_extra_state_shared_building_slots = 1
+					add_building_construction = {
+						type = industrial_complex
+						level = 1
+						instant_build = yes
+					}
+					add_building_construction = {
+						type = infrastructure
+						level = 1
+						instant_build = yes
+					}
+				}
+			}
+		}
+	}
+
+	######## Hanover & the Hanse ########
+
+	### core the states we own
+	AUS_GER_core_hanover = {
+		icon = GFX_decision_generic_political_rally
+		allowed = { original_tag = AUS }
+		visible = {
+			has_completed_focus = AUS_to_adminster_the_fatherland
+			has_country_flag = AUS_GER_hanover_selected
+		}
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = AUS_GER_core_hanover_trigger_tt
+				any_state = {
+					AUS_GER_is_hanover_state = yes
+					is_owned_by = ROOT
+					NOT = { is_core_of = ROOT }
+				}
+			}
+		}
+		cost = 75
+		days_remove = 60
+		fire_only_once = no
+		ai_will_do = { factor = 1 }
+		complete_effect = {
+			custom_effect_tooltip = AUS_GER_core_hanover_tt
+		}
+		remove_effect = {
+			every_state = {
+				limit = {
+					AUS_GER_is_hanover_state = yes
+					is_owned_by = ROOT
+					NOT = { is_core_of = ROOT }
+				}
+				add_core_of = ROOT
+			}
+			hidden_effect = { AUS_GER_update_integration = yes }
+		}
+	}
+
+	### annex the princes (subjects) who hold states here
+	AUS_GER_annex_hanover = {
+		icon = GFX_decision_generic_protection
+		allowed = { original_tag = AUS }
+		visible = {
+			has_completed_focus = AUS_to_adminster_the_fatherland
+			has_country_flag = AUS_GER_hanover_selected
+		}
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = AUS_GER_annex_hanover_trigger_tt
+				any_country = {
+					is_subject_of = ROOT
+					any_owned_state = { AUS_GER_is_hanover_state = yes }
+				}
+			}
+			has_war = no
+		}
+		cost = 100
+		fire_only_once = no
+		ai_will_do = { factor = 1 }
+		complete_effect = {
+			custom_effect_tooltip = AUS_GER_annex_hanover_tt
+			add_stability = -0.05
+			hidden_effect = {
+				every_country = {
+					limit = {
+						is_subject_of = ROOT
+						any_owned_state = { AUS_GER_is_hanover_state = yes }
+					}
+					ROOT = {
+						annex_country = {
+							target = PREV
+							transfer_troops = yes
+						}
+					}
+				}
+				AUS_GER_update_integration = yes
+			}
+		}
+	}
+
+	### tighten control over the princes without annexing them
+	AUS_GER_control_hanover = {
+		icon = GFX_decision_generic_political_discourse
+		allowed = { original_tag = AUS }
+		visible = {
+			has_completed_focus = AUS_to_adminster_the_fatherland
+			has_country_flag = AUS_GER_hanover_selected
+		}
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = AUS_GER_annex_hanover_trigger_tt
+				any_country = {
+					is_subject_of = ROOT
+					any_owned_state = { AUS_GER_is_hanover_state = yes }
+				}
+			}
+		}
+		cost = 35
+		fire_only_once = no
+		days_re_enable = 90
+		ai_will_do = { factor = 1 }
+		complete_effect = {
+			custom_effect_tooltip = AUS_GER_control_hanover_tt
+			hidden_effect = {
+				every_country = {
+					limit = {
+						is_subject_of = ROOT
+						any_owned_state = { AUS_GER_is_hanover_state = yes }
+					}
+					add_autonomy_ratio = {
+						value = -0.15
+						localization = AUS_german_administration_cat
+					}
+					add_opinion_modifier = {
+						target = ROOT
+						modifier = medium_decrease
+					}
+				}
+			}
+		}
+	}
+
+	### invest in a cored state of the region
+	AUS_GER_invest_hanover = {
+		icon = GFX_decision_generic_consumer_goods
+		allowed = { original_tag = AUS }
+		visible = {
+			has_completed_focus = AUS_to_adminster_the_fatherland
+			has_country_flag = AUS_GER_hanover_selected
+		}
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = AUS_GER_invest_hanover_trigger_tt
+				any_state = {
+					AUS_GER_is_hanover_state = yes
+					is_owned_by = ROOT
+					is_core_of = ROOT
+				}
+			}
+		}
+		cost = 75
+		fire_only_once = no
+		days_re_enable = 120
+		ai_will_do = { factor = 1 }
+		complete_effect = {
+			custom_effect_tooltip = AUS_GER_invest_hanover_tt
+			hidden_effect = {
+				random_state = {
+					limit = {
+						AUS_GER_is_hanover_state = yes
+						is_owned_by = ROOT
+						is_core_of = ROOT
+					}
+					add_extra_state_shared_building_slots = 1
+					add_building_construction = {
+						type = industrial_complex
+						level = 1
+						instant_build = yes
+					}
+					add_building_construction = {
+						type = infrastructure
+						level = 1
+						instant_build = yes
+					}
+				}
+			}
+		}
+	}
+
+	### Hanover only: demand that the Kingdom of Hanover become an Austrian vassal
+	AUS_GER_demand_hanover = {
+		icon = GFX_decision_generic_political_discourse
+		allowed = { original_tag = AUS }
+		visible = {
+			has_completed_focus = AUS_to_adminster_the_fatherland
+			has_country_flag = AUS_GER_hanover_selected
+			HNV = {
+				exists = yes
+				NOT = { is_subject_of = ROOT }
+			}
+		}
+		available = {
+			HNV = {
+				is_subject = no
+				NOT = { has_war_with = ROOT }
+			}
+		}
+		cost = 50
+		fire_only_once = yes
+		ai_will_do = { factor = 1 }
+		complete_effect = {
+			custom_effect_tooltip = AUS_GER_demand_hanover_tt
+			HNV = { country_event = fpw_austria.44 }
+		}
+	}
+
+	######## Schleswig-Holstein & Mecklenburg ########
+
+	### core the states we own
+	AUS_GER_core_north = {
+		icon = GFX_decision_generic_political_rally
+		allowed = { original_tag = AUS }
+		visible = {
+			has_completed_focus = AUS_to_adminster_the_fatherland
+			has_country_flag = AUS_GER_north_selected
+		}
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = AUS_GER_core_north_trigger_tt
+				any_state = {
+					AUS_GER_is_north_state = yes
+					is_owned_by = ROOT
+					NOT = { is_core_of = ROOT }
+				}
+			}
+		}
+		cost = 75
+		days_remove = 60
+		fire_only_once = no
+		ai_will_do = { factor = 1 }
+		complete_effect = {
+			custom_effect_tooltip = AUS_GER_core_north_tt
+		}
+		remove_effect = {
+			every_state = {
+				limit = {
+					AUS_GER_is_north_state = yes
+					is_owned_by = ROOT
+					NOT = { is_core_of = ROOT }
+				}
+				add_core_of = ROOT
+			}
+			hidden_effect = { AUS_GER_update_integration = yes }
+		}
+	}
+
+	### annex the princes (subjects) who hold states here
+	AUS_GER_annex_north = {
+		icon = GFX_decision_generic_protection
+		allowed = { original_tag = AUS }
+		visible = {
+			has_completed_focus = AUS_to_adminster_the_fatherland
+			has_country_flag = AUS_GER_north_selected
+		}
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = AUS_GER_annex_north_trigger_tt
+				any_country = {
+					is_subject_of = ROOT
+					any_owned_state = { AUS_GER_is_north_state = yes }
+				}
+			}
+			has_war = no
+		}
+		cost = 100
+		fire_only_once = no
+		ai_will_do = { factor = 1 }
+		complete_effect = {
+			custom_effect_tooltip = AUS_GER_annex_north_tt
+			add_stability = -0.05
+			hidden_effect = {
+				every_country = {
+					limit = {
+						is_subject_of = ROOT
+						any_owned_state = { AUS_GER_is_north_state = yes }
+					}
+					ROOT = {
+						annex_country = {
+							target = PREV
+							transfer_troops = yes
+						}
+					}
+				}
+				AUS_GER_update_integration = yes
+			}
+		}
+	}
+
+	### tighten control over the princes without annexing them
+	AUS_GER_control_north = {
+		icon = GFX_decision_generic_political_discourse
+		allowed = { original_tag = AUS }
+		visible = {
+			has_completed_focus = AUS_to_adminster_the_fatherland
+			has_country_flag = AUS_GER_north_selected
+		}
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = AUS_GER_annex_north_trigger_tt
+				any_country = {
+					is_subject_of = ROOT
+					any_owned_state = { AUS_GER_is_north_state = yes }
+				}
+			}
+		}
+		cost = 35
+		fire_only_once = no
+		days_re_enable = 90
+		ai_will_do = { factor = 1 }
+		complete_effect = {
+			custom_effect_tooltip = AUS_GER_control_north_tt
+			hidden_effect = {
+				every_country = {
+					limit = {
+						is_subject_of = ROOT
+						any_owned_state = { AUS_GER_is_north_state = yes }
+					}
+					add_autonomy_ratio = {
+						value = -0.15
+						localization = AUS_german_administration_cat
+					}
+					add_opinion_modifier = {
+						target = ROOT
+						modifier = medium_decrease
+					}
+				}
+			}
+		}
+	}
+
+	### invest in a cored state of the region
+	AUS_GER_invest_north = {
+		icon = GFX_decision_generic_consumer_goods
+		allowed = { original_tag = AUS }
+		visible = {
+			has_completed_focus = AUS_to_adminster_the_fatherland
+			has_country_flag = AUS_GER_north_selected
+		}
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = AUS_GER_invest_north_trigger_tt
+				any_state = {
+					AUS_GER_is_north_state = yes
+					is_owned_by = ROOT
+					is_core_of = ROOT
+				}
+			}
+		}
+		cost = 75
+		fire_only_once = no
+		days_re_enable = 120
+		ai_will_do = { factor = 1 }
+		complete_effect = {
+			custom_effect_tooltip = AUS_GER_invest_north_tt
+			hidden_effect = {
+				random_state = {
+					limit = {
+						AUS_GER_is_north_state = yes
+						is_owned_by = ROOT
+						is_core_of = ROOT
+					}
+					add_extra_state_shared_building_slots = 1
+					add_building_construction = {
+						type = industrial_complex
+						level = 1
+						instant_build = yes
+					}
+					add_building_construction = {
+						type = infrastructure
+						level = 1
+						instant_build = yes
+					}
+				}
+			}
+		}
+	}
+
+	######## Rhineland & Westphalia ########
+
+	### core the states we own
+	AUS_GER_core_rhine = {
+		icon = GFX_decision_generic_political_rally
+		allowed = { original_tag = AUS }
+		visible = {
+			has_completed_focus = AUS_to_adminster_the_fatherland
+			has_country_flag = AUS_GER_rhine_selected
+		}
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = AUS_GER_core_rhine_trigger_tt
+				any_state = {
+					AUS_GER_is_rhine_state = yes
+					is_owned_by = ROOT
+					NOT = { is_core_of = ROOT }
+				}
+			}
+		}
+		cost = 75
+		days_remove = 60
+		fire_only_once = no
+		ai_will_do = { factor = 1 }
+		complete_effect = {
+			custom_effect_tooltip = AUS_GER_core_rhine_tt
+		}
+		remove_effect = {
+			every_state = {
+				limit = {
+					AUS_GER_is_rhine_state = yes
+					is_owned_by = ROOT
+					NOT = { is_core_of = ROOT }
+				}
+				add_core_of = ROOT
+			}
+			hidden_effect = { AUS_GER_update_integration = yes }
+		}
+	}
+
+	### annex the princes (subjects) who hold states here
+	AUS_GER_annex_rhine = {
+		icon = GFX_decision_generic_protection
+		allowed = { original_tag = AUS }
+		visible = {
+			has_completed_focus = AUS_to_adminster_the_fatherland
+			has_country_flag = AUS_GER_rhine_selected
+		}
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = AUS_GER_annex_rhine_trigger_tt
+				any_country = {
+					is_subject_of = ROOT
+					any_owned_state = { AUS_GER_is_rhine_state = yes }
+				}
+			}
+			has_war = no
+		}
+		cost = 100
+		fire_only_once = no
+		ai_will_do = { factor = 1 }
+		complete_effect = {
+			custom_effect_tooltip = AUS_GER_annex_rhine_tt
+			add_stability = -0.05
+			hidden_effect = {
+				every_country = {
+					limit = {
+						is_subject_of = ROOT
+						any_owned_state = { AUS_GER_is_rhine_state = yes }
+					}
+					ROOT = {
+						annex_country = {
+							target = PREV
+							transfer_troops = yes
+						}
+					}
+				}
+				AUS_GER_update_integration = yes
+			}
+		}
+	}
+
+	### tighten control over the princes without annexing them
+	AUS_GER_control_rhine = {
+		icon = GFX_decision_generic_political_discourse
+		allowed = { original_tag = AUS }
+		visible = {
+			has_completed_focus = AUS_to_adminster_the_fatherland
+			has_country_flag = AUS_GER_rhine_selected
+		}
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = AUS_GER_annex_rhine_trigger_tt
+				any_country = {
+					is_subject_of = ROOT
+					any_owned_state = { AUS_GER_is_rhine_state = yes }
+				}
+			}
+		}
+		cost = 35
+		fire_only_once = no
+		days_re_enable = 90
+		ai_will_do = { factor = 1 }
+		complete_effect = {
+			custom_effect_tooltip = AUS_GER_control_rhine_tt
+			hidden_effect = {
+				every_country = {
+					limit = {
+						is_subject_of = ROOT
+						any_owned_state = { AUS_GER_is_rhine_state = yes }
+					}
+					add_autonomy_ratio = {
+						value = -0.15
+						localization = AUS_german_administration_cat
+					}
+					add_opinion_modifier = {
+						target = ROOT
+						modifier = medium_decrease
+					}
+				}
+			}
+		}
+	}
+
+	### invest in a cored state of the region
+	AUS_GER_invest_rhine = {
+		icon = GFX_decision_generic_consumer_goods
+		allowed = { original_tag = AUS }
+		visible = {
+			has_completed_focus = AUS_to_adminster_the_fatherland
+			has_country_flag = AUS_GER_rhine_selected
+		}
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = AUS_GER_invest_rhine_trigger_tt
+				any_state = {
+					AUS_GER_is_rhine_state = yes
+					is_owned_by = ROOT
+					is_core_of = ROOT
+				}
+			}
+		}
+		cost = 75
+		fire_only_once = no
+		days_re_enable = 120
+		ai_will_do = { factor = 1 }
+		complete_effect = {
+			custom_effect_tooltip = AUS_GER_invest_rhine_tt
+			hidden_effect = {
+				random_state = {
+					limit = {
+						AUS_GER_is_rhine_state = yes
+						is_owned_by = ROOT
+						is_core_of = ROOT
+					}
+					add_extra_state_shared_building_slots = 1
+					add_building_construction = {
+						type = industrial_complex
+						level = 1
+						instant_build = yes
+					}
+					add_building_construction = {
+						type = infrastructure
+						level = 1
+						instant_build = yes
+					}
+				}
+			}
+		}
+	}
+
+	######## Hesse & the Main ########
+
+	### core the states we own
+	AUS_GER_core_hesse = {
+		icon = GFX_decision_generic_political_rally
+		allowed = { original_tag = AUS }
+		visible = {
+			has_completed_focus = AUS_to_adminster_the_fatherland
+			has_country_flag = AUS_GER_hesse_selected
+		}
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = AUS_GER_core_hesse_trigger_tt
+				any_state = {
+					AUS_GER_is_hesse_state = yes
+					is_owned_by = ROOT
+					NOT = { is_core_of = ROOT }
+				}
+			}
+		}
+		cost = 75
+		days_remove = 60
+		fire_only_once = no
+		ai_will_do = { factor = 1 }
+		complete_effect = {
+			custom_effect_tooltip = AUS_GER_core_hesse_tt
+		}
+		remove_effect = {
+			every_state = {
+				limit = {
+					AUS_GER_is_hesse_state = yes
+					is_owned_by = ROOT
+					NOT = { is_core_of = ROOT }
+				}
+				add_core_of = ROOT
+			}
+			hidden_effect = { AUS_GER_update_integration = yes }
+		}
+	}
+
+	### annex the princes (subjects) who hold states here
+	AUS_GER_annex_hesse = {
+		icon = GFX_decision_generic_protection
+		allowed = { original_tag = AUS }
+		visible = {
+			has_completed_focus = AUS_to_adminster_the_fatherland
+			has_country_flag = AUS_GER_hesse_selected
+		}
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = AUS_GER_annex_hesse_trigger_tt
+				any_country = {
+					is_subject_of = ROOT
+					any_owned_state = { AUS_GER_is_hesse_state = yes }
+				}
+			}
+			has_war = no
+		}
+		cost = 100
+		fire_only_once = no
+		ai_will_do = { factor = 1 }
+		complete_effect = {
+			custom_effect_tooltip = AUS_GER_annex_hesse_tt
+			add_stability = -0.05
+			hidden_effect = {
+				every_country = {
+					limit = {
+						is_subject_of = ROOT
+						any_owned_state = { AUS_GER_is_hesse_state = yes }
+					}
+					ROOT = {
+						annex_country = {
+							target = PREV
+							transfer_troops = yes
+						}
+					}
+				}
+				AUS_GER_update_integration = yes
+			}
+		}
+	}
+
+	### tighten control over the princes without annexing them
+	AUS_GER_control_hesse = {
+		icon = GFX_decision_generic_political_discourse
+		allowed = { original_tag = AUS }
+		visible = {
+			has_completed_focus = AUS_to_adminster_the_fatherland
+			has_country_flag = AUS_GER_hesse_selected
+		}
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = AUS_GER_annex_hesse_trigger_tt
+				any_country = {
+					is_subject_of = ROOT
+					any_owned_state = { AUS_GER_is_hesse_state = yes }
+				}
+			}
+		}
+		cost = 35
+		fire_only_once = no
+		days_re_enable = 90
+		ai_will_do = { factor = 1 }
+		complete_effect = {
+			custom_effect_tooltip = AUS_GER_control_hesse_tt
+			hidden_effect = {
+				every_country = {
+					limit = {
+						is_subject_of = ROOT
+						any_owned_state = { AUS_GER_is_hesse_state = yes }
+					}
+					add_autonomy_ratio = {
+						value = -0.15
+						localization = AUS_german_administration_cat
+					}
+					add_opinion_modifier = {
+						target = ROOT
+						modifier = medium_decrease
+					}
+				}
+			}
+		}
+	}
+
+	### invest in a cored state of the region
+	AUS_GER_invest_hesse = {
+		icon = GFX_decision_generic_consumer_goods
+		allowed = { original_tag = AUS }
+		visible = {
+			has_completed_focus = AUS_to_adminster_the_fatherland
+			has_country_flag = AUS_GER_hesse_selected
+		}
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = AUS_GER_invest_hesse_trigger_tt
+				any_state = {
+					AUS_GER_is_hesse_state = yes
+					is_owned_by = ROOT
+					is_core_of = ROOT
+				}
+			}
+		}
+		cost = 75
+		fire_only_once = no
+		days_re_enable = 120
+		ai_will_do = { factor = 1 }
+		complete_effect = {
+			custom_effect_tooltip = AUS_GER_invest_hesse_tt
+			hidden_effect = {
+				random_state = {
+					limit = {
+						AUS_GER_is_hesse_state = yes
+						is_owned_by = ROOT
+						is_core_of = ROOT
+					}
+					add_extra_state_shared_building_slots = 1
+					add_building_construction = {
+						type = industrial_complex
+						level = 1
+						instant_build = yes
+					}
+					add_building_construction = {
+						type = infrastructure
+						level = 1
+						instant_build = yes
+					}
+				}
+			}
+		}
+	}
+
+	######## Saxony & Thuringia ########
+
+	### core the states we own
+	AUS_GER_core_saxony = {
+		icon = GFX_decision_generic_political_rally
+		allowed = { original_tag = AUS }
+		visible = {
+			has_completed_focus = AUS_to_adminster_the_fatherland
+			has_country_flag = AUS_GER_saxony_selected
+		}
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = AUS_GER_core_saxony_trigger_tt
+				any_state = {
+					AUS_GER_is_saxony_state = yes
+					is_owned_by = ROOT
+					NOT = { is_core_of = ROOT }
+				}
+			}
+		}
+		cost = 75
+		days_remove = 60
+		fire_only_once = no
+		ai_will_do = { factor = 1 }
+		complete_effect = {
+			custom_effect_tooltip = AUS_GER_core_saxony_tt
+		}
+		remove_effect = {
+			every_state = {
+				limit = {
+					AUS_GER_is_saxony_state = yes
+					is_owned_by = ROOT
+					NOT = { is_core_of = ROOT }
+				}
+				add_core_of = ROOT
+			}
+			hidden_effect = { AUS_GER_update_integration = yes }
+		}
+	}
+
+	### annex the princes (subjects) who hold states here
+	AUS_GER_annex_saxony = {
+		icon = GFX_decision_generic_protection
+		allowed = { original_tag = AUS }
+		visible = {
+			has_completed_focus = AUS_to_adminster_the_fatherland
+			has_country_flag = AUS_GER_saxony_selected
+		}
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = AUS_GER_annex_saxony_trigger_tt
+				any_country = {
+					is_subject_of = ROOT
+					any_owned_state = { AUS_GER_is_saxony_state = yes }
+				}
+			}
+			has_war = no
+		}
+		cost = 100
+		fire_only_once = no
+		ai_will_do = { factor = 1 }
+		complete_effect = {
+			custom_effect_tooltip = AUS_GER_annex_saxony_tt
+			add_stability = -0.05
+			hidden_effect = {
+				every_country = {
+					limit = {
+						is_subject_of = ROOT
+						any_owned_state = { AUS_GER_is_saxony_state = yes }
+					}
+					ROOT = {
+						annex_country = {
+							target = PREV
+							transfer_troops = yes
+						}
+					}
+				}
+				AUS_GER_update_integration = yes
+			}
+		}
+	}
+
+	### tighten control over the princes without annexing them
+	AUS_GER_control_saxony = {
+		icon = GFX_decision_generic_political_discourse
+		allowed = { original_tag = AUS }
+		visible = {
+			has_completed_focus = AUS_to_adminster_the_fatherland
+			has_country_flag = AUS_GER_saxony_selected
+		}
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = AUS_GER_annex_saxony_trigger_tt
+				any_country = {
+					is_subject_of = ROOT
+					any_owned_state = { AUS_GER_is_saxony_state = yes }
+				}
+			}
+		}
+		cost = 35
+		fire_only_once = no
+		days_re_enable = 90
+		ai_will_do = { factor = 1 }
+		complete_effect = {
+			custom_effect_tooltip = AUS_GER_control_saxony_tt
+			hidden_effect = {
+				every_country = {
+					limit = {
+						is_subject_of = ROOT
+						any_owned_state = { AUS_GER_is_saxony_state = yes }
+					}
+					add_autonomy_ratio = {
+						value = -0.15
+						localization = AUS_german_administration_cat
+					}
+					add_opinion_modifier = {
+						target = ROOT
+						modifier = medium_decrease
+					}
+				}
+			}
+		}
+	}
+
+	### invest in a cored state of the region
+	AUS_GER_invest_saxony = {
+		icon = GFX_decision_generic_consumer_goods
+		allowed = { original_tag = AUS }
+		visible = {
+			has_completed_focus = AUS_to_adminster_the_fatherland
+			has_country_flag = AUS_GER_saxony_selected
+		}
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = AUS_GER_invest_saxony_trigger_tt
+				any_state = {
+					AUS_GER_is_saxony_state = yes
+					is_owned_by = ROOT
+					is_core_of = ROOT
+				}
+			}
+		}
+		cost = 75
+		fire_only_once = no
+		days_re_enable = 120
+		ai_will_do = { factor = 1 }
+		complete_effect = {
+			custom_effect_tooltip = AUS_GER_invest_saxony_tt
+			hidden_effect = {
+				random_state = {
+					limit = {
+						AUS_GER_is_saxony_state = yes
+						is_owned_by = ROOT
+						is_core_of = ROOT
+					}
+					add_extra_state_shared_building_slots = 1
+					add_building_construction = {
+						type = industrial_complex
+						level = 1
+						instant_build = yes
+					}
+					add_building_construction = {
+						type = infrastructure
+						level = 1
+						instant_build = yes
+					}
+				}
+			}
+		}
+	}
+
+	######## Bavaria ########
+
+	### core the states we own
+	AUS_GER_core_bavaria = {
+		icon = GFX_decision_generic_political_rally
+		allowed = { original_tag = AUS }
+		visible = {
+			has_completed_focus = AUS_to_adminster_the_fatherland
+			has_country_flag = AUS_GER_bavaria_selected
+		}
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = AUS_GER_core_bavaria_trigger_tt
+				any_state = {
+					AUS_GER_is_bavaria_state = yes
+					is_owned_by = ROOT
+					NOT = { is_core_of = ROOT }
+				}
+			}
+		}
+		cost = 75
+		days_remove = 60
+		fire_only_once = no
+		ai_will_do = { factor = 1 }
+		complete_effect = {
+			custom_effect_tooltip = AUS_GER_core_bavaria_tt
+		}
+		remove_effect = {
+			every_state = {
+				limit = {
+					AUS_GER_is_bavaria_state = yes
+					is_owned_by = ROOT
+					NOT = { is_core_of = ROOT }
+				}
+				add_core_of = ROOT
+			}
+			hidden_effect = { AUS_GER_update_integration = yes }
+		}
+	}
+
+	### annex the princes (subjects) who hold states here
+	AUS_GER_annex_bavaria = {
+		icon = GFX_decision_generic_protection
+		allowed = { original_tag = AUS }
+		visible = {
+			has_completed_focus = AUS_to_adminster_the_fatherland
+			has_country_flag = AUS_GER_bavaria_selected
+		}
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = AUS_GER_annex_bavaria_trigger_tt
+				any_country = {
+					is_subject_of = ROOT
+					any_owned_state = { AUS_GER_is_bavaria_state = yes }
+				}
+			}
+			has_war = no
+		}
+		cost = 100
+		fire_only_once = no
+		ai_will_do = { factor = 1 }
+		complete_effect = {
+			custom_effect_tooltip = AUS_GER_annex_bavaria_tt
+			add_stability = -0.05
+			hidden_effect = {
+				every_country = {
+					limit = {
+						is_subject_of = ROOT
+						any_owned_state = { AUS_GER_is_bavaria_state = yes }
+					}
+					ROOT = {
+						annex_country = {
+							target = PREV
+							transfer_troops = yes
+						}
+					}
+				}
+				AUS_GER_update_integration = yes
+			}
+		}
+	}
+
+	### tighten control over the princes without annexing them
+	AUS_GER_control_bavaria = {
+		icon = GFX_decision_generic_political_discourse
+		allowed = { original_tag = AUS }
+		visible = {
+			has_completed_focus = AUS_to_adminster_the_fatherland
+			has_country_flag = AUS_GER_bavaria_selected
+		}
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = AUS_GER_annex_bavaria_trigger_tt
+				any_country = {
+					is_subject_of = ROOT
+					any_owned_state = { AUS_GER_is_bavaria_state = yes }
+				}
+			}
+		}
+		cost = 35
+		fire_only_once = no
+		days_re_enable = 90
+		ai_will_do = { factor = 1 }
+		complete_effect = {
+			custom_effect_tooltip = AUS_GER_control_bavaria_tt
+			hidden_effect = {
+				every_country = {
+					limit = {
+						is_subject_of = ROOT
+						any_owned_state = { AUS_GER_is_bavaria_state = yes }
+					}
+					add_autonomy_ratio = {
+						value = -0.15
+						localization = AUS_german_administration_cat
+					}
+					add_opinion_modifier = {
+						target = ROOT
+						modifier = medium_decrease
+					}
+				}
+			}
+		}
+	}
+
+	### invest in a cored state of the region
+	AUS_GER_invest_bavaria = {
+		icon = GFX_decision_generic_consumer_goods
+		allowed = { original_tag = AUS }
+		visible = {
+			has_completed_focus = AUS_to_adminster_the_fatherland
+			has_country_flag = AUS_GER_bavaria_selected
+		}
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = AUS_GER_invest_bavaria_trigger_tt
+				any_state = {
+					AUS_GER_is_bavaria_state = yes
+					is_owned_by = ROOT
+					is_core_of = ROOT
+				}
+			}
+		}
+		cost = 75
+		fire_only_once = no
+		days_re_enable = 120
+		ai_will_do = { factor = 1 }
+		complete_effect = {
+			custom_effect_tooltip = AUS_GER_invest_bavaria_tt
+			hidden_effect = {
+				random_state = {
+					limit = {
+						AUS_GER_is_bavaria_state = yes
+						is_owned_by = ROOT
+						is_core_of = ROOT
+					}
+					add_extra_state_shared_building_slots = 1
+					add_building_construction = {
+						type = industrial_complex
+						level = 1
+						instant_build = yes
+					}
+					add_building_construction = {
+						type = infrastructure
+						level = 1
+						instant_build = yes
+					}
+				}
+			}
+		}
+	}
+
+	######## Swabia & Baden ########
+
+	### core the states we own
+	AUS_GER_core_swabia = {
+		icon = GFX_decision_generic_political_rally
+		allowed = { original_tag = AUS }
+		visible = {
+			has_completed_focus = AUS_to_adminster_the_fatherland
+			has_country_flag = AUS_GER_swabia_selected
+		}
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = AUS_GER_core_swabia_trigger_tt
+				any_state = {
+					AUS_GER_is_swabia_state = yes
+					is_owned_by = ROOT
+					NOT = { is_core_of = ROOT }
+				}
+			}
+		}
+		cost = 75
+		days_remove = 60
+		fire_only_once = no
+		ai_will_do = { factor = 1 }
+		complete_effect = {
+			custom_effect_tooltip = AUS_GER_core_swabia_tt
+		}
+		remove_effect = {
+			every_state = {
+				limit = {
+					AUS_GER_is_swabia_state = yes
+					is_owned_by = ROOT
+					NOT = { is_core_of = ROOT }
+				}
+				add_core_of = ROOT
+			}
+			hidden_effect = { AUS_GER_update_integration = yes }
+		}
+	}
+
+	### annex the princes (subjects) who hold states here
+	AUS_GER_annex_swabia = {
+		icon = GFX_decision_generic_protection
+		allowed = { original_tag = AUS }
+		visible = {
+			has_completed_focus = AUS_to_adminster_the_fatherland
+			has_country_flag = AUS_GER_swabia_selected
+		}
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = AUS_GER_annex_swabia_trigger_tt
+				any_country = {
+					is_subject_of = ROOT
+					any_owned_state = { AUS_GER_is_swabia_state = yes }
+				}
+			}
+			has_war = no
+		}
+		cost = 100
+		fire_only_once = no
+		ai_will_do = { factor = 1 }
+		complete_effect = {
+			custom_effect_tooltip = AUS_GER_annex_swabia_tt
+			add_stability = -0.05
+			hidden_effect = {
+				every_country = {
+					limit = {
+						is_subject_of = ROOT
+						any_owned_state = { AUS_GER_is_swabia_state = yes }
+					}
+					ROOT = {
+						annex_country = {
+							target = PREV
+							transfer_troops = yes
+						}
+					}
+				}
+				AUS_GER_update_integration = yes
+			}
+		}
+	}
+
+	### tighten control over the princes without annexing them
+	AUS_GER_control_swabia = {
+		icon = GFX_decision_generic_political_discourse
+		allowed = { original_tag = AUS }
+		visible = {
+			has_completed_focus = AUS_to_adminster_the_fatherland
+			has_country_flag = AUS_GER_swabia_selected
+		}
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = AUS_GER_annex_swabia_trigger_tt
+				any_country = {
+					is_subject_of = ROOT
+					any_owned_state = { AUS_GER_is_swabia_state = yes }
+				}
+			}
+		}
+		cost = 35
+		fire_only_once = no
+		days_re_enable = 90
+		ai_will_do = { factor = 1 }
+		complete_effect = {
+			custom_effect_tooltip = AUS_GER_control_swabia_tt
+			hidden_effect = {
+				every_country = {
+					limit = {
+						is_subject_of = ROOT
+						any_owned_state = { AUS_GER_is_swabia_state = yes }
+					}
+					add_autonomy_ratio = {
+						value = -0.15
+						localization = AUS_german_administration_cat
+					}
+					add_opinion_modifier = {
+						target = ROOT
+						modifier = medium_decrease
+					}
+				}
+			}
+		}
+	}
+
+	### invest in a cored state of the region
+	AUS_GER_invest_swabia = {
+		icon = GFX_decision_generic_consumer_goods
+		allowed = { original_tag = AUS }
+		visible = {
+			has_completed_focus = AUS_to_adminster_the_fatherland
+			has_country_flag = AUS_GER_swabia_selected
+		}
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = AUS_GER_invest_swabia_trigger_tt
+				any_state = {
+					AUS_GER_is_swabia_state = yes
+					is_owned_by = ROOT
+					is_core_of = ROOT
+				}
+			}
+		}
+		cost = 75
+		fire_only_once = no
+		days_re_enable = 120
+		ai_will_do = { factor = 1 }
+		complete_effect = {
+			custom_effect_tooltip = AUS_GER_invest_swabia_tt
+			hidden_effect = {
+				random_state = {
+					limit = {
+						AUS_GER_is_swabia_state = yes
+						is_owned_by = ROOT
+						is_core_of = ROOT
+					}
+					add_extra_state_shared_building_slots = 1
+					add_building_construction = {
+						type = industrial_complex
+						level = 1
+						instant_build = yes
+					}
+					add_building_construction = {
+						type = infrastructure
+						level = 1
+						instant_build = yes
+					}
+				}
+			}
+		}
+	}
+}

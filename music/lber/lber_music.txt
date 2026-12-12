@@ -1,0 +1,50 @@
+music_station = "1870_radio_station"
+music = {
+	song = "british_grenadiers" # ENG
+	chance = {
+		base = 1.0
+		volume = 0.85
+	}
+}
+music = {
+	song = "genc_osman" # TUR
+	chance = {
+		base = 1.0
+		volume = 0.85
+	}
+}
+music = {
+	song = "god_tsar" # SOV
+	chance = {
+		base = 1.0
+		volume = 0.85
+	}
+}
+music = {
+	song = "marcia_reale" # ITA
+	chance = {
+		base = 1.0
+		volume = 0.85
+	}
+}
+music = {
+	song = "pas_accelere" # FRA
+	chance = {
+		base = 1.0
+		volume = 0.85
+	}
+}
+music = {
+	song = "prinz_eugen" # PRS 
+	chance = {
+		base = 1.0
+		volume = 0.85
+	}
+}
+music = {
+	song = "radetzkymarsch" # AUS 
+	chance = {
+		base = 1.0
+		volume = 0.85
+	}
+}

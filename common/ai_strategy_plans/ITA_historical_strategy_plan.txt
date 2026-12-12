@@ -23,28 +23,46 @@ ITA_historical = {
 		}
 	}
 	abort = {
-		has_completed_focus = ITA_l
+		has_completed_focus = ITA_a_new_italy
 	}
 
 	ai_national_focuses = {
-		ITA_start
-		ITA_ally_prussia
-		ITA_prussian_military_cooperation
-		ITA_the_war_with_austria	
-		ITA_mountain_defence
-		ITA_w
-		ITA_seek_allies
-		ITA_ally_germany
-		ITA_expansionism
-		ITA_take_the_capital
-		ITA_navy
-		ITA_borrow_ideas_from_uk
-		ITA_artillery_focus
-		ITA_cavalry_focus
-		ITA_rifle_focus
-		ITA_doctrine_effort
-		ITA_special_forces
-		ITA_colonial_empire
+		ITA_a_kingdom_to_consolidate
+		ITA_alliance_with_prussia
+		ITA_national_mobilisation
+		ITA_third_war_of_independence
+		ITA_lessons_of_custoza_and_lissa
+		ITA_peace_of_vienna
+		ITA_venetian_plebiscite
+		ITA_integrate_new_provinces
+		ITA_reform_public_finances
+		ITA_consolidate_constitutional_monarchy
+		ITA_destra_storica
+		ITA_unify_national_market
+		ITA_reform_the_royal_army
+		ITA_the_roman_question
+		ITA_crisis_of_mentana
+		ITA_await_diplomatic_opportunity
+		ITA_lessons_of_lissa
+		ITA_manage_corso_forzoso
+		ITA_expand_railway_network
+		ITA_northern_industrial_axis
+		ITA_national_general_staff
+		ITA_reorganise_regia_marina
+		ITA_strengthen_prefectures
+		ITA_tassa_sul_macinato
+		ITA_franco_prussian_war_opportunity
+		ITA_end_of_french_protection
+		ITA_completion_of_national_unity
+		ITA_rome_capital_of_the_kingdom
+		ITA_law_of_guarantees
+		ITA_path_austerity
+		ITA_create_the_alpini
+		ITA_lanza_government
+		ITA_minghetti_government
+		ITA_budgetary_equilibrium
+		ITA_fall_of_minghetti
+		ITA_first_depretis_government
 	}
 
 	research = {
@@ -58,8 +76,6 @@ ITA_historical = {
 		
 	}
 
-	# Keep small, as it is used as a factor for some things (such as research needs)
-	# Recommended around 1.0. Useful for relation between plans
 	weight = {
 		factor = 1.0
 		modifier = {
@@ -68,8 +84,8 @@ ITA_historical = {
 	}
 
 	focus_factors = {
-		
+		ITA_diplomatic_road_to_venetia = 0
+		ITA_negotiate_the_roman_question = 0
 	}
 
 }
-

@@ -365,8 +365,12 @@ focus_tree = {
 		
 
 		completion_reward = {
-			182 = {
-				set_demilitarized_zone = no
+			797 = {
+				add_building_construction = {
+				type = dockyard 
+				level = 3
+				instant_build = yes
+				}
 			}
 		}
 	}
@@ -455,8 +459,26 @@ focus_tree = {
 		
 
 		completion_reward = {
-			182 = {
-				set_demilitarized_zone = no
+			354 = {
+				add_building_construction = {
+				type = dockyard 
+				level = 1
+				instant_build = yes
+				}
+			}
+			355 = {
+				add_building_construction = {
+				type = dockyard 
+				level = 1
+				instant_build = yes
+				}
+			}
+			211 = {
+				add_building_construction = {
+				type = dockyard 
+				level = 2
+				instant_build = yes
+				}
 			}
 		}
 	}
@@ -489,8 +511,12 @@ focus_tree = {
 		
 
 		completion_reward = {
-			182 = {
-				set_demilitarized_zone = no
+			342 = {
+				add_building_construction = {
+				type = dockyard 
+				level = 2
+				instant_build = yes
+				}
 			}
 		}
 	}
@@ -747,9 +773,7 @@ focus_tree = {
 		
 
 		completion_reward = {
-			182 = {
-				set_demilitarized_zone = no
-			}
+			add_political_power = 100
 		}
 	}
 	focus = {
@@ -781,8 +805,19 @@ focus_tree = {
 		
 
 		completion_reward = {
-			182 = {
-				set_demilitarized_zone = no
+			random_owned_state = {
+				add_building_construction = {
+						type = industrial_complex
+						level = 1
+						instant_build = yes
+				}
+			}
+			random_owned_state = {
+				add_building_construction = {
+						type = industrial_complex
+						level = 1
+						instant_build = yes
+				}
 			}
 		}
 	}
@@ -815,8 +850,19 @@ focus_tree = {
 		
 
 		completion_reward = {
-			182 = {
-				set_demilitarized_zone = no
+			random_owned_state = {
+				add_building_construction = {
+						type = arms_factory
+						level = 1
+						instant_build = yes
+				}
+			}
+			random_owned_state = {
+				add_building_construction = {
+						type = arms_factory
+						level = 1
+						instant_build = yes
+				}
 			}
 		}
 	}
@@ -850,8 +896,19 @@ focus_tree = {
 		
 
 		completion_reward = {
-			182 = {
-				set_demilitarized_zone = no
+			random_owned_state = {
+				add_building_construction = {
+						type = arms_factory
+						level = 1
+						instant_build = yes
+				}
+			}
+			random_owned_state = {
+				add_building_construction = {
+						type = arms_factory
+						level = 1
+						instant_build = yes
+				}
 			}
 		}
 	}
@@ -885,14 +942,25 @@ focus_tree = {
 		
 
 		completion_reward = {
-			182 = {
-				set_demilitarized_zone = no
+			random_owned_state = {
+				add_building_construction = {
+						type = industrial_complex
+						level = 1
+						instant_build = yes
+				}
+			}
+			random_owned_state = {
+				add_building_construction = {
+						type = industrial_complex
+						level = 1
+						instant_build = yes
+				}
 			}
 		}
 	}
 	focus = {
 		id = TUR_prussian_investments_in_civ_industry
-		icon = ITA_befriend_prussia
+		icon = GFX_ITA_befriend_prussia
 
 		search_filters = { FOCUS_FILTER_HISTORICAL }
 		search_filters = { FOCUS_FILTER_POLITICAL }
@@ -920,9 +988,14 @@ focus_tree = {
 		
 
 		completion_reward = {
-			182 = {
-				set_demilitarized_zone = no
+			random_owned_state = {
+				add_building_construction = {
+						type = industrial_complex
+						level = 1
+						instant_build = yes
+				}
 			}
+			
 		}
 	}
 	focus = {
@@ -955,9 +1028,14 @@ focus_tree = {
 		
 
 		completion_reward = {
-			182 = {
-				set_demilitarized_zone = no
+			random_owned_state = {
+				add_building_construction = {
+						type = arms_factory
+						level = 1
+						instant_build = yes
+				}
 			}
+			
 		}
 	}
 	focus = {
@@ -1152,8 +1230,9 @@ focus_tree = {
 		
 
 		completion_reward = {
-			182 = {
-				set_demilitarized_zone = no
+			add_timed_idea = {
+				idea = fpw_TUR_obtain_funds_from_ummah
+				days = 365
 			}
 		}
 	}
@@ -1397,8 +1476,14 @@ focus_tree = {
 		
 		available_if_capitulated = yes
 		relative_position_id = TUR_vilayet_law
+		cancel_if_invalid = yes
 		prerequisite = {
 			focus = TUR_cretian_revolt
+		}
+		available = {
+			NOT = {
+				has_country_flag = TUR_crete_is_lost
+			}
 		}
 		
 		

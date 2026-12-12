@@ -19,6 +19,7 @@ set_convoys = 5
 
 
 
+recruit_character = ECU_jeronimo_carrion
 set_politics = {
 	ruling_party = democratic
 	last_election = "1933.12.15"

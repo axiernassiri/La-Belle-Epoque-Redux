@@ -11,6 +11,7 @@ characters={
 			}
 		}
 		country_leader = {
+			desc = "FRA_napoleon_iii_leader_desc"
 			ideology=liberal_constitutional_monarchism
 			traits = {  }
 			expire="1965.1.1.1"
@@ -37,6 +38,7 @@ characters={
 			}
 		}
 		country_leader = {
+			desc = "FRA_henri_tolain_leader_desc"
 			ideology=communism_subideology
 			traits = { GER_pragmatic_trade_unionist }
 			expire="1965.1.1.1"
@@ -62,6 +64,7 @@ characters={
 			}
 		}
 		country_leader = {
+			desc = "FRA_leon_gambetta_leader_desc"
 			ideology=conservatism
 			traits = { lber_democrat_charismatic_orator defender_of_the_homeland stout_defender }
 			expire="1965.1.1.1"
@@ -87,6 +90,7 @@ characters={
 			}
 		}
 		country_leader = {
+			desc = "FRA_adolphe_thiers_leader_desc"
 			ideology=bonapartism
 			traits = { tenacious_negotiator lber_ruthless_pacifier ARG_conservative_traditionalist negotiat }
 			expire="1965.1.1.1"

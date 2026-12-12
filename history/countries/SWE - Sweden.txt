@@ -1,66 +1,29 @@
 capital = 141	
 oob = "SWE_1866"
 
-set_cosmetic_tag = SWE_norway_union
-
 set_technology = {
     fpw_cavalry_equipment = 1
     fpw_infantry_weapons = 1
     fpw_cannon_artillery = 1
 }
 
-recruit_character = SWE_karl_xv
+set_cosmetic_tag = SWE_norway_union
 
-add_ideas = {
-	# lbe_karl_xv # secondary leader
-}
 
 set_research_slots = 3
 
-set_technology = {
-    fpw_cavalry_equipment = 1
-	fpw_infantry_weapons = 1
-	fpw_infantry_weapons1 = 1
-	fpw_cannon_artillery = 1
-	fpw_basic_train = 1
-    tech_support = 1
-}
-
+recruit_character = SWE_charles_xv
 set_politics = {
-	ruling_party = fascism
-	last_election = "1863.1.1"
+	ruling_party = democratic
+	last_election = "1932.9.18"
 	election_frequency = 48
 	elections_allowed = yes
 }
 set_popularities = {
-	democratic = 45
-	fascism = 55
-	communism = 0
-	neutrality = 0
-}
-
-set_party_name = {
-    ideology = democratic
-    name = SWE_democratic_party
-    long_name = SWE_democratic_party_long
-}
-
-set_party_name = {
-    ideology = fascism
-    name = SWE_fascism_party
-    long_name = SWE_fascism_party_long
-}
-
-set_party_name = {
-    ideology = neutrality
-    name = SWE_neutrality_party
-    long_name = SWE_neutrality_party_long
-}
-
-set_party_name = {
-    ideology = communism
-    name = SWE_communism_party
-    long_name = SWE_communism_party_long
+	democratic = 75
+	neutrality = 14
+	communism = 8
+	neutrality = 3
 }
 
 set_convoys = 25

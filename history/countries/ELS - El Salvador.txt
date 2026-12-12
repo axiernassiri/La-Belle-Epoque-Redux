@@ -18,6 +18,7 @@ set_convoys = 5
 
 
 
+recruit_character = ELS_francisco_duenas
 set_politics = {
 	ruling_party = neutrality
 	last_election = "1935.1.15"

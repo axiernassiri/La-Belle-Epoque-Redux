@@ -12,3 +12,39 @@ ITA_government = {
 
 	visible_when_empty = no
 }
+
+ITA_venetian_diplomacy = {
+	icon = GFX_decision_category_generic_foreign_policy
+	priority = 150
+
+	allowed = {
+		original_tag = ITA
+	}
+
+	visible = {
+		has_completed_focus = ITA_diplomatic_road_to_venetia
+		NOT = { owns_state = 160 }
+		NOT = { has_country_flag = ITA_diplomatic_venetia }
+		NOT = { has_war_with = AUS }
+	}
+
+	visible_when_empty = yes
+}
+
+ITA_roman_diplomacy = {
+	icon = GFX_decision_category_generic_political_actions
+	priority = 140
+
+	allowed = {
+		original_tag = ITA
+	}
+
+	visible = {
+		has_completed_focus = ITA_negotiate_the_roman_question
+		NOT = { owns_state = 2 }
+		NOT = { has_country_flag = ITA_rome_secured }
+		country_exists = PAP
+	}
+
+	visible_when_empty = yes
+}

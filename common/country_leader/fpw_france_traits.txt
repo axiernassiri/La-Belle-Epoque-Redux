@@ -245,4 +245,29 @@ leader_traits = {
 		ai_desired_divisions_factor = 0.2
 		conscription_factor = 0.05
 	}
+	lber_fra_the_father_of_the_revolution = {
+		random = no
+
+		surrender_limit = 0.05
+		political_power_gain = 0.15
+		war_stability_factor = 0.1
+		war_support_factor = 0.1
+		drift_defence_factor = 0.15
+		communism_drift = 0.02
+		army_core_defence_factor = 0.05
+		army_core_attack_factor = 0.05
+	}
+	lber_fra_the_father_of_the_revolution_2 = {
+		random = no
+
+		
+		surrender_limit = 0.05
+		political_power_gain = 0.3
+		war_stability_factor = 0.2
+		war_support_factor = 0.2
+		drift_defence_factor = 0.3
+		communism_drift = 0.04
+		army_core_defence_factor = 0.1
+		army_core_attack_factor = 0.1
+	}
 }

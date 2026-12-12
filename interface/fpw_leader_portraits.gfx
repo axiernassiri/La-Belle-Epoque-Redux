@@ -798,7 +798,7 @@ spriteTypes = {
 		texturefile = "gfx/leaders/PAP/Portrait_PAP_hermann_kanzler.dds"
 	}
 	spriteType = {
-		name = "GFX_Portrait_PAP_giacomo_antonelli"
+		name = "GFX_idea_PAP_giacomo_antonelli"
 		texturefile = "gfx/leaders/PAP/idea_PAP_giacomo_antonelli.png"
 	}
 	spriteType = {

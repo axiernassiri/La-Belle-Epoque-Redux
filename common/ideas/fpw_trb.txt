@@ -1,0 +1,32 @@
+ideas = {
+	country = {
+		fpw_unclaimed_wilderness = {
+			picture = generic_agrarian_society
+
+			allowed = {
+				original_tag = TRB
+			}
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+			removal_cost = -1
+
+			modifier = {
+				local_resources_factor = -1
+				research_speed_factor = -1
+				industrial_capacity_factory = -1
+				industrial_capacity_dockyard = -1
+				production_speed_buildings_factor = -1
+				consumer_goods_factor = 1
+				monthly_population = -1
+				conscription_factor = -1
+				recruitable_population_factor = -1
+				stability_factor = -1
+				war_support_factor = -1
+				political_power_factor = -1
+			}
+		}
+	}
+}

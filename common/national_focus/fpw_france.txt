@@ -4953,6 +4953,9 @@ focus_tree = {
 		relative_position_id = FRA_for_our_forefathers
 
 		available = {
+			NOT = {
+				has_completed_focus = FRA_struggle_for_allies
+			}
 			
 		}
 
@@ -4994,6 +4997,9 @@ focus_tree = {
 
 		available = {
 			is_in_faction = no
+			NOT = {
+				has_completed_focus = FRA_struggle_for_allies
+			}
 		}
 
 		bypass = {
@@ -6249,8 +6255,8 @@ focus_tree = {
 
 
 		icon = GFX_focus_attack_mexico
-		x = 58
-		y = 0
+		x = 55
+		y = 7
 		cost = 5
 
 		search_filters = { FOCUS_FILTER_HISTORICAL }
@@ -6265,6 +6271,12 @@ focus_tree = {
 		relative_position_id = FRA_withdrawal_from_mexico
 
 		available = {
+			NOT = {
+				OR = {
+					has_completed_focus = FRA_revival_of_the_continental_system
+					has_completed_focus = FRA_to_revive_a_glory
+				}
+			}
 			
 		}
 

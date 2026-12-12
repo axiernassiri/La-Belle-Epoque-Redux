@@ -6,6 +6,7 @@ set_technology = {
     fpw_infantry_weapons = 1
 }
 
+recruit_character = GRE_george_i
 set_politics = {
 	ruling_party = neutrality
 	last_election = "1935.6.9"

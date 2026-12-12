@@ -6,6 +6,11 @@ recruit_character = ITA_bettino_ricasoli
 recruit_character = ITA_vittorio_emanuele_ii
 recruit_character = ITA_comitato_di_liberazione_nazionale
 recruit_character = ITA_giuseppe_mazzini
+recruit_character = ITA_giovanni_lanza
+recruit_character = ITA_marco_minghetti
+recruit_character = ITA_agostino_depretis
+recruit_character = ITA_urbano_rattazzi
+recruit_character = ITA_quintino_sella
 
 recruit_character = ITA_Giuseppe_Garibaldi
 recruit_character = ITA_Enrico_Cialdini
@@ -44,7 +49,8 @@ set_research_slots = 3
 set_stability = 0.6
 set_war_support = 0.7
 add_ideas = {
-
+	fpw_ITA_incomplete_unification
+	fpw_ITA_fiscal_strain
 }
 #ARMY VARIABLES
 add_dynamic_modifier = { 
@@ -66,7 +72,7 @@ set_variable = { ITA_army_experience_gain_army_factor = -0.4 }
 set_variable = { ITA_army_experience_loss_factor = 0.15 }
 set_variable = { ITA_breakthrough_factor = -0.15 }
 add_dynamic_modifier = { 
-	modifier = fpw_ITA_legacy_of_1861 
+	modifier = fpw_ITA_the_spirit_of_Garibaldi 
 }
 
 

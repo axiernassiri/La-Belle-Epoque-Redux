@@ -8,6 +8,7 @@ characters={
 			}
 		}
 		country_leader={
+			desc = "RYU_king_sho_tai_leader_desc"
 			ideology=monarchism
 			expire="1956.01.01.01"
 			id=-1

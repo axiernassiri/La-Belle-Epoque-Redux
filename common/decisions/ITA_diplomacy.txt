@@ -1,0 +1,265 @@
+ITA_venetian_diplomacy = {
+
+	ITA_sound_out_paris = {
+		icon = generic_political_discourse
+		allowed = { original_tag = ITA }
+		visible = {
+			has_completed_focus = ITA_diplomatic_road_to_venetia
+			NOT = { owns_state = 160 }
+			NOT = { has_country_flag = ITA_diplomatic_venetia }
+			country_exists = FRA
+		}
+		available = {
+			NOT = { has_war_with = FRA }
+			NOT = { has_country_flag = ITA_sounded_paris_recently }
+		}
+		cost = 50
+		days_remove = 30
+		fire_only_once = no
+		ai_will_do = { factor = 40 }
+
+		complete_effect = {
+			set_country_flag = {
+				flag = ITA_sounded_paris_recently
+				days = 60
+				value = 1
+			}
+		}
+		remove_effect = {
+			add_to_variable = { ITA_venetian_leverage = 10 }
+			custom_effect_tooltip = ITA_venetian_leverage_gain_tt
+			add_opinion_modifier = { target = FRA modifier = medium_increase }
+			FRA = {
+				country_event = { id = italy_fpw.30 days = 1 }
+			}
+		}
+	}
+
+	ITA_sound_out_vienna = {
+		icon = generic_political_discourse
+		allowed = { original_tag = ITA }
+		visible = {
+			has_completed_focus = ITA_diplomatic_road_to_venetia
+			NOT = { owns_state = 160 }
+			NOT = { has_country_flag = ITA_diplomatic_venetia }
+			country_exists = AUS
+		}
+		available = {
+			NOT = { has_war_with = AUS }
+			NOT = { has_country_flag = ITA_sounded_vienna_recently }
+		}
+		cost = 60
+		days_remove = 35
+		fire_only_once = no
+		ai_will_do = { factor = 35 }
+
+		complete_effect = {
+			set_country_flag = {
+				flag = ITA_sounded_vienna_recently
+				days = 70
+				value = 1
+			}
+		}
+		remove_effect = {
+			add_to_variable = { ITA_venetian_leverage = 8 }
+			custom_effect_tooltip = ITA_venetian_leverage_gain_tt
+			add_opinion_modifier = { target = AUS modifier = small_increase }
+			AUS = {
+				country_event = { id = italy_fpw.31 days = 1 }
+			}
+		}
+	}
+
+	ITA_offer_commercial_concessions = {
+		icon = generic_construction
+		allowed = { original_tag = ITA }
+		visible = {
+			has_completed_focus = ITA_court_the_powers
+			NOT = { owns_state = 160 }
+			NOT = { has_country_flag = ITA_diplomatic_venetia }
+		}
+		available = {
+			NOT = { has_war_with = AUS }
+			NOT = { has_idea = fpw_ITA_venetian_trade_concessions }
+		}
+		cost = 40
+		days_remove = 20
+		fire_only_once = yes
+		ai_will_do = { factor = 45 }
+
+		remove_effect = {
+			add_timed_idea = { idea = fpw_ITA_venetian_trade_concessions days = 365 }
+			add_to_variable = { ITA_venetian_leverage = 15 }
+			custom_effect_tooltip = ITA_venetian_leverage_gain_tt
+		}
+	}
+
+	ITA_guarantee_austrian_adriatic = {
+		icon = generic_naval_invasion
+		allowed = { original_tag = ITA }
+		visible = {
+			has_completed_focus = ITA_court_the_powers
+			NOT = { owns_state = 160 }
+			NOT = { has_country_flag = ITA_diplomatic_venetia }
+		}
+		available = {
+			NOT = { has_war_with = AUS }
+			NOT = { has_country_flag = ITA_adriatic_guarantee_offered }
+		}
+		cost = 35
+		days_remove = 25
+		fire_only_once = yes
+		ai_will_do = { factor = 40 }
+
+		remove_effect = {
+			set_country_flag = ITA_adriatic_guarantee_offered
+			give_guarantee = AUS
+			add_to_variable = { ITA_venetian_leverage = 12 }
+			custom_effect_tooltip = ITA_venetian_leverage_gain_tt
+			add_opinion_modifier = { target = AUS modifier = medium_increase }
+		}
+	}
+
+	ITA_request_french_mediation = {
+		icon = generic_agreement
+		allowed = { original_tag = ITA }
+		visible = {
+			has_completed_focus = ITA_court_the_powers
+			NOT = { owns_state = 160 }
+			NOT = { has_country_flag = ITA_diplomatic_venetia }
+			country_exists = FRA
+		}
+		available = {
+			NOT = { has_war_with = FRA }
+			NOT = { has_war_with = AUS }
+			check_variable = { ITA_venetian_leverage > 34 }
+			has_opinion = { target = FRA value > 24 }
+		}
+		cost = 75
+		days_remove = 40
+		fire_only_once = yes
+		ai_will_do = { factor = 60 }
+
+		remove_effect = {
+			FRA = {
+				country_event = { id = italy_fpw.32 days = 2 }
+			}
+			custom_effect_tooltip = ITA_french_mediation_tt
+		}
+	}
+
+	ITA_propose_venetia_settlement = {
+		icon = generic_nationalism
+		allowed = { original_tag = ITA }
+		visible = {
+			has_completed_focus = ITA_court_the_powers
+			NOT = { owns_state = 160 }
+			NOT = { has_country_flag = ITA_diplomatic_venetia }
+			country_exists = AUS
+		}
+		available = {
+			NOT = { has_war_with = AUS }
+			check_variable = { ITA_venetian_leverage > 59 }
+		}
+		cost = 100
+		days_remove = 45
+		fire_only_once = yes
+		ai_will_do = { factor = 80 }
+
+		remove_effect = {
+			AUS = {
+				country_event = { id = italy_fpw.33 days = 2 }
+			}
+			custom_effect_tooltip = ITA_propose_settlement_tt
+		}
+	}
+}
+
+ITA_roman_diplomacy = {
+
+	ITA_lobby_tuileries = {
+		icon = generic_political_discourse
+		allowed = { original_tag = ITA }
+		visible = {
+			has_completed_focus = ITA_negotiate_the_roman_question
+			NOT = { owns_state = 2 }
+			country_exists = FRA
+		}
+		available = {
+			NOT = { has_war_with = FRA }
+			NOT = { has_country_flag = ITA_lobbied_tuileries_recently }
+		}
+		cost = 50
+		days_remove = 30
+		fire_only_once = no
+		ai_will_do = { factor = 40 }
+
+		complete_effect = {
+			set_country_flag = {
+				flag = ITA_lobbied_tuileries_recently
+				days = 60
+				value = 1
+			}
+		}
+		remove_effect = {
+			add_to_variable = { ITA_roman_leverage = 12 }
+			custom_effect_tooltip = ITA_roman_leverage_gain_tt
+			add_opinion_modifier = { target = FRA modifier = medium_increase }
+		}
+	}
+
+	ITA_offer_papal_guarantees_early = {
+		icon = generic_agreement
+		allowed = { original_tag = ITA }
+		visible = {
+			has_completed_focus = ITA_negotiate_the_roman_question
+			NOT = { owns_state = 2 }
+			country_exists = PAP
+		}
+		available = {
+			NOT = { has_country_flag = ITA_early_papal_guarantees }
+		}
+		cost = 60
+		days_remove = 40
+		fire_only_once = yes
+		ai_will_do = { factor = 35 }
+
+		remove_effect = {
+			set_country_flag = ITA_early_papal_guarantees
+			add_to_variable = { ITA_roman_leverage = 15 }
+			custom_effect_tooltip = ITA_roman_leverage_gain_tt
+			PAP = {
+				country_event = { id = italy_fpw.34 days = 1 }
+			}
+		}
+	}
+
+	ITA_press_for_garrison_withdrawal = {
+		icon = generic_prepare_civil_war
+		allowed = { original_tag = ITA }
+		visible = {
+			has_completed_focus = ITA_negotiate_the_roman_question
+			NOT = { owns_state = 2 }
+			country_exists = FRA
+		}
+		available = {
+			check_variable = { ITA_roman_leverage > 39 }
+			OR = {
+				has_global_flag = fpw_franco_prussian_war_flag
+				date > 1870.1.1
+			}
+		}
+		cost = 75
+		days_remove = 35
+		fire_only_once = yes
+		ai_will_do = { factor = 70 }
+
+		remove_effect = {
+			add_to_variable = { ITA_roman_leverage = 20 }
+			custom_effect_tooltip = ITA_roman_leverage_gain_tt
+			FRA = {
+				country_event = { id = italy_fpw.35 days = 2 }
+			}
+		}
+	}
+}

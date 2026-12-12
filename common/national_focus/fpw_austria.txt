@@ -1,4 +1,22 @@
-﻿focus_tree = {
+﻿################################################
+### search_filters = {FOCUS_FILTER_POLITICAL}
+### search_filters = {FOCUS_FILTER_RESEARCH}
+### search_filters = {FOCUS_FILTER_INDUSTRY}
+### search_filters = {FOCUS_FILTER_STABILITY}
+### search_filters = {FOCUS_FILTER_WAR_SUPPORT}
+### search_filters = {FOCUS_FILTER_MANPOWER}
+### search_filters = {FOCUS_FILTER_ANNEXATION}
+### search_filters = {FOCUS_FILTER_INTERNAL_AFFAIRS}
+### search_filters = {FOCUS_FILTER_ARMY_XP}
+### search_filters = {FOCUS_FILTER_NAVY_XP}
+### search_filters = {FOCUS_FILTER_AIR_XP}
+### search_filters = {FOCUS_FILTER_BALANCE_OF_POWER}
+### search_filters = {FOCUS_FILTER_POLITICAL_CHARACTER}
+### search_filters = {FOCUS_FILTER_MILITARY_CHARACTER}
+### search_filters = {FOCUS_FILTER_INTERNATIONAL_TRADE}
+### search_filters = {FOCUS_FILTER_HISTORICAL}
+
+focus_tree = {
 	id = fpw_austria_focus
 	
 	country = {
@@ -208,7 +226,7 @@
 				always = no
 			}
 		}
-
+		search_filters = {FOCUS_FILTER_HISTORICAL}
 		prerequisite = {
 			focus = AUS_strengthen_central_power
 			focus = AUS_appease_the_lands
@@ -437,6 +455,7 @@
 		}
 
 		completion_reward = {
+			unlock_military_industrial_organization_tooltip = AUS_whitehead_organization
 			add_ideas = {
 				fpw_idea_austria_superior_navy
 			}
@@ -529,6 +548,8 @@
 		available = {
 			has_completed_focus = AUS_peace_of_vienna
 		}
+		search_filters = {FOCUS_FILTER_HISTORICAL}
+		search_filters = {FOCUS_FILTER_POLITICAL}
 		completion_reward = {
 			add_stability = -0.10
 			add_war_support = -0.20
@@ -566,6 +587,7 @@
 		y = 1
 		relative_position_id = AUS_military_crackdowns
 		prerequisite = { focus = AUS_military_crackdowns }
+		search_filters = {FOCUS_FILTER_POLITICAL}
 		cost = 3
 		available = {
 			has_country_flag = hungarian_protests
@@ -583,6 +605,7 @@
 		y = 1
 		relative_position_id = AUS_military_crackdowns
 		prerequisite = { focus = AUS_military_crackdowns }
+		search_filters = {FOCUS_FILTER_POLITICAL}
 		cost = 5
 		available = {
 			has_country_flag = slavic_revolts
@@ -600,6 +623,7 @@
 		y = 1
 		relative_position_id = AUS_trouble_in_hungary
 		prerequisite = { focus = AUS_trouble_in_hungary focus = AUS_slavic_revolts }
+		search_filters = {FOCUS_FILTER_POLITICAL}
 		cost = 10
 		available = {
 			
@@ -618,6 +642,7 @@
 		y = 1
 		relative_position_id = AUS_push_for_reforms
 		prerequisite = { focus = AUS_push_for_reforms }
+		search_filters = {FOCUS_FILTER_POLITICAL}
 		cost = 5
 		available = {
 			
@@ -635,6 +660,7 @@
 		y = 2
 		relative_position_id = AUS_push_for_reforms
 		prerequisite = { focus = AUS_setting_a_new_course }
+		search_filters = {FOCUS_FILTER_POLITICAL}
 		cost = 5
 		available = {
 			
@@ -659,6 +685,9 @@
 		ai_will_do = {
 			base = 4000
 		}
+		search_filters = {FOCUS_FILTER_HISTORICAL}
+		search_filters = {FOCUS_FILTER_POLITICAL}
+		search_filters = {FOCUS_FILTER_STABILITY}
 		available = {
 			custom_trigger_tooltip = {
 				tooltip = AUS_hungary_loyal_triger_tt
@@ -666,6 +695,7 @@
 			}
 		}
 		completion_reward = {
+			show_ideas_tooltip = AUS_ganz_concern
 			add_political_power = -100
 			add_stability = 0.10
 			release_autonomy = {
@@ -687,6 +717,7 @@
 		relative_position_id = AUS_the_ausgleich
 		prerequisite = { focus = AUS_the_ausgleich focus = AUS_multiethnic_empire }
 		cost = 5
+		search_filters = {FOCUS_FILTER_POLITICAL}
 		available = {
 		}
 		completion_reward = {
@@ -709,6 +740,8 @@
 		relative_position_id = AUS_crown_of_hungary
 		prerequisite = { focus = AUS_crown_of_hungary }
 		cost = 2
+		search_filters = {FOCUS_FILTER_HISTORICAL}
+		search_filters = {FOCUS_FILTER_POLITICAL}
 		available = {
 			
 		}
@@ -726,6 +759,7 @@
 		y = 1
 		relative_position_id = AUS_december_constition
 		prerequisite = { focus = AUS_december_constition }
+		search_filters = {FOCUS_FILTER_POLITICAL}
 		cost = 2
 		available = {
 			
@@ -744,6 +778,7 @@
 		y = 1
 		relative_position_id = AUS_december_constition
 		prerequisite = { focus = AUS_december_constition }
+		search_filters = {FOCUS_FILTER_POLITICAL}
 		cost = 2
 		available = {
 			has_political_power > 50
@@ -765,6 +800,9 @@
 		prerequisite = { focus = AUS_strength_the_reichsrat }
 		prerequisite = { focus = AUS_common_minstries }
 		cost = 5
+		search_filters = {FOCUS_FILTER_HISTORICAL}
+		search_filters = {FOCUS_FILTER_POLITICAL}
+		search_filters = {FOCUS_FILTER_STABILITY}
 		available = {
 			has_completed_focus = AUS_the_ausgleich
 		}
@@ -784,6 +822,8 @@
 		relative_position_id = AUS_the_duel_monarchy
 		prerequisite = { focus = AUS_the_european_theatre }
 		cost = 5
+		search_filters = {FOCUS_FILTER_HISTORICAL}
+		search_filters = {FOCUS_FILTER_INTERNAL_AFFAIRS}
 		available = {
 		}
 		completion_reward = {
@@ -822,6 +862,8 @@
 		relative_position_id = AUS_the_balkan_theatre
 		prerequisite = { focus = AUS_the_balkan_theatre }
 		cost = 5
+		search_filters = {FOCUS_FILTER_HISTORICAL}
+		search_filters = {FOCUS_FILTER_POLITICAL}
 		available = {
 		}
 		completion_reward = {
@@ -884,6 +926,7 @@
 		y = 1
 		relative_position_id = AUS_diplomatic_victory
 		prerequisite = { focus = AUS_diplomatic_victory }
+		search_filters = {FOCUS_FILTER_POLITICAL}
 		cost = 5
 		available = {
 		}
@@ -945,6 +988,7 @@
 		y = 3
 		relative_position_id = AUS_bosnian_administration
 		prerequisite = { focus = AUS_bosnian_administration }
+		search_filters = {FOCUS_FILTER_STABILITY}
 		cost = 5
 		available = {
 		}
@@ -1021,6 +1065,7 @@
 		relative_position_id = AUS_war_against_the_ottomans
 		prerequisite = { focus = AUS_secure_the_sanjak focus = AUS_south_slav_compromise focus = AUS_adriatic_bulwark}
 		cost = 3
+		search_filters = {FOCUS_FILTER_POLITICAL}
 		available = {
 		}
 		completion_reward = {
@@ -1159,6 +1204,7 @@
 		y = 2
 		relative_position_id = AUS_balkan_protectorates
 		prerequisite = { focus = AUS_illyrian_integration}
+		search_filters = {FOCUS_FILTER_POLITICAL}
 		cost = 5
 		available = {
 			
@@ -1182,6 +1228,7 @@
 		y = 1
 		relative_position_id = AUS_the_duel_monarchy
 		prerequisite = { focus = AUS_the_duel_monarchy }
+		search_filters = {FOCUS_FILTER_POLITICAL}
 		cost = 1
 		available = {
 		}
@@ -1296,6 +1343,7 @@
 		relative_position_id = AUS_defeated_powers
 		prerequisite = { focus = AUS_avenge_the_bruderkrieg focus = AUS_pursue_lost_italian_ambitions}
 		cost = 5
+		search_filters = {FOCUS_FILTER_POLITICAL}
 		available = {
 			if = {
 				limit = {
@@ -1590,7 +1638,8 @@
 			focus = AUS_control_over_italy
 		}
 		prerequisite = { focus = AUS_habsburg_cavalry}
-		prerequisite = { focus = AUS_tight_adminstration_of_sg focus = AUS_ancestral_homeland }
+		prerequisite = { focus = AUS_tight_adminstration_of_sg focus = AUS_ancestral_homeland 
+		search_filters = {FOCUS_FILTER_POLITICAL}}
 		cost = 5
 		available = {
 		}
@@ -1823,6 +1872,7 @@
 		y = 1
 		relative_position_id = AUS_the_european_theatre
 		prerequisite = { focus = AUS_the_european_theatre }
+		search_filters = {FOCUS_FILTER_INTERNAL_AFFAIRS}
 		cost = 5
 		available = {
 		}
@@ -1840,6 +1890,8 @@
 		relative_position_id = AUS_the_czech_question
 		prerequisite = { focus = AUS_the_czech_question }
 		cost = 5
+		search_filters = {FOCUS_FILTER_HISTORICAL}
+		search_filters = {FOCUS_FILTER_INTERNAL_AFFAIRS}
 		available = {
 		}
 		completion_reward = {
@@ -1855,6 +1907,7 @@
 		y = 1
 		relative_position_id = AUS_the_fundamental_articles
 		prerequisite = { focus = AUS_the_fundamental_articles }
+		search_filters = {FOCUS_FILTER_INDUSTRY}
 		cost = 5
 		available = {
 			owns_state = 9
@@ -1862,6 +1915,7 @@
 			owns_state = 978
 		}
 		completion_reward = {
+			unlock_military_industrial_organization_tooltip = AUS_skoda_organization
 			# civ factories in bohemian states
 			9 = {
 				add_extra_state_shared_building_slots = 2
@@ -1897,6 +1951,7 @@
 		y = 1
 		relative_position_id = AUS_the_fundamental_articles
 		prerequisite = { focus = AUS_the_fundamental_articles }
+		search_filters = {FOCUS_FILTER_INDUSTRY}
 		cost = 5
 		available = {
 			owns_state = 75
@@ -1939,6 +1994,8 @@
 		y = -2
 		relative_position_id = AUS_moravian_arms_factories
 		prerequisite = { focus = AUS_the_european_theatre }
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+		search_filters = {FOCUS_FILTER_INTERNAL_AFFAIRS}
 		cost = 10
 		available = {
 			owns_state = 88
@@ -2010,6 +2067,7 @@
 		y = 1
 		relative_position_id = AUS_develop_galicia
 		prerequisite = { focus = AUS_develop_galicia }
+		search_filters = {FOCUS_FILTER_POLITICAL}
 		cost = 10
 		available = {
 			custom_trigger_tooltip = {
@@ -2042,6 +2100,7 @@
 		relative_position_id = AUS_setting_a_new_course
 		prerequisite = { focus = AUS_setting_a_new_course }
 		mutually_exclusive = { focus = AUS_the_ausgleich }
+		search_filters = {FOCUS_FILTER_POLITICAL}
 		cost = 10
 		available = {
 			custom_trigger_tooltip = {
@@ -2153,7 +2212,12 @@
 		relative_position_id = AUS_army_reforms_begin
 		prerequisite = { focus =  AUS_army_reforms_begin }
 		cost = 5
+		search_filters = {FOCUS_FILTER_HISTORICAL}
 		available = {
+			OR = {
+				has_completed_focus = AUS_peace_of_prague
+				has_completed_focus = AUS_peace_of_vienna
+			}
 		}
 		completion_reward = {
 			add_doctrine_cost_reduction = {
@@ -2199,6 +2263,7 @@
 		available = {
 		}
 		completion_reward = {
+			unlock_military_industrial_organization_tooltip = AUS_georg_roth_organization
 			### this guy is an advisor make him locked behind this
 			custom_effect_tooltip = available_political_advisor
 			show_ideas_tooltip = josef_werndl
@@ -2240,7 +2305,7 @@
 		id = AUS_apline_warefare
 		icon = GFX_focus_GRE_a_land_of_mountains
 		x = -2
-		y = 1
+		y = 2
 		relative_position_id = AUS_army_reforms_begin
 		prerequisite = { focus =  AUS_army_reforms_begin }
 		cost = 5
@@ -2266,6 +2331,10 @@
 		prerequisite = { focus =  AUS_apline_warefare }
 		cost = 3
 		available = {
+			OR = {
+				has_completed_focus = AUS_peace_of_prague
+				has_completed_focus = AUS_peace_of_vienna
+			}
 		}
 		completion_reward = {
 			## this focus will counteract the outdated military spirit
@@ -2281,22 +2350,6 @@
 		}
 	}
 
-	focus = {
-		id = AUS_unified_military
-		icon = GFX_focus_generic_combined_arms
-		x = 1
-		y = 1
-		relative_position_id = AUS_lessons_from_italian_front
-		prerequisite = { focus =  AUS_lessons_from_italian_front }
-		prerequisite = { focus =  AUS_for_the_emporer }
-		cost = 10
-		available = {
-		}
-		completion_reward = {
-			## ill add this
-			local_manpower = 0.15
-		}
-	}
 
 	focus = {
 		id = AUS_imperial_awards
@@ -2317,11 +2370,11 @@
 	focus = {
 		id = AUS_restructured_army
 		icon = GFX_focus_chi_army_reform
-		x = 2
+		x = -3
 		y = 1
-		relative_position_id = AUS_unified_military
-		prerequisite = { focus =  AUS_unified_military }
+		relative_position_id = AUS_study_german_doctrine
 		prerequisite = { focus =  AUS_study_german_doctrine }
+		prerequisite = { focus =  AUS_lessons_from_italian_front focus = AUS_for_the_emporer }
 		cost = 10
 		available = {
 		}
@@ -2398,6 +2451,10 @@
 				modifier = fpw_outdated_military
 			}
 			add_ideas = AUS_modern_army
+			hidden_effect = {
+				complete_national_focus = AUS_landwehr
+				complete_national_focus = AUS_honved
+			}
 		}
 	}
 
@@ -2421,12 +2478,13 @@
 
 	focus = {
 		id = AUS_landwehr_law_of_1869
-		icon = GFX
+		icon = GFX_focus_generic_military_mission
 		x = -1
 		y = 1
 		relative_position_id = AUS_landwehr
 		prerequisite = { focus =  AUS_landwehr }
 		cost = 5
+		search_filters = {FOCUS_FILTER_HISTORICAL}
 		available = {
 		}
 		completion_reward = {
@@ -2437,27 +2495,30 @@
 
 	focus = {
 		id = AUS_landstrum_law
-		icon = GFX
+		icon = GFX_focus_generic_advanced_military_studies
 		x = 1
 		y = 1
 		relative_position_id = AUS_landwehr
 		prerequisite = { focus =  AUS_landwehr }
 		cost = 5
+		search_filters = {FOCUS_FILTER_HISTORICAL}
 		available = {
 		}
 		completion_reward = {
 			### add a conscription idea
+			add_ideas = AUS_landstrum_law_idea
 		}
 	}
 
 	focus = {
 		id = AUS_franz_joseph_academy_reform
-		icon = GFX
+		icon = GFX_focus_AUS_legitimistische_studentenverbindung
 		x = 1
 		y = 1
 		relative_position_id = AUS_landwehr_law_of_1869
 		prerequisite = { focus =  AUS_landwehr_law_of_1869 }
 		prerequisite = { focus =  AUS_landstrum_law }
+		search_filters = {FOCUS_FILTER_HISTORICAL}
 		cost = 5
 		available = {
 		}
@@ -2468,33 +2529,22 @@
 
 	focus = {
 		id = AUS_landwehr_calavlry_squadrons
-		icon = GFX
+		icon = GFX_focus_generic_horse_studs
 		x = -1
 		y = 1
 		relative_position_id = AUS_landwehr_law_of_1869
 		prerequisite = { focus =  AUS_landwehr_law_of_1869 }
+		search_filters = {FOCUS_FILTER_HISTORICAL}
 		cost = 5
 		available = {
 		}
 		completion_reward = {
 			### something something cav
+			add_ideas = AUS_landwehr_cavalry_squadrons_idea
 		}
 	}
 
-	focus = {
-		id = AUS_mounted_rifles
-		icon = GFX
-		x = 3
-		y = 1
-		relative_position_id = AUS_landwehr_law_of_1869
-		prerequisite = { focus =  AUS_landstrum_law }
-		cost = 5
-		available = {
-		}
-		completion_reward = {
-			### unlocks mgs
-		}
-	}
+
 
 	focus = {
 		id = AUS_honved
@@ -2524,14 +2574,17 @@
 		cost = 5
 
 		available = {
+			NOT = {
+				has_completed_focus = AUS_unified_conscription
+			}
 		}
 		completion_reward = {
-			
+			add_stability = 0.15
 		}
 	}
 	focus = {
 		id = AUS_war_ministry_centralization
-		icon = GFX
+		icon = GFX_focus_AUS_strengthen_legitimistische_corps
 		x = -1
 		y = 2
 		relative_position_id = AUS_modernized_austrian_military
@@ -2540,15 +2593,20 @@
 		cost = 5
 
 		available = {
+			AUS_franz_kuhnenfeld = {
+				is_character_slot = high_command
+			}
 		}
 		completion_reward = {
 			### KUHN
+			add_ideas = AUS_kuhns_reforms
+			
 		}
 	}
 
 	focus = {
 		id = AUS_defense_act
-		icon = GFX
+		icon = GFX_goal_generic_defence
 		x = -1
 		y = 3
 		relative_position_id = AUS_modernized_austrian_military
@@ -2559,32 +2617,39 @@
 		cost = 5
 
 		available = {
+			NOT = {
+				has_completed_focus = AUS_act_xli
+			}
 		}
 		completion_reward = {
-			### dual army structure, lowered efficieny 
+			add_ideas = AUS_unified_conscription
 		}
 	}
 
 	focus = {
 		id = AUS_generalinspekteur_circle
-		icon = GFX
+		icon = GFX_focus_AUS_legitimistische_jugend
 		x = 1
 		y = 2
 		relative_position_id = AUS_modernized_austrian_military
 		prerequisite = { focus =  AUS_honved focus = AUS_landwehr }
 		mutually_exclusive = { focus = AUS_war_ministry_centralization}
 		cost = 5
-
+		search_filters = {FOCUS_FILTER_HISTORICAL}
 		available = {
+			AUS_archduke_albrecht = {
+				is_character_slot = high_command
+			}
 		}
 		completion_reward = {
 			### ALBERT
+			add_ideas = AUS_alberchts_reforms
 		}
 	}
 
 	focus = {
 		id = AUS_territoral_ministers
-		icon = GFX
+		icon = GFX_focus_PRC_invite_soviet_general
 		x = 1
 		y = 3
 		relative_position_id = AUS_modernized_austrian_military
@@ -2596,28 +2661,30 @@
 		available = {
 		}
 		completion_reward = {
-			### dual army structure, lowered efficieny 
+			add_ideas = AUS_influence_over_the_cabinet
 		}
 	}
 
 	focus = {
 		id = AUS_hungarian_artillery_question
-		icon = GFX
+		icon = GFX_goal_generic_army_artillery2
 		x = 5
 		y = 2
 		relative_position_id = AUS_modernized_austrian_military
 		prerequisite = { focus =  AUS_honved }
+		search_filters = {FOCUS_FILTER_HISTORICAL}
 		cost = 5
 
 		available = {
 		}
 		completion_reward = {
 			### gives and event
+			country_event = fpw_austria.47
 		}
 	}
 	focus = {
 		id = AUS_arms_granted
-		icon = GFX
+		icon = GFX_goal_generic_army_artillery
 		x = -1
 		y = 1
 		relative_position_id = AUS_hungarian_artillery_question
@@ -2630,7 +2697,8 @@
 		available = {
 		}
 		completion_reward = {
-			### gives and event
+			AUS_increse_hungarian_attitude_effect = yes
+			add_war_support = -0.10
 		}
 	}
 
@@ -2649,23 +2717,24 @@
 		available = {
 		}
 		completion_reward = {
-			### gives and event
+			AUS_decrese_hungarian_attitude_effect
+			add_war_support = 0.15
 		}
 	}
 
 	focus = {
 		id = AUS_mobilization_protocal
-		icon = GFX
+		icon = GFX_focus_generic_railroad
 		x = 7
 		y = 2
 		relative_position_id = AUS_modernized_austrian_military
 		prerequisite = { focus =  AUS_honved }
-		cost = 5
+		cost = 2
 
 		available = {
 		}
 		completion_reward = {
-			
+			unlock_military_industrial_organization_tooltip = AUS_lohner_organization
 		}
 	}
 
@@ -2678,6 +2747,7 @@
 		x = 44
 		y = 0
 		cost = 5
+		search_filters = {FOCUS_FILTER_INDUSTRY}
 		available = {
 			OR = {
 				has_completed_focus = AUS_push_for_reforms
@@ -2686,6 +2756,7 @@
 			
 		}
 		completion_reward = {
+			show_ideas_tooltip = AUS_austro_hungarian_bank_concern
 			add_political_power = 25
 			add_timed_idea = {
 				idea = AUS_rebuilding_imperial_treasury
@@ -2706,6 +2777,7 @@
 			has_completed_focus = AUS_rebuild_imperial_treasury
 		}
 		completion_reward = {
+			show_ideas_tooltip = AUS_suedbahn_concern
 			4 = {
 				add_extra_state_shared_building_slots = 1
 				add_building_construction = {
@@ -2752,6 +2824,7 @@
 		available = {
 		}
 		completion_reward = {
+			show_ideas_tooltip = AUS_witkowitz_concern
 			69 = {
 				add_resource = {
 		            type = steel
@@ -2782,7 +2855,11 @@
 		cost = 5
 		prerequisite = { focus = AUS_reorganize_imperial_railroads }
 		prerequisite = { focus = AUS_austrian_coal_mining }
+		search_filters = {FOCUS_FILTER_INDUSTRY}
 		available = {
+			owns_state = 69
+			owns_state = 9
+			owns_state = 978
 		}
 		completion_reward = {
 			69 = {
@@ -2802,7 +2879,6 @@
 				}
 			}
 			978 = {
-				limit = { owns_state = 978 }
 				add_extra_state_shared_building_slots = 1
 				add_building_construction = {
 					type = industrial_complex
@@ -2821,9 +2897,11 @@
 		relative_position_id = AUS_rebuild_imperial_treasury
 		cost = 5
 		prerequisite = { focus = AUS_austrian_coal_mining }
+		search_filters = {FOCUS_FILTER_INDUSTRY}
 		available = {
 		}
 		completion_reward = {
+			show_ideas_tooltip = AUS_wiener_bankverein_concern
 			add_stability = 0.05
 			random_core_state = {
 				add_extra_state_shared_building_slots = 1
@@ -2852,6 +2930,7 @@
 		relative_position_id = AUS_rebuild_imperial_treasury
 		cost = 10
 		prerequisite = { focus = AUS_encourage_private_entreprise }
+		search_filters = {FOCUS_FILTER_STABILITY}
 		available = {
 			has_idea = AUS_stock_market_crash
 		}
@@ -2874,6 +2953,7 @@
 			owns_state = 152
 		}
 		completion_reward = {
+			show_ideas_tooltip = AUS_boehler_concern
 			152 = {
 				add_resource = {
 					type = tungsten
@@ -2892,6 +2972,7 @@
 		cost = 5
 		prerequisite = { focus = AUS_workshops_of_bohemia }
 		prerequisite = { focus = AUS_czech_iron_works }
+		search_filters = {FOCUS_FILTER_HISTORICAL}
 		available = {
 		}
 		completion_reward = {
@@ -2920,6 +3001,54 @@
 	}
 
 	focus = {
+		id = AUS_upper_austrian_development
+		icon = GFX_focus_generic_monetary_union
+		x = -1
+		y = 5
+		relative_position_id = AUS_rebuild_imperial_treasury
+		cost = 5
+		prerequisite = { focus = AUS_austrian_univeristies}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+		available = {
+		}
+		completion_reward = {
+			### civs in upper austria
+			152 = {
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = industrial_complex
+					level = 2
+					instant_build = yes
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = AUS_lower_austrian_development
+		icon = GFX_goal_generic_construct_infrastructure
+		x = -3
+		y = 5
+		relative_position_id = AUS_rebuild_imperial_treasury
+		cost = 5
+		prerequisite = { focus = AUS_austrian_univeristies}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+		available = {
+		}
+		completion_reward = {
+			### civs in lower  austria
+			4 = {
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = industrial_complex
+					level = 2
+					instant_build = yes
+				}
+			}
+		}
+	}
+
+	focus = {
 		id = AUS_prepare_for_increasing_tensions
 		icon = GFX_focus_generic_military_industry
 		x = 5
@@ -2927,6 +3056,7 @@
 		relative_position_id = AUS_rebuild_imperial_treasury
 		cost = 10
 		prerequisite = { focus = AUS_rebuild_imperial_treasury }
+		search_filters = {FOCUS_FILTER_INDUSTRY}
 		available = {
 		}
 		completion_reward = {
@@ -2988,6 +3118,7 @@
 		}
 
 		completion_reward = {
+			unlock_military_industrial_organization_tooltip = AUS_mezohegyes_organization
 			add_tech_bonus = {
     			bonus = 0.25
     			uses = 5
@@ -3052,6 +3183,7 @@
 		available = {
 		}
 		completion_reward = {
+			show_ideas_tooltip = AUS_alpine_montan_concern
 			4 = {
 				add_resource = {
 		            type = coal
@@ -3120,8 +3252,9 @@
 		x = -4
 		y = 1
 		relative_position_id = AUS_reorganize_south_germany
-		cost = 1
+		cost = 3
 		prerequisite = { focus = AUS_reorganize_south_germany }
+		search_filters = {FOCUS_FILTER_POLITICAL}
 		available = {
 		}
 		completion_reward = {
@@ -3139,8 +3272,9 @@
 		x = 0
 		y = 1
 		relative_position_id = AUS_reorganize_south_germany
-		cost = 1
+		cost = 3
 		prerequisite = { focus = AUS_reorganize_south_germany }
+		search_filters = {FOCUS_FILTER_POLITICAL}
 		available = {
 		}
 		completion_reward = {
@@ -3157,7 +3291,7 @@
 		x = 0
 		y = 1
 		relative_position_id = AUS_instigate_rhineland_strikes
-		cost = 1
+		cost = 5
 		prerequisite = { focus = AUS_instigate_rhineland_strikes }
 		available = {
 		}
@@ -3177,7 +3311,7 @@
 		x = -1
 		y = 1
 		relative_position_id = AUS_demand_saxon_integration_into_the_german_confederation
-		cost = 1
+		cost = 5
 		prerequisite = { focus = AUS_demand_saxon_integration_into_the_german_confederation }
 		available = {
 			DEN = {
@@ -3198,7 +3332,8 @@
 		x = 2
 		y = 1
 		relative_position_id = AUS_demand_saxon_integration_into_the_german_confederation
-		cost = 1
+		cost = 5
+		search_filters = {FOCUS_FILTER_POLITICAL}
 		prerequisite = { focus = AUS_demand_saxon_integration_into_the_german_confederation  focus = AUS_instigate_rhineland_strikes}
 		available = {
 		}
@@ -3216,7 +3351,7 @@
 		x = 1
 		y = 2
 		relative_position_id = AUS_demand_saxon_integration_into_the_german_confederation
-		cost = 1
+		cost = 5
 		prerequisite = { focus = AUS_invite_swisterland}
 		available = {
 		}
@@ -3233,7 +3368,7 @@
 		x = 3
 		y = 2
 		relative_position_id = AUS_demand_saxon_integration_into_the_german_confederation
-		cost = 1
+		cost = 5
 		prerequisite = { focus = AUS_invite_swisterland }
 		prerequisite = { focus = AUS_strong_arm_prussia }
 		available = {
@@ -3249,7 +3384,7 @@
 		x = 2
 		y = 3
 		relative_position_id = AUS_demand_saxon_integration_into_the_german_confederation
-		cost = 1
+		cost = 10
 		prerequisite = { focus = AUS_invite_swisterland }
 		prerequisite = { focus = AUS_strong_arm_prussia }
 		available = {
@@ -3282,11 +3417,13 @@
 		x = 2
 		y = 4
 		relative_position_id = AUS_demand_saxon_integration_into_the_german_confederation
-		cost = 1
-		prerequisite = { focus = AUS_invite_swisterland }
-		prerequisite = { focus = AUS_strong_arm_prussia }
+		cost = 10
+		prerequisite = { focus = AUS_to_unite_germany }
+		search_filters = {FOCUS_FILTER_POLITICAL}
+		search_filters = {FOCUS_FILTER_INTERNAL_AFFAIRS}
 		available = {
-			always = no
+			### the war for Germany must be over
+			NOT = { has_war_with = PRS }
 		}
 		completion_reward = {
 			###  asks the status of the princes
@@ -3294,6 +3431,10 @@
 			### relating to german princes not anything else
 			### you get two options, keep the status quo with the emporer and princes strictly under puppet status
 			### centralize, however this will incur heavy debuffs to the point where it would be better to keep the princes
+			### -> implemented as the German region map: core states, annex (mediatize) or tighten control over the princes, invest
+			unlock_decision_category_tooltip = AUS_german_administration_cat
+			add_political_power = 100
+			hidden_effect = { AUS_GER_update_integration = yes }
 		}
 	}
 
@@ -3326,7 +3467,6 @@
 			TUR = { exists = yes }
 		}
 		completion_reward = {
-			custom_effect_tooltip = AUS_rivals_of_the_old_summary_tt
 			### embargo ottomans and opinion decrease
 			diplomatic_relation = {
     			country = TUR
@@ -3374,6 +3514,7 @@
 		y = 1
 		relative_position_id = AUS_rivals_of_the_old
 		cost = 3
+		search_filters = {FOCUS_FILTER_POLITICAL}
 		prerequisite = { focus = AUS_rivals_of_the_old focus = AUS_curtail_russian_ambition  }
 		available = {
 			PER = {
@@ -3401,13 +3542,13 @@
 		relative_position_id = AUS_rivals_of_the_old
 		cost = 3
 		prerequisite = { focus = AUS_relations_with_persia }
+		search_filters = {FOCUS_FILTER_POLITICAL}
 		available = {
 			PER = {
 				exists = yes
 			}
 		}
 		completion_reward = {
-			custom_effect_tooltip = AUS_deal_with_the_shah_summary_tt
 			### if persia agrees they will join the war for spefic land, works for both russia and ottomans
 			PER = {
 				country_event = fpw_austria.30
@@ -3448,6 +3589,7 @@
 		cost = 5
 		prerequisite = { focus = AUS_influence_the_balkan_states }
 		prerequisite = { focus = AUS_gurantee_greece }
+		search_filters = {FOCUS_FILTER_POLITICAL}
 		available = {
 		}
 		completion_reward = {
@@ -3474,13 +3616,11 @@
 		relative_position_id = AUS_rivals_of_the_old
 		cost = 5
 		prerequisite = { focus = AUS_influence_the_balkan_states }
+		search_filters = {FOCUS_FILTER_POLITICAL}
 		available = {
 			TUR = { exists = yes }
 		}
 		completion_reward = {
-			custom_effect_tooltip = AUS_instigate_armenian_resistance_summary_tt
-			### increases resistance and decreases compliance in armeanian states, will cause armenia to revolt upon war with the ottomans
-			### (the states are Ottoman cores, so this uses a state modifier instead of resistance)
 			hidden_effect = { set_country_flag = AUS_armenian_revolt_flag }
 			every_state = {
 				limit = {
@@ -3506,13 +3646,11 @@
 		cost = 5
 		prerequisite = { focus = AUS_instigate_armenian_resistance }
 		prerequisite = { focus = AUS_fund_greek_sepratists }
+		search_filters = {FOCUS_FILTER_POLITICAL}
 		available = {
 			SAU = { exists = yes }
 		}
 		completion_reward = {
-			custom_effect_tooltip = AUS_make_a_deal_with_the_arabs_summary_tt
-			### saudis will invade if we complete this focus when we declare war
-			custom_effect_tooltip = AUS_arab_deal_tt
 			hidden_effect = { set_country_flag = AUS_arab_deal_flag }
 			add_opinion_modifier = {
 				target = SAU
@@ -3545,6 +3683,7 @@
 		relative_position_id = AUS_rivals_of_the_old
 		cost = 5
 		prerequisite = { focus = AUS_make_a_deal_with_the_arabs }
+		search_filters = {FOCUS_FILTER_POLITICAL}
 		available = {
 			OR = {
 				is_in_faction = no
@@ -3652,12 +3791,10 @@
 					}
 				}
 			}
-			custom_effect_tooltip = AUS_dissolution_war_tt
 			if = {
 				limit = { has_country_flag = AUS_armenian_revolt_flag }
 				custom_effect_tooltip = AUS_war_armenia_revolts_tt
 			}
-			custom_effect_tooltip = AUS_ottoman_peace_terms_tt
 			### faction members join, Armenian revolt, peace flag
 			hidden_effect = {
 				AUS_start_ottoman_dissolution_war = yes
@@ -3681,9 +3818,6 @@
 			}
 		}
 		completion_reward = {
-			custom_effect_tooltip = AUS_victory_against_the_ottomans_summary_tt
-			### make balkan population not irrelevant
-			custom_effect_tooltip = AUS_victory_against_the_ottomans_tt
 			if = {
 				limit = { has_idea = AUS_balkans_irrelevant }
 				swap_ideas = {
@@ -3691,7 +3825,6 @@
 					add_idea = AUS_balkans_hostile
 				}
 			}
-			add_ideas = AUS_heir_to_the_porte
 			add_political_power = 150
 			army_experience = 25
 		}
@@ -3709,7 +3842,6 @@
 			SOV = { exists = yes }
 		}
 		completion_reward = {
-			custom_effect_tooltip = AUS_curtail_russian_ambition_summary_tt
 			### embargo russia and decrease opinions
 			diplomatic_relation = {
     			country = SOV
@@ -3760,7 +3892,6 @@
 		available = {
 		}
 		completion_reward = {
-			custom_effect_tooltip = AUS_rebellous_people_of_the_caucasus_summary_tt
 			### makes the caucasus revolt upon war start
 			custom_effect_tooltip = aus_caucausus_revolt
 			hidden_effect = { set_country_flag = caaucasus_revolt_flag }
@@ -3817,7 +3948,6 @@
 			}
 		}
 		completion_reward = {
-			custom_effect_tooltip = AUS_slay_the_orthodox_giant_summary_tt
 			### event that starts war with russia and triggers all the things that were set up
 			if = {
 				limit = { is_in_faction = no }
@@ -3843,7 +3973,6 @@
 					}
 				}
 			}
-			custom_effect_tooltip = AUS_start_russian_war_tt
 			if = {
 				limit = { has_country_flag = caaucasus_revolt_flag }
 				custom_effect_tooltip = AUS_war_caucasus_revolts_tt
@@ -3865,6 +3994,7 @@
 		relative_position_id = AUS_toward_a_habsburg_europe
 		cost = 1
 		prerequisite = { focus = AUS_slay_the_orthodox_giant }
+		search_filters = {FOCUS_FILTER_STABILITY}
 		available = {
 			### completes automatically when Russia capitulates (scripted peace)
 			custom_trigger_tooltip = {
@@ -4008,7 +4138,7 @@
 		x = 1
 		y = 1
 		relative_position_id = AUS_riches_of_venice
-		cost = 1
+		cost = 2
 		prerequisite = { focus = AUS_riches_of_venice }
 		available = {
 		}
@@ -4058,7 +4188,7 @@
 		x = 1
 		y = 2
 		relative_position_id = AUS_riches_of_venice
-		cost = 1
+		cost = 5
 		prerequisite = { focus = AUS_venician_naval_armory }
 		prerequisite = { focus = AUS_fortify_milan }
 		available = {
@@ -4085,9 +4215,10 @@
 		x = 0
 		y = 4
 		relative_position_id = AUS_riches_of_venice
-		cost = 1
+		cost = 10
 		prerequisite = { focus = AUS_raid_border_states }
 		prerequisite = { focus = AUS_stage_border_incident }
+		search_filters = {FOCUS_FILTER_POLITICAL}
 		available = {
 		}
 		completion_reward = {
@@ -4330,6 +4461,7 @@
 		x = 0
 		y = 2
 		relative_position_id = AUS_to_secure_italy
+		search_filters = {FOCUS_FILTER_STABILITY}
 		cost = 1
 		prerequisite = { 
 			focus = AUS_capture_of_florence 
@@ -4362,6 +4494,7 @@
 		relative_position_id = AUS_victory_over_prussia
 		cost = 5
 		prerequisite = { focus = AUS_victory_over_prussia }
+		search_filters = {FOCUS_FILTER_POLITICAL}
 		available = {
 		}
 		completion_reward = {
@@ -4382,6 +4515,7 @@
 		relative_position_id = AUS_crack_down_on_ethnicities
 		cost = 2
 		prerequisite = { focus = AUS_crack_down_on_ethnicities }
+		search_filters = {FOCUS_FILTER_INTERNAL_AFFAIRS}
 		available = {
 		}
 		completion_reward = {
@@ -4397,8 +4531,9 @@
 		x = -2
 		y = 1
 		relative_position_id = AUS_germanification
-		cost = 3
+		cost = 5
 		prerequisite = { focus = AUS_germanification }
+		search_filters = {FOCUS_FILTER_INTERNAL_AFFAIRS}
 		available = {
 		}
 		completion_reward = {
@@ -4415,6 +4550,7 @@
 		relative_position_id = AUS_germanification
 		cost = 2
 		prerequisite = { focus = AUS_germanification }
+		search_filters = {FOCUS_FILTER_INTERNAL_AFFAIRS}
 		available = {
 		}
 		completion_reward = {
@@ -4438,6 +4574,7 @@
 		cost = 5
 		prerequisite = { focus = AUS_settle_austrians_into_hungary }
 		prerequisite = { focus = AUS_seperate_croatia_from_hungary }
+		search_filters = {FOCUS_FILTER_INTERNAL_AFFAIRS}
 		available = {
 			### requires all of hungary to be cored
 			custom_trigger_tooltip = {
@@ -4470,7 +4607,8 @@
 		x = 2
 		y = 1
 		relative_position_id = AUS_germanification
-		cost = 5
+		cost = 10
+		search_filters = {FOCUS_FILTER_INTERNAL_AFFAIRS}
 		prerequisite = { focus = AUS_germanification focus = AUS_harsh_integration_of_slovenia_into_austria }
 		available = {
 		}
@@ -4512,6 +4650,31 @@
 	}
 
 	focus = {
+		id = AUS_czech_germanification
+		icon = GFX_focus_generic_attack_czechoslovakia
+		x = 2
+		y = 2
+		relative_position_id = AUS_germanification
+		cost = 10
+		search_filters = {FOCUS_FILTER_INTERNAL_AFFAIRS}
+		prerequisite = { focus = AUS_polish_crackdown }
+		available = {
+		}
+		completion_reward = {
+			add_ideas = AUS_czech_germanified
+			add_stability = -0.05
+			hidden_effect = {
+				remove_ideas = {
+					AUS_czech_hostile
+					AUS_czech_neutral
+					AUS_czech_friendly
+					AUS_czech_loyal
+				}
+			}
+		}
+	}
+
+	focus = {
 		id = AUS_harsh_integration_of_slovenia_into_austria
 		icon = GFX_focus_generic_attack_slovenia
 		x = 2
@@ -4546,6 +4709,7 @@
 		relative_position_id = AUS_harsh_integration_of_slovenia_into_austria
 		cost = 5
 		prerequisite = { focus = AUS_harsh_integration_of_slovenia_into_austria }
+		search_filters = {FOCUS_FILTER_INTERNAL_AFFAIRS}
 		available = {
 		}
 		completion_reward = {
@@ -4564,6 +4728,7 @@
 		relative_position_id = AUS_harsh_integration_of_slovenia_into_austria
 		cost = 3
 		prerequisite = { focus = AUS_harsh_integration_of_slovenia_into_austria }
+		search_filters = {FOCUS_FILTER_INTERNAL_AFFAIRS}
 		available = {
 		}
 		completion_reward = {
@@ -4583,6 +4748,7 @@
 		cost = 5
 		prerequisite = { focus = AUS_criminilize_culture }
 		prerequisite = { focus = AUS_resource_extraction }
+		search_filters = {FOCUS_FILTER_INTERNAL_AFFAIRS}
 		available = {
 			custom_trigger_tooltip = {
 				tooltip = AUS_all_illyria_cored_tt
@@ -4618,10 +4784,11 @@
 		x = -4
 		y = 2
 		relative_position_id = AUS_criminilize_culture
-		cost = 5
+		cost = 10
 		prerequisite = { focus = AUS_illyrians_pacified }
 		prerequisite = { focus = AUS_hungarians_pacified }
-		prerequisite = { focus = AUS_polish_crackdown }
+		prerequisite = { focus = AUS_czech_germanification }
+		search_filters = {FOCUS_FILTER_STABILITY}
 		available = {
 		}
 		completion_reward = {
@@ -4640,6 +4807,7 @@
 		relative_position_id = AUS_criminilize_culture
 		cost = 3
 		prerequisite = { focus = AUS_one_people_one_empire_one_emporer }
+		search_filters = {FOCUS_FILTER_INTERNAL_AFFAIRS}
 		available = {
 			has_completed_focus = AUS_victory_against_the_ottomans
 		}
@@ -4656,7 +4824,8 @@
 		y = 4
 		relative_position_id = AUS_criminilize_culture
 		cost = 3
-		prerequisite = { focus = AUS_one_people_one_empire_one_emporer }
+		prerequisite = { focus = AUS_influencing_greece }
+		search_filters = {FOCUS_FILTER_INTERNAL_AFFAIRS}
 		available = {
 			### requires the ottoman branch to be completed
 		}
@@ -4674,6 +4843,7 @@
 		relative_position_id = AUS_criminilize_culture
 		cost = 5
 		prerequisite = { focus = AUS_one_people_one_empire_one_emporer }
+		search_filters = {FOCUS_FILTER_INTERNAL_AFFAIRS}
 		available = {
 			### requires the ottoman branch to be completed
 			has_completed_focus = AUS_victory_against_the_ottomans
@@ -4692,6 +4862,7 @@
 		relative_position_id = AUS_criminilize_culture
 		cost = 5
 		prerequisite = { focus = AUS_settle_germans_into_serbia }
+		search_filters = {FOCUS_FILTER_INTERNAL_AFFAIRS}
 		available = {
 			### requires the ottoman branch to be completed
 		}
@@ -4709,6 +4880,7 @@
 		relative_position_id = AUS_criminilize_culture
 		cost = 5
 		prerequisite = { focus = AUS_settle_germans_into_serbia }
+		search_filters = {FOCUS_FILTER_INTERNAL_AFFAIRS}
 		available = {
 			### greece is a puppet or annexed
 		}
@@ -4724,7 +4896,7 @@
 		x = -4
 		y = 5
 		relative_position_id = AUS_criminilize_culture
-		cost = 1
+		cost = 5
 		prerequisite = { focus = AUS_settle_germans_into_bulgaria }
 		prerequisite = { focus = AUS_settle_germans_into_greece }
 		prerequisite = { focus = AUS_grip_over_the_balkan_states }

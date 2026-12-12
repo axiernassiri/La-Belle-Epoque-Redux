@@ -673,7 +673,7 @@ country_event = {
 		name = "We don't need these lands anyway"
 		transfer_state = 659
 		AFG = {
-			country_event = fpw_afghan.37
+			country_event = fpw_afghan.38
 		}
 	}
 }
@@ -754,6 +754,9 @@ country_event = {
 	}
 	option = {
 		name = "no"
+		AFG = {
+			country_event = fpw_afghan.42
+		}
 		ai_chance = { base = 25 }
 	}
 }

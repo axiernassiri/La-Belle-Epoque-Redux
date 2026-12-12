@@ -1,0 +1,448 @@
+### Austria: Administer the Fatherland
+### Recounts every region's states and sets AUS_GER_<region>_level (1-4), which colours the map:
+###   1 = nothing in the region is ours or our princes'
+###   2 = some states are ours or our princes'
+###   3 = every state is ours or our princes', but not all are Austrian cores
+###   4 = every state is ours and an Austrian core
+AUS_GER_update_integration = {
+	# Prussia
+	set_variable = { AUS_GER_prussia_total = 0 }
+	set_variable = { AUS_GER_prussia_owned = 0 }
+	set_variable = { AUS_GER_prussia_cored = 0 }
+	set_variable = { AUS_GER_prussia_princes = 0 }
+	set_variable = { AUS_GER_prussia_uncored = 0 }
+	set_variable = { AUS_GER_prussia_unheld = 0 }
+	every_state = {
+		limit = { AUS_GER_is_prussia_state = yes }
+		ROOT = { add_to_variable = { AUS_GER_prussia_total = 1 } }
+		if = {
+			limit = { is_owned_by = ROOT }
+			ROOT = { add_to_variable = { AUS_GER_prussia_owned = 1 } }
+			if = {
+				limit = { is_core_of = ROOT }
+				ROOT = { add_to_variable = { AUS_GER_prussia_cored = 1 } }
+			}
+			else = {
+				ROOT = { add_to_variable = { AUS_GER_prussia_uncored = 1 } }
+			}
+		}
+		else_if = {
+			limit = { OWNER = { is_subject_of = ROOT } }
+			ROOT = {
+				add_to_variable = { AUS_GER_prussia_princes = 1 }
+				add_to_variable = { AUS_GER_prussia_uncored = 1 }
+			}
+		}
+		else = {
+			ROOT = {
+				add_to_variable = { AUS_GER_prussia_uncored = 1 }
+				add_to_variable = { AUS_GER_prussia_unheld = 1 }
+			}
+		}
+	}
+	if = {
+		limit = { check_variable = { AUS_GER_prussia_uncored = 0 } }
+		set_variable = { AUS_GER_prussia_level = 4 }
+	}
+	else_if = {
+		limit = { check_variable = { AUS_GER_prussia_unheld = 0 } }
+		set_variable = { AUS_GER_prussia_level = 3 }
+	}
+	else_if = {
+		limit = {
+			OR = {
+				check_variable = { AUS_GER_prussia_owned > 0 }
+				check_variable = { AUS_GER_prussia_princes > 0 }
+			}
+		}
+		set_variable = { AUS_GER_prussia_level = 2 }
+	}
+	else = {
+		set_variable = { AUS_GER_prussia_level = 1 }
+	}
+	# Hanover & the Hanse
+	set_variable = { AUS_GER_hanover_total = 0 }
+	set_variable = { AUS_GER_hanover_owned = 0 }
+	set_variable = { AUS_GER_hanover_cored = 0 }
+	set_variable = { AUS_GER_hanover_princes = 0 }
+	set_variable = { AUS_GER_hanover_uncored = 0 }
+	set_variable = { AUS_GER_hanover_unheld = 0 }
+	every_state = {
+		limit = { AUS_GER_is_hanover_state = yes }
+		ROOT = { add_to_variable = { AUS_GER_hanover_total = 1 } }
+		if = {
+			limit = { is_owned_by = ROOT }
+			ROOT = { add_to_variable = { AUS_GER_hanover_owned = 1 } }
+			if = {
+				limit = { is_core_of = ROOT }
+				ROOT = { add_to_variable = { AUS_GER_hanover_cored = 1 } }
+			}
+			else = {
+				ROOT = { add_to_variable = { AUS_GER_hanover_uncored = 1 } }
+			}
+		}
+		else_if = {
+			limit = { OWNER = { is_subject_of = ROOT } }
+			ROOT = {
+				add_to_variable = { AUS_GER_hanover_princes = 1 }
+				add_to_variable = { AUS_GER_hanover_uncored = 1 }
+			}
+		}
+		else = {
+			ROOT = {
+				add_to_variable = { AUS_GER_hanover_uncored = 1 }
+				add_to_variable = { AUS_GER_hanover_unheld = 1 }
+			}
+		}
+	}
+	if = {
+		limit = { check_variable = { AUS_GER_hanover_uncored = 0 } }
+		set_variable = { AUS_GER_hanover_level = 4 }
+	}
+	else_if = {
+		limit = { check_variable = { AUS_GER_hanover_unheld = 0 } }
+		set_variable = { AUS_GER_hanover_level = 3 }
+	}
+	else_if = {
+		limit = {
+			OR = {
+				check_variable = { AUS_GER_hanover_owned > 0 }
+				check_variable = { AUS_GER_hanover_princes > 0 }
+			}
+		}
+		set_variable = { AUS_GER_hanover_level = 2 }
+	}
+	else = {
+		set_variable = { AUS_GER_hanover_level = 1 }
+	}
+	# Schleswig-Holstein & Mecklenburg
+	set_variable = { AUS_GER_north_total = 0 }
+	set_variable = { AUS_GER_north_owned = 0 }
+	set_variable = { AUS_GER_north_cored = 0 }
+	set_variable = { AUS_GER_north_princes = 0 }
+	set_variable = { AUS_GER_north_uncored = 0 }
+	set_variable = { AUS_GER_north_unheld = 0 }
+	every_state = {
+		limit = { AUS_GER_is_north_state = yes }
+		ROOT = { add_to_variable = { AUS_GER_north_total = 1 } }
+		if = {
+			limit = { is_owned_by = ROOT }
+			ROOT = { add_to_variable = { AUS_GER_north_owned = 1 } }
+			if = {
+				limit = { is_core_of = ROOT }
+				ROOT = { add_to_variable = { AUS_GER_north_cored = 1 } }
+			}
+			else = {
+				ROOT = { add_to_variable = { AUS_GER_north_uncored = 1 } }
+			}
+		}
+		else_if = {
+			limit = { OWNER = { is_subject_of = ROOT } }
+			ROOT = {
+				add_to_variable = { AUS_GER_north_princes = 1 }
+				add_to_variable = { AUS_GER_north_uncored = 1 }
+			}
+		}
+		else = {
+			ROOT = {
+				add_to_variable = { AUS_GER_north_uncored = 1 }
+				add_to_variable = { AUS_GER_north_unheld = 1 }
+			}
+		}
+	}
+	if = {
+		limit = { check_variable = { AUS_GER_north_uncored = 0 } }
+		set_variable = { AUS_GER_north_level = 4 }
+	}
+	else_if = {
+		limit = { check_variable = { AUS_GER_north_unheld = 0 } }
+		set_variable = { AUS_GER_north_level = 3 }
+	}
+	else_if = {
+		limit = {
+			OR = {
+				check_variable = { AUS_GER_north_owned > 0 }
+				check_variable = { AUS_GER_north_princes > 0 }
+			}
+		}
+		set_variable = { AUS_GER_north_level = 2 }
+	}
+	else = {
+		set_variable = { AUS_GER_north_level = 1 }
+	}
+	# Rhineland & Westphalia
+	set_variable = { AUS_GER_rhine_total = 0 }
+	set_variable = { AUS_GER_rhine_owned = 0 }
+	set_variable = { AUS_GER_rhine_cored = 0 }
+	set_variable = { AUS_GER_rhine_princes = 0 }
+	set_variable = { AUS_GER_rhine_uncored = 0 }
+	set_variable = { AUS_GER_rhine_unheld = 0 }
+	every_state = {
+		limit = { AUS_GER_is_rhine_state = yes }
+		ROOT = { add_to_variable = { AUS_GER_rhine_total = 1 } }
+		if = {
+			limit = { is_owned_by = ROOT }
+			ROOT = { add_to_variable = { AUS_GER_rhine_owned = 1 } }
+			if = {
+				limit = { is_core_of = ROOT }
+				ROOT = { add_to_variable = { AUS_GER_rhine_cored = 1 } }
+			}
+			else = {
+				ROOT = { add_to_variable = { AUS_GER_rhine_uncored = 1 } }
+			}
+		}
+		else_if = {
+			limit = { OWNER = { is_subject_of = ROOT } }
+			ROOT = {
+				add_to_variable = { AUS_GER_rhine_princes = 1 }
+				add_to_variable = { AUS_GER_rhine_uncored = 1 }
+			}
+		}
+		else = {
+			ROOT = {
+				add_to_variable = { AUS_GER_rhine_uncored = 1 }
+				add_to_variable = { AUS_GER_rhine_unheld = 1 }
+			}
+		}
+	}
+	if = {
+		limit = { check_variable = { AUS_GER_rhine_uncored = 0 } }
+		set_variable = { AUS_GER_rhine_level = 4 }
+	}
+	else_if = {
+		limit = { check_variable = { AUS_GER_rhine_unheld = 0 } }
+		set_variable = { AUS_GER_rhine_level = 3 }
+	}
+	else_if = {
+		limit = {
+			OR = {
+				check_variable = { AUS_GER_rhine_owned > 0 }
+				check_variable = { AUS_GER_rhine_princes > 0 }
+			}
+		}
+		set_variable = { AUS_GER_rhine_level = 2 }
+	}
+	else = {
+		set_variable = { AUS_GER_rhine_level = 1 }
+	}
+	# Hesse & the Main
+	set_variable = { AUS_GER_hesse_total = 0 }
+	set_variable = { AUS_GER_hesse_owned = 0 }
+	set_variable = { AUS_GER_hesse_cored = 0 }
+	set_variable = { AUS_GER_hesse_princes = 0 }
+	set_variable = { AUS_GER_hesse_uncored = 0 }
+	set_variable = { AUS_GER_hesse_unheld = 0 }
+	every_state = {
+		limit = { AUS_GER_is_hesse_state = yes }
+		ROOT = { add_to_variable = { AUS_GER_hesse_total = 1 } }
+		if = {
+			limit = { is_owned_by = ROOT }
+			ROOT = { add_to_variable = { AUS_GER_hesse_owned = 1 } }
+			if = {
+				limit = { is_core_of = ROOT }
+				ROOT = { add_to_variable = { AUS_GER_hesse_cored = 1 } }
+			}
+			else = {
+				ROOT = { add_to_variable = { AUS_GER_hesse_uncored = 1 } }
+			}
+		}
+		else_if = {
+			limit = { OWNER = { is_subject_of = ROOT } }
+			ROOT = {
+				add_to_variable = { AUS_GER_hesse_princes = 1 }
+				add_to_variable = { AUS_GER_hesse_uncored = 1 }
+			}
+		}
+		else = {
+			ROOT = {
+				add_to_variable = { AUS_GER_hesse_uncored = 1 }
+				add_to_variable = { AUS_GER_hesse_unheld = 1 }
+			}
+		}
+	}
+	if = {
+		limit = { check_variable = { AUS_GER_hesse_uncored = 0 } }
+		set_variable = { AUS_GER_hesse_level = 4 }
+	}
+	else_if = {
+		limit = { check_variable = { AUS_GER_hesse_unheld = 0 } }
+		set_variable = { AUS_GER_hesse_level = 3 }
+	}
+	else_if = {
+		limit = {
+			OR = {
+				check_variable = { AUS_GER_hesse_owned > 0 }
+				check_variable = { AUS_GER_hesse_princes > 0 }
+			}
+		}
+		set_variable = { AUS_GER_hesse_level = 2 }
+	}
+	else = {
+		set_variable = { AUS_GER_hesse_level = 1 }
+	}
+	# Saxony & Thuringia
+	set_variable = { AUS_GER_saxony_total = 0 }
+	set_variable = { AUS_GER_saxony_owned = 0 }
+	set_variable = { AUS_GER_saxony_cored = 0 }
+	set_variable = { AUS_GER_saxony_princes = 0 }
+	set_variable = { AUS_GER_saxony_uncored = 0 }
+	set_variable = { AUS_GER_saxony_unheld = 0 }
+	every_state = {
+		limit = { AUS_GER_is_saxony_state = yes }
+		ROOT = { add_to_variable = { AUS_GER_saxony_total = 1 } }
+		if = {
+			limit = { is_owned_by = ROOT }
+			ROOT = { add_to_variable = { AUS_GER_saxony_owned = 1 } }
+			if = {
+				limit = { is_core_of = ROOT }
+				ROOT = { add_to_variable = { AUS_GER_saxony_cored = 1 } }
+			}
+			else = {
+				ROOT = { add_to_variable = { AUS_GER_saxony_uncored = 1 } }
+			}
+		}
+		else_if = {
+			limit = { OWNER = { is_subject_of = ROOT } }
+			ROOT = {
+				add_to_variable = { AUS_GER_saxony_princes = 1 }
+				add_to_variable = { AUS_GER_saxony_uncored = 1 }
+			}
+		}
+		else = {
+			ROOT = {
+				add_to_variable = { AUS_GER_saxony_uncored = 1 }
+				add_to_variable = { AUS_GER_saxony_unheld = 1 }
+			}
+		}
+	}
+	if = {
+		limit = { check_variable = { AUS_GER_saxony_uncored = 0 } }
+		set_variable = { AUS_GER_saxony_level = 4 }
+	}
+	else_if = {
+		limit = { check_variable = { AUS_GER_saxony_unheld = 0 } }
+		set_variable = { AUS_GER_saxony_level = 3 }
+	}
+	else_if = {
+		limit = {
+			OR = {
+				check_variable = { AUS_GER_saxony_owned > 0 }
+				check_variable = { AUS_GER_saxony_princes > 0 }
+			}
+		}
+		set_variable = { AUS_GER_saxony_level = 2 }
+	}
+	else = {
+		set_variable = { AUS_GER_saxony_level = 1 }
+	}
+	# Bavaria
+	set_variable = { AUS_GER_bavaria_total = 0 }
+	set_variable = { AUS_GER_bavaria_owned = 0 }
+	set_variable = { AUS_GER_bavaria_cored = 0 }
+	set_variable = { AUS_GER_bavaria_princes = 0 }
+	set_variable = { AUS_GER_bavaria_uncored = 0 }
+	set_variable = { AUS_GER_bavaria_unheld = 0 }
+	every_state = {
+		limit = { AUS_GER_is_bavaria_state = yes }
+		ROOT = { add_to_variable = { AUS_GER_bavaria_total = 1 } }
+		if = {
+			limit = { is_owned_by = ROOT }
+			ROOT = { add_to_variable = { AUS_GER_bavaria_owned = 1 } }
+			if = {
+				limit = { is_core_of = ROOT }
+				ROOT = { add_to_variable = { AUS_GER_bavaria_cored = 1 } }
+			}
+			else = {
+				ROOT = { add_to_variable = { AUS_GER_bavaria_uncored = 1 } }
+			}
+		}
+		else_if = {
+			limit = { OWNER = { is_subject_of = ROOT } }
+			ROOT = {
+				add_to_variable = { AUS_GER_bavaria_princes = 1 }
+				add_to_variable = { AUS_GER_bavaria_uncored = 1 }
+			}
+		}
+		else = {
+			ROOT = {
+				add_to_variable = { AUS_GER_bavaria_uncored = 1 }
+				add_to_variable = { AUS_GER_bavaria_unheld = 1 }
+			}
+		}
+	}
+	if = {
+		limit = { check_variable = { AUS_GER_bavaria_uncored = 0 } }
+		set_variable = { AUS_GER_bavaria_level = 4 }
+	}
+	else_if = {
+		limit = { check_variable = { AUS_GER_bavaria_unheld = 0 } }
+		set_variable = { AUS_GER_bavaria_level = 3 }
+	}
+	else_if = {
+		limit = {
+			OR = {
+				check_variable = { AUS_GER_bavaria_owned > 0 }
+				check_variable = { AUS_GER_bavaria_princes > 0 }
+			}
+		}
+		set_variable = { AUS_GER_bavaria_level = 2 }
+	}
+	else = {
+		set_variable = { AUS_GER_bavaria_level = 1 }
+	}
+	# Swabia & Baden
+	set_variable = { AUS_GER_swabia_total = 0 }
+	set_variable = { AUS_GER_swabia_owned = 0 }
+	set_variable = { AUS_GER_swabia_cored = 0 }
+	set_variable = { AUS_GER_swabia_princes = 0 }
+	set_variable = { AUS_GER_swabia_uncored = 0 }
+	set_variable = { AUS_GER_swabia_unheld = 0 }
+	every_state = {
+		limit = { AUS_GER_is_swabia_state = yes }
+		ROOT = { add_to_variable = { AUS_GER_swabia_total = 1 } }
+		if = {
+			limit = { is_owned_by = ROOT }
+			ROOT = { add_to_variable = { AUS_GER_swabia_owned = 1 } }
+			if = {
+				limit = { is_core_of = ROOT }
+				ROOT = { add_to_variable = { AUS_GER_swabia_cored = 1 } }
+			}
+			else = {
+				ROOT = { add_to_variable = { AUS_GER_swabia_uncored = 1 } }
+			}
+		}
+		else_if = {
+			limit = { OWNER = { is_subject_of = ROOT } }
+			ROOT = {
+				add_to_variable = { AUS_GER_swabia_princes = 1 }
+				add_to_variable = { AUS_GER_swabia_uncored = 1 }
+			}
+		}
+		else = {
+			ROOT = {
+				add_to_variable = { AUS_GER_swabia_uncored = 1 }
+				add_to_variable = { AUS_GER_swabia_unheld = 1 }
+			}
+		}
+	}
+	if = {
+		limit = { check_variable = { AUS_GER_swabia_uncored = 0 } }
+		set_variable = { AUS_GER_swabia_level = 4 }
+	}
+	else_if = {
+		limit = { check_variable = { AUS_GER_swabia_unheld = 0 } }
+		set_variable = { AUS_GER_swabia_level = 3 }
+	}
+	else_if = {
+		limit = {
+			OR = {
+				check_variable = { AUS_GER_swabia_owned > 0 }
+				check_variable = { AUS_GER_swabia_princes > 0 }
+			}
+		}
+		set_variable = { AUS_GER_swabia_level = 2 }
+	}
+	else = {
+		set_variable = { AUS_GER_swabia_level = 1 }
+	}
+}

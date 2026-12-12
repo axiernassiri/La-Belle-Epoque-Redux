@@ -7,6 +7,7 @@ characters={
 			}
 		}
 		country_leader={
+			desc = "USA_andrew_johnson_leader_desc"
 			ideology=usa_conservative_democrat
 			expire="1956.01.01.01"
 			id=-1
@@ -20,6 +21,7 @@ characters={
 			}
 		}
 		country_leader={
+			desc = "USA_ulysses_s_grant_leader_desc"
 			ideology=usa_progressive_conservatism
 			expire="1956.01.01.01"
 			id=-1
@@ -33,6 +35,7 @@ characters={
 			}
 		}
 		country_leader={
+			desc = "USA_jefferson_columbus_davis_leader_desc"
 			ideology=interim_government
 			expire="1956.01.01.01"
 			id=-1

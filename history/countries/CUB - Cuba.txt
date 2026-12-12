@@ -16,6 +16,7 @@ set_convoys = 20
 
 
 
+recruit_character = CUB_domingo_dulce
 set_politics = {
 	ruling_party = democratic
 	last_election = "1936.1.10"

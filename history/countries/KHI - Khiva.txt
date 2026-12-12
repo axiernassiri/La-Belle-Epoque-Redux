@@ -11,6 +11,7 @@ set_cosmetic_tag = KHI_fpw_cosmetic
 
 set_research_slots = 2
 
+recruit_character = KHI_muhammad_rahim_ii
 set_politics = {
 	ruling_party = neutrality
 	last_election = "1936.1.1"

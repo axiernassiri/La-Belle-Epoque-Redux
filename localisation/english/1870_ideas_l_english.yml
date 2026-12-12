@@ -1,4 +1,6 @@
 ﻿l_english:
+ fpw_unclaimed_wilderness:0 "Unclaimed Wilderness"
+ fpw_unclaimed_wilderness_desc:0 "These lands have no government, industry, or organized society. There is nothing here to trade with, research, or mobilize."
  fpw_coward_behaviour:0 "Cowardly Behaviour"
  fpw_coward_behaviour_desc:0 ""
  lost_schleswig:0 "Losers of 1864"

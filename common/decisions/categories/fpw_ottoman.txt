@@ -1,3 +1,24 @@
+fpw_the_cretian_revolt = {
+	priority = 99
+
+	icon = GFX_decision_category_spr_the_seeds_of_revolution
+	visible_when_empty = yes
+
+	allowed = {
+		tag = TUR
+	}
+
+	visible = {
+		has_completed_focus = TUR_cretian_revolt
+		NOT = {
+			has_completed_focus = TUR_prevent_foreign_intervention
+		}
+		NOT = {
+			has_country_flag = TUR_crete_is_lost
+		}
+	}
+}
+
 fpw_tanzimat_era = {
 
 	priority = 99

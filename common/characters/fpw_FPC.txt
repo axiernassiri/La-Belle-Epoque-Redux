@@ -7,6 +7,7 @@ characters={
 			}
 		}
 		country_leader = {
+			desc = "FPC_french_communes_leader_desc"
 			ideology=social_anarchism
 			traits = {  }
 			expire="1965.1.1.1"
@@ -21,6 +22,7 @@ characters={
 			}
 		}
 		country_leader = {
+			desc = "FPC_louise_michel_leader_desc"
 			ideology=social_anarchism
 			traits = { lber_fra_the_red_virgin }
 			expire="1965.1.1.1"
@@ -46,6 +48,7 @@ characters={
 			}
 		}
 		country_leader = {
+			desc = "FPC_michel_bakounine_leader_desc"
 			ideology=social_anarchism
 			traits = { lber_fra_the_russian_proudhon }
 			expire="1965.1.1.1"

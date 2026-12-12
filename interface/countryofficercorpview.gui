@@ -812,7 +812,7 @@ guiTypes = {
 
 		containerWindowType = {
 			name = "air_header"
-			position = { x = 0 y = 414 }
+			position = { x = 100000 y = 200 }
 			size = { width = 98% height = 200 }
 			margin = { top = 0 left = 0 bottom = 0 right = 0}
 
@@ -919,7 +919,7 @@ guiTypes = {
 
 		containerWindowType = {
 			name = "special_forces_header"
-			position = { x = 0 y = 619 }
+			position = { x = 0 y = 413 }
 			size = { width = 98% height = 145 }
 			margin = { top = 0 left = 0 bottom = 0 right = 0}
 
