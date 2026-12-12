@@ -1,0 +1,28 @@
+characters = {
+	SWE_karl_xv = {
+		name = "Karl XV"
+		portraits = {
+			civilian = {
+				large = GFX_Portrait_SWE_karl_xv
+			}
+		}
+		country_leader={
+			ideology=conservative_constitutional_monarchism
+			expire="1956.1.1.1"
+			id=-1
+            traits = { lber_kron_kalle }
+		}
+        country_leader={
+			ideology=liberal_constitutional_monarchism
+			expire="1956.1.1.1"
+			id=-1
+            traits = { lber_kron_kalle }
+		}
+        country_leader={
+			ideology=monarchism
+			expire="1956.1.1.1"
+			id=-1
+            traits = { lber_kron_kalle }
+		}
+	}
+}

@@ -77,7 +77,7 @@ ideas = {
         }
     }
     hidden_ideas = {
-        willem_iii = {
+        lbe_willem_iii = {
 			allowed = {
 				original_tag = HOL
 			}
@@ -97,7 +97,6 @@ ideas = {
 			
 			modifier = {
 				war_support_factor = 0.10
-				army_org_factor = 0.05
 				stability_factor = -0.05
 			}
 		}

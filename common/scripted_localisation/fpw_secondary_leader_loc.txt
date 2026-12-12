@@ -80,9 +80,15 @@ defined_text = {
 	}
 	text = {
 		trigger = {
-			has_country_flag = fpw_secondary_leader_por_d_luis_i
+			has_country_flag = fpw_secondary_leader_por_luis_i
 		}
-		localization_key = GFX_Portrait_Secondary_POR_d_luis_i
+		localization_key = GFX_Portrait_Secondary_POR_luis_i
+	}
+	text = {
+		trigger = {
+			has_country_flag = lbe_secondary_leader_swe_karl_xv
+		}
+		localization_key = GFX_Portrait_Secondary_SWE_karl_xv
 	}
 	text = {
 		trigger = {
@@ -190,9 +196,15 @@ defined_text = {
 	}
 	text = {
 		trigger = {
-			has_country_flag = fpw_secondary_leader_por_d_luis_i
+			has_country_flag = fpw_secondary_leader_por_luis_i
 		}
-		localization_key = fpw_secondary_leader_por_d_luis_i
+		localization_key = fpw_secondary_leader_por_luis_i
+	}
+	text = {
+		trigger = {
+			has_country_flag = lbe_secondary_leader_swe_karl_xv
+		}
+		localization_key = lbe_secondary_leader_swe_karl_xv
 	}
 	text = {
 		trigger = {

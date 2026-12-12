@@ -32,9 +32,7 @@ bookmarks = {
 			}
 		}
 		
-		##
-		
-		## MINOR SELECTION
+########## MINOR SELECTION
 		
 		"CHI"={
             history = "CHI_1866_DESC"
@@ -64,16 +62,6 @@ bookmarks = {
             }
         }
 
-        "USA"={
-            history = "USA_1866_DESC"
-			minor = yes
-            ideology = democratic
-            ideas = {
-            }
-            focuses = {
-            }
-        }
-		
         "FRA"={
 		    minor = yes
             history = "FRA_1866_DESC"

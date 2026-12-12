@@ -106,7 +106,6 @@
  fpw_southern_nationalism:0 "Southern Nationalism"
  fpw_southern_nationalism_desc:0 ""
 
- fpw_kaiser_wilhelm:0 "Wilhelm I"
  fpw_northern_nationalism:0 "Northern Nationalism"
  fpw_northern_nationalism_desc:0 ""
 
@@ -299,3 +298,10 @@
  fpw_MEX_total_french_dependency:0 "Under the French Yoke"
  fpw_MEX_economic_crisis:0 "Economic Crisis"
  fpw_MEX_ineffective_imperial_mexican_army:0 "Decaying Imperial Army"
+
+# Secondary Leaders
+ fpw_kaiser_wilhelm:0 "Wilhelm I"
+ lbe_leopold_ii:0 "Léopold II"
+ lbe_willem_iii:0 "Willem III"
+ lbe_luis_i:0 "Luís I"
+ lbe_karl_xv:0 "Karl XV"

@@ -88,7 +88,7 @@ set_popularities = {
 }
 
 add_ideas = {
-	willem_iii
+	lbe_willem_iii
 }
 
 set_convoys = 150

@@ -1,0 +1,27 @@
+ideas = {
+    country = {
+    }
+    hidden_ideas = {
+        lbe_karl_xv = {
+			allowed = {
+				original_tag = SWE
+			}
+			cancel = {
+				has_government = neutrality
+            }
+			on_add = {
+                set_country_flag = lbe_secondary_leader_swe_karl_xv
+            }
+			on_remove = {
+				clr_country_flag = lbe_secondary_leader_swe_karl_xv
+            }
+			
+			removal_cost = -1
+			
+			modifier = {
+				stability_factor = 0.05
+				political_power_factor = 0.10
+			}
+		}
+    }
+}

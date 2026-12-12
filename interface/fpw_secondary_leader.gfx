@@ -40,10 +40,6 @@ spriteTypes = {
 		texturefile = "gfx/leaders/CHI/Secondary/Portrait_Secondary_CHI_tongzhi.dds"
 	}
 	spriteType = {
-		name = "GFX_Portrait_Secondary_POR_d_luis_i"
-		texturefile = "gfx/leaders/POR/Secondary/Portrait_Secondary_POR_d_luis_i.dds"
-	}
-	spriteType = {
 		name = "GFX_Portrait_Secondary_SPR_d_isabel_ii"
 		texturefile = "gfx/leaders/SPR/Secondary/Portrait_Secondary_SPR_d_isabel_ii.dds"
 	}
@@ -54,6 +50,14 @@ spriteTypes = {
 	spriteType = {
 		name = "GFX_Portrait_Secondary_HOL_willem_iii"
 		texturefile = "gfx/leaders/HOL/Secondary/Portrait_Secondary_HOL_willem_iii.dds"
+	}
+	spriteType = {
+		name = "GFX_Portrait_Secondary_POR_luis_i"
+		texturefile = "gfx/leaders/POR/Secondary/Portrait_Secondary_POR_luis_i.dds"
+	}
+	spriteType = {
+		name = "GFX_Portrait_Secondary_SWE_karl_xv"
+		texturefile = "gfx/leaders/SWE/Secondary/Portrait_Secondary_SWE_karl_xv.dds"
 	}
 	spriteType = {
 		name = "GFX_Portrait_Secondary_Vacant"

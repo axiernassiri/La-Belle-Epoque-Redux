@@ -221,8 +221,11 @@ on_actions = {
 				set_country_flag = fpw_secondary_leader_chi_tongzhi
 			}				
 			POR = {
-				set_country_flag = fpw_secondary_leader_por_d_luis_i
+				set_country_flag = fpw_secondary_leader_por_luis_i
 			}
+			#SWE = {
+			#	set_country_flag = lbe_secondary_leader_swe_karl_xv
+			#}
 			SPR = {
 				set_country_flag = fpw_secondary_leader_spr_d_isabel_ii
 			}

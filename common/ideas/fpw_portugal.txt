@@ -2,20 +2,18 @@ ideas = {
     country = {
     }
     hidden_ideas = {
-        d_luis_i = {
+        lbe_luis_i = {
 			allowed = {
 				original_tag = POR
 			}
 			cancel = {
-                NOT = {
-					has_government = neutrality
-				}	
+				has_government = neutrality
             }
 			on_add = {
-                set_country_flag = fpw_secondary_leader_por_d_luis_i
+                set_country_flag = fpw_secondary_leader_por_luis_i
             }
 			on_remove = {
-				clr_country_flag = fpw_secondary_leader_por_d_luis_i
+				clr_country_flag = fpw_secondary_leader_por_luis_i
             }
 			
 			removal_cost = -1

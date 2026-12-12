@@ -165,6 +165,7 @@
  generic_national_security:0 "National Security"
  generic_defensive_militia:0 "National Militia"
  generic_manifest_destiny:0 "Manifest Destiny"
+ 
  fpw_generic.5.t:0 "[FROM.GetFlag] [FROM.GetName] wishes to join our Confederation"
 
  generic_authoritarian_revolution_tt:0 "The §RAuthoritarians§! will launch a coup if this focus is completed while their support is above §Y30%§!"
