@@ -805,6 +805,10 @@ spriteTypes = {
 		name = "GFX_idea_PAP_hermann_kanzler"
 		texturefile = "gfx/leaders/PAP/idea_PAP_hermann_kanzler.png"
 	}
+	spriteType = {
+		name = "GFX_Portrait_PAP_alfonso_carlos"
+		texturefile = "gfx/leaders/PAP/Portrait_PAP_alfonso_carlos.dds"
+	}
 	# POR
 	spriteType = {
 		name = "GFX_Portrait_POR_joaquim_aguiar"

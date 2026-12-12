@@ -14,6 +14,9 @@ country_event = {
 	
 	option = {
 		name = "They can have their land"
+		ai_chance = {
+			base = 10
+		}
 		ITA = {
 			every_core_state = {
 				limit = {
@@ -25,6 +28,9 @@ country_event = {
 	}
 	option = {
 		name = "Not gonna happen"
+		ai_chance = {
+			base = 1
+		}
 		PAP = {
 			add_opinion_modifier = {
 				target = AUS
@@ -44,6 +50,9 @@ country_event = {
 	
 	option = {
 		name = "Excellent!"
+		ai_chance = {
+			base = 1
+		}
 		ITA = {
 			annex_country = {
 				target = PAP
@@ -108,6 +117,9 @@ country_event = {
 	
 	option = {
 		name = "Great!"
+		ai_chance = {
+			base = 1
+		}
 		add_to_faction = FROM
 	}
 }
@@ -121,6 +133,9 @@ country_event = {
 	
 	option = {
 		name = "Their Loss"
+		ai_chance = {
+			base = 1
+		}
 	}
 }
 country_event = {
@@ -133,6 +148,9 @@ country_event = {
 	
 	option = {
 		name = "We Will Join"
+		ai_chance = {
+			base = 1
+		}
 		PAP = {
 			country_event = {
 				id = papal.7
@@ -144,6 +162,9 @@ country_event = {
 	}
 	option = {
 		name = "No"
+		ai_chance = {
+			base = 2
+		}
 		PAP = {
 			country_event = {
 				id = papal.8
@@ -163,6 +184,9 @@ country_event = {
 	
 	option = {
 		name = "Great!"
+		ai_chance = {
+			base = 1
+		}
 		FROM = {
 			add_ideas = PAP_anti-italian_pact
 		}
@@ -189,6 +213,9 @@ country_event = {
 	
 	option = {
 		name = "Alright"
+		ai_chance = {
+			base = 10
+		}
 		effect_tooltip = {
 			diplomatic_relation = {
 				country = PAP
@@ -207,6 +234,9 @@ country_event = {
 	}
 	option = {
 		name = "No"
+		ai_chance = {
+			base = 1
+		}
 		PAP = {
 			country_event = {
 				id = papal.11
@@ -226,8 +256,11 @@ country_event = {
 	
 	option = {
 		name = "Excellent!"
+		ai_chance = {
+			base = 1
+		}
 		diplomatic_relation = {
-			country = ITA
+			country = FROM
 			relation = non_aggression_pact
 			active = yes
 		}
@@ -258,6 +291,9 @@ country_event = {
 	
 	option = {
 		name = "We will deliver Infantry Equipment"
+		ai_chance = {
+			base = 1
+		}
 		reverse_add_opinion_modifier = {
 			target = PAP
 			modifier = offered_support
@@ -278,6 +314,9 @@ country_event = {
 	}
 	option = {
 		name = "We will deliver Support Equipment"
+		ai_chance = {
+			base = 1
+		}
 		reverse_add_opinion_modifier = {
 			target = PAP
 			modifier = offered_support
@@ -298,6 +337,9 @@ country_event = {
 	}
 	option = {
 		name = "We will deliver Cavalry Equipment"
+		ai_chance = {
+			base = 1
+		}
 		reverse_add_opinion_modifier = {
 			target = PAP
 			modifier = offered_support
@@ -326,6 +368,9 @@ country_event = {
 	
 	option = {
 		name = "Excellent!"
+		ai_chance = {
+			base = 1
+		}
 		add_equipment_to_stockpile = {
 			type = infantry_equipment
 			amount = 100
@@ -342,6 +387,9 @@ country_event = {
 	
 	option = {
 		name = "Excellent!"
+		ai_chance = {
+			base = 1
+		}
 		add_equipment_to_stockpile = {
 			type = support_equipment
 			amount = 100
@@ -358,6 +406,9 @@ country_event = {
 	
 	option = {
 		name = "Excellent!"
+		ai_chance = {
+			base = 1
+		}
 		add_equipment_to_stockpile = {
 			type = fpw_cavalry_equipment
 			amount = 100
@@ -375,6 +426,9 @@ country_event = {
 	
 	option = {
 		name = "Yes"
+		ai_chance = {
+			base = 1
+		}
 		add_manpower = -150
 		add_to_variable = {
 			var = PAP_manpower
@@ -384,6 +438,9 @@ country_event = {
 	}
 	option = {
 		name = "No"
+		ai_chance = {
+			base = 2
+		}
 	}
 }
 country_event = {
@@ -396,6 +453,9 @@ country_event = {
 	
 	option = {
 		name = "This will be helpful to us"
+		ai_chance = {
+			base = 1
+		}
 		effect_tooltip = {
 			diplomatic_relation = {
 				country = PAP
@@ -415,6 +475,10 @@ country_event = {
 	
 	option = {
 		name = "Non Bene!"
+		ai_chance = {
+			base = 1
+		}
+		unlock_national_focus = PAP_removal_of_french_garrison
 	}
 }
 country_event = {
@@ -427,6 +491,9 @@ country_event = {
 	
 	option = {
 		name = "We cannot risk the diplomatic consequences."
+		ai_chance = {
+			base = 10
+		}
 		PAP = {
 			country_event = {
 				id = papal.20
@@ -438,6 +505,9 @@ country_event = {
 	}
 	option = {
 		name = "We will not allow the [ITA.GetAdjectiveCap]s to bully our allies!"
+		ai_chance = {
+			base = 1
+		}
 		PAP = {
 			country_event = {
 				id = papal.21
@@ -464,6 +534,9 @@ country_event = {
 	
 	option = {
 		name = "Bummer"
+		ai_chance = {
+			base = 1
+		}
 	}
 }
 country_event = {
@@ -476,19 +549,29 @@ country_event = {
 	
 	option = {
 		name = "Our best ally, coming in clutch yet again."
+		ai_chance = {
+			base = 1
+		}
 		add_ideas = french_garrison
 	}
 }
 country_event = {
 	id = papal.22
 	title = "[PAP.GetNameDefCap] Under Threat!"
-	desc = papal.22.d #need
+	desc = papal.22.d
 	picture = GFX_fpw_italy_event
 	
 	is_triggered_only = yes
 	
 	option = {
 		name = "Send our garrison back."
+		ai_chance = {
+			base = 1
+			modifier = {
+				factor = 999
+				is_historical_focus_on = yes
+			}
+		}
 		PAP = {
 			country_event = {
 				id = papal.23
@@ -505,6 +588,11 @@ country_event = {
 	}
 	option = {
 		name = "We will not involve ourself with their drama."
+		ai_chance = {
+			base = 1
+		}
+		add_stability = -0.05
+		add_political_power = -50
 	}
 }
 country_event = {
@@ -516,7 +604,26 @@ country_event = {
 	is_triggered_only = yes
 	
 	option = {
-		name = "Amazing!"
+		name = "Great news!"
+		ai_chance = {
+			base = 1
+		}
 		add_ideas = french_garrison_renewed
+	}
+}
+country_event = {
+	id = papal.24
+	title = "Prince Alfonso Carlos Joins Us"
+	desc = papal.24.d #need
+	picture = GFX_fpw_italy_event
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = "Great news!"
+		ai_chance = {
+			base = 1
+		}
+		recruit_character = PAP_alfonso_carlos
 	}
 }

@@ -18,7 +18,6 @@ set_technology = {
 	fpw_howitzer_artillery = 1
 	fpw_basic_train = 1
     tech_support = 1
-	fpw_cavalry_equipment = 1
 }
 
 add_ideas = french_garrison

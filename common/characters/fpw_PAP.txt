@@ -56,6 +56,21 @@ characters={
 			logistics_skill = 2
 		}
 	}
+	PAP_alfonso_carlos={
+		name="Alfonso Carlos"
+		portraits={
+			army={
+				large=GFX_Portrait_PAP_alfonso_carlos
+			}
+		}
+		corps_commander = {
+			skill = 1
+			attack_skill = 1
+			defense_skill = 1
+			planning_skill = 1
+			logistics_skill = 1
+		}
+	}
 	PAP_giacomo_antonelli={
 		name="Cardinal Giacomo Antonelli"
 		portraits={

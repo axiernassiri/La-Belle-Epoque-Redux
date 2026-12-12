@@ -155,6 +155,7 @@
 					}
 				}
 			}
+			custom_effect_tooltip = PAP_help_spain_tt
 		}
 	}
 	focus = {
@@ -645,7 +646,10 @@
 		prerequisite = { focus = PAP_demand_constitutional_reform }
 		mutually_exclusive = { focus = PAP_the_workers_republic }
 		available = {
-			
+			democratic > 0.5
+		}
+		bypass = {
+			has_government = democratic
 		}
 		x = -2
 		y = 1
@@ -672,7 +676,10 @@
 		prerequisite = { focus = PAP_demand_constitutional_reform }
 		mutually_exclusive = { focus = PAP_revive_the_roman_republic }
 		available = {
-			
+			communism > 0.5
+		}
+		bypass = {
+			has_government = communism
 		}
 		x = 2
 		y = 1
@@ -2091,7 +2098,7 @@
 		}
 		cancel_if_invalid = no
 		continue_if_invalid = yes
-		x = 1
+		x = 3
 		y = 3
 		relative_position_id = PAP_international_collaberation
 		cost = 6
@@ -2102,6 +2109,53 @@
 
 		completion_reward = {
 			custom_effect_tooltip = PAP_evolving_tt
+		}
+	}
+	focus = {
+		id = PAP_pontificial_cavalry
+		icon = GFX_goal_generic_cavalry
+		prerequisite = { focus = PAP_evolving }
+		available = {
+			
+		}
+		ai_will_do = {
+			base = 10
+		}
+		cancel_if_invalid = no
+		continue_if_invalid = yes
+		x = -1
+		y = 1
+		relative_position_id = PAP_evolving
+		cost = 6
+
+		search_filters = { } 
+		
+		available_if_capitulated = yes
+
+		completion_reward = {
+			set_technology = {
+				fpw_cavalry_equipment = 1
+			}
+			add_tech_bonus = {
+				bonus = 0.5
+				uses = 2
+				category = cavalry
+			}
+			division_template = {
+				name = "Cavalleggeri Pontifici"
+				is_locked = yes
+				#division_names_group = PAP_CAV_01
+				regiments = {
+					cavalry = { x = 0 y = 0 }
+					cavalry = { x = 0 y = 1 }
+					cavalry = { x = 0 y = 2 }
+					cavalry = { x = 1 y = 0 }
+					cavalry = { x = 1 y = 1 }
+					cavalry = { x = 1 y = 2 }
+
+				}
+			}
+			custom_effect_tooltip = PAP_pontificial_cavalry_tt
 		}
 	}
 	focus = {
@@ -2358,6 +2412,37 @@
 
 		completion_reward = {
 			custom_effect_tooltip = PAP_bypass_tt
+		}
+	}
+	focus = {
+		id = PAP_volunteer_influx
+		icon = GFX_goal_unknown
+		prerequisite = { focus = PAP_removal_of_french_garrison }
+		available = {
+			
+		}
+		ai_will_do = {
+			base = 10
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		x = 2
+		y = 1
+		relative_position_id = PAP_removal_of_french_garrison
+		cost = 5
+
+		search_filters = { FOCUS_FILTER_MANPOWER } 
+		
+		available_if_capitulated = yes
+
+		completion_reward = {
+			2 = {
+				create_unit = {
+					division = "name = \"Papal Zouaves\" division_template = \"Zuavi Pontifici\" start_experience_factor = 0.2"
+					owner = PAP
+					count = 2
+				}
+			}
 		}
 	}
 	focus = {
