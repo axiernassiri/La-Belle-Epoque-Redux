@@ -1762,6 +1762,8 @@ country_event = { # question of the emperor
 
 	option = { # the red prince
 		name = french_empire_events.71.a
+		add_political_power = 150
+		add_stability = 0.05
 		add_country_leader_role = {
 			character = FRA_napoleon_jerome_bonaparte
 			promote_leader = yes
@@ -1774,8 +1776,9 @@ country_event = { # question of the emperor
 	}
 	option = { # the legitimists
 		name = french_empire_events.71.b
-		add_political_power = 75
+		add_political_power = 50
 		add_stability = -0.05
+
 		retire_ideology_leader = neutrality
 		create_country_leader = {
 			name = "Henri V"
@@ -1791,35 +1794,29 @@ country_event = { # question of the emperor
 				long_name = FRA_legitimist_party_long
 				name = FRA_legitimist_party
 			}
-		add_timed_idea = {
-			idea = FRA_bonapartists_protest
-			days = 60
-		}
+		add_ideas = FRA_bonapartists_and_republicans_unite_against_us
 	}
 	option = { # the orleanists
 		name = french_empire_events.71.c
-		add_political_power = 150
+		add_political_power = 75
 		add_stability = -0.15
-		add_war_support = 0.1
 		retire_ideology_leader = neutrality
-		create_country_leader = {
-			name = "Louis-Philippe II"
-			desc = ""
-			picture = "gfx/leaders/FRA/fra_philippe_orleans.png"
-			expire = "1965.1.1"
-			ideology = orleanist
-			traits = {
-			}
-		}
+		country_event = french_empire_events.74
+		#create_country_leader = {
+		#	name = "Louis-Philippe II"
+		#	desc = ""
+		#	picture = "gfx/leaders/FRA/fra_philippe_orleans.png"
+		#	expire = "1965.1.1"
+		#	ideology = orleanist
+		#	traits = {
+		#	}
+		#}
 			set_party_name = {
 				ideology = neutrality
 				long_name = FRA_orleanist_party_long
 				name = FRA_orleanist_party
 			}
-		add_timed_idea = {
-			idea = FRA_bonapartists_protest
-			days = 60
-		}
+		add_ideas = FRA_bonapartists_and_republicans_unite_against_us
 	}
 }
 
@@ -1888,6 +1885,43 @@ country_event = { # reorganizing iberia
 	}
 	option = { # dismantle spain completely
 		name = french_empire_events.73.d
+		
+	}
+}
+country_event = { # Orleanist King
+	id = french_empire_events.74
+	title = french_empire_events.74.title
+	desc = french_empire_events.74.desc
+	picture = GFX_report_event_tank_factory
+
+	fire_only_once = yes
+
+	is_triggered_only = yes
+
+	option = { # Louis Phillppe
+		name = french_empire_events.74.a
+		create_country_leader = {
+			name = "Louis-Philippe II"
+			desc = ""
+			picture = "gfx/leaders/FRA/fra_philippe_orleans.png"
+			expire = "1965.1.1"
+			ideology = orleanist
+			traits = {
+			}
+		}
+		
+	}
+	option = { # Robert
+		name = french_empire_events.74.b
+		create_country_leader = {
+			name = "Robert I"
+			desc = ""
+			picture = "gfx/leaders/FRA/fra_philippe_orleans.png"
+			expire = "1965.1.1"
+			ideology = orleanist
+			traits = {
+			}
+		}
 		
 	}
 }

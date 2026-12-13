@@ -21,7 +21,8 @@ recruit_character = FRA_jean_baptiste_dumay
 recruit_character = FPC_elisee_reclus
 recruit_character = FPC_louise_michel
 recruit_character = FPC_michel_bakounine
-
+recruit_character = FPC_leo_frankel
+recruit_character = FPC_louis_blanc
 
 # Starting tech
 set_technology = {

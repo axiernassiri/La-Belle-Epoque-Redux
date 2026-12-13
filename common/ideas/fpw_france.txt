@@ -1151,7 +1151,7 @@ ideas = {
 			}
 		}
 		
-		FRA_bonapartists_protest = {
+		FRA_bonapartists_and_republicans_unite_against_us = {
 
 			picture = FRA_political_violence
 
@@ -1163,11 +1163,12 @@ ideas = {
 			modifier = {
 				party_popularity_stability_factor = -0.1
 				political_power_gain = -0.25
-				stability_factor = -0.1
-				fascism_drift = 0.02
-				democratic_drift = 0.01
-				drift_defence_factor = -0.15
-				political_advisor_cost_factor = 0.1
+				stability_factor = -0.15
+				fascism_drift = 0.03
+				democratic_drift = 0.02
+				drift_defence_factor = -0.3
+				disabled_ideas = 1
+				political_advisor_cost_factor = 0.25
 			}
 		}
 		FRA_remilitarization_policy = {

@@ -34,7 +34,7 @@ characters={
 		name="Henri Tolain"
 		portraits = {
 			civilian = {
-				large="gfx/leaders/FRA/fra_napoleon_iii.png"
+				large="gfx/leaders/FPC/fpc_henri_tolain.png"
 			}
 		}
 		country_leader = {
@@ -175,6 +175,46 @@ characters={
 			traits = { lber_red_prince }      # Unspecified cost defaults to 150.
 		}
 
+
+	}
+	FRA_paul_deroulede = {
+		name="Paul Déroulède"
+		portraits = {
+			civilian = {
+				large="gfx/leaders/FRA/fra_paul_deroulede.png"
+			}
+		}
+		country_leader = {
+			ideology=revanchism
+			traits = {  }
+			expire="1965.1.1.1"
+			id=-1
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = fra_deroulede_token
+			ledger = civilian
+			available = {
+				is_country_leader = no
+				
+			}
+			traits = {  }      # Unspecified cost defaults to 150.
+		}
+
+	}
+	FRA_georges_boulanger = {
+		name="Georges Boulanger"
+		portraits = {
+			civilian = {
+				large="gfx/leaders/FRA/fra_georges_boulanger_v1.png"
+			}
+		}
+		country_leader = {
+			ideology=revanchism
+			traits = {  }
+			expire="1965.1.1.1"
+			id=-1
+		}
 
 	}
 	FRA_eugene_rouher = {
@@ -329,24 +369,25 @@ characters={
 
 	}
 	FRA_louis_auguste_blanqui = {
-		name="Louis-Auguste Blanqui"
+		name="Auguste Blanqui"
 		portraits = {
 			civilian = {
-				large="gfx/leaders/FRA/fra_napoleon_iii.png"
+				large="gfx/leaders/FPC/fpc_auguste_blanqui.png"
 			}
 		}
-		#country_leader = {
-		#	ideology=communism_subideology
-		#	traits = { PHI_revolutionary_president }
-		#	expire="1965.1.1.1"
-		#	id=-1
-		#}
+		country_leader = {
+			ideology=communism_subideology
+			traits = { PHI_revolutionary_president }
+			expire="1965.1.1.1"
+			id=-1
+		}
 		advisor = {
 			slot = political_advisor
 			idea_token = fra_auguste_blanqui_token
 			ledger = civilian
 			available = {
 				has_government = communism
+				is_country_leader = no
 			}
 			traits = { veteran_guerrilla_fighter }      # Unspecified cost defaults to 150.
 		}
@@ -548,8 +589,14 @@ characters={
 		name="Victor Hugo"
 		portraits = {
 			civilian = {
-				large="gfx/leaders/FRA/fra_napoleon_iii.png"
+				large="gfx/leaders/FPC/fpc_victor_hugo.png"
 			}
+		}
+		country_leader = {
+			ideology=democratic_socialism
+			traits = {  }
+			expire="1965.1.1.1"
+			id=-1
 		}
 		advisor = {
 			slot = political_advisor
@@ -1423,13 +1470,23 @@ characters={
 		name="Louis Charles Delescluze"
 		portraits = {
 			civilian = {
-				large="gfx/leaders/FRA/fra_delescluze.png"
+				large="gfx/leaders/FPC/fpc_charles_delescluze.png"
 			}
+		}
+		country_leader = {
+			ideology=jacobinism
+			traits = {  }
+			expire="1965.1.1.1"
+			id=-1
 		}
 		advisor = {
 			slot = theorist
 			idea_token = fra_delescluze_token
 			ledger = army
+			available = {
+				
+				is_country_leader = no
+			}
 			traits = { mass_assault_expert }      # Unspecified cost defaults to 150.
 		}
 		field_marshal = {

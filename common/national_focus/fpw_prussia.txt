@@ -1417,10 +1417,21 @@ focus_tree = {
 			}
 			custom_effect_tooltip = fra_mulhouse_strike_tt
 			custom_effect_tooltip = generic_skip_one_line_tt
-			28 = {
-				add_dynamic_modifier = {
-					modifier = FRA_mulhouse_strike
-					scope = FRA
+			IF = {
+				limit = {
+					FRA = {
+						NOT = {
+							has_completed_focus = FRA_enforce_national_security
+							has_completed_focus = FRA_begin_the_final_strike
+							has_completed_focus = FRA_rally_the_opposition
+						}
+					}
+				}
+				28 = {
+					add_dynamic_modifier = {
+						modifier = FRA_mulhouse_strike
+						scope = FRA
+					}
 				}
 			}
 			custom_effect_tooltip = generic_skip_one_line_tt
