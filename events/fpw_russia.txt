@@ -281,7 +281,7 @@ country_event = {
 	id = russia_fpw.8
 	title = russia_fpw.8.t
 	desc = russia_fpw.8.d
-	#picture = GFX_report_event_bul_boris_with_hitler
+	picture = GFX_lbe_russia_barge_haulers
 	
 	is_triggered_only = yes
 
@@ -454,7 +454,7 @@ country_event = {
 	id = russia_fpw.15
 	title = russia_fpw.15.t
 	desc = russia_fpw.15.d
-	picture = GFX_report_event_ast_army
+	picture = GFX_lbe_russia_shipka
 	
 	is_triggered_only = yes
 
@@ -2602,14 +2602,30 @@ country_event = {
 	
 }
 
+# Russian Civil War breaks out (focus SOV_movement_of_the_people)
+news_event = {
+	id = russia_news_fpw.60
+	title = russia_news_fpw.60.t
+	desc = russia_news_fpw.60.d
+	picture = GFX_news_lbe_russian_civil_war
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = russia_news_fpw.60.a
+	}
+}
 
-
-
-
-
-
-
-
-
-
-
+# Union of Slavic Socialist Republics proclaimed (focus SOV_panslavic_socialism)
+news_event = {
+	id = russia_news_fpw.61
+	title = russia_news_fpw.61.t
+	desc = russia_news_fpw.61.d
+	picture = GFX_news_lbe_slavic_union
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = russia_news_fpw.61.a
+	}
+}

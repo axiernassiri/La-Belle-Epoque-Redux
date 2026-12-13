@@ -3004,6 +3004,14 @@ focus_tree = {
 				}
 				
 				set_cosmetic_tag = SOV_socialism_civil_war
+
+				# full-screen super event for everyone, then the news
+				set_global_flag = super_visible
+				set_global_flag = fpw_rcw
+				sound_effect = lbe_superevent_rcw   # "Dubinushka"; effects channel, so it plays with the music muted
+				every_country = {
+					news_event = { id = russia_news_fpw.60 hours = 6 }
+				}
 				
 				
 			}
@@ -3303,6 +3311,9 @@ focus_tree = {
 			}
 			
 			set_cosmetic_tag = SOV_usss
+			every_country = {
+				news_event = { id = russia_news_fpw.61 hours = 6 }
+			}
 			
 		}
 		

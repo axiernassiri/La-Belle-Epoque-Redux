@@ -4,6 +4,7 @@ category = {
 	name = "lbe_event_sounds"
 	soundeffects = {
 		lbe_event_news
+		lbe_superevent_rcw
 	}
 }
 
@@ -50,4 +51,22 @@ soundeffect = {
 	max_audible = 1
 	max_audible_behaviour = fail
 	volume = 0.35
+}
+
+# Russian Civil War super event: "Dubinushka" from 3:21 to the end. A sound effect, not a music track,
+# so players who mute the game music still hear it.
+sound = {
+	name = "lbe_dubinushka"
+	file = "sound_effects/lbe_dubinushka.wav"
+	always_load = no
+}
+
+soundeffect = {
+	name = lbe_superevent_rcw
+	sounds = {
+		sound = lbe_dubinushka
+	}
+	max_audible = 1
+	max_audible_behaviour = fail
+	volume = 0.8
 }
