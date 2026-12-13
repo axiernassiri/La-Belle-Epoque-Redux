@@ -212,4 +212,58 @@ on_actions = {
 			}
 		}
 	}
+
+	### Give holstein to Denmark
+	on_daily_AUS = {
+		effect = {
+			if = {
+				limit = {
+					AND = {
+						DEN = {
+							has_country_flag = AUS_holstein_promised_the_denmark
+						}
+						OR = {
+							AUS = {
+								owns_state = 58
+							}
+							any_country = {
+								limit = {
+									AND = {
+										is_subject_of = AUS
+										owns_state = 58
+									}
+								}
+							}
+						}
+					}
+					
+				}
+				58 = { transfer_state_to = DEN }
+				if = {
+					limit = {
+						DEN = {
+							NOT = {
+								owns_state = 912
+							}
+						}
+					}
+					912 = {
+						transfer_state_to = DEN
+					}
+				}
+				if = {
+					limit = {
+						DEN = {
+							NOT = {
+								owns_state = 909
+							}
+						}
+					}
+					909 = {
+						transfer_state_to = DEN
+					}
+				}
+			}
+		}
+	}
 }

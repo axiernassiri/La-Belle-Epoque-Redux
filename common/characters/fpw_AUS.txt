@@ -377,7 +377,6 @@ characters = {
 				original_tag = AUS
 			}
 			available = {
-				has_completed_focus = AUS_common_minstries
 			}
 			cost = 150
 			traits = { army_chief_offensive_2 }
