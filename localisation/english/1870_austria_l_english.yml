@@ -40,7 +40,7 @@
  AUS_peace_of_prague: "Peace of Prague"
  AUS_peace_of_prague_desc: "The war has ended with Austria excluded from German affairs and Prussia strengthened beyond measure. The peace offers a chance to recover, but the political consequences of defeat will shape the monarchy for years to come."
  AUS_peace_of_vienna: "Peace of Vienna"
- AUS_peace_of_vienna_desc: "A settlement negotiated in Vienna could spare the empire from the harshest consequences of defeat. Preserving our remaining influence will require difficult concessions, but the survival of the monarchy must come first."
+ AUS_peace_of_vienna_desc: "We did it! We have defeated Prussia and restored our influence in Germany."
 
    #Historical
  AUS_great_humiliation: "Great Humiliation"
@@ -170,61 +170,47 @@
  AUS_saviours_of_poland: "Saviours of Poland"
  AUS_saviours_of_poland_desc: "We can call us the saviours of Poland, since we have protected them from the Prussian and Russian expansion. We should continue to support them and ensure that they remain loyal to the monarchy."
 
-   #ALT HISTORY
+  #ALT HISTORY
  AUS_victory_over_prussia: "Victory Over Prussia"
  AUS_victory_over_prussia_desc: "The unbelievable has happened! We were able to defeat Prussia and restore our influence in Germany. The monarchy must now consolidate its gains, strengthen its alliances, and ensure that it remains a dominant power on the continent."
-      #ALT HISTORY - LEFT
+    
+    #ALT HISTORY - LEFT
  AUS_crack_down_on_ethnicities: "Cracking Down on Ethnicities"
  AUS_crack_down_on_ethnicities_desc: ""
-
  AUS_germanification: "Germanification"
  AUS_germanification_desc: ""
-
  AUS_harsh_integration_of_slovenia_into_austria: "Integrate Slovenia into Austria"
  AUS_harsh_integration_of_slovenia_into_austria_desc: ""
-
  AUS_settle_austrians_into_hungary: "Deport Hungarians"
  AUS_settle_austrians_into_hungary_desc: "just do it"
-
  AUS_seperate_croatia_from_hungary: "Separate Croatia from Hungary"
  AUS_seperate_croatia_from_hungary_desc: ""
-
  AUS_polish_crackdown: "Crack Down on Polish Nationalism"
  AUS_polish_crackdown_desc: ""
-
  AUS_resource_extraction: "Exploit the Imperial Resources"
  AUS_resource_extraction_desc: ""
-
  AUS_criminilize_culture: "Criminalise Separatist Culture"
  AUS_criminilize_culture_desc: ""
-
  AUS_hungarians_pacified: "Hungarians Pacified"
  AUS_hungarians_pacified_desc: ""
-
  AUS_illyrians_pacified: "Illyrians Pacified"
  AUS_illyrians_pacified_desc: ""
-
  AUS_one_people_one_empire_one_emporer: "One People, One Empire, One Emperor"
  AUS_one_people_one_empire_one_emporer_desc: ""
-
  AUS_influencing_greece: "Influence Greece"
  AUS_influencing_greece_desc: ""
-
  AUS_settle_germans_into_serbia: "Settle Germans in Serbia"
  AUS_settle_germans_into_serbia_desc: ""
-
  AUS_grip_over_the_balkan_states: "Bring the Balkan States to Heel"
  AUS_grip_over_the_balkan_states_desc: ""
-
  AUS_settle_germans_into_greece: "Settle Germans in Greece"
  AUS_settle_germans_into_greece_desc: ""
-
  AUS_settle_germans_into_bulgaria: "Settle Germans in Bulgaria"
  AUS_settle_germans_into_bulgaria_desc: ""
-
  AUS_balkans_pacified: "The Balkans Pacified"
  AUS_balkans_pacified_desc: ""
-      #ALT HISTORY - MIDDLE
+      
+    #ALT HISTORY - MIDDLE
  AUS_reorganize_south_germany: "Reorganise South Germany"
  AUS_demand_saxon_integration_into_the_german_confederation: "Demand Saxon Integration into the German Confederation"
  AUS_instigate_rhineland_strikes: "Instigate Rhineland Strikes"
@@ -235,7 +221,8 @@
  AUS_provoke_rhineland_revolt: "Provoke the Rhenish Revolt"
  AUS_to_unite_germany: "Unite Germany"
  AUS_to_adminster_the_fatherland: "Administer the Fatherland"
-      #ALT HISTORY - RIGHT
+      
+    #ALT HISTORY - RIGHT
  AUS_riches_of_venice: "The Riches of Venice"
  AUS_request_french_neutrality: "Request French Neutrality"
  AUS_venician_naval_armory: "The Venetian Naval Arsenal"
@@ -249,7 +236,6 @@
  AUS_capture_of_sicily: "Capture Sicily"
  AUS_capture_of_florence: "Capture Florence"
  AUS_italian_interest_secured: "Italian Interests Secured"
-
  AUS_curtail_russian_ambition: "Curtail Russian Ambition"
  AUS_winter_adaptations: "Winter Adaptations"
  AUS_infiltrate_ukraine: "Infiltrate Ukraine"
@@ -260,7 +246,6 @@
  AUS_deal_with_the_shah: "A Deal with the Shah"
  AUS_slay_the_orthodox_giant: "Slay the Orthodox Giant"
  AUS_victory_over_russia: "Victory Over Russia"
-
  AUS_rivals_of_the_old: "Rivals of Old"
  AUS_influence_the_balkan_states: "Influence the Balkan Peoples"
  AUS_gurantee_greece: "Guarantee Greece"
@@ -302,8 +287,8 @@
  AUS_modernized_austrian_military: "Modernized Austrian Military"
  AUS_modernized_austrian_military_desc: "We finally have a modernized army that can compete with the best in Europe. With improved training, equipment, and organization, Austria is now prepared to defend its interests and assert its influence on the continent."
 
-   #Economy
-      #Civilian Industry
+  #Economy
+    #Civilian Industry
  AUS_rebuild_imperial_treasury: "Rebuild the Imperial Treasury"
  AUS_rebuild_imperial_treasury_desc: "The imperial treasury has been depleted due to years of war and economic instability. Rebuilding it will ensure the monarchy has the financial resources necessary to support its ambitions and maintain its position in Europe."
  AUS_reorganize_imperial_railroads: "Reorganize the Imperial Railroads"
@@ -322,8 +307,21 @@
  AUS_ten_year_settlement_desc: "In the Terms of the Ausgleich, Austria has agreed to provide Hungary with a share of the empire's revenues for a period of ten years. This settlement will help maintain stability and cooperation between the two halves of the monarchy."
  AUS_austrian_univeristies: "Austrian Universities"
  AUS_austrian_univeristies_desc: "To ensure the monarchy remains competitive in the modern world, Austria must invest in its universities. By supporting higher education and research, the empire can cultivate a skilled workforce and foster innovation."
-      
-      #Grunderzeit
+    #Military Industry
+ AUS_prepare_for_increasing_tensions: "Preparing for increasing Tensions"
+ AUS_prepare_for_increasing_tensions_desc: "As tensions rise across Europe, Austria must ensure that its military is adequately supplied and prepared for potential conflicts. Strengthening the defense industry and maintaining a robust logistical network will be essential to the monarchy's security."
+ AUS_keeping_up_with_prussian_militarization: "Keeping up with Prussian Militarization"
+ AUS_keeping_up_with_prussian_militarization_desc: "If we want to keep up with the Prussian militarization, we must invest in our own military industry. By modernizing our factories and production methods, Austria can ensure that its armed forces remain competitive with those of its northern rival."
+ AUS_cavalry_research: "Cavalry Research"
+ AUS_cavalry_research_desc: "If we want to have a strong cavalry, we must invest in research and development. By studying new tactics, equipment, and training methods, Austria can ensure that its mounted forces remain effective on the battlefield."
+ AUS_improved_production_methods: "Improving the Production Methods"
+ AUS_improved_production_methods_desc: "By improving production methods, Austria can increase efficiency and reduce costs in its industrial sector."
+ AUS_cutting_corners: "Cutting the Corners"
+ AUS_cutting_corners_desc: "While cutting corners may save costs in the short term, it can compromise quality and safety in the long run."
+ AUS_austrian_coal_mining: "Austrian Coal Mining"
+ AUS_austrian_coal_mining_desc: "Coal is a vital resource for the monarchy's industrial and military sectors. By expanding coal mining operations, Austria can ensure a steady supply of this essential energy source."
+
+  #Grunderzeit
  AUS_grunderzeit: "Gründerzeit"
  AUS_grunderzeit_desc: ""
  AUS_vienna_market: "Vienna Market"
@@ -335,7 +333,7 @@
  AUS_hungarian_agriculture: "Hungarian Agriculture"
  AUS_hungarian_agriculture_desc: ""
  AUS_ring_strasse: "Ring Strasse"
- AUS_ring_strasse: ""
+ AUS_ring_strasse_desc: ""
  AUS_eastern_industrialization: "Eastern Industrialization"
  AUS_eastern_industrialization_desc: ""
  AUS_establish_austrian_trade_union: "Establish an Austrian Trade Union"
@@ -357,20 +355,6 @@
  AUS_promote_heavy_industrial_sectors: "Promote Heavy Industrial Sectors"
  AUS_promote_heavy_industrial_sectors_desc: "" 
       
-      #Military Industry
- AUS_prepare_for_increasing_tensions: "Preparing for increasing Tensions"
- AUS_prepare_for_increasing_tensions_desc: "As tensions rise across Europe, Austria must ensure that its military is adequately supplied and prepared for potential conflicts. Strengthening the defense industry and maintaining a robust logistical network will be essential to the monarchy's security."
- AUS_keeping_up_with_prussian_militarization: "Keeping up with Prussian Militarization"
- AUS_keeping_up_with_prussian_militarization_desc: "If we want to keep up with the Prussian militarization, we must invest in our own military industry. By modernizing our factories and production methods, Austria can ensure that its armed forces remain competitive with those of its northern rival."
- AUS_cavalry_research: "Cavalry Research"
- AUS_cavalry_research_desc: "If we want to have a strong cavalry, we must invest in research and development. By studying new tactics, equipment, and training methods, Austria can ensure that its mounted forces remain effective on the battlefield."
- AUS_improved_production_methods: "Improving the Production Methods"
- AUS_improved_production_methods_desc: "By improving production methods, Austria can increase efficiency and reduce costs in its industrial sector."
- AUS_cutting_corners: "Cutting the Corners"
- AUS_cutting_corners_desc: "While cutting corners may save costs in the short term, it can compromise quality and safety in the long run."
- AUS_austrian_coal_mining: "Austrian Coal Mining"
- AUS_austrian_coal_mining_desc: "Coal is a vital resource for the monarchy's industrial and military sectors. By expanding coal mining operations, Austria can ensure a steady supply of this essential energy source."
-
 #Ideas
  AUS_hungary_germanified: "Germanified Hungary"
  AUS_hungary_loyal: "Loyal Hungary"
@@ -458,6 +442,7 @@
  AUS_landwehr_cavalry_squadrons_idea_desc: "The Landwehr Law gave the reserve its own mounted squadrons: dragoons and mounted rifles raised in every crown land, able to screen our borders and scout ahead of the line while the regular cavalry concentrates for the decisive blow."
  AUS_austrian_trade_union: "Austrian Trade Union"
  AUS_austrian_trade_union_desc: ""
+
 #Dynamic state modifiers?
  AUS_anti_ottoman_protests: "Austrian-Backed Agitation"
  AUS_anti_ottoman_protests_desc: "Austrian agents are stirring anti-Ottoman protests in this region."
