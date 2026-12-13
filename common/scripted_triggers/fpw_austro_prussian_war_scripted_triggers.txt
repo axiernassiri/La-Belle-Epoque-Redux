@@ -11,3 +11,18 @@ has_anyone_else_claimed_PRS = {
 		}
 	}
 }
+
+# Venetia reward after APW even if civil war broke the Prussian faction
+ITA_should_receive_apw_venetia = {
+	OR = {
+		is_in_faction_with = PRS
+		has_war_with = AUS
+		has_country_flag = ITA_chose_war_for_venetia
+		has_country_flag = ITA_third_war_committed
+		AND = {
+			has_completed_focus = ITA_alliance_with_prussia
+			NOT = { has_completed_focus = ITA_diplomatic_road_to_venetia }
+			NOT = { has_country_flag = ITA_chose_diplomacy_for_venetia }
+		}
+	}
+}

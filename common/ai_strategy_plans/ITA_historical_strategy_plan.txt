@@ -31,10 +31,12 @@ ITA_historical = {
 		ITA_alliance_with_prussia
 		ITA_national_mobilisation
 		ITA_third_war_of_independence
+		ITA_coordinate_with_berlin
 		ITA_lessons_of_custoza_and_lissa
 		ITA_peace_of_vienna
 		ITA_venetian_plebiscite
 		ITA_integrate_new_provinces
+		ITA_fortify_the_isonzo
 		ITA_reform_public_finances
 		ITA_consolidate_constitutional_monarchy
 		ITA_destra_storica
@@ -61,8 +63,12 @@ ITA_historical = {
 		ITA_lanza_government
 		ITA_minghetti_government
 		ITA_budgetary_equilibrium
+		ITA_sound_money
 		ITA_fall_of_minghetti
 		ITA_first_depretis_government
+		ITA_school_for_the_kingdom
+		ITA_metallurgy_and_machinery
+		ITA_polytechnic_institutes
 	}
 
 	research = {
@@ -86,6 +92,7 @@ ITA_historical = {
 	focus_factors = {
 		ITA_diplomatic_road_to_venetia = 0
 		ITA_negotiate_the_roman_question = 0
+		ITA_assert_royal_prerogative = 0
 	}
 
 }

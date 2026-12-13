@@ -67,13 +67,14 @@ characters = {
 		name = "Vittorio Emanuele II"
 		portraits = {
 			civilian = {
-				large = GFX_portrait_ITA_vittorio_emanuele_III #yes ik it's not right but trust me                   Alright bet - dS0
+				large = GFX_portrait_ITA_vittorio_emanuele_II #it's right now, someone had to do it - xipoka
 			}
 		}
 
 		country_leader = {
 			desc = "ITA_vittorio_emanuele_ii_leader_desc"
 			ideology = aboslute_monarchy
+			traits = { fpw_father_of_the_fatherland }
 			expire = "1965.1.1.1"
 			id = -1
 		}

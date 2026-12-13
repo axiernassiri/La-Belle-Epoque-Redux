@@ -75,6 +75,16 @@ leader_traits = {
 		stability_factor = 0.075
 	}
 
+	fpw_father_of_the_fatherland = {
+		random = no
+		war_support_factor = 0.05
+		neutrality_acceptance = 50
+
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
 	fpw_trait_wilhelm_the_great = {
 		random = no
 		stability_factor = 0.15

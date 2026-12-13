@@ -49,6 +49,172 @@ ITA_government = {
 	}
 }
 
+ITA_absolute_monarchy = {
+	ITA_monarchist_consolidation = {
+		icon = generic_form_nation
+		allowed = {
+			original_tag = ITA
+		}
+		available = {
+			neutrality > 0.49
+		}
+		activation = {
+			always = no
+		}
+		cancel_trigger = {
+			has_country_flag = ITA_absolute_transition_done
+		}
+		is_good = yes
+		days_mission_timeout = 150
+		selectable_mission = no
+		priority = 100
+		complete_effect = {
+			custom_effect_tooltip = ITA_peaceful_absolute_transition_tt
+			hidden_effect = {
+				ITA_peaceful_absolute_transition = yes
+			}
+		}
+		timeout_effect = {
+			if = {
+				limit = { neutrality > 0.49 }
+				custom_effect_tooltip = ITA_peaceful_absolute_transition_tt
+				hidden_effect = {
+					ITA_peaceful_absolute_transition = yes
+				}
+			}
+			else = {
+				custom_effect_tooltip = ITA_absolute_civil_war_transition_tt
+				hidden_effect = {
+					ITA_absolute_civil_war_transition = yes
+				}
+			}
+		}
+	}
+
+	ITA_royal_proclamations = {
+		icon = generic_political_discourse
+		allowed = {
+			original_tag = ITA
+		}
+		visible = {
+			has_active_mission = ITA_monarchist_consolidation
+		}
+		available = {
+			has_political_power > 49
+		}
+		cost = 50
+		days_re_enable = 25
+		fire_only_once = no
+		ai_will_do = {
+			factor = 80
+			modifier = {
+				factor = 1.5
+				neutrality < 0.4
+			}
+		}
+		complete_effect = {
+			add_popularity = {
+				ideology = neutrality
+				popularity = 0.05
+			}
+			add_stability = -0.01
+		}
+	}
+
+	ITA_crown_patronage = {
+		icon = ger_mefo_bills
+		allowed = {
+			original_tag = ITA
+		}
+		visible = {
+			has_active_mission = ITA_monarchist_consolidation
+		}
+		available = {
+			has_political_power > 74
+		}
+		cost = 75
+		days_re_enable = 35
+		fire_only_once = no
+		ai_will_do = {
+			factor = 60
+			modifier = {
+				factor = 2
+				neutrality < 0.35
+			}
+		}
+		complete_effect = {
+			add_popularity = {
+				ideology = neutrality
+				popularity = 0.08
+			}
+			add_popularity = {
+				ideology = democratic
+				popularity = -0.03
+			}
+			add_popularity = {
+				ideology = fascism
+				popularity = -0.03
+			}
+			add_stability = -0.03
+		}
+	}
+
+	ITA_savoy_propaganda = {
+		icon = generic_nationalism
+		allowed = {
+			original_tag = ITA
+		}
+		visible = {
+			has_active_mission = ITA_monarchist_consolidation
+			NOT = { has_decision = ITA_savoy_propaganda }
+		}
+		available = {
+			has_political_power > 39
+		}
+		cost = 40
+		days_remove = 45
+		fire_only_once = no
+		days_re_enable = 10
+		modifier = {
+			neutrality_drift = 0.05
+			political_power_gain = -0.05
+		}
+		ai_will_do = {
+			factor = 70
+		}
+	}
+
+	ITA_loyal_municipalities = {
+		icon = generic_political_rally
+		allowed = {
+			original_tag = ITA
+		}
+		visible = {
+			has_active_mission = ITA_monarchist_consolidation
+			NOT = { has_decision = ITA_loyal_municipalities }
+		}
+		available = {
+			has_political_power > 59
+		}
+		cost = 60
+		days_remove = 60
+		fire_only_once = no
+		days_re_enable = 15
+		modifier = {
+			neutrality_drift = 0.08
+			stability_weekly = -0.002
+			consumer_goods_factor = 0.03
+		}
+		ai_will_do = {
+			factor = 50
+			modifier = {
+				factor = 2
+				neutrality < 0.3
+			}
+		}
+	}
+}
+
 political_actions = {
 	ITA_move_capital_to_rome = {
 

@@ -424,6 +424,14 @@ spriteTypes = {
 		texturefile = "gfx/leaders/ITA/Portrait_ITA_bettino_ricasoli.dds"
 	}
 	spriteType = {
+		name = "GFX_portrait_ITA_vittorio_emanuele_II"
+		texturefile = "gfx/leaders/ITA/Portrait_Italy_Vittorio_Emanuele_III.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_ITA_vittorio_emanuele_III"
+		texturefile = "gfx/leaders/ITA/Portrait_Italy_Vittorio_Emanuele_III.dds"
+	}
+	spriteType = {
 		name = "GFX_portrait_ITA_giuseppe_mazzini"
 		texturefile = "gfx/leaders/ITA/Portrait_ITA_giuseppe_mazzini.dds"
 	}

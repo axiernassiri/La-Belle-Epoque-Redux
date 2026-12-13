@@ -445,7 +445,7 @@ austrian_surrender = {
 	ITA = {
 		if = {
 			limit = {
-				is_in_faction_with = PRS
+				ITA_should_receive_apw_venetia = yes
 			}
 			160 = {
 				transfer_state_to = FRA
@@ -598,12 +598,13 @@ austrian_surrender_2 = {
 						is_owned_by = AUS
 					}
 					ITA = {
-						is_in_faction_with = PRS
+						ITA_should_receive_apw_venetia = yes
 					}
 				}
 			}
 			ITA = {
 				transfer_state = 160
+				set_country_flag = ITA_venetia_secured
 			}
 		}
 		every_state = {
@@ -776,6 +777,71 @@ austrian_surrender_3 = {
 		add_ideas = fpw_disorganised_industry
 	}
 	set_global_flag = fpw_won_prusso_austrian_war
+}
+
+ITA_join_austro_prussian_war = {
+	if = {
+		limit = {
+			PRS = { has_war_with = AUS }
+			NOT = { has_war_with = AUS }
+			NOT = { owns_state = 160 }
+		}
+		if = {
+			limit = {
+				PRS = {
+					is_in_faction = yes
+					is_faction_leader = yes
+				}
+				NOT = { is_in_faction_with = PRS }
+			}
+			PRS = { add_to_faction = ROOT }
+		}
+		add_to_war = {
+			targeted_alliance = PRS
+			enemy = AUS
+			hostility_reason = asked_to_join
+		}
+		set_country_flag = ITA_third_war_committed
+	}
+	else_if = {
+		limit = {
+			NOT = { has_war_with = AUS }
+			NOT = { owns_state = 160 }
+			NOT = { PRS = { has_war_with = AUS } }
+			NOT = { has_global_flag = austro_prussian_war }
+			has_completed_focus = ITA_alliance_with_prussia
+			NOT = { has_completed_focus = ITA_diplomatic_road_to_venetia }
+			OR = {
+				has_country_flag = ITA_chose_war_for_venetia
+				has_completed_focus = ITA_national_mobilisation
+			}
+			OR = {
+				160 = { is_owned_by = AUS }
+				160 = { is_owned_by = FRA }
+			}
+			OR = {
+				date > 1866.8.23
+				has_global_flag = fpw_prussia_won_apw_alt
+				has_country_flag = ITA_won_1866_war
+			}
+			NOT = { has_global_flag = fpw_prussia_lost_apw }
+			NOT = { has_country_flag = ITA_lost_1866_war }
+		}
+		# Missed the Brothers' War (e.g. civil war broke the alliance): still settle Venetia
+		if = {
+			limit = { 160 = { is_owned_by = FRA } }
+			ITA_complete_veneto_french_cession = yes
+		}
+		else = {
+			160 = {
+				transfer_state_to = FRA
+				remove_core_of = AUS
+			}
+			ITA_handle_veneto_french_cession = yes
+		}
+		set_country_flag = ITA_won_1866_war
+		set_country_flag = ITA_third_war_committed
+	}
 }
 
 # if the war ends before 4/11/1866 veneto goes to france, otherwise, italy
