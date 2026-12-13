@@ -9,8 +9,10 @@
  afghan_fpw.3.t:0 "The End of the Afghan Civil War"
  afghan_fpw.3.d:0 "We have finally won the civil war. We can now begin to rebuild the nation."
 
- afghan_fpw.4.t:0 "Afghanistan asks for help in civil war"
- afghan_fpw.4.d:0 "As you know Afghanistan has erupted into a civil war 3 years ago. They are now calling for help with the civil war. We can reject this offer and accept when the other side of the civil war comes asking, or accept this offer. Ultimately we could always reject both and leave afghanistan alone. But that could lead to british intervention"
+ afghan_fpw.4.t:0 "An Envoy from Kabul"
+ afghan_fpw.4.d:0 "An envoy of [AFG.GetLeader], Emir of Kabul, has reached Tashkent with a letter for His Imperial Majesty. The Emir's war against his own kinsmen has dragged on for three years, and he now asks Russia for money and arms to finish it.\n\nShould we grant his request, the Emir would owe his throne in part to St. Petersburg, and the British in India would not fail to notice. Should we refuse, his rivals may yet come to us with the same request, or the Viceroy may decide to settle the matter in Kabul himself."
+ afghan_fpw.4.a:0 "Send the Emir what he asks."
+ afghan_fpw.4.b:0 "Russia has no business in Kabul."
  
  afghan_fpw.5.t:0 "We have been refused"
  afghan_fpw.5.d:0 "We could not negiotate any help."

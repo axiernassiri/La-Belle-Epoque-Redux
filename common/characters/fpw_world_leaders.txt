@@ -12,16 +12,6 @@ characters={
 		}
 	}
 
-	SWE_charles_xv={
-		name="Charles XV"
-		country_leader={
-			desc = "SWE_charles_xv_leader_desc"
-			ideology=conservative_constitutional_monarchism
-			expire="1956.01.01.01"
-			id=-1
-		}
-	}
-
 	SWI_josef_martin_knusel={
 		name="Josef Martin Knüsel"
 		country_leader={

@@ -7,6 +7,7 @@ characters = {
 			}
 		}
 		country_leader={
+			desc = "POR_joaquim_aguiar_leader_desc"
 			ideology=conservative_constitutional_monarchism
 			expire="1956.1.1.1"
 			id=-1
@@ -20,6 +21,7 @@ characters = {
 			}
 		}
 		country_leader={
+			desc = "POR_nuno_jose_leader_desc"
 			ideology=liberal_constitutional_monarchism
 			expire="1956.1.1.1"
 			id=-1
@@ -33,6 +35,7 @@ characters = {
 			}
 		}
 		country_leader={
+			desc = "POR_luis_i_leader_desc"
 			ideology=monarchism
 			expire="1956.1.1.1"
 			id=-1

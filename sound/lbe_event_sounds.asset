@@ -1,0 +1,53 @@
+# LBE event window sounds (interface/eventwindow.gui show_sound).
+# lbe_news_1..5.wav: 3.5 s cuts from a news sound compilation supplied by the team, levelled to vanilla world_news.wav.
+category = {
+	name = "lbe_event_sounds"
+	soundeffects = {
+		lbe_event_news
+	}
+}
+
+sound = {
+	name = "lbe_news_1"
+	file = "menu/lbe_news_1.wav"
+	always_load = no
+}
+
+sound = {
+	name = "lbe_news_2"
+	file = "menu/lbe_news_2.wav"
+	always_load = no
+}
+
+sound = {
+	name = "lbe_news_3"
+	file = "menu/lbe_news_3.wav"
+	always_load = no
+}
+
+sound = {
+	name = "lbe_news_4"
+	file = "menu/lbe_news_4.wav"
+	always_load = no
+}
+
+sound = {
+	name = "lbe_news_5"
+	file = "menu/lbe_news_5.wav"
+	always_load = no
+}
+
+# every event window (letter, news, general, spy): the game picks one of the five at random
+soundeffect = {
+	name = lbe_event_news
+	sounds = {
+		sound = lbe_news_1
+		sound = lbe_news_2
+		sound = lbe_news_3
+		sound = lbe_news_4
+		sound = lbe_news_5
+	}
+	max_audible = 1
+	max_audible_behaviour = fail
+	volume = 0.35
+}
