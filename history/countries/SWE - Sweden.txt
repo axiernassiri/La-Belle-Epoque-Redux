@@ -41,26 +41,26 @@ set_popularities = {
 
 set_party_name = {
     ideology = democratic
-    name = SWE_democratic_party
-    long_name = SWE_democratic_party_long
+    name = lbe_SWE_democratic_party
+    long_name = lbe_SWE_democratic_party_long
 }
 
 set_party_name = {
     ideology = fascism
-    name = SWE_fascism_party
-    long_name = SWE_fascism_party_long
+    name = lbe_SWE_fascism_party
+    long_name = lbe_SWE_fascism_party_long
 }
 
 set_party_name = {
     ideology = neutrality
-    name = SWE_neutrality_party
-    long_name = SWE_neutrality_party_long
+    name = lbe_generic_no_party
+    long_name = lbe_generic_no_party_long
 }
 
 set_party_name = {
     ideology = communism
-    name = SWE_communism_party
-    long_name = SWE_communism_party_long
+    name = lbe_generic_no_party
+    long_name = lbe_generic_no_party_long
 }
 
 set_convoys = 25

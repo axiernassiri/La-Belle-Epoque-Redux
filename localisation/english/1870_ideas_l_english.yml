@@ -301,9 +301,10 @@
  fpw_MEX_economic_crisis:0 "Economic Crisis"
  fpw_MEX_ineffective_imperial_mexican_army:0 "Decaying Imperial Army"
 
-# Secondary Leaders
+# Secondary Leader (Effects)
  fpw_kaiser_wilhelm:0 "Wilhelm I"
  lbe_leopold_ii:0 "Léopold II"
  lbe_willem_iii:0 "Willem III"
  lbe_luis_i:0 "Luís I"
  lbe_karl_xv:0 "Karl XV"
+ lbe_george_i:0 "Georgios I"

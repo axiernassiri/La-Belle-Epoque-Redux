@@ -1,28 +1,4 @@
 ﻿l_english:
- 
- # Traits
- 
- fpw_tsar_of_russia: "Tsar of Russia"
- fpw_tsar_reformer: "Tsar Reformer"
- fpw_tsar_reformer_radical: "Tsar Reformer"
- fpw_minister_of_national_enlightenment: "Minister of National Enlightenment"
- fpw_minister_of_foreign_affairs: "Minister of Foreign Affairs"
- fpw_liberal_architect: "Liberal Architect"
- fpw_minister_of_war: "Minister of War"
- fpw_military_leader: "Military Leader"
- fpw_exiled_patriot: "Exiled Patriot"
- fpw_russian_leader: "Russian Leader"
- fpw_russian_leader2: "Russian Leader"
- fpw_education_minister: "Education Minister"
- fpw_reform_proponent: "Reform Proponent"
- fpw_influential_lawyer: "Influential Lawyer"
- fpw_finance_minister: "Finance Minister"
- fpw_socialist_writer: "Socialist Writer"
- fpw_conservative_figure: "Conservative Figure"
- fpw_liberal_activist: "Liberal Activist"
- fpw_utopian_socialist: "Utopian Socialist"
- fpw_narodniks_philosopher: "Narodniks Philosopher"
- 
  # Characters
  
  SOV_alexander_ii: "Alexander II"

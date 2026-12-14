@@ -7,13 +7,22 @@ ideas = {
 				original_tag = POR
 			}
 			cancel = {
-				has_government = neutrality
+				OR = {
+					NOT = {
+						has_government = democratic
+						has_government = fascism
+					}
+					has_country_leader = {
+						character = POR_luis_i
+						ruling_only = yes
+					}
+				}
             }
 			on_add = {
-                set_country_flag = fpw_secondary_leader_por_luis_i
+                set_country_flag = lbe_secondary_leader_por_luis_i
             }
 			on_remove = {
-				clr_country_flag = fpw_secondary_leader_por_luis_i
+				clr_country_flag = lbe_secondary_leader_por_luis_i
             }
 			
 			removal_cost = -1

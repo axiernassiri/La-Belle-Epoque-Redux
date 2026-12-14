@@ -43,26 +43,26 @@ set_popularities = {
 
 set_party_name = {
     ideology = democratic
-    name = POR_democratic_party
-    long_name = POR_democratic_party_long
+    name = lbe_POR_democratic_party
+    long_name = lbe_POR_democratic_party_long
 }
 
 set_party_name = {
     ideology = fascism
-    name = POR_fascism_party
-    long_name = POR_fascism_party_long
+    name = lbe_POR_fascism_party
+    long_name = lbe_POR_fascism_party_long
 }
 
 set_party_name = {
     ideology = neutrality
-    name = POR_neutrality_party
-    long_name = POR_neutrality_party_long
+    name = lbe_POR_neutrality_party
+    long_name = lbe_POR_neutrality_party_long
 }
 
 set_party_name = {
 	ideology = communism
-	name = POR_communism_party
-	long_name = POR_communism_party_long
+	name = lbe_generic_no_party
+	long_name = lbe_generic_no_party_long
 }
 
 set_convoys = 100

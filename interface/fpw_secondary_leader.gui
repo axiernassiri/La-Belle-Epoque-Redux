@@ -1,6 +1,6 @@
 guiTypes = {
 	containerWindowType = {
-		name = "fpw_secondary_leader_container_diplomacy"
+		name = "lbe_secondary_leader_container_diplomacy"
 		position = {x = 0 y = 0}
 		size = { width=380 height=280 }
 		show_animation_type = decelerated
@@ -9,10 +9,10 @@ guiTypes = {
 		moveable = no
 		
 		containerWindowType = {
-			name = "fpw_secondary_leader_container"
+			name = "lbe_secondary_leader_container"
 			position = { x = 0 y = 0 }
 			iconType = {
-				name = "fpw_secondary_leader_icon"
+				name = "lbe_secondary_leader_icon"
 				spriteType = "GFX_Portrait_Secondary_Vacant"
 				pdx_tooltip = "Get_Secondary_Leader_Name_loc"
 				position = { x = 95 y = 230 }
@@ -22,7 +22,7 @@ guiTypes = {
 	}
 	
 	containerWindowType = {
-		name = "fpw_secondary_leader_container_political"
+		name = "lbe_secondary_leader_container_political"
 		position = {x = 128 y = 0}
 		size = { width=380 height=280 }
 		show_animation_type = decelerated
@@ -31,10 +31,10 @@ guiTypes = {
 		moveable = no
 		
 		containerWindowType = {
-			name = "fpw_secondary_leader_container"
+			name = "lbe_secondary_leader_container"
 			position = { x = 0 y = 0 }
 			iconType = {
-				name = "fpw_secondary_leader_icon"
+				name = "lbe_secondary_leader_icon"
 				spriteType = "GFX_Portrait_Secondary_Vacant"
 				pdx_tooltip = "Get_Secondary_Leader_Name_loc"
 				position = { x = 0 y = 220  }

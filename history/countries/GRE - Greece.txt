@@ -7,17 +7,48 @@ set_technology = {
 }
 
 recruit_character = GRE_george_i
+recruit_character = GRE_alexandros_koumoundouros
+recruit_character = GRE_dimitrios_voulgaris
+
+add_ideas = {
+	lbe_george_i
+}
+
 set_politics = {
-	ruling_party = neutrality
-	last_election = "1935.6.9"
+	ruling_party = fascism
+	last_election = "1865.5.14"
 	election_frequency = 7
-	elections_allowed = yes # none after offset 1
+	elections_allowed = yes
 }
 set_popularities = {
-	democratic = 43
-	neutrality = 2
-	communism = 17
-	neutrality = 38
+	democratic = 23
+	fascism = 56
+	communism = 0
+	neutrality = 21
+}
+
+set_party_name = {
+    ideology = democratic
+    name = lbe_GRE_democratic_party
+    long_name = lbe_GRE_democratic_party_long
+}
+
+set_party_name = {
+    ideology = fascism
+    name = lbe_GRE_fascism_party
+    long_name = lbe_GRE_fascism_party_long
+}
+
+set_party_name = {
+    ideology = neutrality
+    name = lbe_GRE_neutrality_party
+    long_name = lbe_GRE_neutrality_party_long
+}
+
+set_party_name = {
+	ideology = communism
+	name = lbe_generic_no_party
+	long_name = lbe_generic_no_party_long
 }
 
 set_stability = 0.72

@@ -1,230 +1,633 @@
+###
+### Each Secondary leader must be added TWICE (once for portrait and once for loc)
+###
 defined_text = {
 	name = Get_Secondary_Leader_Portrait
 	text = {
 		trigger = {
-			has_country_flag = fpw_secondary_leader_prs_wilhelm_I
+			has_country_flag = lbe_secondary_leader_prs_wilhelm_I
+			NOT = {
+				OR = {
+					has_government = communism
+					has_government = neutrality
+					has_country_leader = {
+						character = PRS_wilhelm_I
+						ruling_only = yes
+					}
+				}
+			}
 		}
 		localization_key = GFX_Portrait_Secondary_PRS_Wilhelm_I
 	}
 	text = {
 		trigger = {
-			has_country_flag = fpw_secondary_leader_fra_napoleon_III
+			has_country_flag = lbe_secondary_leader_fra_napoleon_III
+			NOT = {
+				OR = {
+					has_government = communism
+					has_government = neutrality
+					has_country_leader = {
+						character = FRA_napoleon_III
+						ruling_only = yes
+					}
+				}
+			}
 		}
 		localization_key = GFX_Portrait_Secondary_FRA_Napoleon_III
 	}
 	text = {
 		trigger = {
-			has_country_flag = fpw_secondary_leader_sov_alexander_II
+			has_country_flag = lbe_secondary_leader_sov_alexander_II
+			NOT = {
+				OR = {
+					has_government = communism
+					has_government = neutrality
+					has_country_leader = {
+						character = SOV_alexander_II
+						ruling_only = yes
+					}
+				}
+			}
 		}
 		localization_key = GFX_Portrait_Secondary_SOV_Alexander_II
 	}
 	text = {
 		trigger = {
-			has_country_flag = fpw_secondary_leader_fin_alexander_II
+			has_country_flag = lbe_secondary_leader_fin_alexander_II
+			NOT = {
+				OR = {
+					has_government = communism
+					has_government = neutrality
+					has_country_leader = {
+						character = FIN_alexander_II
+						ruling_only = yes
+					}
+				}
+			}
 		}
 		localization_key = GFX_Portrait_Secondary_SOV_Alexander_II
 	}
 	text = {
 		trigger = {
-			has_country_flag = fpw_secondary_leader_pol_alexander_II
+			has_country_flag = lbe_secondary_leader_pol_alexander_II
+			NOT = {
+				OR = {
+					has_government = communism
+					has_government = neutrality
+					has_country_leader = {
+						character = POL_alexander_II
+						ruling_only = yes
+					}
+				}
+			}
 		}
 		localization_key = GFX_Portrait_Secondary_SOV_Alexander_II
 	}
 	text = {
 		trigger = {
-			has_country_flag = fpw_secondary_leader_ita_vittorio_emanuele_III
+			has_country_flag = lbe_secondary_leader_ita_vittorio_emanuele_III
+			NOT = {
+				OR = {
+					has_government = communism
+					has_government = neutrality
+					has_country_leader = {
+						character = ITA_vittorio_emanuele_III
+						ruling_only = yes
+					}
+				}
+			}
 		}
 		localization_key = GFX_Portrait_Secondary_ITA_vittorio_emanuele_III
 	}
 	text = {
 		trigger = {
-			has_country_flag = fpw_secondary_leader_jap_komei
+			has_country_flag = lbe_secondary_leader_jap_komei
+			NOT = {
+				OR = {
+					has_government = communism
+					has_government = neutrality
+					has_country_leader = {
+						character = JAP_komei
+						ruling_only = yes
+					}
+				}
+			}
 		}
 		localization_key = GFX_Portrait_Secondary_JAP_komei
 	}
 	text = {
 		trigger = {
-			has_country_flag = fpw_secondary_leader_jap_meiji
+			has_country_flag = lbe_secondary_leader_jap_meiji
+			NOT = {
+				OR = {
+					has_government = communism
+					has_government = neutrality
+					has_country_leader = {
+						character = JAP_meiji
+						ruling_only = yes
+					}
+				}
+			}
 		}
 		localization_key = GFX_Portrait_Secondary_JAP_meiji
 	}
 	text = {
 		trigger = {
-			has_country_flag = fpw_secondary_leader_eng_victoria
+			has_country_flag = lbe_secondary_leader_eng_victoria
+			NOT = {
+				OR = {
+					has_government = communism
+					has_government = neutrality
+					has_country_leader = {
+						character = ENG_victoria
+						ruling_only = yes
+					}
+				}
+			}
 		}
 		localization_key = GFX_Portrait_Secondary_ENG_victoria
 	}
 	text = {
 		trigger = {
-			has_country_flag = fpw_secondary_leader_kor_gojong_young
+			has_country_flag = lbe_secondary_leader_kor_gojong_young
+			NOT = {
+				OR = {
+					has_government = communism
+					has_government = neutrality
+					has_country_leader = {
+						character = KOR_gojong_young
+						ruling_only = yes
+					}
+				}
+			}
 		}
 		localization_key = GFX_Portrait_Secondary_KOR_gojong_young
 	}
 	text = {
 		trigger = {
-			has_country_flag = fpw_secondary_leader_tur_abdulaziz
+			has_country_flag = lbe_secondary_leader_tur_abdulaziz
+			NOT = {
+				OR = {
+					has_government = communism
+					has_government = neutrality
+					has_country_leader = {
+						character = TUR_abdulaziz
+						ruling_only = yes
+					}
+				}
+			}
 		}
 		localization_key = GFX_Portrait_Secondary_TUR_abdulaziz
 	}
 	text = {
 		trigger = {
-			has_country_flag = fpw_secondary_leader_chi_tongzhi
+			has_country_flag = lbe_secondary_leader_chi_tongzhi
+			NOT = {
+				OR = {
+					has_government = communism
+					has_government = neutrality
+					has_country_leader = {
+						character = CHI_tongzhi
+						ruling_only = yes
+					}
+				}
+			}
 		}
 		localization_key = GFX_Portrait_Secondary_CHI_tongzhi
 	}
 	text = {
 		trigger = {
-			has_country_flag = fpw_secondary_leader_fra_emile_ollivier_pm
+			has_country_flag = lbe_secondary_leader_fra_emile_ollivier_pm
+			NOT = {
+				OR = {
+					has_government = communism
+					has_government = neutrality
+					has_country_leader = {
+						character = FRA_emile_ollivier_pm
+						ruling_only = yes
+					}
+				}
+			}
 		}
 		localization_key = GFX_Portrait_Secondary_FRA_emile_ollivier_pm
 	}
 	text = {
 		trigger = {
-			has_country_flag = fpw_secondary_leader_por_luis_i
+			has_country_flag = lbe_secondary_leader_por_luis_i
+			NOT = {
+				OR = {
+					has_government = communism
+					has_government = neutrality
+					has_country_leader = {
+						character = POR_luis_i
+						ruling_only = yes
+					}
+				}
+			}
 		}
 		localization_key = GFX_Portrait_Secondary_POR_luis_i
 	}
 	text = {
 		trigger = {
 			has_country_flag = lbe_secondary_leader_swe_karl_xv
+			NOT = {
+				OR = {
+					has_government = communism
+					has_government = neutrality
+					has_country_leader = {
+						character = SWE_karl_xv
+						ruling_only = yes
+					}
+				}
+			}
 		}
 		localization_key = GFX_Portrait_Secondary_SWE_karl_xv
 	}
 	text = {
 		trigger = {
-			has_country_flag = fpw_secondary_leader_spr_d_isabel_ii
+			has_country_flag = lbe_secondary_leader_gre_george_i
+			NOT = {
+				OR = {
+					has_government = communism
+					has_government = neutrality
+					has_country_leader = {
+						character = GRE_george_i
+						ruling_only = yes
+					}
+				}
+			}
+		}
+		localization_key = GFX_Portrait_Secondary_GRE_george_i
+	}
+	text = {
+		trigger = {
+			has_country_flag = lbe_secondary_leader_spr_d_isabel_ii
+			NOT = {
+				OR = {
+					has_government = communism
+					has_government = neutrality
+					has_country_leader = {
+						character = SPR_d_isabel_ii
+						ruling_only = yes
+					}
+				}
+			}
 		}
 		localization_key = GFX_Portrait_Secondary_SPR_d_isabel_ii
 	}
 	text = {
 		trigger = {
-			has_country_flag = fpw_secondary_leader_bel_leopold_ii
+			has_country_flag = lbe_secondary_leader_bel_leopold_ii
+			NOT = {
+				OR = {
+					has_government = communism
+					has_government = neutrality
+					has_country_leader = {
+						character = BEL_leopold_ii
+						ruling_only = yes
+					}
+				}
+			}
 		}
 		localization_key = GFX_Portrait_Secondary_BEL_leopold_ii
 	}
 	text = {
 		trigger = {
-			has_country_flag = fpw_secondary_leader_hol_willem_iii
+			has_country_flag = lbe_secondary_leader_hol_willem_iii
+			NOT = {
+				OR = {
+					has_government = communism
+					has_government = neutrality
+					has_country_leader = {
+						character = HOL_willem_iii
+						ruling_only = yes
+					}
+				}
+			}
 		}
 		localization_key = GFX_Portrait_Secondary_HOL_willem_iii
 	}
-	text = {
-		trigger = {
+	text = { 
+		trigger = { ### DO NOT CHANGE THIS EVER :D
 		}
 		localization_key = GFX_Portrait_Secondary_Vacant
 	}
 }
+#############################################################################
+#############################################################################
+#############################################################################
+#############################################################################
+#############################################################################
 defined_text = {
 	name = Get_Secondary_Leader_Name
 	text = {
 		trigger = {
-			has_country_flag = fpw_secondary_leader_prs_wilhelm_I
+			has_country_flag = lbe_secondary_leader_prs_wilhelm_I
+			NOT = {
+				OR = {
+					has_government = communism
+					has_government = neutrality
+					has_country_leader = {
+						character = PRS_wilhelm_I
+						ruling_only = yes
+					}
+				}
+			}
 		}
-		localization_key = fpw_secondary_leader_prs_wilhelm_I
+		localization_key = lbe_secondary_leader_prs_wilhelm_I
 	}
 	text = {
 		trigger = {
-			has_country_flag = fpw_secondary_leader_fra_napoleon_III
+			has_country_flag = lbe_secondary_leader_fra_napoleon_III
+			NOT = {
+				OR = {
+					has_government = communism
+					has_government = neutrality
+					has_country_leader = {
+						character = FRA_napoleon_III
+						ruling_only = yes
+					}
+				}
+			}
 		}
-		localization_key = fpw_secondary_leader_fra_napoleon_III
+		localization_key = lbe_secondary_leader_fra_napoleon_III
 	}
 	text = {
 		trigger = {
-			has_country_flag = fpw_secondary_leader_sov_alexander_II
+			has_country_flag = lbe_secondary_leader_sov_alexander_II
+			NOT = {
+				OR = {
+					has_government = communism
+					has_government = neutrality
+					has_country_leader = {
+						character = SOV_alexander_II
+						ruling_only = yes
+					}
+				}
+			}
 		}
-		localization_key = fpw_secondary_leader_sov_alexander_II
+		localization_key = lbe_secondary_leader_sov_alexander_II
 	}
 	text = {
 		trigger = {
-			has_country_flag = fpw_secondary_leader_fin_alexander_II
+			has_country_flag = lbe_secondary_leader_fin_alexander_II
+			NOT = {
+				OR = {
+					has_government = communism
+					has_government = neutrality
+					has_country_leader = {
+						character = FIN_alexander_II
+						ruling_only = yes
+					}
+				}
+			}
 		}
-		localization_key = fpw_secondary_leader_fin_alexander_II
+		localization_key = lbe_secondary_leader_fin_alexander_II
 	}
 	text = {
 		trigger = {
-			has_country_flag = fpw_secondary_leader_pol_alexander_II
+			has_country_flag = lbe_secondary_leader_pol_alexander_II
+			NOT = {
+				OR = {
+					has_government = communism
+					has_government = neutrality
+					has_country_leader = {
+						character = POL_alexander_II
+						ruling_only = yes
+					}
+				}
+			}
 		}
-		localization_key = fpw_secondary_leader_pol_alexander_II
+		localization_key = lbe_secondary_leader_pol_alexander_II
 	}
 	text = {
 		trigger = {
-			has_country_flag = fpw_secondary_leader_ita_vittorio_emanuele_III
+			has_country_flag = lbe_secondary_leader_ita_vittorio_emanuele_III
+			NOT = {
+				OR = {
+					has_government = communism
+					has_government = neutrality
+					has_country_leader = {
+						character = ITA_vittorio_emanuele_III
+						ruling_only = yes
+					}
+				}
+			}
 		}
-		localization_key = fpw_secondary_leader_ita_vittorio_emanuele_III
+		localization_key = lbe_secondary_leader_ita_vittorio_emanuele_III
 	}
 	text = {
 		trigger = {
-			has_country_flag = fpw_secondary_leader_jap_komei
+			has_country_flag = lbe_secondary_leader_jap_komei
+			NOT = {
+				OR = {
+					has_government = communism
+					has_government = neutrality
+					has_country_leader = {
+						character = JAP_komei
+						ruling_only = yes
+					}
+				}
+			}
 		}
-		localization_key = fpw_secondary_leader_jap_komei
+		localization_key = lbe_secondary_leader_jap_komei
 	}
 	text = {
 		trigger = {
-			has_country_flag = fpw_secondary_leader_jap_meiji
+			has_country_flag = lbe_secondary_leader_jap_meiji
+			NOT = {
+				OR = {
+					has_government = communism
+					has_government = neutrality
+					has_country_leader = {
+						character = JAP_meiji
+						ruling_only = yes
+					}
+				}
+			}
 		}
-		localization_key = fpw_secondary_leader_jap_meiji
+		localization_key = lbe_secondary_leader_jap_meiji
 	}
 	text = {
 		trigger = {
-			has_country_flag = fpw_secondary_leader_eng_victoria
+			has_country_flag = lbe_secondary_leader_eng_victoria
+			NOT = {
+				OR = {
+					has_government = communism
+					has_government = neutrality
+					has_country_leader = {
+						character = ENG_victoria
+						ruling_only = yes
+					}
+				}
+			}
 		}
-		localization_key = fpw_secondary_leader_eng_victoria
+		localization_key = lbe_secondary_leader_eng_victoria
 	}
 	text = {
 		trigger = {
-			has_country_flag = fpw_secondary_leader_kor_gojong_young
+			has_country_flag = lbe_secondary_leader_kor_gojong_young
+			NOT = {
+				OR = {
+					has_government = communism
+					has_government = neutrality
+					has_country_leader = {
+						character = KOR_gojong_young
+						ruling_only = yes
+					}
+				}
+			}
 		}
-		localization_key = fpw_secondary_leader_kor_gojong_young
+		localization_key = lbe_secondary_leader_kor_gojong_young
 	}
 	text = {
 		trigger = {
-			has_country_flag = fpw_secondary_leader_tur_abdulaziz
+			has_country_flag = lbe_secondary_leader_tur_abdulaziz
+			NOT = {
+				OR = {
+					has_government = communism
+					has_government = neutrality
+					has_country_leader = {
+						character = TUR_abdulaziz
+						ruling_only = yes
+					}
+				}
+			}
 		}
-		localization_key = fpw_secondary_leader_tur_abdulaziz
+		localization_key = lbe_secondary_leader_tur_abdulaziz
 	}
 	text = {
 		trigger = {
-			has_country_flag = fpw_secondary_leader_chi_tongzhi
+			has_country_flag = lbe_secondary_leader_chi_tongzhi
+			NOT = {
+				OR = {
+					has_government = communism
+					has_government = neutrality
+					has_country_leader = {
+						character = CHI_tongzhi
+						ruling_only = yes
+					}
+				}
+			}
 		}
-		localization_key = fpw_secondary_leader_chi_tongzhi
+		localization_key = lbe_secondary_leader_chi_tongzhi
 	}
 	text = {
 		trigger = {
-			has_country_flag = fpw_secondary_leader_fra_emile_ollivier_pm
+			has_country_flag = lbe_secondary_leader_fra_emile_ollivier_pm
+			NOT = {
+				OR = {
+					has_government = communism
+					has_government = neutrality
+					has_country_leader = {
+						character = FRA_emile_ollivier_pm
+						ruling_only = yes
+					}
+				}
+			}
 		}
-		localization_key = fpw_secondary_leader_fra_emile_ollivier_pm
+		localization_key = lbe_secondary_leader_fra_emile_ollivier_pm
 	}
 	text = {
 		trigger = {
-			has_country_flag = fpw_secondary_leader_por_luis_i
+			has_country_flag = lbe_secondary_leader_por_luis_i
+			NOT = {
+				OR = {
+					has_government = communism
+					has_government = neutrality
+					has_country_leader = {
+						character = POR_luis_i
+						ruling_only = yes
+					}
+				}
+			}
 		}
-		localization_key = fpw_secondary_leader_por_luis_i
+		localization_key = lbe_secondary_leader_por_luis_i
 	}
 	text = {
 		trigger = {
 			has_country_flag = lbe_secondary_leader_swe_karl_xv
+			NOT = {
+				OR = {
+					has_government = communism
+					has_government = neutrality
+					has_country_leader = {
+						character = SWE_karl_xv
+						ruling_only = yes
+					}
+				}
+			}
 		}
 		localization_key = lbe_secondary_leader_swe_karl_xv
 	}
 	text = {
 		trigger = {
-			has_country_flag = fpw_secondary_leader_spr_d_isabel_ii
+			has_country_flag = lbe_secondary_leader_gre_george_i
+			NOT = {
+				OR = {
+					has_government = communism
+					has_government = neutrality
+					has_country_leader = {
+						character = GRE_george_i
+						ruling_only = yes
+					}
+				}
+			}
 		}
-		localization_key = fpw_secondary_leader_spr_d_isabel_ii
+		localization_key = lbe_secondary_leader_gre_george_i
 	}
 	text = {
 		trigger = {
-			has_country_flag = fpw_secondary_leader_bel_leopold_ii
+			has_country_flag = lbe_secondary_leader_spr_d_isabel_ii
+			NOT = {
+				OR = {
+					has_government = communism
+					has_government = neutrality
+					has_country_leader = {
+						character = SPR_d_isabel_ii
+						ruling_only = yes
+					}
+				}
+			}
 		}
-		localization_key = fpw_secondary_leader_bel_leopold_ii
+		localization_key = lbe_secondary_leader_spr_d_isabel_ii
 	}
 	text = {
 		trigger = {
-			has_country_flag = fpw_secondary_leader_hol_willem_iii
+			has_country_flag = lbe_secondary_leader_bel_leopold_ii
+			NOT = {
+				OR = {
+					has_government = communism
+					has_government = neutrality
+					has_country_leader = {
+						character = BEL_leopold_ii
+						ruling_only = yes
+					}
+				}
+			}
 		}
-		localization_key = fpw_secondary_leader_hol_willem_iii
+		localization_key = lbe_secondary_leader_bel_leopold_ii
 	}
 	text = {
+		trigger = {
+			has_country_flag = lbe_secondary_leader_hol_willem_iii
+			NOT = {
+				OR = {
+					has_government = communism
+					has_government = neutrality
+					has_country_leader = {
+						character = HOL_willem_iii
+						ruling_only = yes
+					}
+				}
+			}
+		}
+		localization_key = lbe_secondary_leader_hol_willem_iii
+	}
+	text = {
+		trigger = { ### DO NOT CHANGE THIS EVER :D
+		}
 		localization_key = no_secondary_leader
 	}
 }
+	

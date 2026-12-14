@@ -13,10 +13,10 @@ ideas = {
 				}	
             }
 			on_add = {
-                set_country_flag = fpw_secondary_leader_kor_gojong_young
+                set_country_flag = lbe_secondary_leader_kor_gojong_young
             }
 			on_remove = {
-				clr_country_flag = fpw_secondary_leader_kor_gojong_young
+				clr_country_flag = lbe_secondary_leader_kor_gojong_young
             }
 
 			removal_cost = -1

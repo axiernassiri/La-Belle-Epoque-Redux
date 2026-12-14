@@ -7,7 +7,16 @@ ideas = {
 				original_tag = SWE
 			}
 			cancel = {
-				has_government = neutrality
+				OR = {
+					NOT = {
+						has_government = democratic
+						has_government = fascism
+					}
+					has_country_leader = {
+						character = SWE_karl_xv
+						ruling_only = yes
+					}
+				}
             }
 			on_add = {
                 set_country_flag = lbe_secondary_leader_swe_karl_xv

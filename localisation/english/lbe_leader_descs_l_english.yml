@@ -1,5 +1,6 @@
 ﻿l_english:
  # Country leader descriptions, as things stand on 1 January 1866 (characters/*.txt, country_leader desc).
+ ROM_ALEXANDRU_desc:0 "Alexandru Ioan Cuza, Prince of the United Principalities of Moldavia and Wallachia since 1859. He has seized the monasteries' estates, given land to the peasants and opened schools, but his reforms by decree have turned the great landowners and the liberals alike against him."
  ANH_leopold_iv_leader_desc:0 "Duke of Anhalt-Dessau since 1817, and since 1863 ruler of all the Anhalt duchies, united under him at last. An old and cautious prince, he keeps close to Berlin, as a small state wedged inside Prussian territory must."
  BAD_frederick_i_leader_desc:0 "Grand Duke of Baden since 1856 and son-in-law of the King of Prussia. Under him Baden has become the most liberal state in Germany, with ministers who answer to the chamber and a court that leans towards Berlin, even where the country does not."
  BRU_william_leader_desc:0 "Duke William of Brunswick has reigned since 1830, when the people of Brunswick drove out his brother. Unmarried and childless, he spends much of the year on his Silesian estates, and the question of who will inherit his duchy troubles his ministers more than it troubles him."

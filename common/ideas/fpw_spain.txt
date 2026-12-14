@@ -228,14 +228,28 @@ ideas = {
 	hidden_ideas = {
 		SPR_idea_isabel_ii = {
 			allowed = {
-				always = no
+				original_tag = SPR
 			}
+
+			cancel = {
+				OR = {
+					has_government = neutrality
+					has_government = communism
+					has_country_leader = {
+						character = SPR_isabel_ii
+						ruling_only = yes
+					}
+				}
+            }
 
 			removal_cost = -1
 
 			on_add = {
-				set_country_flag = fpw_secondary_leader_spr_d_isabel_ii
+				set_country_flag = lbe_secondary_leader_spr_d_isabel_ii
 			}
+			on_remove = {
+				clr_country_flag = lbe_secondary_leader_spr_d_isabel_ii
+            }
 
 			modifier = {
 				political_power_gain = 0.10
@@ -254,7 +268,7 @@ ideas = {
 			removal_cost = -1
 
 			on_add = {
-				set_country_flag = fpw_secondary_leader_spr_d_isabel_ii
+				set_country_flag = lbe_secondary_leader_spr_d_isabel_ii
 			}
 
 			modifier = {

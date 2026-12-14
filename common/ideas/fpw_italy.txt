@@ -418,10 +418,10 @@ ideas = {
 				}
 			}
 			on_add = {
-				set_country_flag = fpw_secondary_leader_ita_vittorio_emanuele_III
+				set_country_flag = lbe_secondary_leader_ita_vittorio_emanuele_III
 			}
 			on_remove = {
-				clr_country_flag = fpw_secondary_leader_ita_vittorio_emanuele_III
+				clr_country_flag = lbe_secondary_leader_ita_vittorio_emanuele_III
 			}
 			
 			removal_cost = -1

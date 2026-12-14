@@ -14,6 +14,9 @@
  usa_conservative_democrat:0 "Conservative Democrat"
  usa_conservative_democrat_desc:0 ""
 
+ lbe_generic_no_party:0 "=== NO PARTY ==="
+ lbe_generic_no_party_long:0 "NO PARTY OF THIS IDEOLOGY EXISTS"
+
  # Parties
  # TEMPLATE
  #democratic_party:0 ""
@@ -98,28 +101,42 @@
 
  # POR
 
- POR_democratic_party:0 "PR"
- POR_democratic_party_long:0 "Partido Regenerador"
+ lbe_POR_democratic_party:0 "PR"
+ lbe_POR_democratic_party_long:0 "Partido Regenerador"
 
- POR_fascism_party:0 "PH"
- POR_fascism_party_long:0 "Partido Histórico"
+ lbe_POR_fascism_party:0 "PH"
+ lbe_POR_fascism_party_long:0 "Partido Histórico"
 
- POR_neutrality_party:0 "PL"
- POR_neutrality_party_long:0 "Partido Legitimista"
+ lbe_POR_neutrality_party:0 "PL"
+ lbe_POR_neutrality_party_long:0 "Partido Legitimista"
 
- POR_communism_party:0 "=== NO PARTY ==="
- POR_communism_party_long:0 "=== NO PARTY ==="
+ lbe_POR_communism_party:0 "=== NO PARTY ==="
+ lbe_POR_communism_party_long:0 "=== NO PARTY ==="
 
  # SWE
 
- SWE_democratic_party:0 "Junkerpartiet"
- SWE_democratic_party_long:0 "Junkerpartiet"
+ lbe_SWE_democratic_party:0 "Junkerpartiet"
+ lbe_SWE_democratic_party_long:0 "Junkerpartiet"
 
- SWE_fascism_party:0 "Björckarna"
- SWE_fascism_party_long:0 "Björckarna"
+ lbe_SWE_fascism_party:0 "Björckarna"
+ lbe_SWE_fascism_party_long:0 "Björckarna"
 
- SWE_neutrality_party:0 "=== NO PARTY ==="
- SWE_neutrality_party_long:0 "=== NO PARTY ==="
+ lbe_SWE_neutrality_party:0 "=== NO PARTY ==="
+ lbe_SWE_neutrality_party_long:0 "=== NO PARTY ==="
 
- SWE_communism_party:0 "=== NO PARTY ==="
- SWE_communism_party_long:0 "=== NO PARTY ==="
+ lbe_SWE_communism_party:0 "=== NO PARTY ==="
+ lbe_SWE_communism_party_long:0 "=== NO PARTY ==="
+
+ # GRE
+
+ lbe_GRE_democratic_party:0 "FP"
+ lbe_GRE_democratic_party_long:0 "French Party"
+
+ lbe_GRE_fascism_party:0 "RP"
+ lbe_GRE_fascism_party_long:0 "Russian Party"
+
+ lbe_GRE_neutrality_party:0 "Ottonians"
+ lbe_GRE_neutrality_party_long:0 "Ottonian Loyalists"
+
+ lbe_GRE_communism_party:0 "=== NO PARTY ==="
+ lbe_GRE_communism_party_long:0 "=== NO PARTY ==="

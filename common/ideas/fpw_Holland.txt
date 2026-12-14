@@ -82,15 +82,20 @@ ideas = {
 				original_tag = HOL
 			}
 			cancel = {
-                NOT = {
-					OR = {
-						has_government = fascism
-						has_government = democratic
+				OR = {
+					has_government = neutrality
+					has_government = communism
+					has_country_leader = {
+						character = HOL_willem_iii
+						ruling_only = yes
 					}
-				}	
+				}
             }
 			on_add = {
-                set_country_flag = fpw_secondary_leader_hol_willem_iii
+                set_country_flag = lbe_secondary_leader_hol_willem_iii
+            }
+            on_remove = {
+				clr_country_flag = lbe_secondary_leader_hol_willem_iii
             }
 			
 			removal_cost = -1

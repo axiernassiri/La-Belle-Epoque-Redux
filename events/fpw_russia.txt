@@ -581,7 +581,7 @@ country_event = {
 				
 				load_oob = "POL_uprising"
 				
-				clr_country_flag = fpw_secondary_leader_pol_alexander_II
+				clr_country_flag = lbe_secondary_leader_pol_alexander_II
 				remove_ideas = fpw_alexander_ii
 				set_nationality = {
 					target_country = SOV
@@ -713,7 +713,7 @@ country_event = {
 				
 			}
 			FIN = {
-				clr_country_flag = fpw_secondary_leader_fin_alexander_II
+				clr_country_flag = lbe_secondary_leader_fin_alexander_II
 				remove_ideas = fpw_alexander_ii
 				set_nationality = {
 					target_country = SOV

@@ -200,44 +200,47 @@ on_actions = {
 				has_start_date < 1866.1.2
 				}
 				JAP = {
-				set_country_flag = fpw_secondary_leader_jap_komei
+				set_country_flag = lbe_secondary_leader_jap_komei
 				}
 			}
 			PRS = {
-				set_country_flag = fpw_secondary_leader_prs_wilhelm_I
+				set_country_flag = lbe_secondary_leader_prs_wilhelm_I
 			}
 			FIN = {
-				set_country_flag = fpw_secondary_leader_fin_alexander_II
+				set_country_flag = lbe_secondary_leader_fin_alexander_II
 			}	
 			ITA = {
-				set_country_flag = fpw_secondary_leader_ita_vittorio_emanuele_III
+				set_country_flag = lbe_secondary_leader_ita_vittorio_emanuele_III
 			}				
 			ENG = {
-				set_country_flag = fpw_secondary_leader_eng_victoria
+				set_country_flag = lbe_secondary_leader_eng_victoria
 			}	
 			KOR = {
-				set_country_flag = fpw_secondary_leader_kor_gojong_young
+				set_country_flag = lbe_secondary_leader_kor_gojong_young
 			}
 			TUR = {
-				set_country_flag = fpw_secondary_leader_tur_abdulaziz
+				set_country_flag = lbe_secondary_leader_tur_abdulaziz
 			}	
 			CHI = {
-				set_country_flag = fpw_secondary_leader_chi_tongzhi
+				set_country_flag = lbe_secondary_leader_chi_tongzhi
 			}				
 			POR = {
-				set_country_flag = fpw_secondary_leader_por_luis_i
+				set_country_flag = lbe_secondary_leader_por_luis_i
 			}
 			#SWE = {
 			#	set_country_flag = lbe_secondary_leader_swe_karl_xv
 			#}
+			GRE = {
+				set_country_flag = lbe_secondary_leader_gre_george_i
+			}
 			SPR = {
-				set_country_flag = fpw_secondary_leader_spr_d_isabel_ii
+				set_country_flag = lbe_secondary_leader_spr_d_isabel_ii
 			}
 			BEL = {
-				set_country_flag = fpw_secondary_leader_bel_leopold_ii
+				set_country_flag = lbe_secondary_leader_bel_leopold_ii
 			}
 			HOL = {
-				set_country_flag = fpw_secondary_leader_hol_willem_iii
+				set_country_flag = lbe_secondary_leader_hol_willem_iii
 			}
 		}
 	}

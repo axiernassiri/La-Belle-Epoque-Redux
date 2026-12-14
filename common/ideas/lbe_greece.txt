@@ -1,0 +1,36 @@
+ideas = {
+    country = {
+    }
+    hidden_ideas = {
+        lbe_george_i = {
+			allowed = {
+				original_tag = GRE
+			}
+			cancel = {
+				OR = {
+					NOT = {
+						has_government = democratic
+						has_government = fascism
+					}
+					has_country_leader = {
+						character = GRE_george_i
+						ruling_only = yes
+					}
+				}
+            }
+			on_add = {
+                set_country_flag = lbe_secondary_leader_gre_george_i
+            }
+			on_remove = {
+				clr_country_flag = lbe_secondary_leader_gre_george_i
+            }
+			
+			removal_cost = -1
+			
+			modifier = {
+				stability_factor = 0.05
+				improve_relations_maintain_cost_factor = -0.20
+			}
+		}
+    }
+}
