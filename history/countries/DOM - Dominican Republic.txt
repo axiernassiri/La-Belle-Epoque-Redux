@@ -16,6 +16,7 @@ set_convoys = 5
 
 
 
+recruit_character = DOM_buenaventura_baez
 set_politics = {
 	ruling_party = neutrality
 	last_election = "1934.5.16"

@@ -8,6 +8,7 @@ characters={
 			}
 		}
 		country_leader={
+			desc = "PAR_solano_lopez_leader_desc"
 			ideology=socialist_semi_constitutional_monarchism
 			traits = {
 			    fpw_par_proud

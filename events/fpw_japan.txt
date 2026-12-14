@@ -579,16 +579,16 @@ add_namespace = fpw_japan
 		}
 		}
 		hidden_effect = {
-			clr_country_flag = fpw_secondary_leader_jap_komei
+			clr_country_flag = lbe_secondary_leader_jap_komei
 			}
 		hidden_effect = {
-			clr_country_flag = fpw_secondary_leader_jap_meiji
+			clr_country_flag = lbe_secondary_leader_jap_meiji
 			}
 		hidden_effect = {
-			clr_country_flag = fpw_secondary_leader_jap_komei
+			clr_country_flag = lbe_secondary_leader_jap_komei
 			}
 		hidden_effect = {
-			clr_country_flag = fpw_secondary_leader_jap_meiji
+			clr_country_flag = lbe_secondary_leader_jap_meiji
 			}
 					}
 	
@@ -736,7 +736,7 @@ add_namespace = fpw_japan
 		
 		
 		hidden_effect = {
-			clr_country_flag = fpw_secondary_leader_jap_komei
+			clr_country_flag = lbe_secondary_leader_jap_komei
 			}
 		hidden_effect = {
 		if = {
@@ -748,7 +748,7 @@ add_namespace = fpw_japan
 							}
 							}
 				JAP = {			
-					set_country_flag = fpw_secondary_leader_jap_meiji
+					set_country_flag = lbe_secondary_leader_jap_meiji
 					swap_ideas = { 
 					remove_idea = fpw_komei
 					add_idea = fpw_meiji

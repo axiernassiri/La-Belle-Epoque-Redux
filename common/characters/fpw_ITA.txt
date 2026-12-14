@@ -23,6 +23,7 @@ characters = {
 			}
 		}
 		country_leader = {
+			desc = "ITA_Alfonso_Ferrero_leader_desc"
 			ideology = conservative_constitutional_monarchism
 			expire = "1956.01.01.01"
 			id = -1
@@ -56,6 +57,7 @@ characters = {
 			}
 		}
 		country_leader = {
+			desc = "ITA_bettino_ricasoli_leader_desc"
 			ideology = conservative_constitutional_monarchism
 			expire = "1956.01.01.01"
 			id = -1
@@ -65,12 +67,14 @@ characters = {
 		name = "Vittorio Emanuele II"
 		portraits = {
 			civilian = {
-				large = GFX_portrait_ITA_vittorio_emanuele_III #yes ik it's not right but trust me                   Alright bet - dS0
+				large = GFX_portrait_ITA_vittorio_emanuele_II #it's right now, someone had to do it - xipoka
 			}
 		}
 
 		country_leader = {
+			desc = "ITA_vittorio_emanuele_ii_leader_desc"
 			ideology = aboslute_monarchy
+			traits = { fpw_father_of_the_fatherland }
 			expire = "1965.1.1.1"
 			id = -1
 		}
@@ -83,6 +87,7 @@ characters = {
 			}
 		}
 		country_leader = {
+			desc = "ITA_giuseppe_mazzini_leader_desc"
 			ideology = socialism
 			expire = "1965.1.1.1"
 			id = -1
@@ -383,6 +388,7 @@ characters = {
 			}
 		}
 		country_leader = {
+			desc = "ITA_giovanni_lanza_leader_desc"
 			ideology = conservative_constitutional_monarchism
 			expire = "1956.1.1.1"
 			id = -1
@@ -396,6 +402,7 @@ characters = {
 			}
 		}
 		country_leader = {
+			desc = "ITA_marco_minghetti_leader_desc"
 			ideology = conservative_constitutional_monarchism
 			expire = "1956.1.1.1"
 			id = -1
@@ -409,6 +416,7 @@ characters = {
 			}
 		}
 		country_leader = {
+			desc = "ITA_agostino_depretis_leader_desc"
 			ideology = liberalism
 			expire = "1956.1.1.1"
 			id = -1
@@ -422,6 +430,7 @@ characters = {
 			}
 		}
 		country_leader = {
+			desc = "ITA_urbano_rattazzi_leader_desc"
 			ideology = liberalism
 			expire = "1956.1.1.1"
 			id = -1

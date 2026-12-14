@@ -9,6 +9,7 @@ characters={
 			}
 		}
 		country_leader={
+			desc = "EGY_ismail_pasha_leader_desc"
 			ideology=aboslute_monarchy
 			traits = {
 				fpw_unrecognised_khedive

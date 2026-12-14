@@ -942,7 +942,7 @@
  news.21.b: "Esta es una gran victoria." #NT!
  news.21.c: "De todas formas esa tierra no valía nada." #NT!
  news.22.t: "[ALB.GetLeader] Envía a Italia" #NT!
- news.22.d: "Los diplomáticos italianos han entregado un ultimátum al gobierno albanés exigiéndole que se someta a una ocupación militar completa. \n\n[ALB.GetLeader] ha abdicado tras darse cuenta de la inutilidad de la resistencia, y Albania será gobernada ahora en una unión personal bajo el rey Vittorio Emanuele III.\n\n[ITA.GetNameDef] mira hacia los Balcanes..." #NT!
+ news.22.d: "Los diplomáticos italianos han entregado un ultimátum al gobierno albanés exigiéndole que se someta a una ocupación militar completa. \n\n[ALB.GetLeader] ha abdicado tras darse cuenta de la inutilidad de la resistencia, y Albania será gobernada ahora en una unión personal bajo el rey Vittorio Emanuele II.\n\n[ITA.GetNameDef] mira hacia los Balcanes..." #NT!
  news.22.a: "Otra víctima de las ambiciones de Italia." #NT!
  news.22.b: "Estamos un paso más cerca de hacer realidad nuestro gran imperio." #NT!
  news.22.c: "¡Otra victoria para nuestro amigo [From.GetLeader]!" #NT!

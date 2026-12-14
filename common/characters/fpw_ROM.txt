@@ -1,7 +1,7 @@
 characters={
 
 	ROM_alexandru = {
-		name = ROM_ALEXANDRU_NAME
+		name = "Alexandru Ioan Cuza"
 		portraits = {
 			civilian = {
 				large = GFX_Portrait_ROM_alexandru

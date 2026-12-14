@@ -1,25 +1,52 @@
 on_actions = {
-	PAP = {
-		on_war = {
-			effect = {
-				IF = {
-					limit = {
-						FRA = {
-							exists = yes
-							has_capitulated = no
-							num_divisions > 15
-						}
+	on_declare_war = {
+		effect = {
+			if = {
+				limit = {
+					tag = ITA
+					FROM = { tag = PAP }
+					PAP = {
+						has_completed_focus = PAP_help_spain
 					}
-					FRA = {
-						country_event = {
-							id = papal.22
-							days = 0
-							random_hours = 12
-							random_days = 1
-						}
-					}
-					custom_effect_tooltip = PAP_on_action_1_tt
 				}
+				PAP = {
+					country_event = {
+						id = papal.24
+						days = 0
+						random_hours = 12
+						random_days = 1
+					}
+				}
+			}
+			if = {
+				limit = {
+					not = {
+						or = {
+							tag = FRA
+							PAP = {
+								or = {
+									has_idea = french_garrison
+									has_idea = french_garrison_renewed
+								}
+							}
+						}
+					}
+					FROM = { tag = PAP }
+					FRA = {
+						exists = yes
+						has_capitulated = no
+						num_divisions > 15
+					}
+				}
+				FRA = {
+					country_event = {
+						id = papal.22
+						days = 0
+						random_hours = 12
+						random_days = 1
+					}
+				}
+				custom_effect_tooltip = PAP_on_action_1_tt
 			}
 		}
 	}

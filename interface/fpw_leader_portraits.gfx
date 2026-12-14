@@ -424,6 +424,14 @@ spriteTypes = {
 		texturefile = "gfx/leaders/ITA/Portrait_ITA_bettino_ricasoli.dds"
 	}
 	spriteType = {
+		name = "GFX_portrait_ITA_vittorio_emanuele_II"
+		texturefile = "gfx/leaders/ITA/Portrait_Italy_Vittorio_Emanuele_III.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_ITA_vittorio_emanuele_III"
+		texturefile = "gfx/leaders/ITA/Portrait_Italy_Vittorio_Emanuele_III.dds"
+	}
+	spriteType = {
 		name = "GFX_portrait_ITA_giuseppe_mazzini"
 		texturefile = "gfx/leaders/ITA/Portrait_ITA_giuseppe_mazzini.dds"
 	}
@@ -804,6 +812,41 @@ spriteTypes = {
 	spriteType = {
 		name = "GFX_idea_PAP_hermann_kanzler"
 		texturefile = "gfx/leaders/PAP/idea_PAP_hermann_kanzler.png"
+	}
+	spriteType = {
+		name = "GFX_Portrait_PAP_alfonso_carlos"
+		texturefile = "gfx/leaders/PAP/Portrait_PAP_alfonso_carlos.dds"
+	}
+	# POR
+	spriteType = {
+		name = "GFX_Portrait_POR_joaquim_aguiar"
+		texturefile = "gfx/leaders/POR/Portrait_POR_joaquim_aguiar.dds"
+	}
+	spriteType = {
+		name = "GFX_Portrait_POR_nuno_jose"
+		texturefile = "gfx/leaders/POR/Portrait_POR_nuno_jose.dds"
+	}
+	spriteType = {
+		name = "GFX_Portrait_POR_luis_i"
+		texturefile = "gfx/leaders/POR/Portrait_POR_luis_i.dds"
+	}
+	# SWE
+	spriteType = {
+		name = "GFX_Portrait_SWE_karl_xv"
+		texturefile = "gfx/leaders/SWE/Portrait_SWE_karl_xv.dds"
+	}
+	# GRE
+	spriteType = {
+		name = "GFX_Portrait_GRE_george_i"
+		texturefile = "gfx/leaders/GRE/Portrait_GRE_george_i.dds"
+	}
+	spriteType = {
+		name = "GFX_Portrait_GRE_alexandros_koumoundouros"
+		texturefile = "gfx/leaders/GRE/Portrait_GRE_alexandros_koumoundouros.dds"
+	}
+	spriteType = {
+		name = "GFX_Portrait_GRE_dimitrios_voulgaris"
+		texturefile = "gfx/leaders/GRE/Portrait_GRE_dimitrios_voulgaris.dds"
 	}
 }
 

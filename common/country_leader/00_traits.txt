@@ -4369,7 +4369,7 @@ leader_traits = {
 		industrial_capacity_dockyard = 0.02
 	}
 
-	### KING VITTORIO EMANUELE III ###
+	### KING Vittorio Emanuele II ###
 	#THE SOLDIER KING
 	the_soldier_king = {
 		random = no

@@ -16,6 +16,7 @@ set_convoys = 10
 
 
 
+recruit_character = HON_jose_maria_medina
 set_politics = {
 	ruling_party = democratic
 	last_election = "1932.10.28"

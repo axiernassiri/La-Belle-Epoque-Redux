@@ -2192,7 +2192,7 @@ focus_tree = {
 	# Army Branch
 	focus = {
 		id = AUS_army_reforms_begin
-		icon = GFX_focus_generic_advanced_military_studies
+		icon = GFX_AUS_reform_the_army
 		x = 28
 		y = 0
 		cost = 5
@@ -2208,15 +2208,15 @@ focus_tree = {
 		id = AUS_lessons_from_konigratz
 		icon = GFX_focus_AUS_legitimistische_studentenverbindung
 		x = 2
-		y = 2
+		y = 1
 		relative_position_id = AUS_army_reforms_begin
 		prerequisite = { focus =  AUS_army_reforms_begin }
 		cost = 5
 		search_filters = {FOCUS_FILTER_HISTORICAL}
 		available = {
 			OR = {
-				has_completed_focus = AUS_peace_of_prague
-				has_completed_focus = AUS_peace_of_vienna
+				has_completed_focus = AUS_great_humiliation
+				has_completed_focus = AUS_victory_over_prussia
 			}
 		}
 		completion_reward = {
@@ -2278,7 +2278,7 @@ focus_tree = {
 
 	focus = {
 		id = AUS_for_the_emporer
-		icon = GFX_focus_AUS_bring_back_the_habsburg_rule
+		icon = GFX_AUS_unified_military
 		x = 1
 		y = 1
 		relative_position_id = AUS_apline_warefare
@@ -2305,7 +2305,7 @@ focus_tree = {
 		id = AUS_apline_warefare
 		icon = GFX_focus_GRE_a_land_of_mountains
 		x = -2
-		y = 2
+		y = 1
 		relative_position_id = AUS_army_reforms_begin
 		prerequisite = { focus =  AUS_army_reforms_begin }
 		cost = 5
@@ -2332,8 +2332,8 @@ focus_tree = {
 		cost = 3
 		available = {
 			OR = {
-				has_completed_focus = AUS_peace_of_prague
-				has_completed_focus = AUS_peace_of_vienna
+				has_completed_focus = AUS_great_humiliation
+				has_completed_focus = AUS_victory_over_prussia
 			}
 		}
 		completion_reward = {
@@ -2369,7 +2369,7 @@ focus_tree = {
 
 	focus = {
 		id = AUS_restructured_army
-		icon = GFX_focus_chi_army_reform
+		icon = GFX_AUS_restructured_army
 		x = -3
 		y = 1
 		relative_position_id = AUS_study_german_doctrine
@@ -2575,7 +2575,7 @@ focus_tree = {
 
 		available = {
 			NOT = {
-				has_completed_focus = AUS_unified_conscription
+				has_completed_focus = AUS_defense_act
 			}
 		}
 		completion_reward = {
@@ -2743,7 +2743,7 @@ focus_tree = {
 
 	focus = {
 		id = AUS_rebuild_imperial_treasury
-		icon = GFX_focus_usa_reestablish_the_gold_standard
+		icon = GFX_AUS_rebuild_the_economy
 		x = 44
 		y = 0
 		cost = 5
@@ -2974,6 +2974,10 @@ focus_tree = {
 		prerequisite = { focus = AUS_czech_iron_works }
 		search_filters = {FOCUS_FILTER_HISTORICAL}
 		available = {
+			has_completed_focus = AUS_the_ausgleich
+			HUN = {
+				exists = yes
+			}
 		}
 		completion_reward = {
 			custom_effect_tooltip = AUS_ten_year_settlement_tt
@@ -2990,8 +2994,7 @@ focus_tree = {
 		y = 4
 		relative_position_id = AUS_rebuild_imperial_treasury
 		cost = 5
-		prerequisite = { focus = AUS_salzburg_tungsten_mine focus = AUS_stabilize_the_economy }
-		prerequisite = { focus = AUS_ten_year_settlement }
+		prerequisite = { focus = AUS_salzburg_tungsten_mine focus = AUS_stabilize_the_economy focus = AUS_ten_year_settlement }
 		available = {
 		}
 		completion_reward = {
@@ -3000,53 +3003,7 @@ focus_tree = {
 		}
 	}
 
-	focus = {
-		id = AUS_upper_austrian_development
-		icon = GFX_focus_generic_monetary_union
-		x = -1
-		y = 5
-		relative_position_id = AUS_rebuild_imperial_treasury
-		cost = 5
-		prerequisite = { focus = AUS_austrian_univeristies}
-		search_filters = {FOCUS_FILTER_INDUSTRY}
-		available = {
-		}
-		completion_reward = {
-			### civs in upper austria
-			152 = {
-				add_extra_state_shared_building_slots = 2
-				add_building_construction = {
-					type = industrial_complex
-					level = 2
-					instant_build = yes
-				}
-			}
-		}
-	}
 
-	focus = {
-		id = AUS_lower_austrian_development
-		icon = GFX_goal_generic_construct_infrastructure
-		x = -3
-		y = 5
-		relative_position_id = AUS_rebuild_imperial_treasury
-		cost = 5
-		prerequisite = { focus = AUS_austrian_univeristies}
-		search_filters = {FOCUS_FILTER_INDUSTRY}
-		available = {
-		}
-		completion_reward = {
-			### civs in lower  austria
-			4 = {
-				add_extra_state_shared_building_slots = 2
-				add_building_construction = {
-					type = industrial_complex
-					level = 2
-					instant_build = yes
-				}
-			}
-		}
-	}
 
 	focus = {
 		id = AUS_prepare_for_increasing_tensions
@@ -3205,11 +3162,459 @@ focus_tree = {
 		}
 	}
 
+
+	focus = {
+		id = AUS_grunderzeit
+		icon = GFX_focus_CHI_planned_economy
+		x = 59
+		y = 1
+		cost = 5
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+		prerequisite = { focus = AUS_rebuild_imperial_treasury }
+		available = {
+		}
+		completion_reward = {
+			add_political_power = 50
+			add_stability = 0.10
+			add_war_support = 0.05
+		}
+	}
+
+	focus = {
+		id = AUS_liberalisation_of_companies_law
+		icon = GFX_focus_usa_reestablish_the_gold_standard
+		x = 2
+		y = 1
+		cost = 5
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+		relative_position_id = AUS_grunderzeit
+		prerequisite = { focus = AUS_grunderzeit }
+		available = {
+		}
+		completion_reward = {
+			add_ideas = AUS_liberalization_of_companies_law_idea
+			### gives civillian factory construction speed and lowered consumer goods
+		}
+	}
+
+	focus = {
+		id = AUS_establish_austrian_trade_union
+		icon = GFX_focus_usa_reestablish_the_gold_standard
+		x = 1
+		y = 2
+		cost = 5
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+		relative_position_id = AUS_grunderzeit
+		prerequisite = { focus = AUS_connecting_the_empire }
+		prerequisite = { focus = AUS_liberalisation_of_companies_law }
+		available = {
+		}
+		completion_reward = {
+			### gives stability and factory output
+			add_ideas = AUS_austrian_trade_union
+		}
+	}
+
+	focus = {
+		id = AUS_eastern_urbanization
+		icon = GFX_focus_usa_reestablish_the_gold_standard
+		x = 2
+		y = 3
+		cost = 5
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+		relative_position_id = AUS_grunderzeit
+		prerequisite = { focus = AUS_establish_austrian_trade_union }
+		available = {
+		}
+		completion_reward = {
+			random_core_state = {
+				limit = {
+					infrastructure < 4
+					is_core_of = HUN
+				}
+				add_building_construction = {
+					type = infrastructure
+					level = 1
+					instant_build = yes
+				}
+			}
+			random_core_state = {
+				limit = {
+					infrastructure < 4
+					is_core_of = HUN
+				}
+				add_building_construction = {
+					type = infrastructure
+					level = 1
+					instant_build = yes
+				}
+			}
+			random_core_state = {
+				limit = {
+					infrastructure < 4
+					is_core_of = HUN
+				}
+				add_building_construction = {
+					type = infrastructure
+					level = 1
+					instant_build = yes
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = AUS_connecting_the_empire
+		icon = GFX_SOV_improve_railway_network_ccp_2d_sov_compatibility
+		x = 0
+		y = 1
+		cost = 10
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+		relative_position_id = AUS_grunderzeit
+		prerequisite = { focus = AUS_grunderzeit }
+		available = {
+		}
+		completion_reward = {
+			random_core_state = {
+				limit = {
+					infrastructure < 4
+					NOT = {
+						is_core_of = HUN
+					}
+				}
+				add_building_construction = {
+					type = infrastructure
+					level = 1
+					instant_build = yes
+				}
+			}
+			random_core_state = {
+				limit = {
+					infrastructure < 4
+					NOT = {
+						is_core_of = HUN
+					}
+				}
+				add_building_construction = {
+					type = infrastructure
+					level = 1
+					instant_build = yes
+				}
+			}
+			random_core_state = {
+				limit = {
+					infrastructure < 4
+					NOT = {
+						is_core_of = HUN
+					}
+				}
+				add_building_construction = {
+					type = infrastructure
+					level = 1
+					instant_build = yes
+				}
+			}
+			random_core_state = {
+				limit = {
+					infrastructure < 4
+					is_core_of = HUN
+				}
+				add_building_construction = {
+					type = infrastructure
+					level = 1
+					instant_build = yes
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = AUS_vienna_market
+		icon = GFX_focus_PRC_establish_shorter_market_plans
+		x = -2
+		y = 1
+		cost = 3
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+		relative_position_id = AUS_grunderzeit
+		prerequisite = { focus = AUS_grunderzeit }
+		available = {
+		}
+		completion_reward = {
+			### civs in vienna
+			4 = {
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = industrial_complex
+					level = 2
+					instant_build = yes
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = AUS_hungarian_agriculture
+		icon = GFX_focus_usa_reestablish_the_gold_standard
+		x = -3
+		y = 2
+		cost = 5
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+		relative_position_id = AUS_grunderzeit
+		prerequisite = { focus = AUS_vienna_market }
+		available = {
+		}
+		completion_reward = {
+			### civs in random core proviences of hungary
+			random_owned_state = {
+				limit = {
+					is_core_of = HUN
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+			}
+			random_owned_state = {
+				limit = {
+					is_core_of = HUN
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+			}
+			random_owned_state = {
+				limit = {
+					is_core_of = HUN
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+			}
+			random_owned_state = {
+				limit = {
+					is_core_of = HUN
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = AUS_eastern_industrialization
+		icon = GFX_focus_usa_reestablish_the_gold_standard
+		x = -2
+		y = 3
+		cost = 5
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+		relative_position_id = AUS_grunderzeit
+		prerequisite = { focus = AUS_hungarian_agriculture focus = AUS_ring_strasse }
+		available = {
+		}
+		completion_reward = {
+			### more civs lmao
+			random_owned_state = {
+				limit = {
+					is_core_of = HUN
+				}
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = industrial_complex
+					level = 2
+					instant_build = yes
+				}
+			}
+			random_owned_state = {
+				limit = {
+					is_core_of = HUN
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = AUS_ring_strasse
+		icon = GFX_focus_usa_reestablish_the_gold_standard
+		x = -1
+		y = 2
+		cost = 3
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+		relative_position_id = AUS_grunderzeit
+		prerequisite = { focus = AUS_vienna_market }
+		prerequisite = { focus = AUS_connecting_the_empire }
+		available = {
+		}
+		completion_reward = {
+			### civs in vienna
+			69 = {
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = industrial_complex
+					level = 2
+					instant_build = yes
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = AUS_vienna_world_exhibition
+		icon = GFX_focus_usa_reestablish_the_gold_standard
+		x = 0
+		y = 3
+		cost = 5
+		relative_position_id = AUS_grunderzeit
+		prerequisite = { focus = AUS_ring_strasse }
+		prerequisite = { focus = AUS_establish_austrian_trade_union }
+		available = {
+			always = no
+		}
+		completion_reward = {
+		}
+	}
+	focus = {
+		id = AUS_stock_market_crash_of_1873
+		icon = GFX_focus_usa_reestablish_the_gold_standard
+		x = 0
+		y = 4
+		cost = 5
+		relative_position_id = AUS_grunderzeit
+		prerequisite = { focus = AUS_vienna_world_exhibition }
+		available = {
+			always = no
+		}
+		completion_reward = {
+		}
+	}
+	focus = {
+		id = AUS_regulate_markets
+		icon = GFX_focus_usa_reestablish_the_gold_standard
+		x = -2
+		y = 5
+		cost = 5
+		relative_position_id = AUS_grunderzeit
+		prerequisite = { focus = AUS_stock_market_crash_of_1873 }
+		available = {
+		}
+		completion_reward = {
+		}
+	}
+	focus = {
+		id = AUS_stock_exchange_act
+		icon = GFX_focus_usa_reestablish_the_gold_standard
+		x = 0
+		y = 5
+		cost = 5
+		relative_position_id = AUS_grunderzeit
+		prerequisite = { focus = AUS_stock_market_crash_of_1873 }
+		available = {
+		}
+		completion_reward = {
+		}
+	}
+	focus = {
+		id = AUS_stop_trade_losses
+		icon = GFX_focus_usa_reestablish_the_gold_standard
+		x = -1
+		y = 6
+		cost = 5
+		relative_position_id = AUS_grunderzeit
+		prerequisite = { focus = AUS_regulate_markets }
+		prerequisite = { focus = AUS_stock_exchange_act }
+		available = {
+		}
+		completion_reward = {
+			### tariffs like orange guy
+		}
+	}
+	focus = {
+		id = AUS_pursue_urbanization
+		icon = GFX_focus_usa_reestablish_the_gold_standard
+		x = 2
+		y = 5
+		cost = 3
+		relative_position_id = AUS_grunderzeit
+		prerequisite = { focus = AUS_stock_market_crash_of_1873 }
+		available = {
+		}
+		completion_reward = {
+			random_owned_state = {
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = industrial_complex
+					level = 2
+					instant_build = yes
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = AUS_promote_heavy_industrial_sectors
+		icon = GFX_focus_usa_reestablish_the_gold_standard
+		x = 4
+		y = 5
+		cost = 10
+		relative_position_id = AUS_grunderzeit
+		prerequisite = { focus = AUS_stock_market_crash_of_1873 }
+		available = {
+			has_political_power > 150
+		}
+		completion_reward = {
+			### civs for pp
+			add_political_power = -150
+			random_owned_state = {
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = industrial_complex
+					level = 2
+					instant_build = yes
+				}
+			}
+			random_owned_state = {
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = industrial_complex
+					level = 2
+					instant_build = yes
+				}
+			}
+			random_owned_state = {
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = industrial_complex
+					level = 2
+					instant_build = yes
+				}
+			}
+		}
+	}
+
+	### alt hist
+
 	focus = {
 		id = AUS_victory_over_prussia
 		icon = GFX_focus_AUS_heritage_of_an_empire
-		x = 58
-		y = 6
+		x = 47
+		y = 10
 		#relative_position_id = AUS_rebuild_imperial_treasury
 		cost = 1
 		#prerequisite = { focus = AUS_rebuild_imperial_treasury }

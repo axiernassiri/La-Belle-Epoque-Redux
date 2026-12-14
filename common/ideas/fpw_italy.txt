@@ -324,6 +324,81 @@ ideas = {
 				communism_drift = 0.03
 			}
 		}
+		fpw_ITA_royal_restoration = {
+			picture = generic_pp_unity_bonus
+			allowed = {
+				original_tag = ITA
+			}
+			removal_cost = -1
+			modifier = {
+				neutrality_drift = 0.08
+				political_power_factor = 0.05
+				stability_factor = -0.05
+				drift_defence_factor = -0.1
+			}
+		}
+		fpw_ITA_personal_rule = {
+			picture = generic_pp_unity_bonus
+			allowed = {
+				original_tag = ITA
+			}
+			removal_cost = -1
+			modifier = {
+				political_power_factor = 0.15
+				stability_factor = -0.05
+				neutrality_drift = 0.05
+				drift_defence_factor = 0.1
+			}
+		}
+		fpw_ITA_royal_prefects = {
+			picture = generic_intel_bonus
+			allowed = {
+				original_tag = ITA
+			}
+			removal_cost = -1
+			modifier = {
+				political_power_factor = 0.1
+				resistance_target = -0.08
+				compliance_growth = 0.05
+				stability_factor = -0.02
+			}
+		}
+		fpw_ITA_crown_army = {
+			picture = generic_manpower_bonus
+			allowed = {
+				original_tag = ITA
+			}
+			removal_cost = -1
+			modifier = {
+				army_org_factor = 0.05
+				experience_gain_army_factor = 0.1
+				army_morale_factor = 0.05
+			}
+		}
+		fpw_ITA_throne_and_altar = {
+			picture = generic_constitutional_guarantee
+			allowed = {
+				original_tag = ITA
+			}
+			removal_cost = -1
+			modifier = {
+				stability_factor = 0.08
+				consumer_goods_factor = -0.03
+				political_power_factor = 0.05
+			}
+		}
+		fpw_ITA_secular_absolutism = {
+			picture = generic_disjointed_gov
+			allowed = {
+				original_tag = ITA
+			}
+			removal_cost = -1
+			modifier = {
+				political_power_factor = 0.1
+				stability_factor = -0.03
+				research_speed_factor = 0.03
+			}
+		}
 	}
 	hidden_ideas = {
 		vittorio_emanuele = {
@@ -331,17 +406,23 @@ ideas = {
 				original_tag = ITA
 			}
 			cancel = {
-                NOT = {
-					has_government = democratic
-					has_government = fascism
-				}	
-            }
+				OR = {
+					NOT = {
+						has_government = democratic
+						has_government = fascism
+					}
+					has_country_leader = {
+						character = ITA_vittorio_emanuele_ii
+						ruling_only = yes
+					}
+				}
+			}
 			on_add = {
-                set_country_flag = fpw_secondary_leader_ita_vittorio_emanuele_III
-            }
+				set_country_flag = lbe_secondary_leader_ita_vittorio_emanuele_III
+			}
 			on_remove = {
-				clr_country_flag = fpw_secondary_leader_ita_vittorio_emanuele_III
-            }
+				clr_country_flag = lbe_secondary_leader_ita_vittorio_emanuele_III
+			}
 			
 			removal_cost = -1
 			

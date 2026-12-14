@@ -1762,6 +1762,8 @@ country_event = { # question of the emperor
 
 	option = { # the red prince
 		name = french_empire_events.71.a
+		add_political_power = 150
+		add_stability = 0.05
 		add_country_leader_role = {
 			character = FRA_napoleon_jerome_bonaparte
 			promote_leader = yes
@@ -1774,15 +1776,16 @@ country_event = { # question of the emperor
 	}
 	option = { # the legitimists
 		name = french_empire_events.71.b
-		add_political_power = 75
+		add_political_power = 50
 		add_stability = -0.05
+
 		retire_ideology_leader = neutrality
 		create_country_leader = {
 			name = "Henri V"
 			desc = ""
 			picture = "gfx/leaders/FRA/fra_henri_v.png"
 			expire = "1965.1.1"
-			ideology = legitimists
+			ideology = monarchism
 			traits = {
 			}
 		}
@@ -1791,35 +1794,30 @@ country_event = { # question of the emperor
 				long_name = FRA_legitimist_party_long
 				name = FRA_legitimist_party
 			}
-		add_timed_idea = {
-			idea = FRA_bonapartists_protest
-			days = 60
-		}
+			set_cosmetic_tag = fra_kingdom_of_france
+		add_ideas = FRA_bonapartists_and_republicans_unite_against_us
 	}
 	option = { # the orleanists
 		name = french_empire_events.71.c
-		add_political_power = 150
+		add_political_power = 75
 		add_stability = -0.15
-		add_war_support = 0.1
 		retire_ideology_leader = neutrality
-		create_country_leader = {
-			name = "Louis-Philippe II"
-			desc = ""
-			picture = "gfx/leaders/FRA/fra_philippe_orleans.png"
-			expire = "1965.1.1"
-			ideology = orleanist
-			traits = {
-			}
-		}
+		country_event = french_empire_events.74
+		#create_country_leader = {
+		#	name = "Louis-Philippe II"
+		#	desc = ""
+		#	picture = "gfx/leaders/FRA/fra_philippe_orleans.png"
+		#	expire = "1965.1.1"
+		#	ideology = orleanist
+		#	traits = {
+		#	}
+		#}
 			set_party_name = {
 				ideology = neutrality
 				long_name = FRA_orleanist_party_long
 				name = FRA_orleanist_party
 			}
-		add_timed_idea = {
-			idea = FRA_bonapartists_protest
-			days = 60
-		}
+		add_ideas = FRA_bonapartists_and_republicans_unite_against_us
 	}
 }
 
@@ -1888,6 +1886,498 @@ country_event = { # reorganizing iberia
 	}
 	option = { # dismantle spain completely
 		name = french_empire_events.73.d
+		
+	}
+}
+country_event = { # Orleanist King
+	id = french_empire_events.74
+	title = french_empire_events.74.title
+	desc = french_empire_events.74.desc
+	picture = GFX_report_event_tank_factory
+
+	fire_only_once = yes
+
+	is_triggered_only = yes
+
+	option = { # Louis Phillppe
+		name = french_empire_events.74.a
+		create_country_leader = {
+			name = "Louis-Philippe II"
+			desc = ""
+			picture = "gfx/leaders/FRA/fra_philippe_orleans.png"
+			expire = "1965.1.1"
+			ideology = orleanist
+			traits = {
+			}
+		}
+		
+	}
+	option = { # Robert
+		name = french_empire_events.74.b
+		create_country_leader = {
+			name = "Robert I"
+			desc = ""
+			picture = "gfx/leaders/FRA/fra_philippe_orleans.png"
+			expire = "1965.1.1"
+			ideology = orleanist
+			traits = {
+			}
+		}
+		
+	}
+}
+country_event = { # White flag Question
+	id = french_empire_events.75
+	title = french_empire_events.75.title
+	desc = french_empire_events.75.desc
+	picture = GFX_report_event_tank_factory
+
+	fire_only_once = yes
+
+	is_triggered_only = yes
+
+	option = { # keep the white flag
+		name = french_empire_events.75.a
+		add_political_power = 220
+		add_stability = -0.15
+		add_war_support = -0.1
+		
+		hidden_effect = {
+			country_event = {
+				id = french_empire_events.76
+				days = 19
+			}
+		}
+	}
+	option = { # Accept the Tricolor....
+		name = french_empire_events.75.b
+		add_political_power = -150
+		add_stability = -0.1
+		add_war_support = -0.1
+		drop_cosmetic_tag = yes
+			set_cosmetic_tag = fra_kingdom_of_france_2
+		
+		
+	}
+}
+country_event = { # widespread unrest in france
+	id = french_empire_events.76
+	title = french_empire_events.76.title
+	desc = french_empire_events.76.desc
+	picture = GFX_report_event_tank_factory
+
+	fire_only_once = yes
+
+	is_triggered_only = yes
+
+	option = { # send the army!
+		name = french_empire_events.76.a
+		trigger = {
+			NOT = {
+				has_country_flag = fra_defeated_by_a_major_power
+			}
+		}
+		add_political_power = -100
+		add_stability = -0.15
+		
+		hidden_effect = {
+			country_event = {
+				id = french_empire_events.77
+				days = 19
+			}
+			
+		}
+	}
+	option = { # theres nothing to worry about, guys...
+		name = french_empire_events.76.b
+		trigger = {
+			NOT = {
+				has_country_flag = fra_defeated_by_a_major_power
+			}
+		}
+		add_political_power = -50
+		add_stability = -0.1
+		
+		hidden_effect = {
+			country_event = {
+				id = french_empire_events.77
+				days = 19
+			}
+			
+		}
+		
+	}
+	option = { # send the army! (same loc, but for when france looses a major war)
+		
+		name = french_empire_events.76.c
+		trigger = {
+			NOT = {
+				has_country_flag = fra_defeated_by_a_major_power
+			}
+		}
+		add_political_power = -100
+		add_stability = -0.15
+		
+		hidden_effect = {
+			country_event = {
+				id = french_empire_events.78
+				days = 44
+			}
+			
+		}
+	}
+}
+
+country_event = { # orleanists forces us to accept the tricolor!
+	id = french_empire_events.77
+	title = french_empire_events.77.title
+	desc = french_empire_events.77.desc
+	picture = GFX_report_event_tank_factory
+
+	fire_only_once = yes
+
+	is_triggered_only = yes
+
+	option = { # fine...
+		name = french_empire_events.77.a
+		add_political_power = -50
+		add_stability = 0.2
+		
+	}
+	option = { # fuck off
+		name = french_empire_events.77.b
+		add_political_power = -100
+		add_stability = -0.15
+		
+		hidden_effect = {
+			country_event = {
+				id = french_empire_events.78
+				days = 12
+			}
+			
+		}
+		
+	}
+}
+country_event = { # assassination of henri v
+	id = french_empire_events.78
+	title = french_empire_events.78.title
+	desc = french_empire_events.78.desc
+	picture = GFX_report_event_tank_factory
+
+	fire_only_once = yes
+
+	is_triggered_only = yes
+
+	option = { # disastrous!
+		name = french_empire_events.78.a
+		set_country_flag = henri_v_france_has_collapsed
+		add_stability = 0.1
+		kill_country_leader = yes
+		create_country_leader = {
+			name = "Provisional Government"
+			desc = ""
+			picture = "gfx/leaders/FRA/fra_henri_v.png"
+			expire = "1965.1.1"
+			ideology = interim_government
+			traits = {
+			}
+		}
+		hidden_effect = {
+			news_event = {
+				id = lbe_france_news.19
+				days = 2
+			}
+			complete_national_focus = FRA_everything_is_fine
+			mark_focus_tree_layout_dirty = yes
+			country_event = {
+				id = french_empire_events.79
+				days = 14
+			}
+		}
+	}
+}
+
+country_event = { # the succession, charles xi arrives
+	id = french_empire_events.79
+	title = french_empire_events.79.title
+	desc = french_empire_events.79.desc
+	picture = GFX_report_event_tank_factory
+
+	fire_only_once = yes
+
+	is_triggered_only = yes
+
+	option = { # huh? a Spanish?
+		name = french_empire_events.79.a
+		add_ideas = FRA_the_french_unite_against_the_pretender
+		
+		add_stability = -0.1
+		add_war_support = -0.1
+		retire_country_leader = yes
+		recruit_character = SPR_carlos_vii
+		SPR_carlos_vii = {
+			set_character_flag = spanish_exiled_to_france_trait
+		}
+		promote_character = {
+			character = SPR_carlos_vii
+			ideology = aboslute_monarchy
+		}
+		set_party_name = {
+			ideology = neutrality
+			long_name = SPR_neutrality_party_long
+			name = SPR_neutrality_party
+		}
+		set_country_leader_name = {
+			ideology = neutrality
+			name = "Charles XI"
+		}
+		set_country_leader_portrait = {
+			ideology = neutrality
+			portrait = "gfx/leaders/SPR/spr_carlos_vii.png"
+		}
+		set_country_flag = carlos_xi_took_power
+		mark_focus_tree_layout_dirty = yes
+			complete_national_focus = FRA_carlist_pretender_takes_power_of_france
+		hidden_effect = {
+			add_ai_strategy = {
+				type = alliance
+				id = SPR
+				value = -2000
+			}
+			add_ai_strategy = {
+				type = antagonize
+				id = SPR
+				value = 200
+			}
+			ai_strategy = {
+				type = befriend
+				id = SPR
+				value = -100
+			}
+			ai_strategy = {
+				type = declare_war
+				id = SPR
+				value = 250
+			}
+			ai_strategy = {
+				type = support
+				id = SPR
+				value = -500
+			}
+			add_opinion_modifier = {
+				target = SPR
+				modifier = SPR_liberal_and_carlist_enemies
+			}
+			SPR = {
+				add_opinion_modifier = {
+					target = FRA
+					modifier = SPR_liberal_and_carlist_enemies
+				}
+				add_ai_strategy = {
+					type = alliance
+					id = FRA
+					value = -2000
+				}
+				ai_strategy = {
+					type = befriend
+					id = FRA
+					value = -100
+				}
+				ai_strategy = {
+					type = support
+					id = FRA
+					value = -500
+				}
+			}
+			news_event = {	
+				id = lbe_france_news.20
+				days = 2
+			}
+			country_event = {
+				id = french_empire_events.80
+				days = 14
+			}
+		}
+	}
+}
+country_event = { # The French Advisors and Military Resign
+	id = french_empire_events.80
+	title = french_empire_events.80.title
+	desc = french_empire_events.80.desc
+	picture = GFX_report_event_tank_factory
+
+	fire_only_once = yes
+
+	is_triggered_only = yes
+
+	option = { # fuck
+		name = french_empire_events.80.a
+		add_stability = -0.1
+		add_war_support = -0.1
+		set_country_flag = fra_disable_all_french_flag
+	}
+}
+country_event = { # the carlist exiles arrive
+	id = french_empire_events.81
+	title = french_empire_events.81.title
+	desc = french_empire_events.81.desc
+	picture = GFX_report_event_tank_factory
+
+	fire_only_once = yes
+
+	is_triggered_only = yes
+
+	option = { # fuck
+		name = french_empire_events.81.a
+		add_war_support = 0.1
+		
+		SPR = {
+			set_nationality = {
+				target_country = FRA
+				character = SPR_rafael_tristany
+			}
+			set_nationality = {
+				target_country = FRA
+				character = SPR_pascual_cucala
+			}
+			set_nationality = {
+				target_country = FRA
+				character = SPR_francisco_savalls
+			}
+			set_nationality = {
+				target_country = FRA
+				character = SPR_juan_castells
+			}
+			set_nationality = {
+				target_country = FRA
+				character = SPR_cura_santa_cruz
+			}
+			set_nationality = {
+				target_country = FRA
+				character = SPR_antonio_dorregaray
+			}
+			set_nationality = {
+				target_country = FRA
+				character = SPR_torcuato_mendiry
+			}
+			set_nationality = {
+				target_country = FRA
+				character = SPR_nicolas_ollo
+			}
+			set_nationality = {
+				target_country = FRA
+				character = SPR_joaquin_elio
+			}
+			set_nationality = {
+				target_country = FRA
+				character = SPR_antonio_lizarraga
+			}
+			set_nationality = {
+				target_country = FRA
+				character = SPR_juan_nepomuceno_de_orbe
+			}
+			set_nationality = {
+				target_country = FRA
+				character = SPR_castor_de_andechaga
+			}
+			set_nationality = {
+				target_country = FRA
+				character = SPR_juan_de_dios_polo_y_munoz_de_velasco
+			}
+			set_nationality = {
+				target_country = FRA
+				character = SPR_pedro_balanzategui
+			}
+			set_nationality = {
+				target_country = FRA
+				character = SPR_ramon_cabrera
+			}
+			set_nationality = {
+				target_country = FRA
+				character = SPR_jose_estartus
+			}
+			set_nationality = {
+				target_country = FRA
+				character = SPR_gerardo_martinez_de_velasco
+			}
+			set_nationality = {
+				target_country = FRA
+				character = SPR_pascual_gamundi
+			}
+			set_nationality = {
+				target_country = FRA
+				character = SPR_fulgencio_de_carasa
+			}
+			set_nationality = {
+				target_country = FRA
+				character = SPR_francisco_cavero
+			}
+			set_nationality = {
+				target_country = FRA
+				character = SPR_jose_perula
+			}
+			set_nationality = {
+				target_country = FRA
+				character = SPR_federico_anrich_santamaria
+			}
+			set_nationality = {
+				target_country = FRA
+				character = SPR_teodoro_rada
+			}
+			
+			set_nationality = {
+				target_country = FRA
+				character = SPR_alfonso_carlos
+			}
+		}
+		PAP = {
+			set_nationality = {
+				target_country = FRA
+				character = SPR_alfonso_carlos
+			}
+			country_event = french_empire_events.82
+		}
+	}
+}
+country_event = { # alfonso carlos leaves the papal states to france
+	id = french_empire_events.82
+	title = french_empire_events.82.title
+	desc = french_empire_events.82.desc
+	picture = GFX_report_event_tank_factory
+
+	fire_only_once = yes
+
+	is_triggered_only = yes
+
+	option = { # fuck
+		name = french_empire_events.82.a
+		effect_tooltip = {
+			set_nationality = {
+				target_country = FRA
+				character = PAP_alfonso_carlos
+			}
+		}
+	}
+}
+country_event = { # another flag question
+	id = french_empire_events.83
+	title = french_empire_events.83.title
+	desc = french_empire_events.83.desc
+	picture = GFX_report_event_tank_factory
+
+	fire_only_once = yes
+
+	is_triggered_only = yes
+
+	option = { # keep the white flag as it is
+		name = french_empire_events.83.a
+		
+	}
+	option = { # restore the cross of burgundy flag
+		name = french_empire_events.83.b
+		drop_cosmetic_tag = yes
+			set_cosmetic_tag = fra_kingdom_of_france_cross_of_burgundy
 		
 	}
 }

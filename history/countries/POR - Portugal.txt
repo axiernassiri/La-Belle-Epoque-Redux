@@ -1,15 +1,13 @@
 capital = 112
 oob = "POR_1866"
 
-if = {
-	limit = { has_dlc = "Man the Guns" }
-		set_naval_oob = "POR_1866_naval_mtg"
-	else = {
-		set_naval_oob = "POR_1866_naval_legacy"
-	}
-}
+recruit_character = POR_joaquim_aguiar
+recruit_character = POR_luis_i
+recruit_character = POR_nuno_jose
 
-recruit_character = POR_joaquim_antonio_de_aguiar
+add_ideas = {
+	lbe_luis_i # secondary leader
+}
 
 set_research_slots = 3
 
@@ -21,91 +19,51 @@ set_technology = {
 	fpw_basic_train = 1
     tech_support = 1
 }
-if = {
-	limit = { not = { has_dlc = "Man the Guns" } }
-	set_technology = {
-	}
-}
+
 if = {
 	limit = { has_dlc = "Man the Guns" }
-	set_technology = {
+		set_naval_oob = "POR_1866_naval_mtg"
+	else = {
+		set_naval_oob = "POR_1866_naval_legacy"
 	}
 }
 
-add_ideas = {
-	d_luis_i
-}
-
-set_convoys = 50
 set_politics = {
-	ruling_party = neutrality
-	last_election = "1933.3.5"
+	ruling_party = democratic
+	last_election = "1865.8.5"
 	election_frequency = 48
-	elections_allowed = no
+	elections_allowed = yes
 }
 set_popularities = {
-	communism = 10
-	neutrality = 70
-	democratic = 20
+	communism = 0
+	neutrality = 7
+	fascism = 43
+	democratic = 50
 }
 
+set_party_name = {
+    ideology = democratic
+    name = lbe_POR_democratic_party
+    long_name = lbe_POR_democratic_party_long
+}
 
+set_party_name = {
+    ideology = fascism
+    name = lbe_POR_fascism_party
+    long_name = lbe_POR_fascism_party_long
+}
+
+set_party_name = {
+    ideology = neutrality
+    name = lbe_POR_neutrality_party
+    long_name = lbe_POR_neutrality_party_long
+}
+
+set_party_name = {
+	ideology = communism
+	name = lbe_generic_no_party
+	long_name = lbe_generic_no_party_long
+}
 
 set_convoys = 100
-set_stability = 0.75
-
-### VARIANTS ###
-# 1936 Start #
-if = {
-	limit = { not = { has_dlc = "Man the Guns" } }
-	### Ship Variants ###
-}
-if = {
-	limit = { has_dlc = "Man the Guns" }
-	# Submarines #
-	create_equipment_variant = {
-		name = "Delfim Class"				
-		type = ship_hull_submarine_2
-		name_group = POR_SS_HISTORICAL
-		parent_version = 0
-		modules = {
-			fixed_ship_torpedo_slot = ship_torpedo_sub_1
-			fixed_ship_engine_slot = sub_ship_engine_1
-			rear_1_custom_slot = empty
-		}
-	}
-	# Destroyers #
-	create_equipment_variant = {
-		name = "Guadiana Class"					
-		type = ship_hull_light_1
-		name_group = POR_DD_HISTORICAL
-		parent_version = 0
-		modules = {
-			fixed_ship_battery_slot = ship_light_battery_1
-			fixed_ship_anti_air_slot = empty
-			fixed_ship_fire_control_system_slot = ship_fire_control_system_0
-			fixed_ship_radar_slot = empty
-			fixed_ship_engine_slot = light_ship_engine_1
-			fixed_ship_torpedo_slot = ship_torpedo_1
-			mid_1_custom_slot = empty
-			rear_1_custom_slot = empty
-		}
-		obsolete = yes
-	}
-	create_equipment_variant = {
-		name = "Douro Class"	
-		type = ship_hull_light_1
-		name_group = POR_DD_HISTORICAL
-		parent_version = 0
-		modules = {
-			fixed_ship_battery_slot = ship_light_battery_1
-			fixed_ship_anti_air_slot = ship_anti_air_1
-			fixed_ship_fire_control_system_slot = ship_fire_control_system_0
-			fixed_ship_radar_slot = empty
-			fixed_ship_engine_slot = light_ship_engine_2
-			fixed_ship_torpedo_slot = ship_torpedo_1
-			mid_1_custom_slot = ship_mine_layer_1
-			rear_1_custom_slot = ship_depth_charge_1
-		}
-	}
-}
+set_stability = 0.65

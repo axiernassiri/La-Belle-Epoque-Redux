@@ -8,6 +8,7 @@ characters={
 			}
 		}
 		country_leader={
+			desc = "fpw_tokugawa_iemochi_leader_desc"
 			ideology=jap_tokugawa
 			expire="1956.01.01.01"
 			id=-1
@@ -23,6 +24,7 @@ characters={
 			}
 		}
 		country_leader={
+			desc = "fpw_komei_leader_desc"
 			ideology=jap_imperial
 			expire="1956.01.01.01"
 			id=-1
@@ -38,6 +40,7 @@ characters={
 			}
 		}
 		country_leader={
+			desc = "fpw_meiji_leader_desc"
 			ideology=jap_imperial
 			expire="1956.01.01.01"
 			id=-1
@@ -53,6 +56,7 @@ characters={
 			}
 		}
 		country_leader={
+			desc = "fpw_jap_federal_council_leader_desc"
 			ideology=liberal_constitutional_monarchism	#liberal conservatism??
 			expire="1956.01.01.01"
 			id=-1

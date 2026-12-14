@@ -48,3 +48,19 @@ ITA_roman_diplomacy = {
 
 	visible_when_empty = yes
 }
+
+ITA_absolute_monarchy = {
+	icon = GFX_decision_category_generic_monarchism
+	priority = 160
+
+	allowed = {
+		original_tag = ITA
+	}
+
+	visible = {
+		has_country_flag = ITA_chose_absolute_savoy
+		NOT = { has_country_flag = ITA_absolute_transition_done }
+	}
+
+	visible_when_empty = yes
+}

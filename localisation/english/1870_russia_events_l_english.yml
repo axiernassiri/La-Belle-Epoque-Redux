@@ -10,7 +10,7 @@
  russia_fpw.3.t: "Selling Alaska"
  russia_fpw.3.d: "Today our Tsar has dicided too offer the white house of the United Staates, the purchase of Russian Alaska for 4 million dollars, he explained that the not Asian part of russia isn't profitable enough as also ethnical not Russian enough to longer hold on to , the Tsar also explained if the US woould agree to buy Alaska he would put the Money we gained in 1 year into our economy"
  russia_fpw.3.a: "Send an envoy to the USA"
- russia_fpw.3.b: "What about Lichtenstein? \n§RThis decision does nothing right now!§!
+ russia_fpw.3.b: "What about Lichtenstein? \n§RThis decision does nothing right now!§!"
  
  russia_fpw.4.t: "Russia Wants to Sell Us Alaska"
  russia_fpw.4.d: "Today we got an offer from the Russian Tsar to buy Alaska, it would cost us round about 4 million US $ but we would gain the whole peninsula of Alaska, the good thing is, it is unexplored and could treasure many ores , also it would give us the chance to pressure the Canadians aswell as giving us more power over the uper Pacific-ocean , the bad thing is, it is unexplored we need to build every thing on our own and no one can say if it has any good resources that would make it worth to buy these lands , aswell as it is freezing cold up there and the culture and language of the people living there is also totally different to ours, is it worth hurting our economy with 4 million $"
@@ -76,7 +76,7 @@
  russia_fpw.16.b: "Ignore them"
  
  russia_fpw.17.t: "Berlin Agrees"
- russia_fpw.17.d: ""
+ russia_fpw.17.d: "Bismarck has given our ambassador his answer: Prussia will sign. The treaty does not bind either of us to fight for the other, but it promises that Russia and Prussia will never go to war with each other. With Berlin at peace with us, our western border is quieter than it has been in years."
  russia_fpw.17.a: "YEY!"
  
  russia_fpw.18.t: "Some Russification Info"
@@ -85,74 +85,74 @@
  russia_fpw.18.b: "Nah, I ain't reading all of that"
  
  russia_fpw.19.t: "Polish Uprising"
- russia_fpw.19.d: ""
+ russia_fpw.19.d: "Poland has risen again. The secret committees in Warsaw have come out into the open, the Polish regiments have gone over to them, and a national government claims to rule in the name of a free Poland.\n\nIf we do not put this down quickly, the courts of Europe will start talking about the Polish question again."
  russia_fpw.19.a: "Crush Them!"
  russia_fpw.19.b: "For Independence!"
  
  russia_fpw.20.t: "Finnish Uprising"
- russia_fpw.20.d: ""
+ russia_fpw.20.d: "Finland's loyalty always rested on its own laws, its own Diet and its own currency. The push to make the Grand Duchy Russian has worn that loyalty through. Helsingfors has declared Finland free of the Tsar, and the Finnish battalions have gone with it."
  russia_fpw.20.a: "Crush Them!"
  russia_fpw.20.b: "For Independence!"
  
  russia_fpw.21.t: "Ukrainian Uprising"
- russia_fpw.21.d: ""
+ russia_fpw.21.d: "In Kiev and across Little Russia, the bans on the Ukrainian language and the weight of Russification have driven the countryside into revolt. Peasant bands and nationalist circles have joined hands and declared an independent Ukraine.\n\nThe south of the empire, with its grain and its road to the Black Sea, is in rebel hands."
  russia_fpw.21.a: "Crush Them!"
  russia_fpw.21.b: "For Independence!"
  
  russia_fpw.22.t: "Belarusian Uprising"
- russia_fpw.22.d: ""
+ russia_fpw.22.d: "The Belarusian provinces have always been treated as a borderland between Russia and Poland. Now the peasants of Minsk and Vitebsk, led by men who still remember Kalinouski, have taken up arms and declared a state of their own."
  russia_fpw.22.a: "Crush Them!"
  russia_fpw.22.b: "For Independence!"
  
  russia_fpw.23.t: "Baltic States Uprising"
- russia_fpw.23.d: ""
+ russia_fpw.23.d: "Estonians, Latvians and Lithuanians have little in common except a grievance, and Russification has given them a common enemy. All three have risen at once, from Reval to Kovno, and each claims to be a free nation."
  russia_fpw.23.a: "Crush Them!"
  russia_fpw.23.b: "For Estonia!"
  russia_fpw.23.c: "For Latvia!"
  russia_fpw.23.e: "For Lithuania!"
  
  russia_fpw.24.t: "Caucasian States Uprising"
- russia_fpw.24.d: ""
+ russia_fpw.24.d: "The Caucasus was never truly quiet, and now it is on fire. Georgians, Armenians and the Azerbaijanis have driven out our garrisons and declared independence. Each of them wants something different, but for now they stand together against us."
  russia_fpw.24.a: "Crush Them!"
  russia_fpw.24.b: "For Georgia!"
  russia_fpw.24.c: "For Armenia!"
  russia_fpw.24.e: "For Azerbaijan!"
  
  russia_fpw.25.t: "Russia Offers Allience for Galicia"
- russia_fpw.25.d: ""
+ russia_fpw.25.d: "The Russian ambassador has brought an unusual offer. Petersburg and Vienna both rule over Poles, and both fear what a free Poland would mean for them. The Tsar proposes that we guarantee each other's borders, so that Galicia and Russian Poland are kept in order together.\n\nIt would make Russia a friend, but it would also tie us to Russian policy in the east."
  russia_fpw.25.a: "We need theirs protection"
  russia_fpw.25.b: "We can't trust them"
  
  russia_fpw.26.t: "Austria Accepts"
- russia_fpw.26.d: ""
+ russia_fpw.26.d: "Vienna has accepted. Russia and Austria will guarantee each other's borders, and whatever happens in Poland, neither will use it against the other. For the first time since the Crimean War, the two empires stand on the same side."
  russia_fpw.26.a: "A new age in our relations"
  
  russia_fpw.27.t: "Austria Rejects Our Proposal"
- russia_fpw.27.d: ""
+ russia_fpw.27.d: "Vienna has turned us down. The memory of the Crimean War still stands between us: Austria would not help us then, and it will not tie itself to us now."
  
  russia_fpw.28.t: "Alaska... Useful?"
  russia_fpw.28.d: "We found some resources there like oil and tungsten!"
  russia_fpw.28.a: "What a pleasent suprise!"
  
  russia_fpw.29.t: "Russia Demands Liaodong Peninsula"
- russia_fpw.29.d: ""
+ russia_fpw.29.d: "The Russian envoy in Peking has made his demands plain. The Tsar wants the Liaodong peninsula and its harbours, so that his fleet can have a port in the Pacific that does not freeze in winter.\n\nHe speaks of friendship and protection, but if we refuse, the Russian army in Manchuria is close at hand."
  russia_fpw.29.a: "We need their protection"
  russia_fpw.29.b: "We can't trust them"
  
  russia_fpw.30.t: "China Gives In"
- russia_fpw.30.d: ""
+ russia_fpw.30.d: "Peking has given way. The Liaodong peninsula is ours, and with it a harbour that stays open all winter. Our fleet in the Pacific will finally have a home worthy of it."
  russia_fpw.30.a: "Great"
  
  russia_fpw.31.t: "China Stands Defiant"
- russia_fpw.31.d: ""
+ russia_fpw.31.d: "The Qing court has refused our demands. If Peking will not give us Liaodong, we will take it. Our claim stands, and the army in the Far East is ready to enforce it."
  russia_fpw.31.b: "We will crush them in no time!"
  
  russia_fpw.32.t: "Assassination Attempt on the Tsar"
- russia_fpw.32.d: ""
+ russia_fpw.32.d: "Outside the gates of the Summer Garden, a young man named Dmitry Karakozov fired a pistol at the Emperor from a few paces away. He missed. A peasant in the crowd, Osip Komissarov, is said to have knocked his arm aside at the last moment.\n\nAlexander is unhurt, but the shot has shaken the court. Karakozov is a former student who belongs to a secret circle that wants the reforms to go much further, and the conservatives already say that the reforms themselves are to blame."
  russia_fpw.32.a: "Thank God he's fine"
  russia_fpw.32.b: "What a tragedy!"
  russia_news_fpw.32.t: "Assassination Attempt on Alexander II"
- russia_news_fpw.32.d: ""
+ russia_news_fpw.32.d: "ST. PETERSBURG, April 4th.—As the Emperor left the Summer Garden this afternoon, a young man in the crowd fired a pistol at him from a few paces. The ball went wide: a peasant named Osip Komissarov is said to have struck the assassin's arm. The man, a former student named Karakozov, was seized on the spot. His Majesty is unhurt and drove at once to the Kazan Cathedral to give thanks. The capital is illuminated tonight."
  russia_news_fpw.32.a: "Thank God he's fine"
  
  russia_fpw.33.t: "The Serfdom Question"
@@ -174,16 +174,16 @@
  russia_fpw.36.d: "Prussia doesn't want to join us"
  
  russia_fpw.37.t: "Russia Wants To Sign a Friendship Treaty"
- russia_fpw.37.d: ""
+ russia_fpw.37.d: "The Russian ambassador has proposed a treaty of friendship between our two empires. After decades of rivalry in the Near East and Central Asia, Petersburg offers to guarantee our borders and promises never to make war on us.\n\nIt would end the Great Game, at least on paper. The question is whether the Tsar can be trusted."
  russia_fpw.37.a: "Finaly some good news from Russia"
  russia_fpw.37.b: "We won't sign anything"
  
  russia_fpw.38.t: "[ENG.GetName] Accepts"
- russia_fpw.38.d: ""
+ russia_fpw.38.d: "London has accepted. Britain and Russia will guarantee each other's borders and have signed a pact of non-aggression. The two great rivals of Asia are, for now, friends."
  russia_fpw.38.a: "To the Treaty of the Two Empires!"
  
  russia_fpw.39.t: "[ENG.GetName] Rejects"
- russia_fpw.39.d: ""
+ russia_fpw.39.d: "London has refused. The British do not believe the Tsar's promises in Central Asia and would rather keep their hands free."
  russia_fpw.39.a: "Well, we tried"
  
  russia_fpw.40.t: "[SOV.GetName] Demands Galicia"
@@ -192,11 +192,11 @@
  russia_fpw.40.b: "Never!"
  
  russia_fpw.41.t: "[AUS.GetName] Folds"
- russia_fpw.41.d: ""
+ russia_fpw.41.d: "Vienna has given way. Galicia, with its Poles and Ruthenians, passes under the Russian crown. The Austrians will not forget this humiliation, but the land is ours."
  russia_fpw.41.a: "Ah, Victory!"
  
- russia_fpw.42.t: "[ENG.GetName] Rejects"
- russia_fpw.42.d: ""
+ russia_fpw.42.t: "[AUS.GetName] Rejects"
+ russia_fpw.42.d: "Vienna has refused to give up Galicia. The Austrians say they would rather fight than hand over a single province, and they mean it. If we want Galicia, we will have to take it."
  russia_fpw.42.a: "Shame"
  
  peace_poland_uprising_tt: "§YPoland§! has won the uprising and it's §Yindependence§!."
@@ -225,7 +225,7 @@
  russia_fpw.49.b: "This means War!"
  
  russia_fpw.50.t: "[SOV.GetName] Abandons Us!"
- russia_fpw.50.d: ""
+ russia_fpw.50.d: "Petersburg has decided we are not worth the fight. Rather than send its armies against us, the Russian government has let us go. We are free, and we did not even have to win a war for it."
  russia_fpw.50.a: "Great!"
  
  russia_fpw.1000.t: "Seeking Peace With [SOV.GetName]"
@@ -233,3 +233,9 @@
  russia_fpw.1000.a: "Let's send our demands"
  
  
+ russia_news_fpw.60.t:0 "Russia Torn in Two"
+ russia_news_fpw.60.d:0 "Grave news reaches us from the Russian Empire. The revolutionary movement has risen in open arms, and at Kiev its leaders have proclaimed a Russian Socialist Federation under [SOV.GetLeader]. Tsar Alexander II holds St. Petersburg and the north with the loyal regiments of the Guard, and has sworn to crush the rising. Every power with interests in Eastern Europe now watches as the Empire divides against itself."
+ russia_news_fpw.60.a:0 "Grave news indeed."
+ russia_news_fpw.61.t:0 "A Union of the Slavs"
+ russia_news_fpw.61.d:0 "Word comes from Russia that the socialist government of [SOV.GetLeader] has proclaimed a Union of Slavic Socialist Republics, claiming every land where a Slavic tongue is spoken, from Bohemia and Poland to Serbia and Bulgaria, along with the peoples of the Caucasus. The Slavs living under Austrian and Ottoman rule have been called upon to rise and join the new union. In Vienna and Constantinople the proclamation is regarded as little short of a declaration of war."
+ russia_news_fpw.61.a:0 "A dangerous proclamation."

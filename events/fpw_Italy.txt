@@ -65,6 +65,7 @@ country_event = {
 	option = {
 		name = italy_fpw.3.a
 		ITA = {
+			ITA_join_austro_prussian_war = yes
 			activate_mission = conquer_venice
 		}
 	}
@@ -72,6 +73,7 @@ country_event = {
 		name = italy_fpw.3.b
 
 		ITA = {
+			ITA_join_austro_prussian_war = yes
 			activate_mission = conquer_venice
 			set_country_flag = ITA_third_war_committed
 		}
@@ -1509,5 +1511,344 @@ country_event = {
 		name = italy_fpw.43.a
 		add_political_power = 50
 		add_stability = 0.05
+	}
+}
+
+###########################
+# Irredentist Expansion
+###########################
+
+# Ambitions proclaimed
+country_event = {
+	id = italy_fpw.50
+	title = italy_fpw.50.t
+	desc = italy_fpw.50.d
+	picture = GFX_report_event_generic_military_parade
+	is_triggered_only = yes
+	option = {
+		name = italy_fpw.50.a
+		add_war_support = 0.02
+	}
+}
+
+# Corsica war declared
+country_event = {
+	id = italy_fpw.51
+	title = italy_fpw.51.t
+	desc = italy_fpw.51.d
+	picture = GFX_report_event_generic_military_parade
+	is_triggered_only = yes
+	option = {
+		name = italy_fpw.51.a
+		custom_effect_tooltip = ITA_corsica_limited_war_tt
+	}
+}
+
+# Italy captures Corsica - stop or continue
+country_event = {
+	id = italy_fpw.52
+	title = italy_fpw.52.t
+	desc = italy_fpw.52.d
+	picture = GFX_report_event_generic_sign_treaty1
+	is_triggered_only = yes
+	option = {
+		name = italy_fpw.52.a
+		ai_chance = { factor = 80 }
+		1 = {
+			add_core_of = ITA
+			transfer_state_to = ITA
+		}
+		white_peace = FRA
+		set_truce = {
+			target = FRA
+			days = 365
+		}
+		clr_country_flag = ITA_corsica_limited_war
+		clr_country_flag = ITA_corsica_peace_offer_pending
+		clr_country_flag = ITA_savoy_limited_war
+		clr_country_flag = ITA_savoy_peace_offer_pending
+		FRA = {
+			clr_country_flag = FRA_sardinia_peace_offer_pending
+			clr_country_flag = FRA_piedmont_peace_offer_pending
+			country_event = italy_fpw.61
+		}
+	}
+	option = {
+		name = italy_fpw.52.b
+		ai_chance = { factor = 20 }
+		set_country_flag = ITA_corsica_war_to_the_end
+		clr_country_flag = ITA_corsica_peace_offer_pending
+		add_war_support = 0.05
+		custom_effect_tooltip = ITA_limited_war_continue_tt
+	}
+}
+
+# France captures Sardinia - stop or continue
+country_event = {
+	id = italy_fpw.53
+	title = italy_fpw.53.t
+	desc = italy_fpw.53.d
+	picture = GFX_report_event_generic_sign_treaty1
+	is_triggered_only = yes
+	option = {
+		name = italy_fpw.53.a
+		ai_chance = { factor = 70 }
+		114 = {
+			transfer_state_to = FRA
+		}
+		white_peace = ITA
+		set_truce = {
+			target = ITA
+			days = 365
+		}
+		ITA = {
+			clr_country_flag = ITA_corsica_limited_war
+			clr_country_flag = ITA_corsica_peace_offer_pending
+			country_event = italy_fpw.62
+		}
+		clr_country_flag = FRA_sardinia_peace_offer_pending
+	}
+	option = {
+		name = italy_fpw.53.b
+		ai_chance = { factor = 30 }
+		ITA = { set_country_flag = ITA_corsica_war_to_the_end }
+		clr_country_flag = FRA_sardinia_peace_offer_pending
+		add_war_support = 0.05
+		custom_effect_tooltip = ITA_limited_war_continue_tt
+	}
+}
+
+# Savoy war declared
+country_event = {
+	id = italy_fpw.54
+	title = italy_fpw.54.t
+	desc = italy_fpw.54.d
+	picture = GFX_report_event_generic_military_parade
+	is_triggered_only = yes
+	option = {
+		name = italy_fpw.54.a
+		custom_effect_tooltip = ITA_savoy_limited_war_tt
+	}
+}
+
+# Italy captures Savoy - stop or continue
+country_event = {
+	id = italy_fpw.55
+	title = italy_fpw.55.t
+	desc = italy_fpw.55.d
+	picture = GFX_report_event_generic_sign_treaty1
+	is_triggered_only = yes
+	option = {
+		name = italy_fpw.55.a
+		ai_chance = { factor = 80 }
+		735 = {
+			add_core_of = ITA
+			transfer_state_to = ITA
+		}
+		white_peace = FRA
+		set_truce = {
+			target = FRA
+			days = 365
+		}
+		clr_country_flag = ITA_savoy_limited_war
+		clr_country_flag = ITA_savoy_peace_offer_pending
+		clr_country_flag = ITA_corsica_limited_war
+		FRA = {
+			clr_country_flag = FRA_piedmont_peace_offer_pending
+			country_event = italy_fpw.63
+		}
+	}
+	option = {
+		name = italy_fpw.55.b
+		ai_chance = { factor = 20 }
+		set_country_flag = ITA_savoy_war_to_the_end
+		clr_country_flag = ITA_savoy_peace_offer_pending
+		add_war_support = 0.05
+		custom_effect_tooltip = ITA_limited_war_continue_tt
+	}
+}
+
+# France captures Piedmont - stop or continue
+country_event = {
+	id = italy_fpw.56
+	title = italy_fpw.56.t
+	desc = italy_fpw.56.d
+	picture = GFX_report_event_generic_sign_treaty1
+	is_triggered_only = yes
+	option = {
+		name = italy_fpw.56.a
+		ai_chance = { factor = 70 }
+		158 = {
+			transfer_state_to = FRA
+		}
+		white_peace = ITA
+		set_truce = {
+			target = ITA
+			days = 365
+		}
+		ITA = {
+			clr_country_flag = ITA_savoy_limited_war
+			clr_country_flag = ITA_savoy_peace_offer_pending
+			clr_country_flag = ITA_corsica_limited_war
+			country_event = italy_fpw.64
+		}
+		clr_country_flag = FRA_piedmont_peace_offer_pending
+	}
+	option = {
+		name = italy_fpw.56.b
+		ai_chance = { factor = 30 }
+		ITA = { set_country_flag = ITA_savoy_war_to_the_end }
+		clr_country_flag = FRA_piedmont_peace_offer_pending
+		add_war_support = 0.05
+		custom_effect_tooltip = ITA_limited_war_continue_tt
+	}
+}
+
+# Trentino / South Tyrol war
+country_event = {
+	id = italy_fpw.57
+	title = italy_fpw.57.t
+	desc = italy_fpw.57.d
+	picture = GFX_report_event_generic_military_parade
+	is_triggered_only = yes
+	option = {
+		name = italy_fpw.57.a
+		add_war_support = 0.03
+	}
+}
+
+# Tyrol / Vorarlberg war
+country_event = {
+	id = italy_fpw.58
+	title = italy_fpw.58.t
+	desc = italy_fpw.58.d
+	picture = GFX_report_event_generic_military_parade
+	is_triggered_only = yes
+	option = {
+		name = italy_fpw.58.a
+		add_war_support = 0.03
+	}
+}
+
+# Switzerland war
+country_event = {
+	id = italy_fpw.59
+	title = italy_fpw.59.t
+	desc = italy_fpw.59.d
+	picture = GFX_report_event_generic_military_parade
+	is_triggered_only = yes
+	option = {
+		name = italy_fpw.59.a
+		add_war_support = 0.05
+		add_stability = -0.03
+	}
+}
+
+# Adriatic war (normal)
+country_event = {
+	id = italy_fpw.60
+	title = italy_fpw.60.t
+	desc = italy_fpw.60.d
+	picture = GFX_report_event_generic_military_parade
+	is_triggered_only = yes
+	option = {
+		name = italy_fpw.60.a
+		add_war_support = 0.05
+		custom_effect_tooltip = ITA_adriatic_normal_war_tt
+	}
+}
+
+# France notified: Corsica lost (limited peace)
+country_event = {
+	id = italy_fpw.61
+	title = italy_fpw.61.t
+	desc = italy_fpw.61.d
+	picture = GFX_report_event_generic_sign_treaty2
+	is_triggered_only = yes
+	option = {
+		name = italy_fpw.61.a
+		add_stability = -0.05
+		add_war_support = -0.05
+	}
+}
+
+# Italy notified: Sardinia lost (limited peace)
+country_event = {
+	id = italy_fpw.62
+	title = italy_fpw.62.t
+	desc = italy_fpw.62.d
+	picture = GFX_report_event_generic_sign_treaty2
+	is_triggered_only = yes
+	option = {
+		name = italy_fpw.62.a
+		add_stability = -0.08
+		add_war_support = -0.05
+	}
+}
+
+# France notified: Savoy lost (limited peace)
+country_event = {
+	id = italy_fpw.63
+	title = italy_fpw.63.t
+	desc = italy_fpw.63.d
+	picture = GFX_report_event_generic_sign_treaty2
+	is_triggered_only = yes
+	option = {
+		name = italy_fpw.63.a
+		add_stability = -0.05
+		add_war_support = -0.05
+	}
+}
+
+# Italy notified: Piedmont lost (limited peace)
+country_event = {
+	id = italy_fpw.64
+	title = italy_fpw.64.t
+	desc = italy_fpw.64.d
+	picture = GFX_report_event_generic_sign_treaty2
+	is_triggered_only = yes
+	option = {
+		name = italy_fpw.64.a
+		add_stability = -0.1
+		add_war_support = -0.08
+	}
+}
+
+# Peaceful absolute transition
+country_event = {
+	id = italy_fpw.65
+	title = italy_fpw.65.t
+	desc = italy_fpw.65.d
+	picture = GFX_report_event_generic_military_parade
+	is_triggered_only = yes
+	option = {
+		name = italy_fpw.65.a
+		add_war_support = 0.05
+	}
+}
+
+# Absolute civil war
+country_event = {
+	id = italy_fpw.66
+	title = italy_fpw.66.t
+	desc = italy_fpw.66.d
+	picture = GFX_report_event_generic_rally
+	is_triggered_only = yes
+	option = {
+		name = italy_fpw.66.a
+		add_war_support = 0.1
+	}
+}
+
+# Royal restoration begins
+country_event = {
+	id = italy_fpw.67
+	title = italy_fpw.67.t
+	desc = italy_fpw.67.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = {
+		name = italy_fpw.67.a
+		custom_effect_tooltip = ITA_monarchist_consolidation_tt
 	}
 }

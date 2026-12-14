@@ -1,0 +1,28 @@
+music = {
+	name = "lbe_british_grenadiers"
+	file = "lbe_british_grenadiers.ogg"
+}
+music = {
+	name = "lbe_genc_osman"
+	file = "lbe_genc_osman.ogg"
+}
+music = {
+	name = "lbe_god_tsar"
+	file = "lbe_god_tsar.ogg"
+}
+music = {
+	name = "lbe_marcia_reale"
+	file = "lbe_marcia_reale.ogg"
+}
+music = {
+	name = "lbe_pas_accelere"
+	file = "lbe_pas_accelere.ogg"
+}
+music = {
+	name = "lbe_prinz_eugen"
+	file = "lbe_prinz_eugen.ogg"
+}
+music = {
+	name = "lbe_radetzkymarsch"
+	file = "lbe_radetzkymarsch.ogg"
+}

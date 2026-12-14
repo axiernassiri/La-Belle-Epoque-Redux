@@ -8,6 +8,7 @@ characters={
 			}
 		}
 		country_leader={
+			desc = "EZO_enomoto_takeaki_leader_desc"
 			ideology=conservatism
 			expire="1956.01.01.01"
 			id=-1

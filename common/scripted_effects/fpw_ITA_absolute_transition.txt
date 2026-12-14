@@ -1,0 +1,290 @@
+ITA_ensure_disorganised_army = {
+	if = {
+		limit = {
+			NOT = { has_dynamic_modifier = { modifier = fpw_ITA_disorganised_army } }
+		}
+		add_dynamic_modifier = { modifier = fpw_ITA_disorganised_army }
+	}
+}
+
+ITA_sync_disorganised_army_from_root = {
+	set_variable = { ITA_army_conscription_factor = ROOT.ITA_army_conscription_factor }
+	set_variable = { ITA_dig_in_speed_factor = ROOT.ITA_dig_in_speed_factor }
+	set_variable = { ITA_army_attack_factor = ROOT.ITA_army_attack_factor }
+	set_variable = { ITA_army_defence_factor = ROOT.ITA_army_defence_factor }
+	set_variable = { ITA_army_org_factor = ROOT.ITA_army_org_factor }
+	set_variable = { ITA_army_speed_factor = ROOT.ITA_army_speed_factor }
+	set_variable = { ITA_cavalry_attack_factor = ROOT.ITA_cavalry_attack_factor }
+	set_variable = { ITA_cavalry_defence_factor = ROOT.ITA_cavalry_defence_factor }
+	set_variable = { ITA_max_planning_factor = ROOT.ITA_max_planning_factor }
+	set_variable = { ITA_army_morale_factor = ROOT.ITA_army_morale_factor }
+	set_variable = { ITA_army_attrition = ROOT.ITA_army_attrition }
+	set_variable = { ITA_army_supply_factor = ROOT.ITA_army_supply_factor }
+	set_variable = { ITA_army_experience_gain_army_factor = ROOT.ITA_army_experience_gain_army_factor }
+	set_variable = { ITA_army_experience_loss_factor = ROOT.ITA_army_experience_loss_factor }
+	set_variable = { ITA_breakthrough_factor = ROOT.ITA_breakthrough_factor }
+	ITA_ensure_disorganised_army = yes
+}
+
+ITA_sync_shared_national_spirits_from_root = {
+	if = {
+		limit = {
+			ROOT = { has_idea = fpw_ITA_incomplete_unification }
+			NOT = { has_idea = fpw_ITA_incomplete_unification }
+		}
+		add_ideas = fpw_ITA_incomplete_unification
+	}
+	if = {
+		limit = {
+			ROOT = { has_idea = fpw_ITA_fiscal_strain }
+			NOT = { has_idea = fpw_ITA_fiscal_strain }
+		}
+		add_ideas = fpw_ITA_fiscal_strain
+	}
+	if = {
+		limit = {
+			ROOT = { has_idea = fpw_ITA_naval_humiliation }
+			NOT = { has_idea = fpw_ITA_naval_humiliation }
+		}
+		add_ideas = fpw_ITA_naval_humiliation
+	}
+	if = {
+		limit = {
+			ROOT = { has_idea = fpw_ITA_naval_reform }
+			NOT = { has_idea = fpw_ITA_naval_reform }
+		}
+		add_ideas = fpw_ITA_naval_reform
+	}
+	if = {
+		limit = {
+			ROOT = { has_idea = fpw_ITA_united_italy }
+			NOT = { has_idea = fpw_ITA_united_italy }
+		}
+		add_ideas = fpw_ITA_united_italy
+	}
+	if = {
+		limit = {
+			ROOT = { has_idea = fpw_ITA_rome_capital }
+			NOT = { has_idea = fpw_ITA_rome_capital }
+		}
+		add_ideas = fpw_ITA_rome_capital
+	}
+	if = {
+		limit = {
+			ROOT = { has_idea = fpw_ITA_law_of_guarantees }
+			NOT = { has_idea = fpw_ITA_law_of_guarantees }
+		}
+		add_ideas = fpw_ITA_law_of_guarantees
+	}
+	if = {
+		limit = {
+			ROOT = { has_idea = fpw_ITA_bilancio_in_pareggio }
+			NOT = { has_idea = fpw_ITA_bilancio_in_pareggio }
+		}
+		add_ideas = fpw_ITA_bilancio_in_pareggio
+	}
+	if = {
+		limit = {
+			ROOT = { has_idea = fpw_ITA_alpini }
+			NOT = { has_idea = fpw_ITA_alpini }
+		}
+		add_ideas = fpw_ITA_alpini
+	}
+	if = {
+		limit = {
+			ROOT = { has_idea = fpw_ITA_autonomist_state }
+			NOT = { has_idea = fpw_ITA_autonomist_state }
+		}
+		add_ideas = fpw_ITA_autonomist_state
+	}
+	if = {
+		limit = {
+			ROOT = { has_idea = fpw_ITA_centralised_prefectures }
+			NOT = { has_idea = fpw_ITA_centralised_prefectures }
+		}
+		add_ideas = fpw_ITA_centralised_prefectures
+	}
+	if = {
+		limit = {
+			ROOT = { has_idea = fpw_ITA_continental_priority }
+			NOT = { has_idea = fpw_ITA_continental_priority }
+		}
+		add_ideas = fpw_ITA_continental_priority
+	}
+	if = {
+		limit = {
+			ROOT = { has_idea = fpw_ITA_maritime_priority }
+			NOT = { has_idea = fpw_ITA_maritime_priority }
+		}
+		add_ideas = fpw_ITA_maritime_priority
+	}
+	if = {
+		limit = {
+			ROOT = { has_idea = fpw_ITA_investment_drive }
+			NOT = { has_idea = fpw_ITA_investment_drive }
+		}
+		add_ideas = fpw_ITA_investment_drive
+	}
+	if = {
+		limit = {
+			ROOT = { has_idea = fpw_ITA_austerity_programme }
+			NOT = { has_idea = fpw_ITA_austerity_programme }
+		}
+		add_ideas = fpw_ITA_austerity_programme
+	}
+	if = {
+		limit = {
+			ROOT = { has_idea = fpw_ITA_integrated_economy }
+			NOT = { has_idea = fpw_ITA_integrated_economy }
+		}
+		add_ideas = fpw_ITA_integrated_economy
+	}
+	if = {
+		limit = {
+			ROOT = { has_idea = fpw_ITA_army_for_italy }
+			NOT = { has_idea = fpw_ITA_army_for_italy }
+		}
+		add_ideas = fpw_ITA_army_for_italy
+	}
+	if = {
+		limit = {
+			ROOT = { has_idea = fpw_ITA_garibaldian_spirit }
+			NOT = { has_idea = fpw_ITA_garibaldian_spirit }
+		}
+		add_ideas = fpw_ITA_garibaldian_spirit
+	}
+	if = {
+		limit = {
+			ROOT = { has_idea = fpw_ITA_italian_general_staff_idea }
+			NOT = { has_idea = fpw_ITA_italian_general_staff_idea }
+		}
+		add_ideas = fpw_ITA_italian_general_staff_idea
+	}
+	if = {
+		limit = {
+			ROOT = { has_idea = fpw_ITA_venetian_trade_concessions }
+			NOT = { has_idea = fpw_ITA_venetian_trade_concessions }
+		}
+		add_ideas = fpw_ITA_venetian_trade_concessions
+	}
+	if = {
+		limit = {
+			ROOT = { has_idea = fpw_ITA_venices_wine }
+			NOT = { has_idea = fpw_ITA_venices_wine }
+		}
+		add_ideas = fpw_ITA_venices_wine
+	}
+	if = {
+		limit = {
+			ROOT = { has_dynamic_modifier = { modifier = fpw_ITA_the_spirit_of_Garibaldi } }
+			NOT = { has_dynamic_modifier = { modifier = fpw_ITA_the_spirit_of_Garibaldi } }
+		}
+		add_dynamic_modifier = { modifier = fpw_ITA_the_spirit_of_Garibaldi }
+	}
+	# Monarchist-only spirits stay with the crown side
+	if = {
+		limit = { has_idea = fpw_ITA_royal_restoration }
+		remove_ideas = fpw_ITA_royal_restoration
+	}
+	if = {
+		limit = { has_idea = fpw_ITA_personal_rule }
+		remove_ideas = fpw_ITA_personal_rule
+	}
+	if = {
+		limit = { has_idea = fpw_ITA_royal_prefects }
+		remove_ideas = fpw_ITA_royal_prefects
+	}
+	if = {
+		limit = { has_idea = fpw_ITA_crown_army }
+		remove_ideas = fpw_ITA_crown_army
+	}
+	if = {
+		limit = { has_idea = fpw_ITA_throne_and_altar }
+		remove_ideas = fpw_ITA_throne_and_altar
+	}
+	if = {
+		limit = { has_idea = fpw_ITA_secular_absolutism }
+		remove_ideas = fpw_ITA_secular_absolutism
+	}
+}
+
+ITA_peaceful_absolute_transition = {
+	set_country_flag = ITA_absolute_transition_done
+	if = {
+		limit = { has_idea = fpw_ITA_royal_restoration }
+		remove_ideas = fpw_ITA_royal_restoration
+	}
+	retire_country_leader = yes
+	promote_character = { character = ITA_vittorio_emanuele_ii ideology = aboslute_monarchy }
+	set_politics = { ruling_party = neutrality elections_allowed = no }
+	if = {
+		limit = { has_idea = vittorio_emanuele }
+		remove_ideas = vittorio_emanuele
+	}
+	clr_country_flag = lbe_secondary_leader_ita_vittorio_emanuele_III
+	if = {
+		limit = { NOT = { has_idea = fpw_ITA_personal_rule } }
+		add_ideas = fpw_ITA_personal_rule
+	}
+	add_stability = 0.05
+	add_political_power = 50
+	country_event = italy_fpw.65
+}
+
+ITA_absolute_civil_war_transition = {
+	set_country_flag = ITA_absolute_transition_done
+	if = {
+		limit = { has_idea = fpw_ITA_royal_restoration }
+		remove_ideas = fpw_ITA_royal_restoration
+	}
+	retire_country_leader = yes
+	promote_character = { character = ITA_vittorio_emanuele_ii ideology = aboslute_monarchy }
+	set_politics = { ruling_party = neutrality elections_allowed = no }
+	if = {
+		limit = { has_idea = vittorio_emanuele }
+		remove_ideas = vittorio_emanuele
+	}
+	clr_country_flag = lbe_secondary_leader_ita_vittorio_emanuele_III
+	if = {
+		limit = { NOT = { has_idea = fpw_ITA_personal_rule } }
+		add_ideas = fpw_ITA_personal_rule
+	}
+	add_stability = -0.1
+	add_war_support = 0.1
+	if = {
+		limit = {
+			OR = {
+				democratic > fascism
+				democratic > 0.2
+			}
+		}
+		start_civil_war = {
+			ideology = democratic
+			size = 0.5
+			keep_unit_leaders_trigger = {
+				always = no
+			}
+		}
+	}
+	else = {
+		start_civil_war = {
+			ideology = fascism
+			size = 0.5
+			keep_unit_leaders_trigger = {
+				always = no
+			}
+		}
+	}
+	ITA_ensure_disorganised_army = yes
+	every_other_country = {
+		limit = {
+			original_tag = ITA
+			has_war_with = ROOT
+		}
+		ITA_sync_disorganised_army_from_root = yes
+		ITA_sync_shared_national_spirits_from_root = yes
+	}
+	# Do not auto-join APW mid-civil-war (two fronts). third_war / italy_fpw.3 rejoin after.
+	# Venetia on Prussian victory no longer requires remaining in the Prussian faction.
+	country_event = italy_fpw.66
+}

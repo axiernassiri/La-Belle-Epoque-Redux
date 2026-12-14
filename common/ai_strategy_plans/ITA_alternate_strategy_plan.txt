@@ -6,13 +6,7 @@ ITA_diplomatic_venetia = {
 		original_tag = ITA
 	}
 	enable = {
-		OR = {
-			has_game_rule = {
-				rule = ITA_ai_behavior
-				option = DEMOCRATIC
-			}
-			has_completed_focus = ITA_diplomatic_road_to_venetia
-		}
+		has_completed_focus = ITA_diplomatic_road_to_venetia
 	}
 	abort = {
 		has_completed_focus = ITA_national_mobilisation
@@ -52,13 +46,7 @@ ITA_investment_path = {
 		original_tag = ITA
 	}
 	enable = {
-		OR = {		
-			has_game_rule = {
-				rule = ITA_ai_behavior
-				option = HABSBURG
-			}
-			has_completed_focus = ITA_path_investment
-		}
+		has_completed_focus = ITA_path_investment
 	}
 	abort = {
 		has_completed_focus = ITA_path_austerity
@@ -115,13 +103,7 @@ ITA_democratic = {
 		original_tag = ITA
 	}
 	enable = {
-		OR = {		
-			has_game_rule = {
-				rule = ITA_ai_behavior
-				option = DEMOCRATIC
-			}
-			has_completed_focus = ITA_democratic_opposition
-		}
+		has_completed_focus = ITA_democratic_opposition
 	}
 	abort = {
 		
@@ -173,13 +155,7 @@ ITA_autonomist = {
 		original_tag = ITA
 	}
 	enable = {
-		OR = {		
-			has_game_rule = {
-				rule = ITA_ai_behavior
-				option = ROMAN
-			}
-			has_completed_focus = ITA_autonomist_path
-		}
+		has_completed_focus = ITA_autonomist_path
 	}
 	abort = {
 		has_completed_focus = ITA_strengthen_prefectures
@@ -218,5 +194,127 @@ ITA_autonomist = {
 
 	focus_factors = {
 		
+	}
+}
+
+ITA_constitutional_monarchy = {
+	name = "Italian constitutional monarchy plan"
+	desc = ""
+
+	allowed = {
+		original_tag = ITA
+	}
+	enable = {
+		OR = {
+			has_game_rule = {
+				rule = ITA_ai_behavior
+				option = MONARCHY
+			}
+			has_completed_focus = ITA_consolidate_constitutional_monarchy
+		}
+	}
+	abort = {
+		has_completed_focus = ITA_assert_royal_prerogative
+	}
+
+	ai_national_focuses = {
+		ITA_a_kingdom_to_consolidate
+		ITA_alliance_with_prussia
+		ITA_national_mobilisation
+		ITA_third_war_of_independence
+		ITA_coordinate_with_berlin
+		ITA_lessons_of_custoza_and_lissa
+		ITA_peace_of_vienna
+		ITA_integrate_new_provinces
+		ITA_consolidate_constitutional_monarchy
+		ITA_destra_storica
+		ITA_reform_public_finances
+		ITA_the_roman_question
+		ITA_crisis_of_mentana
+		ITA_await_diplomatic_opportunity
+		ITA_franco_prussian_war_opportunity
+		ITA_end_of_french_protection
+		ITA_completion_of_national_unity
+		ITA_rome_capital_of_the_kingdom
+		ITA_law_of_guarantees
+	}
+
+	research = {
+		infantry_weapons = 50.0
+		infantry_tech = 15.0
+		artillery = 25.0
+		support_tech = 6.5
+	}
+
+	ideas = {
+		
+	}
+
+	weight = {
+		factor = 1.0
+	}
+
+	focus_factors = {
+		ITA_assert_royal_prerogative = 0
+		ITA_diplomatic_road_to_venetia = 0
+	}
+}
+
+ITA_absolute_savoy = {
+	name = "Italian absolute Savoy plan"
+	desc = ""
+
+	allowed = {
+		original_tag = ITA
+	}
+	enable = {
+		OR = {
+			has_game_rule = {
+				rule = ITA_ai_behavior
+				option = ABSOLUTE_MONARCHY
+			}
+			has_completed_focus = ITA_assert_royal_prerogative
+		}
+	}
+	abort = {
+		has_completed_focus = ITA_consolidate_constitutional_monarchy
+	}
+
+	ai_national_focuses = {
+		ITA_a_kingdom_to_consolidate
+		ITA_assert_royal_prerogative
+		ITA_suspend_the_statuto
+		ITA_dissolve_the_chamber
+		ITA_royal_prefects
+		ITA_army_sworn_to_the_crown
+		ITA_concordat_of_the_crown
+		ITA_absolute_kingdom_of_italy
+		ITA_unredeemed_frontier
+		ITA_court_the_old_courts
+		ITA_alliance_with_prussia
+		ITA_national_mobilisation
+		ITA_third_war_of_independence
+		ITA_reform_the_royal_army
+	}
+
+	research = {
+		infantry_weapons = 50.0
+		infantry_tech = 15.0
+		artillery = 25.0
+		support_tech = 6.5
+	}
+
+	ideas = {
+		
+	}
+
+	weight = {
+		factor = 1.0
+	}
+
+	focus_factors = {
+		ITA_consolidate_constitutional_monarchy = 0
+		ITA_crown_above_the_altar = 0
+		ITA_diplomatic_road_to_venetia = 0
 	}
 }

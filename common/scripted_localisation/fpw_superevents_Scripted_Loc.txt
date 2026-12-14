@@ -32,6 +32,12 @@ defined_text = {
         }
         localization_key = SuperEvent_AAW
     }
+    text = {
+        trigger = {
+            has_global_flag = fpw_rcw
+        }
+        localization_key = SuperEvent_RCW
+    }
 
 }
 	
@@ -72,6 +78,12 @@ defined_text = {
         }
         localization_key = SuperEvent_AAW_DESCRIPTION
     }
+    text = { 
+        trigger = {
+            has_global_flag = fpw_rcw
+        }
+        localization_key = SuperEvent_RCW_DESCRIPTION
+    }
 
 }
 	
@@ -111,5 +123,11 @@ defined_text = {
             has_global_flag = fpw_aaw
         }
         localization_key = SuperEvent_AAW_REMARK
+    }
+    text = {
+        trigger = {
+            has_global_flag = fpw_rcw
+        }
+        localization_key = SuperEvent_RCW_REMARK
     }
 }

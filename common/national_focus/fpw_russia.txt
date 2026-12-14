@@ -696,7 +696,7 @@ focus_tree = {
 					transfer_state = 814
 					add_ideas = fpw_alexander_ii
 					
-					set_country_flag = fpw_secondary_leader_pol_alexander_II
+					set_country_flag = lbe_secondary_leader_pol_alexander_II
 				}
 			}
 			set_autonomy = {
@@ -1580,7 +1580,7 @@ focus_tree = {
 				}
 				hidden_effect = {
 					add_ideas = fpw_alexander_ii
-					set_country_flag = fpw_secondary_leader_sov_alexander_II
+					set_country_flag = lbe_secondary_leader_sov_alexander_II
 					set_rule = {
 						can_declare_war_on_same_ideology = yes
 						can_only_justify_war_on_threat_country = no
@@ -1628,7 +1628,7 @@ focus_tree = {
 				}
 				hidden_effect = {
 					add_ideas = fpw_alexander_ii
-					set_country_flag = fpw_secondary_leader_sov_alexander_II
+					set_country_flag = lbe_secondary_leader_sov_alexander_II
 					set_rule = {
 						can_declare_war_on_same_ideology = yes
 						can_only_justify_war_on_threat_country = no
@@ -2278,7 +2278,7 @@ focus_tree = {
 			add_stability = 0.05
 			add_political_power = 50
 			
-			set_country_flag = fpw_secondary_leader_sov_alexander_II
+			set_country_flag = lbe_secondary_leader_sov_alexander_II
 			hidden_effect = {
 				add_ideas = fpw_alexander_ii
 			}
@@ -2987,7 +2987,7 @@ focus_tree = {
 				}
 				FIN = { 
 					leave_faction = yes 
-					clr_country_flag = fpw_secondary_leader_fin_alexander_II
+					clr_country_flag = lbe_secondary_leader_fin_alexander_II
 					remove_ideas = fpw_alexander_ii
 					set_nationality = {
 						target_country = SOV
@@ -3004,6 +3004,14 @@ focus_tree = {
 				}
 				
 				set_cosmetic_tag = SOV_socialism_civil_war
+
+				# full-screen super event for everyone, then the news
+				set_global_flag = super_visible
+				set_global_flag = fpw_rcw
+				sound_effect = lbe_superevent_rcw   # "Dubinushka"; effects channel, so it plays with the music muted
+				every_country = {
+					news_event = { id = russia_news_fpw.60 hours = 6 }
+				}
 				
 				
 			}
@@ -3303,6 +3311,9 @@ focus_tree = {
 			}
 			
 			set_cosmetic_tag = SOV_usss
+			every_country = {
+				news_event = { id = russia_news_fpw.61 hours = 6 }
+			}
 			
 		}
 		

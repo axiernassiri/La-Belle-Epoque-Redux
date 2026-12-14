@@ -17,6 +17,7 @@ set_country_flag = monroe_doctrine
 
 
 set_convoys = 10
+recruit_character = VEN_juan_crisostomo_falcon
 set_politics = {
 	ruling_party = neutrality
 	last_election = "1936.1.1"

@@ -1,0 +1,29 @@
+# La Belle Epoque Redux: replaces vanilla common/frontend/backgrounds/base_backgrounds.txt.
+# Lists only the mod's own 1860s-1914 paintings (gfx/loadingscreens), for everyone regardless of DLC owned.
+# Vanilla also listed load_ncns_chi, load_ncns_jap and load_taog_ast, which the mod has no replacement for,
+# so owners of those DLCs got vanilla WW2 loading screens. Each entry needs a GFX_<name>_small thumbnail (192x144).
+
+load_1 = {}
+load_2 = {}
+load_3 = {}
+load_4 = {}
+load_5 = {}
+load_6 = {}
+load_7 = {}
+load_8 = {}
+load_9 = {}
+load_aat = {}
+load_aat2 = {}
+load_bba = {}
+load_botb = {}
+load_dod = {}
+load_goe = {}
+load_lar = {}
+load_mtg = {}
+load_mtg_2 = {}
+load_nsb = {}
+load_nsb2 = {}
+load_tfv = {}
+load_tiger = {}
+load_toa = {}
+load_ww = {}

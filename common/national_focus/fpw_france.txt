@@ -1756,7 +1756,7 @@ focus_tree = {
 
 
 		icon = GFX_focus_attack_germany
-		x = 27
+		x = 26
 		y = 7
 		cost = 5
 
@@ -3416,7 +3416,7 @@ focus_tree = {
 		}
 
 
-		icon = GFX_
+		icon = GFX_ 
 		x = -3
 		y = 1
 		cost = 8
@@ -4956,6 +4956,12 @@ focus_tree = {
 			NOT = {
 				has_completed_focus = FRA_struggle_for_allies
 			}
+			NOT = {
+				has_completed_focus = FRA_establish_the_new_christian_kingdom
+			}
+			NOT = {
+				has_completed_focus = FRA_aggresive_order_policy
+			}
 			
 		}
 
@@ -4999,6 +5005,12 @@ focus_tree = {
 			is_in_faction = no
 			NOT = {
 				has_completed_focus = FRA_struggle_for_allies
+			}
+			NOT = {
+				has_completed_focus = FRA_establish_the_new_christian_kingdom
+			}
+			NOT = {
+				has_completed_focus = FRA_aggresive_order_policy
 			}
 		}
 
@@ -5642,8 +5654,181 @@ focus_tree = {
 		relative_position_id = FRA_for_our_forefathers
 
 		available = {
+			OR = {
+				has_country_leader = {
+					name = "Louis-Philippe II"
+					ruling_only = yes
+				}
+				has_country_leader = {
+					name = "Robert I"
+					ruling_only = yes
+				}
+			}
+			NOT = {
+				has_completed_focus = FRA_revival_of_the_continental_system
+			}
+			NOT = {
+				has_completed_focus = FRA_to_revive_a_glory
+			}
+		}
+
+		bypass = {
+			
+		}
+
+
+		icon = GFX_goal_generic_political_pressure
+		x = -4
+		y = 1
+		cost = 5
+
+		search_filters = {}
+		completion_reward = {
+			add_ideas = FRA_orleanist_order_policy
+		}
+	}
+	focus = {
+		id = FRA_establish_the_new_christian_kingdom
+		prerequisite = { focus = FRA_for_our_forefathers }
+		relative_position_id = FRA_for_our_forefathers
+
+		available = {
 			has_country_leader = {
-				name = "Louis-Philippe II"
+				name = "Henri V"
+				ruling_only = yes
+			}
+			NOT = {
+				has_completed_focus = FRA_revival_of_the_continental_system
+			}
+			NOT = {
+				has_completed_focus = FRA_to_revive_a_glory
+			}
+		}
+
+		bypass = {
+			
+		}
+
+
+		icon = GFX_goal_generic_political_pressure
+		x = -8
+		y = 1
+		cost = 5
+
+		search_filters = {}
+		completion_reward = {
+			hidden_effect = {
+				country_event = {
+					id = french_empire_events.75
+					days = 32
+				}
+			}
+		}
+	}
+	focus = {
+		id = FRA_pacte_nationale
+		prerequisite = { focus = FRA_aggresive_order_policy }
+		relative_position_id = FRA_aggresive_order_policy
+
+		available = {
+			OR = {
+				has_country_leader = {
+					name = "Louis-Philippe II"
+					ruling_only = yes
+				}
+				has_country_leader = {
+					name = "Robert I"
+					ruling_only = yes
+				}
+			}
+		}
+
+		bypass = {
+			
+		}
+
+
+		icon = GFX_goal_generic_political_pressure
+		x = -1
+		y = 1
+		cost = 5
+
+		search_filters = {}
+		completion_reward = {
+		}
+	}
+	focus = {
+		id = FRA_approach_the_legitimists
+		prerequisite = { focus = FRA_aggresive_order_policy }
+		relative_position_id = FRA_aggresive_order_policy
+
+		available = {
+			OR = {
+				has_country_leader = {
+					name = "Louis-Philippe II"
+					ruling_only = yes
+				}
+				has_country_leader = {
+					name = "Robert I"
+					ruling_only = yes
+				}
+			}
+		}
+
+		bypass = {
+			
+		}
+
+
+		icon = GFX_goal_generic_political_pressure
+		x = 1
+		y = 1
+		cost = 5
+
+		search_filters = {}
+		completion_reward = {
+		}
+	}
+	focus = {
+		id = FRA_reinforce_the_national_unity
+		prerequisite = { focus = FRA_pacte_nationale focus = FRA_approach_the_legitimists }
+		relative_position_id = FRA_approach_the_legitimists
+
+		available = {
+			OR = {
+				has_country_leader = {
+					name = "Louis-Philippe II"
+					ruling_only = yes
+				}
+				has_country_leader = {
+					name = "Robert I"
+					ruling_only = yes
+				}
+			}
+		}
+
+		bypass = {
+			
+		}
+
+
+		icon = GFX_goal_generic_political_pressure
+		x = 0
+		y = 1
+		cost = 5
+
+		search_filters = {}
+		completion_reward = {
+		}
+	}
+	focus = {
+		id = FRA_claim_the_brazilian_throne
+		prerequisite = { focus = FRA_pacte_nationale focus = FRA_approach_the_legitimists }
+		relative_position_id = FRA_pacte_nationale
+
+		available = {
+			has_country_leader = {
+				name = "Robert I"
 				ruling_only = yes
 			}
 		}
@@ -5660,7 +5845,1053 @@ focus_tree = {
 
 		search_filters = {}
 		completion_reward = {
-			add_ideas = FRA_orleanist_order_policy
+		}
+	}
+	focus = {
+		id = FRA_strengthen_the_orleanist_france
+		prerequisite = { focus = FRA_claim_the_brazilian_throne focus = FRA_reinforce_the_national_unity }
+		relative_position_id = FRA_claim_the_brazilian_throne
+
+		available = {
+			OR = {
+				has_country_leader = {
+					name = "Louis-Philippe II"
+					ruling_only = yes
+				}
+				has_country_leader = {
+					name = "Robert I"
+					ruling_only = yes
+				}
+			}
+		}
+
+		bypass = {
+			
+		}
+
+
+		icon = GFX_goal_generic_political_pressure
+		x = 1
+		y = 1
+		cost = 5
+
+		search_filters = {}
+		completion_reward = {
+		}
+	}
+	focus = {
+		id = FRA_disavow_the_counterrevolutionaries
+		prerequisite = { focus = FRA_establish_the_new_christian_kingdom }
+		relative_position_id = FRA_establish_the_new_christian_kingdom
+
+		available = {
+			has_country_leader = {
+				name = "Henri V"
+				ruling_only = yes
+			}
+		}
+
+		bypass = {
+			
+		}
+
+
+		icon = GFX_goal_generic_political_pressure
+		x = -1
+		y = 1
+		cost = 5
+
+		search_filters = {}
+		completion_reward = {
+		}
+	}
+	focus = {
+		id = FRA_in_the_favor_of_the_organic_laws
+		prerequisite = { focus = FRA_establish_the_new_christian_kingdom }
+		relative_position_id = FRA_establish_the_new_christian_kingdom
+
+		available = {
+			has_country_leader = {
+				name = "Henri V"
+				ruling_only = yes
+			}
+		}
+
+		bypass = {
+			
+		}
+
+
+		icon = GFX_goal_generic_political_pressure
+		x = 1
+		y = 1
+		cost = 5
+
+		search_filters = {}
+		completion_reward = {
+		}
+	}
+	focus = {
+		id = FRA_encourage_the_creation_of_the_charitable_economy_society
+		prerequisite = { focus = FRA_disavow_the_counterrevolutionaries focus = FRA_in_the_favor_of_the_organic_laws }
+		relative_position_id = FRA_in_the_favor_of_the_organic_laws
+
+		available = {
+			has_country_leader = {
+				name = "Henri V"
+				ruling_only = yes
+			}
+		}
+
+		bypass = {
+			
+		}
+
+
+		icon = GFX_goal_generic_political_pressure
+		x = -2
+		y = 1
+		cost = 5
+
+		search_filters = {}
+		completion_reward = {
+		}
+	}
+	focus = {
+		id = FRA_freedom_of_education
+		prerequisite = { focus = FRA_disavow_the_counterrevolutionaries focus = FRA_in_the_favor_of_the_organic_laws }
+		relative_position_id = FRA_in_the_favor_of_the_organic_laws
+
+		available = {
+			has_country_leader = {
+				name = "Henri V"
+				ruling_only = yes
+			}
+		}
+
+		bypass = {
+			
+		}
+
+
+		icon = GFX_goal_generic_political_pressure
+		x = 0
+		y = 1
+		cost = 5
+
+		search_filters = {}
+		completion_reward = {
+		}
+	}
+	focus = {
+		id = FRA_the_professional_army
+		prerequisite = { focus = FRA_encourage_the_creation_of_the_charitable_economy_society }
+		prerequisite = { focus = FRA_freedom_of_education }
+		relative_position_id = FRA_freedom_of_education
+
+		available = {
+			has_country_leader = {
+				name = "Henri V"
+				ruling_only = yes
+			}
+		}
+
+		bypass = {
+			
+		}
+
+
+		icon = GFX_goal_generic_political_pressure
+		x = -1
+		y = 1
+		cost = 5
+
+		search_filters = {}
+		completion_reward = {
+		}
+	}
+	focus = {
+		id = FRA_develop_algeria
+		prerequisite = { focus = FRA_the_professional_army }
+		relative_position_id = FRA_the_professional_army
+
+		available = {
+			has_country_leader = {
+				name = "Henri V"
+				ruling_only = yes
+			}
+		}
+
+		bypass = {
+			
+		}
+
+
+		icon = GFX_goal_generic_political_pressure
+		x = -2
+		y = 1
+		cost = 5
+
+		search_filters = {}
+		completion_reward = {
+		}
+	}
+	focus = {
+		id = FRA_struggle_against_the_muslim_world
+		prerequisite = { focus = FRA_the_professional_army }
+		relative_position_id = FRA_the_professional_army
+
+		available = {
+			has_country_leader = {
+				name = "Henri V"
+				ruling_only = yes
+			}
+		}
+
+		bypass = {
+			
+		}
+
+
+		icon = GFX_goal_generic_political_pressure
+		x = 0
+		y = 1
+		cost = 5
+
+		search_filters = {}
+		completion_reward = {
+		}
+	}
+	focus = {
+		id = FRA_the_lightning_strike
+		prerequisite = { focus = FRA_the_professional_army focus = FRA_strengthen_the_orleanist_france }
+		relative_position_id = FRA_the_professional_army
+
+		available = {
+		}
+
+		bypass = {
+			
+		}
+
+
+		icon = GFX_goal_generic_political_pressure
+		x = 2
+		y = 1
+		cost = 5
+
+		search_filters = {}
+		completion_reward = {
+		}
+	}
+	focus = {
+		id = FRA_everything_is_fine
+		prerequisite = { focus = FRA_the_lightning_strike }
+		relative_position_id = FRA_the_lightning_strike
+
+		allow_branch = {
+			has_completed_focus = FRA_establish_the_new_christian_kingdom
+			has_country_flag = henri_v_france_has_collapsed
+		}
+
+		available = {
+			always = no
+		}
+
+		bypass = {
+			
+		}
+
+
+		icon = GFX_goal_generic_political_pressure
+		x = 0
+		y = 1
+		cost = 5
+
+		search_filters = {}
+		completion_reward = {
+			custom_effect_tooltip = autocompleted_by_event_or_decision_tt
+		}
+	}
+	focus = {
+		id = FRA_carlist_pretender_takes_power_of_france
+		prerequisite = { focus = FRA_everything_is_fine }
+		relative_position_id = FRA_everything_is_fine
+
+		allow_branch = {
+			has_completed_focus = FRA_establish_the_new_christian_kingdom
+			has_country_flag = henri_v_france_has_collapsed
+			has_country_flag = carlos_xi_took_power
+		}
+		available = {
+			always = no
+		}
+
+		bypass = {
+			
+		}
+
+
+		icon = GFX_goal_generic_political_pressure
+		x = 0
+		y = 1
+		cost = 5
+
+		search_filters = {}
+		completion_reward = {
+			custom_effect_tooltip = autocompleted_by_event_or_decision_tt
+			hidden_effect = {
+				country_event = {
+					id = french_empire_events.83
+					days = 4
+				}
+			}
+		}
+	}
+	focus = {
+		id = FRA_catholic_union
+		prerequisite = { focus = FRA_carlist_pretender_takes_power_of_france }
+		relative_position_id = FRA_carlist_pretender_takes_power_of_france
+
+		available = {
+		}
+
+		bypass = {
+			
+		}
+
+
+		icon = GFX_goal_generic_political_pressure
+		x = -1
+		y = 1
+		cost = 5
+
+		search_filters = {}
+		completion_reward = {
+		}
+	}
+	focus = {
+		id = FRA_enforce_the_spanish_fueros
+		prerequisite = { focus = FRA_carlist_pretender_takes_power_of_france }
+		relative_position_id = FRA_carlist_pretender_takes_power_of_france
+
+		available = {
+		}
+
+		bypass = {
+			
+		}
+
+
+		icon = GFX_goal_generic_political_pressure
+		x = -3
+		y = 1
+		cost = 5
+
+		search_filters = {}
+		completion_reward = {
+		}
+	}
+	focus = {
+		id = FRA_christian_fraternity
+		prerequisite = { focus = FRA_catholic_union focus = FRA_enforce_the_spanish_fueros }
+		relative_position_id = FRA_catholic_union
+
+		available = {
+		}
+
+		bypass = {
+			
+		}
+
+
+		icon = GFX_goal_generic_political_pressure
+		x = -1
+		y = 1
+		cost = 5
+
+		search_filters = {}
+		completion_reward = {
+		}
+	}
+	focus = {
+		id = FRA_prepare_the_third_carlist_war
+		prerequisite = { focus = FRA_carlist_pretender_takes_power_of_france }
+		relative_position_id = FRA_carlist_pretender_takes_power_of_france
+
+		available = {
+		}
+
+		bypass = {
+			
+		}
+
+
+		icon = GFX_goal_generic_political_pressure
+		x = 0
+		y = 2
+		cost = 5
+
+		search_filters = {}
+		completion_reward = {
+		}
+	}
+	focus = {
+		id = FRA_strike_the_republic
+		prerequisite = { focus = FRA_prepare_the_third_carlist_war }
+		relative_position_id = FRA_prepare_the_third_carlist_war
+
+		available = {
+		}
+
+		bypass = {
+			
+		}
+
+
+		icon = GFX_goal_generic_political_pressure
+		x = 0
+		y = 2
+		cost = 5
+
+		search_filters = {}
+		completion_reward = {
+		}
+	}
+	focus = {
+		id = FRA_carlist_corporativism
+		prerequisite = { focus = FRA_enforce_the_spanish_fueros }
+		relative_position_id = FRA_enforce_the_spanish_fueros
+
+		available = {
+		}
+
+		bypass = {
+			
+		}
+
+
+		icon = GFX_goal_WIP
+		x = -1
+		y = 1
+		cost = 5
+
+		search_filters = {}
+		completion_reward = {
+
+		}
+	}
+	focus = {
+		id = FRA_traditionalist_agrarian_reform
+		prerequisite = { focus = FRA_enforce_the_spanish_fueros }
+		relative_position_id = FRA_enforce_the_spanish_fueros
+
+		available = {
+		}
+
+		bypass = {
+			
+		}
+
+
+		icon = GFX_goal_WIP
+		x = 0
+		y = 2
+		cost = 5
+
+		search_filters = {}
+		completion_reward = {
+
+		}
+	}
+	focus = {
+		id = FRA_matyrs_of_the_tradition
+		prerequisite = { focus = FRA_catholic_union }
+		prerequisite = { focus = FRA_christian_fraternity }
+		relative_position_id = FRA_catholic_union
+
+		available = {
+		}
+
+		bypass = {
+			
+		}
+
+
+		icon = GFX_goal_WIP
+		x = 0
+		y = 2
+		cost = 5
+
+		search_filters = {}
+		completion_reward = {
+
+		}
+	}
+	focus = {
+		id = FRA_estando_herido_por_un_balazo
+		prerequisite = { focus = FRA_matyrs_of_the_tradition }
+		relative_position_id = FRA_matyrs_of_the_tradition
+
+		available = {
+		}
+
+		bypass = {
+			
+		}
+
+
+		icon = GFX_goal_WIP
+		x = -1
+		y = 1
+		cost = 5
+
+		search_filters = {}
+		completion_reward = {
+
+		}
+	}
+	focus = {
+		id = FRA_christian_education_reform
+		prerequisite = { focus = FRA_matyrs_of_the_tradition }
+		relative_position_id = FRA_matyrs_of_the_tradition
+
+		available = {
+		}
+
+		bypass = {
+			
+		}
+
+
+		icon = GFX_goal_WIP
+		x = 0
+		y = 2
+		cost = 5
+
+		search_filters = {}
+		completion_reward = {
+
+		}
+	}
+	focus = {
+		id = FRA_program_of_regional_economic_growth
+		prerequisite = { focus = FRA_carlist_corporativism }
+		prerequisite = { focus = FRA_traditionalist_agrarian_reform }
+		relative_position_id = FRA_carlist_corporativism
+
+		available = {
+		}
+
+		bypass = {
+			
+		}
+
+
+		icon = GFX_goal_WIP
+		x = 0
+		y = 2
+		cost = 5
+
+		search_filters = {}
+		completion_reward = {
+
+		}
+	}
+	focus = {
+		id = FRA_expand_spanish_industries
+		prerequisite = { focus = FRA_program_of_regional_economic_growth }
+		relative_position_id = FRA_program_of_regional_economic_growth
+
+		available = {
+		}
+
+		bypass = {
+			
+		}
+
+
+		icon = GFX_goal_WIP
+		x = 1
+		y = 1
+		cost = 5
+
+		search_filters = {}
+		completion_reward = {
+
+		}
+	}
+	focus = {
+		id = FRA_expand_spanish_colonial_industries
+		prerequisite = { focus = FRA_program_of_regional_economic_growth }
+		relative_position_id = FRA_program_of_regional_economic_growth
+
+		available = {
+		}
+
+		bypass = {
+			
+		}
+
+
+		icon = GFX_goal_WIP
+		x = -1
+		y = 1
+		cost = 5
+
+		search_filters = {}
+		completion_reward = {
+
+		}
+	}
+	focus = {
+		id = FRA_enforce_harsh_crackdown
+		prerequisite = { focus = FRA_carlist_pretender_takes_power_of_france }
+		relative_position_id = FRA_carlist_pretender_takes_power_of_france
+
+		available = {
+		}
+
+		bypass = {
+			
+		}
+
+
+		icon = GFX_goal_generic_political_pressure
+		x = 3
+		y = 1
+		cost = 5
+
+		search_filters = {}
+		completion_reward = {
+		}
+	}
+	focus = {
+		id = FRA_reutilize_the_requetes
+		prerequisite = { focus = FRA_enforce_harsh_crackdown }
+		relative_position_id = FRA_enforce_harsh_crackdown
+
+		available = {
+		}
+
+		bypass = {
+			
+		}
+
+
+		icon = GFX_goal_generic_political_pressure
+		x = 1
+		y = 1
+		cost = 5
+
+		search_filters = {}
+		completion_reward = {
+		}
+	}
+	focus = {
+		id = FRA_call_in_the_carlist_exiles
+		prerequisite = { focus = FRA_enforce_harsh_crackdown }
+		relative_position_id = FRA_enforce_harsh_crackdown
+
+		available = {
+		}
+
+		bypass = {
+			
+		}
+
+
+		icon = GFX_goal_generic_political_pressure
+		x = -1
+		y = 1
+		cost = 5
+
+		search_filters = {}
+		completion_reward = {
+			country_event = french_empire_events.81
+		}
+	}
+	focus = {
+		id = FRA_my_ambitions_to_the_french_people
+		prerequisite = { focus = FRA_call_in_the_carlist_exiles }
+		prerequisite = { focus = FRA_reutilize_the_requetes }
+		relative_position_id = FRA_call_in_the_carlist_exiles
+
+		available = {
+		}
+
+		bypass = {
+			
+		}
+
+
+		icon = GFX_goal_generic_political_pressure
+		x = 1
+		y = 1
+		cost = 5
+
+		search_filters = {}
+		completion_reward = {
+		}
+	}
+	focus = {
+		id = FRA_secure_french_catholics_support
+		prerequisite = { focus = FRA_my_ambitions_to_the_french_people }
+		relative_position_id = FRA_my_ambitions_to_the_french_people
+
+		available = {
+		}
+
+		bypass = {
+			
+		}
+
+
+		icon = GFX_goal_generic_political_pressure
+		x = -1
+		y = 1
+		cost = 5
+
+		search_filters = {}
+		completion_reward = {
+		}
+	}
+	focus = {
+		id = FRA_reorganize_the_carlist_army
+		prerequisite = { focus = FRA_my_ambitions_to_the_french_people }
+		relative_position_id = FRA_my_ambitions_to_the_french_people
+
+		available = {
+		}
+
+		bypass = {
+			
+		}
+
+
+		icon = GFX_goal_generic_political_pressure
+		x = 1
+		y = 1
+		cost = 5
+
+		search_filters = {}
+		completion_reward = {
+		}
+	}
+	focus = {
+		id = FRA_teaching_guerrilla_warfare
+		prerequisite = { focus = FRA_reorganize_the_carlist_army }
+		relative_position_id = FRA_reorganize_the_carlist_army
+
+		available = {
+		}
+
+		bypass = {
+			
+		}
+
+
+		icon = GFX_goal_generic_political_pressure
+		x = 1
+		y = 1
+		cost = 5
+
+		search_filters = {}
+		completion_reward = {
+		}
+	}
+	focus = {
+		id = FRA_against_the_italian_beltzari
+		prerequisite = { focus = FRA_secure_french_catholics_support }
+		prerequisite = { focus = FRA_reorganize_the_carlist_army }
+		relative_position_id = FRA_reorganize_the_carlist_army
+
+		available = {
+		}
+
+		bypass = {
+			
+		}
+
+
+		icon = GFX_goal_generic_political_pressure
+		x = -1
+		y = 1
+		cost = 5
+
+		search_filters = {}
+		completion_reward = {
+		}
+	}
+	focus = {
+		id = FRA_reclaim_the_benelux
+		prerequisite = { focus = FRA_against_the_italian_beltzari }
+		prerequisite = { focus = FRA_restore_the_holy_league }
+		relative_position_id = FRA_against_the_italian_beltzari
+
+		available = {
+		}
+
+		bypass = {
+			
+		}
+
+
+		icon = GFX_goal_generic_political_pressure
+		x = -1
+		y = 1
+		cost = 5
+
+		search_filters = {}
+		completion_reward = {
+		}
+	}
+	focus = {
+		id = FRA_restore_the_holy_league
+		prerequisite = { focus = FRA_secure_french_catholics_support }
+		prerequisite = { focus = FRA_reorganize_the_carlist_army }
+		relative_position_id = FRA_reorganize_the_carlist_army
+
+		available = {
+		}
+
+		bypass = {
+			
+		}
+
+
+		icon = GFX_goal_generic_political_pressure
+		x = -3
+		y = 1
+		cost = 5
+
+		search_filters = {}
+		completion_reward = {
+		}
+	}
+	focus = {
+		id = FRA_to_spread_the_crusadist_ideal
+		prerequisite = { focus = FRA_restore_the_holy_league }
+		prerequisite = { focus = FRA_strike_the_republic }
+		relative_position_id = FRA_restore_the_holy_league
+
+		available = {
+		}
+
+		bypass = {
+			
+		}
+
+
+		icon = GFX_goal_generic_political_pressure
+		x = -1
+		y = 1
+		cost = 5
+
+		search_filters = {}
+		completion_reward = {
+		}
+	}
+	focus = {
+		id = FRA_proposal_to_portugal
+		prerequisite = { focus = FRA_to_spread_the_crusadist_ideal }
+		relative_position_id = FRA_to_spread_the_crusadist_ideal
+
+		available = {
+		}
+
+		bypass = {
+			
+		}
+
+
+		icon = GFX_goal_generic_political_pressure
+		x = -2
+		y = 1
+		cost = 5
+
+		search_filters = {}
+		completion_reward = {
+		}
+	}
+	focus = {
+		id = FRA_approach_brazil
+		prerequisite = { focus = FRA_proposal_to_portugal }
+		prerequisite = { focus = FRA_hispanic_confederation }
+		relative_position_id = FRA_proposal_to_portugal
+
+		available = {
+		}
+
+		bypass = {
+			
+		}
+
+
+		icon = GFX_goal_generic_political_pressure
+		x = 0
+		y = 1
+		cost = 5
+
+		search_filters = {}
+		completion_reward = {
+		}
+	}
+	focus = {
+		id = FRA_hispanic_confederation
+		prerequisite = { focus = FRA_to_spread_the_crusadist_ideal }
+		relative_position_id = FRA_to_spread_the_crusadist_ideal
+
+		available = {
+		}
+
+		bypass = {
+			
+		}
+
+
+		icon = GFX_goal_generic_political_pressure
+		x = 1
+		y = 1
+		cost = 5
+
+		search_filters = {}
+		completion_reward = {
+		}
+	}
+	focus = {
+		id = FRA_strengthen_the_new_latin_monetary_union
+		prerequisite = { focus = FRA_hispanic_confederation }
+		relative_position_id = FRA_hispanic_confederation
+
+		available = {
+		}
+
+		bypass = {
+			
+		}
+
+
+		icon = GFX_goal_generic_political_pressure
+		x = 1
+		y = 1
+		cost = 5
+
+		search_filters = {}
+		completion_reward = {
+		}
+	}
+	focus = {
+		id = FRA_mobilization_of_the_hispanic_catholics
+		prerequisite = { focus = FRA_hispanic_confederation }
+		relative_position_id = FRA_hispanic_confederation
+
+		available = {
+		}
+
+		bypass = {
+			
+		}
+
+
+		icon = GFX_goal_generic_political_pressure
+		x = -1
+		y = 1
+		cost = 5
+
+		search_filters = {}
+		completion_reward = {
+		}
+	}
+	focus = {
+		id = FRA_towards_a_glorious_future
+		prerequisite = { focus = FRA_strengthen_the_new_latin_monetary_union }
+		prerequisite = { focus = FRA_mobilization_of_the_hispanic_catholics }
+		relative_position_id = FRA_mobilization_of_the_hispanic_catholics
+
+		available = {
+		}
+
+		bypass = {
+			
+		}
+
+
+		icon = GFX_goal_generic_political_pressure
+		x = 1
+		y = 1
+		cost = 5
+
+		search_filters = {}
+		completion_reward = {
+		}
+	}
+	focus = {
+		id = FRA_secure_alliance_with_southern_german_states
+		prerequisite = { focus = FRA_to_spread_the_crusadist_ideal }
+		relative_position_id = FRA_to_spread_the_crusadist_ideal
+
+		available = {
+		}
+
+		bypass = {
+			
+		}
+
+
+		icon = GFX_goal_generic_political_pressure
+		x = -4
+		y = 1
+		cost = 5
+
+		search_filters = {}
+		completion_reward = {
+		}
+	}
+	focus = {
+		id = FRA_strengthen_the_catholic_armies
+		prerequisite = { focus = FRA_secure_alliance_with_southern_german_states }
+		prerequisite = { focus = FRA_proposal_to_portugal }
+		relative_position_id = FRA_secure_alliance_with_southern_german_states
+
+		available = {
+		}
+
+		bypass = {
+			
+		}
+
+
+		icon = GFX_goal_generic_political_pressure
+		x = 0
+		y = 1
+		cost = 5
+
+		search_filters = {}
+		completion_reward = {
+		}
+	}
+	focus = {
+		id = FRA_begin_the_tenth_crusade
+		prerequisite = { focus = FRA_mobilization_of_the_hispanic_catholics focus = FRA_approach_brazil }
+		prerequisite = { focus = FRA_strengthen_the_catholic_armies }
+		relative_position_id = FRA_strengthen_the_catholic_armies
+
+		available = {
+		}
+
+		bypass = {
+			
+		}
+
+
+		icon = GFX_goal_generic_political_pressure
+		x = 1
+		y = 1
+		cost = 5
+
+		search_filters = {}
+		completion_reward = {
 		}
 	}
 

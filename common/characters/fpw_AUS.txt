@@ -7,6 +7,7 @@ characters = {
 			}
 		}
 		country_leader={
+			desc = "AUS_franz_joseph_I_leader_desc"
 			ideology=conservative_constitutional_monarchism
 			expire="1956.01.01.01"
 			id=-1
@@ -376,7 +377,6 @@ characters = {
 				original_tag = AUS
 			}
 			available = {
-				has_completed_focus = AUS_common_minstries
 			}
 			cost = 150
 			traits = { army_chief_offensive_2 }

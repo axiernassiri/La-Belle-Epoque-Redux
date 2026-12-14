@@ -14,6 +14,25 @@
  usa_conservative_democrat:0 "Conservative Democrat"
  usa_conservative_democrat_desc:0 ""
 
+ lbe_generic_no_party:0 "=== NO PARTY ==="
+ lbe_generic_no_party_long:0 "NO PARTY OF THIS IDEOLOGY EXISTS"
+
+ # Parties
+ # TEMPLATE
+ #democratic_party:0 ""
+ #democratic_party_long:0 ""
+ #fascism_party:0 ""
+ #fascism_party_long:0 ""
+ #communism_party:0 ""
+ #communism_party_long:0 ""
+ #neutrality_party:0 ""
+ #neutrality__partylong:0 ""
+
+ independent_party:0 "Independent" # used for cases when there is no political party. sometimes triggered in history files
+ independent_party_long:0 "Independent"
+
+ interim_government_party:0 "Interim Government" # used for territories
+
  # Liberalism
  #liberalism:0 ""
  #liberalism_desc:0 ""
@@ -54,17 +73,8 @@
  afghan_nationalist_party:0 "Afghan National Movement"
  afghan_nationalist_party_desc:0 "The Afghan National Movement Party was created by the more extreme conservatives, they believe in an aboslute rule over the state, and that democracy is a threat to that absolute rule. The National Movement party is an extremly nationalistic party which seeks to insert Afghanistan as a great power through any means necessary. The National Movement Party does not care for their people, they seek to expand their influence for their own greed and will exploit their own people and other minorities in order to solidify and retain absolute power."
 
- # Parties
- # TEMPLATE
- #democratic_party:0 ""
- #democratic_party_long:0 ""
- #fascism_party:0 ""
- #fascism_party_long:0 ""
- #communism_party:0 ""
- #communism_party_long:0 ""
- #neutrality_party:0 ""
- #neutrality__partylong:0 ""
- 
+# PRS
+
  PRS_democratic_party:0 "KP"
  PRS_democratic_party_long:0 "Konservative Partei"
  PRS_fascism_party:0 "NLP"
@@ -77,16 +87,56 @@
  PRS_socialist_party:0 "SDAP"
  PRS_socialist_party_long:0 "Sozialdemokratische Arbeiterpartei"
 
- 
- independent_party:0 "Independent" # used for cases when there is no political party. sometimes triggered in history files
- independent_party_long:0 "Independent"
-
- interim_government_party:0 "Interim Government" # used for territories
+# BRA
 
  BRA_democratic_party_long:0 "Partido Liberal"
  BRA_democratic_party:0 "PL"
  BRA_fascism_party_long:0 "Movimento Republicano"
  BRA_fascism_party:0 "MR"
 
+# AFG
+
  AFG_democratic_party:0 "ANMP"
  AFG_democratic_party_long:0 "Afghan National Movement Party"
+
+ # POR
+
+ lbe_POR_democratic_party:0 "PR"
+ lbe_POR_democratic_party_long:0 "Partido Regenerador"
+
+ lbe_POR_fascism_party:0 "PH"
+ lbe_POR_fascism_party_long:0 "Partido Histórico"
+
+ lbe_POR_neutrality_party:0 "PL"
+ lbe_POR_neutrality_party_long:0 "Partido Legitimista"
+
+ lbe_POR_communism_party:0 "=== NO PARTY ==="
+ lbe_POR_communism_party_long:0 "=== NO PARTY ==="
+
+ # SWE
+
+ lbe_SWE_democratic_party:0 "Junkerpartiet"
+ lbe_SWE_democratic_party_long:0 "Junkerpartiet"
+
+ lbe_SWE_fascism_party:0 "Björckarna"
+ lbe_SWE_fascism_party_long:0 "Björckarna"
+
+ lbe_SWE_neutrality_party:0 "=== NO PARTY ==="
+ lbe_SWE_neutrality_party_long:0 "=== NO PARTY ==="
+
+ lbe_SWE_communism_party:0 "=== NO PARTY ==="
+ lbe_SWE_communism_party_long:0 "=== NO PARTY ==="
+
+ # GRE
+
+ lbe_GRE_democratic_party:0 "FP"
+ lbe_GRE_democratic_party_long:0 "French Party"
+
+ lbe_GRE_fascism_party:0 "RP"
+ lbe_GRE_fascism_party_long:0 "Russian Party"
+
+ lbe_GRE_neutrality_party:0 "Ottonians"
+ lbe_GRE_neutrality_party_long:0 "Ottonian Loyalists"
+
+ lbe_GRE_communism_party:0 "=== NO PARTY ==="
+ lbe_GRE_communism_party_long:0 "=== NO PARTY ==="

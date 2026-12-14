@@ -17,6 +17,7 @@ set_convoys = 10
 
 
 
+recruit_character = COS_jesus_jimenez
 set_politics = {
 	ruling_party = democratic
 	last_election = "1932.2.14"

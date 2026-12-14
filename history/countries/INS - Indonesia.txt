@@ -1,4 +1,5 @@
 capital = 335 #Jakarta
+recruit_character = INS_sloet_van_de_beele
 oob = "INS_1866"
 
 
