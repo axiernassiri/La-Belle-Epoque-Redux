@@ -32,7 +32,7 @@ set_popularities = {
 }
 
 add_ideas = {
-	leopold_ii
+	lbe_leopold_ii
 }
 
 

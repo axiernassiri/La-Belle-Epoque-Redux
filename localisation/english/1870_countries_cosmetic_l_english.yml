@@ -166,7 +166,7 @@
  
  SOV_usss: "Union of Slavic Socialist Republics"
  SOV_usss_DEF: "Union of Slavic Socialist Republics"
- SOV_usss_ADJ: "Slavic Socialist Republic of "
+ SOV_usss_ADJ: "Slavic"
  
  MOR_autonomy_dominion:0 "$OVERLORDADJ$ Protectorate of Morocco"
  MOR_autonomy_dominion_DEF:0 "the $OVERLORDADJ$ Protectorate of Morocco"

@@ -36,6 +36,7 @@ set_convoys = 5
 
 
 
+recruit_character = PRU_mariano_ignacio_prado
 set_politics = {
 	ruling_party = neutrality
 	last_election = "1931.10.11"

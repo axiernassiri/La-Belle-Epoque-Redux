@@ -11,7 +11,7 @@ set_technology = {
     tech_support = 1
 }
 
-recruit_character = SWI_federal_assembly 
+recruit_character = SWI_josef_martin_knusel
 
 set_politics = {
 	ruling_party = democratic

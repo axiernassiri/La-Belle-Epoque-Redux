@@ -1151,7 +1151,7 @@ ideas = {
 			}
 		}
 		
-		FRA_bonapartists_protest = {
+		FRA_bonapartists_and_republicans_unite_against_us = {
 
 			picture = FRA_political_violence
 
@@ -1163,11 +1163,35 @@ ideas = {
 			modifier = {
 				party_popularity_stability_factor = -0.1
 				political_power_gain = -0.25
-				stability_factor = -0.1
-				fascism_drift = 0.02
-				democratic_drift = 0.01
-				drift_defence_factor = -0.15
-				political_advisor_cost_factor = 0.1
+				stability_factor = -0.15
+				fascism_drift = 0.03
+				democratic_drift = 0.02
+				drift_defence_factor = -0.3
+				disabled_ideas = 1
+				political_advisor_cost_factor = 0.25
+			}
+		}
+		FRA_the_french_unite_against_the_pretender = {
+
+			picture = FRA_political_violence
+
+			allowed = {
+				original_tag = FRA
+			}
+
+
+			modifier = {
+				party_popularity_stability_factor = -0.15
+				surrender_limit = -0.2
+				political_power_gain = -0.5
+				stability_factor = -0.25
+				stability_weekly_factor = -0.0025
+				fascism_drift = 0.04
+				democratic_drift = 0.02
+				communism_drift = 0.02
+				drift_defence_factor = -0.35
+				disabled_ideas = 1
+				political_advisor_cost_factor = 0.5
 			}
 		}
 		FRA_remilitarization_policy = {
@@ -1511,10 +1535,10 @@ ideas = {
 					}
 				}
 				on_add = {
-					set_country_flag = fpw_secondary_leader_fra_emile_ollivier_pm
+					set_country_flag = lbe_secondary_leader_fra_emile_ollivier_pm
 				}
 				on_remove = {
-					clr_country_flag = fpw_secondary_leader_fra_emile_ollivier_pm
+					clr_country_flag = lbe_secondary_leader_fra_emile_ollivier_pm
 				}
 
 				removal_cost = -1

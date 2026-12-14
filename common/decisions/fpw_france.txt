@@ -5629,6 +5629,58 @@ FRA_france_debug_stuff_cat = {
 		fire_only_once = no
 		
 		complete_effect = {
+			set_nationality = {
+					target_country = FPC
+					character = FRA_henri_tolain
+				}
+				set_nationality = {
+					target_country = FPC
+					character = FRA_leon_gambetta
+				}
+				set_nationality = {
+					target_country = FPC
+					character = FRA_ernest_lefevre
+				}
+				set_nationality = {
+					target_country = FPC
+					character = FRA_arthur_ranc
+				}
+				set_nationality = {
+					target_country = FPC
+					character = FRA_victor_hugo
+				}
+				set_nationality = {
+					target_country = FPC
+					character = FRA_alexandre_auguste_ledru_rollin
+				}
+				set_nationality = {
+					target_country = FPC
+					character = FRA_armand_barbes
+				}
+				set_nationality = {
+					target_country = FPC
+					character = FRA_louis_auguste_blanqui
+				}
+				set_nationality = {
+					target_country = FPC
+					character = FRA_emile_eudes
+				}
+				set_nationality = {
+					target_country = FPC
+					character = FRA_raoul_rigault
+				}
+				set_nationality = {
+					target_country = FPC
+					character = FRA_ulysse_parent
+				}
+				set_nationality = {
+					target_country = FPC
+					character = FRA_gustave_flourens
+				}
+				set_nationality = {
+					target_country = FPC
+					character = FRA_armand_barbes
+				}
 			FPC = {
 				annex_country = {
 					target = FRA
@@ -6211,7 +6263,7 @@ FPC_restoring_the_order_cat = {
 
 		available = {
 			has_equipment = {
-			    infantry_equipment > 1500
+				fpw_infantry_equipment > 2000
 			}
 		}
 

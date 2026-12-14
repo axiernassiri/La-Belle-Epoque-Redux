@@ -8,6 +8,7 @@ characters={
 			}
 		}
 		country_leader = {
+			desc = "SOV_alexander_ii_leader_desc"
 			ideology = aboslute_monarchy
 			traits = {
 				fpw_tsar_of_russia
@@ -61,6 +62,7 @@ characters={
 			}
 		}
 		country_leader = {
+			desc = "SOV_nikolai_adlerberg_leader_desc"
 			ideology = aboslute_monarchy
 			traits = {
 				fpw_russian_leader
@@ -78,6 +80,7 @@ characters={
 			}
 		}
 		country_leader = {
+			desc = "SOV_friedrich_von_berg_leader_desc"
 			ideology = aboslute_monarchy
 			traits = {
 				fpw_russian_leader
@@ -467,6 +470,7 @@ characters={
 			}
 		}
 		country_leader = {
+			desc = "SOV_pyotr_lavrov_leader_desc"
 			ideology = communism_subideology
 			traits = {
 				fpw_socialist_writer

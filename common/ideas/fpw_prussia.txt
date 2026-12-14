@@ -544,10 +544,10 @@ ideas = {
 				has_government = neutrality	
             }
 			on_add = {
-                set_country_flag = fpw_secondary_leader_prs_wilhelm_I
+                set_country_flag = lbe_secondary_leader_prs_wilhelm_I
             }
 			on_remove = {
-				clr_country_flag = fpw_secondary_leader_prs_wilhelm_I
+				clr_country_flag = lbe_secondary_leader_prs_wilhelm_I
             }
 
 			removal_cost = -1

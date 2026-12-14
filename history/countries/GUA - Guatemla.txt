@@ -18,6 +18,7 @@ set_convoys = 5
 
 
 
+recruit_character = GUA_vicente_cerna
 set_politics = {
 	ruling_party = neutrality
 	last_election = "1931.2.8"

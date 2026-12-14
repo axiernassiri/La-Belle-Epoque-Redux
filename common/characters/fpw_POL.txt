@@ -8,6 +8,7 @@ characters = {
 			}
 		}
 		country_leader = {
+			desc = "POL_wladyslaw_czartoryski_leader_desc"
 			ideology = nationalism
 			traits = {
 				fpw_exiled_patriot

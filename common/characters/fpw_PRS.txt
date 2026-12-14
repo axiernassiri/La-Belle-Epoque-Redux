@@ -8,6 +8,7 @@ characters={
 			}
 		}
 		country_leader={
+			desc = "PRS_wilhelm_i_leader_desc"
 			ideology=monarchism
 			expire="1956.01.01.01"
 			id=-1
@@ -23,6 +24,7 @@ characters={
 			}
 		}
 		country_leader={
+			desc = "PRS_otto_von_bismarck_leader_desc"
 			ideology=conservative_semi_constitutional_monarchism
 			expire="1956.01.01.01"
 			id=-1
@@ -38,6 +40,7 @@ characters={
 			}
 		}
 		country_leader={
+			desc = "PRS_rudolf_von_bennigsen_leader_desc"
 			ideology=liberal_semi_constitutional_monarchism
 			expire="1956.01.01.01"
 			id=-1
@@ -52,6 +55,7 @@ characters={
 			}
 		}
 		country_leader={
+			desc = "PRS_heinrich_von_treitschke_leader_desc"
 			ideology=nationalism
 			expire="1956.01.01.01"
 			id=-1
@@ -66,6 +70,7 @@ characters={
 			}
 		}
         country_leader={
+        	desc = "PRS_august_bebel_leader_desc"
 			ideology=socialist_semi_constitutional_monarchism
 			expire="1956.01.01.01"
 			id=-1

@@ -9,4 +9,65 @@ on_actions = {
 			}
 		}
 	}
+
+	on_daily_ITA = {
+		effect = {
+			# Italy holds Corsica during limited Corsica war
+			if = {
+				limit = {
+					has_country_flag = ITA_corsica_limited_war
+					NOT = { has_country_flag = ITA_corsica_war_to_the_end }
+					NOT = { has_country_flag = ITA_corsica_peace_offer_pending }
+					has_war_with = FRA
+					controls_state = 1
+				}
+				set_country_flag = ITA_corsica_peace_offer_pending
+				country_event = italy_fpw.52
+			}
+			# France holds Sardinia during limited Corsica war
+			if = {
+				limit = {
+					has_country_flag = ITA_corsica_limited_war
+					NOT = { has_country_flag = ITA_corsica_war_to_the_end }
+					has_war_with = FRA
+					FRA = {
+						controls_state = 114
+						NOT = { has_country_flag = FRA_sardinia_peace_offer_pending }
+					}
+				}
+				FRA = {
+					set_country_flag = FRA_sardinia_peace_offer_pending
+					country_event = italy_fpw.53
+				}
+			}
+			# Italy holds Savoy during limited Savoy war
+			if = {
+				limit = {
+					has_country_flag = ITA_savoy_limited_war
+					NOT = { has_country_flag = ITA_savoy_war_to_the_end }
+					NOT = { has_country_flag = ITA_savoy_peace_offer_pending }
+					has_war_with = FRA
+					controls_state = 735
+				}
+				set_country_flag = ITA_savoy_peace_offer_pending
+				country_event = italy_fpw.55
+			}
+			# France holds Piedmont during limited Savoy war
+			if = {
+				limit = {
+					has_country_flag = ITA_savoy_limited_war
+					NOT = { has_country_flag = ITA_savoy_war_to_the_end }
+					has_war_with = FRA
+					FRA = {
+						controls_state = 158
+						NOT = { has_country_flag = FRA_piedmont_peace_offer_pending }
+					}
+				}
+				FRA = {
+					set_country_flag = FRA_piedmont_peace_offer_pending
+					country_event = italy_fpw.56
+				}
+			}
+		}
+	}
 }

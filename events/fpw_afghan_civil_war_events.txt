@@ -64,12 +64,13 @@ country_event = {
 	id = fpw_afghan.4
 	title = afghan_fpw.4.t
 	desc = afghan_fpw.4.d
+	picture = GFX_lbe_afghan_envoy
 	
 	is_triggered_only = yes
 
 
 	option = {
-		name = "Anything for an anti British nation"
+		name = afghan_fpw.4.a
 		ai_chance = { base = 50}
 		add_timed_idea = {
 			idea = fpw_AFG_supporting_afghanistan
@@ -95,7 +96,7 @@ country_event = {
 
 	}
 	option = {
-		name = "We are not allies"
+		name = afghan_fpw.4.b
 		ai_chance = { base = 50}
 		AFG = {
 			country_event = fpw_afghan.5
@@ -673,7 +674,7 @@ country_event = {
 		name = "We don't need these lands anyway"
 		transfer_state = 659
 		AFG = {
-			country_event = fpw_afghan.37
+			country_event = fpw_afghan.38
 		}
 	}
 }
@@ -754,6 +755,9 @@ country_event = {
 	}
 	option = {
 		name = "no"
+		AFG = {
+			country_event = fpw_afghan.42
+		}
 		ai_chance = { base = 25 }
 	}
 }

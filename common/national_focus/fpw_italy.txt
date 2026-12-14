@@ -17,7 +17,7 @@ focus_tree = {
 
 	default = no
 	reset_on_civilwar = no
-	continuous_focus_position = { x = 2500 y = 1500 }
+	continuous_focus_position = { x = 100 y = 1500 }
 
 	focus = {
 		id = ITA_a_kingdom_to_consolidate
@@ -26,7 +26,7 @@ focus_tree = {
 		bypass = {
 		}
 		icon = GFX_focus_ITA_monarchy
-		x = 14
+		x = 16
 		y = 0
 		cost = 3
 		search_filters = { FOCUS_FILTER_HISTORICAL }
@@ -65,7 +65,6 @@ focus_tree = {
 			reverse_add_opinion_modifier = { target = PRS modifier = medium_increase }
 		}
 	}
-	# --- War path (historical) ---
 	focus = {
 		id = ITA_national_mobilisation
 		relative_position_id = ITA_alliance_with_prussia
@@ -80,7 +79,7 @@ focus_tree = {
 			}
 		}
 		icon = GFX_focus_generic_manpower
-		x = -1
+		x = -2
 		y = 1
 		cost = 5
 		search_filters = { FOCUS_FILTER_HISTORICAL }
@@ -103,11 +102,27 @@ focus_tree = {
 				has_war_with = AUS
 				has_country_flag = ITA_third_war_committed
 				has_country_flag = ITA_won_1866_war
+				has_country_flag = ITA_venetia_secured
 				owns_state = 160
+				PRS = { has_war_with = AUS }
+				AND = {
+					NOT = { owns_state = 160 }
+					NOT = { has_war_with = AUS }
+					NOT = { PRS = { has_war_with = AUS } }
+					NOT = { has_global_flag = austro_prussian_war }
+					OR = {
+						date > 1866.8.23
+						has_global_flag = fpw_prussia_won_apw_alt
+						has_country_flag = ITA_won_1866_war
+					}
+				}
 			}
 		}
 		bypass = {
-			owns_state = 160
+			OR = {
+				owns_state = 160
+				has_country_flag = ITA_venetia_secured
+			}
 		}
 		icon = GFX_focus_attack_austria
 		x = 0
@@ -121,7 +136,7 @@ focus_tree = {
 			add_war_support = 0.05
 			add_political_power = 25
 			army_experience = 15
-			custom_effect_tooltip = ITA_territorial_events_tt
+			ITA_join_austro_prussian_war = yes
 		}
 	}
 	focus = {
@@ -134,7 +149,7 @@ focus_tree = {
 			has_country_flag = ITA_venetia_secured
 		}
 		icon = GFX_focus_generic_advanced_military_studies
-		x = 0
+		x = -1
 		y = 1
 		cost = 5
 		search_filters = { FOCUS_FILTER_HISTORICAL }
@@ -146,6 +161,29 @@ focus_tree = {
 			navy_experience = 25
 			add_stability = -0.03
 			set_country_flag = ITA_learned_1866_lessons
+		}
+	}
+	focus = {
+		id = ITA_coordinate_with_berlin
+		relative_position_id = ITA_third_war_of_independence
+		prerequisite = { focus = ITA_third_war_of_independence }
+		available = {
+		}
+		bypass = {
+		}
+		icon = GFX_focus_befriend_prussia
+		x = 1
+		y = 1
+		cost = 5
+		search_filters = { FOCUS_FILTER_HISTORICAL }
+		ai_will_do = {
+			factor = 70
+		}
+		completion_reward = {
+			add_political_power = 25
+			army_experience = 10
+			add_opinion_modifier = { target = PRS modifier = medium_increase }
+			reverse_add_opinion_modifier = { target = PRS modifier = medium_increase }
 		}
 	}
 
@@ -161,7 +199,7 @@ focus_tree = {
 			owns_state = 160
 		}
 		icon = GFX_focus_befriend_austria
-		x = 1
+		x = 2
 		y = 1
 		cost = 5
 		search_filters = { FOCUS_FILTER_POLITICAL }
@@ -216,7 +254,7 @@ focus_tree = {
 			owns_state = 160
 		}
 		icon = GFX_focus_generic_treaty
-		x = 0
+		x = 1
 		y = 1
 		cost = 5
 		search_filters = { FOCUS_FILTER_POLITICAL }
@@ -230,8 +268,32 @@ focus_tree = {
 			custom_effect_tooltip = ITA_venetia_integration_tt
 		}
 	}
-
-	# --- Convergence ---
+	focus = {
+		id = ITA_appeal_to_london
+		relative_position_id = ITA_court_the_powers
+		prerequisite = { focus = ITA_court_the_powers }
+		available = {
+			NOT = { has_war_with = AUS }
+		}
+		bypass = {
+			owns_state = 160
+		}
+		icon = GFX_goal_generic_improve_relations
+		x = -1
+		y = 1
+		cost = 5
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		ai_will_do = {
+			factor = 25
+		}
+		completion_reward = {
+			add_political_power = 30
+			add_opinion_modifier = { target = ENG modifier = medium_increase }
+			reverse_add_opinion_modifier = { target = ENG modifier = medium_increase }
+			add_to_variable = { ITA_venetian_leverage = 10 }
+			custom_effect_tooltip = ITA_venetian_leverage_gain_tt
+		}
+	}
 	focus = {
 		id = ITA_peace_of_vienna
 		relative_position_id = ITA_alliance_with_prussia
@@ -240,10 +302,15 @@ focus_tree = {
 			OR = {
 				owns_state = 160
 				has_country_flag = ITA_venetia_secured
+				has_country_flag = ITA_won_1866_war
+				has_country_flag = ITA_awaiting_veneto_handover
 			}
 		}
 		bypass = {
-			owns_state = 160
+			OR = {
+				owns_state = 160
+				has_country_flag = ITA_venetia_secured
+			}
 		}
 		icon = GFX_focus_generic_treaty
 		x = 0
@@ -260,33 +327,11 @@ focus_tree = {
 			custom_effect_tooltip = ITA_venetia_integration_tt
 		}
 	}
-	focus = {
-		id = ITA_venetian_plebiscite
-		relative_position_id = ITA_peace_of_vienna
-		prerequisite = { focus = ITA_peace_of_vienna }
-		available = {
-			owns_state = 160
-		}
-		bypass = {
-		}
-		icon = GFX_focus_generic_election
-		x = 0
-		y = 1
-		cost = 5
-		search_filters = { FOCUS_FILTER_HISTORICAL }
-		ai_will_do = {
-			factor = 80
-		}
-		completion_reward = {
-			add_political_power = 40
-			add_stability = 0.03
-			160 = { add_compliance = 10 }
-		}
-	}
+
 	focus = {
 		id = ITA_integrate_new_provinces
-		relative_position_id = ITA_venetian_plebiscite
-		prerequisite = { focus = ITA_venetian_plebiscite }
+		relative_position_id = ITA_peace_of_vienna
+		prerequisite = { focus = ITA_peace_of_vienna }
 		available = {
 			owns_state = 160
 		}
@@ -327,7 +372,7 @@ focus_tree = {
 		bypass = {
 		}
 		icon = GFX_focus_generic_vatican_state
-		x = -1
+		x = -2
 		y = 1
 		cost = 5
 		search_filters = { FOCUS_FILTER_HISTORICAL }
@@ -353,7 +398,7 @@ focus_tree = {
 			owns_state = 2
 		}
 		icon = GFX_focus_generic_diplomatic_treaty
-		x = 1
+		x = 2
 		y = 1
 		cost = 5
 		search_filters = { FOCUS_FILTER_POLITICAL }
@@ -442,7 +487,7 @@ focus_tree = {
 	focus = {
 		id = ITA_franco_prussian_war_opportunity
 		relative_position_id = ITA_integrate_new_provinces
-		prerequisite = { focus = ITA_await_diplomatic_opportunity focus = ITA_roman_diplomatic_patience }
+		prerequisite = { focus = ITA_crisis_of_mentana focus = ITA_roman_diplomatic_patience }
 		available = {
 			OR = {
 				has_global_flag = fpw_franco_prussian_war_flag
@@ -453,7 +498,7 @@ focus_tree = {
 		}
 		icon = GFX_focus_PRS_fight_france
 		x = 0
-		y = 4
+		y = 3
 		cost = 5
 		search_filters = { FOCUS_FILTER_HISTORICAL }
 		ai_will_do = {
@@ -474,7 +519,7 @@ focus_tree = {
 		bypass = {
 			owns_state = 2
 		}
-		icon = GFX_focus_generic_wip
+		icon = GFX_focus_attack_france
 		x = 0
 		y = 1
 		cost = 5
@@ -552,7 +597,7 @@ focus_tree = {
 		}
 		bypass = {
 		}
-		icon = GFX_focus_generic_wip
+		icon = GFX_focus_generic_treaty
 		x = -1
 		y = 1
 		cost = 7
@@ -1213,7 +1258,7 @@ focus_tree = {
 		bypass = {
 		}
 		icon = GFX_goal_generic_trade
-		x = 20
+		x = 39
 		y = 1
 		cost = 5
 		search_filters = { FOCUS_FILTER_INDUSTRY }
@@ -1394,7 +1439,7 @@ focus_tree = {
 		bypass = {
 		}
 		icon = GFX_goal_generic_construct_naval_dockyard
-		x = 2
+		x = -2
 		y = 1
 		cost = 7
 		search_filters = { FOCUS_FILTER_HISTORICAL }
@@ -1451,16 +1496,41 @@ focus_tree = {
 		}
 	}
 	focus = {
+		id = ITA_postal_savings_banks
+		relative_position_id = ITA_national_telegraph_network
+		prerequisite = { focus = ITA_national_telegraph_network }
+		available = {
+		}
+		bypass = {
+		}
+		icon = GFX_focus_generic_self_management
+		x = 0
+		y = 1
+		cost = 5
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		ai_will_do = {
+			factor = 35
+		}
+		completion_reward = {
+			add_political_power = 40
+			add_stability = 0.03
+			162 = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = { type = industrial_complex level = 1 instant_build = yes }
+			}
+		}
+	}
+	focus = {
 		id = ITA_develop_po_valley
 		relative_position_id = ITA_northern_industrial_axis
-		prerequisite = { focus = ITA_northern_industrial_axis }
+		prerequisite = { focus = ITA_expand_railway_network }
 		available = {
 		}
 		bypass = {
 		}
 		icon = GFX_focus_generic_land_reclamation
 		x = -2
-		y = 1
+		y = 0
 		cost = 5
 		search_filters = { FOCUS_FILTER_HISTORICAL }
 		ai_will_do = {
@@ -1503,7 +1573,7 @@ focus_tree = {
 		}
 		bypass = {
 		}
-		icon = GFX_focus_generic_wip
+		icon = GFX_goal_generic_consumer_goods
 		x = 0
 		y = 1
 		cost = 5
@@ -1540,6 +1610,28 @@ focus_tree = {
 			add_building_construction = { type = arms_factory level = 1 instant_build = yes }
 			}
 			add_tech_bonus = { name = ITA_industry2_bonus bonus = 0.5 uses = 1 category = industry }
+		}
+	}
+	focus = {
+		id = ITA_polytechnic_institutes
+		relative_position_id = ITA_metallurgy_and_machinery
+		prerequisite = { focus = ITA_metallurgy_and_machinery }
+		available = {
+		}
+		bypass = {
+		}
+		icon = GFX_focus_research
+		x = 0
+		y = 1
+		cost = 8
+		search_filters = { FOCUS_FILTER_RESEARCH }
+		ai_will_do = {
+			factor = 40
+		}
+		completion_reward = {
+			add_research_slot = 1
+			add_tech_bonus = { name = ITA_polytechnic_bonus bonus = 0.5 uses = 1 category = industry }
+			add_political_power = 25
 		}
 	}
 	focus = {
@@ -1624,7 +1716,7 @@ focus_tree = {
 		bypass = {
 		}
 		icon = GFX_focus_generic_deal_with_debt
-		x = 25
+		x = 33
 		y = 1
 		cost = 5
 		search_filters = { FOCUS_FILTER_POLITICAL }
@@ -1665,7 +1757,7 @@ focus_tree = {
 		}
 		bypass = {
 		}
-		icon = GFX_focus_generic_wip
+		icon = GFX_focus_generic_vatican_state
 		x = 0
 		y = 1
 		cost = 5
@@ -1690,7 +1782,7 @@ focus_tree = {
 		}
 		bypass = {
 		}
-		icon = GFX_focus_generic_wip
+		icon = GFX_focus_generic_treaty
 		x = 0
 		y = 1
 		cost = 5
@@ -1711,7 +1803,7 @@ focus_tree = {
 		}
 		bypass = {
 		}
-		icon = GFX_focus_generic_wip
+		icon = GFX_goal_generic_consumer_goods
 		x = 0
 		y = 1
 		cost = 5
@@ -1733,7 +1825,7 @@ focus_tree = {
 		}
 		bypass = {
 		}
-		icon = GFX_focus_generic_wip
+		icon = GFX_goal_generic_national_unity
 		x = 0
 		y = 1
 		cost = 5
@@ -1814,6 +1906,28 @@ focus_tree = {
 		}
 	}
 	focus = {
+		id = ITA_sound_money
+		relative_position_id = ITA_budgetary_equilibrium
+		prerequisite = { focus = ITA_budgetary_equilibrium }
+		available = {
+		}
+		bypass = {
+		}
+		icon = GFX_focus_generic_treaty
+		x = 0
+		y = 1
+		cost = 7
+		search_filters = { FOCUS_FILTER_HISTORICAL }
+		ai_will_do = {
+			factor = 60
+		}
+		completion_reward = {
+			add_stability = 0.05
+			add_political_power = 50
+			add_tech_bonus = { name = ITA_sound_money_bonus bonus = 0.5 uses = 1 category = industry }
+		}
+	}
+	focus = {
 		id = ITA_industrial_credit_expansion
 		relative_position_id = ITA_path_investment
 		prerequisite = { focus = ITA_path_investment }
@@ -1864,14 +1978,540 @@ focus_tree = {
 		}
 	}
 	focus = {
+		id = ITA_assert_royal_prerogative
+		prerequisite = { focus = ITA_a_kingdom_to_consolidate }
+		mutually_exclusive = { focus = ITA_consolidate_constitutional_monarchy }
+		available = {
+		}
+		bypass = {
+		}
+		icon = GFX_focus_ITA_monarchy
+		x = 22
+		y = 1
+		cost = 5
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		ai_will_do = {
+			factor = 0
+		}
+		completion_reward = {
+			add_political_power = 50
+			add_popularity = { ideology = neutrality popularity = 0.05 }
+			set_country_flag = ITA_chose_absolute_savoy
+			add_ideas = fpw_ITA_royal_restoration
+			activate_mission = ITA_monarchist_consolidation
+			country_event = italy_fpw.67
+		}
+	}
+	focus = {
+		id = ITA_suspend_the_statuto
+		relative_position_id = ITA_assert_royal_prerogative
+		prerequisite = { focus = ITA_assert_royal_prerogative }
+		available = {
+			NOT = { has_country_flag = ITA_absolute_transition_done }
+		}
+		bypass = {
+			has_country_flag = ITA_absolute_transition_done
+		}
+		icon = GFX_focus_generic_monarchy_1
+		x = 0
+		y = 1
+		cost = 7
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		ai_will_do = {
+			factor = 10
+		}
+		completion_reward = {
+			add_stability = -0.05
+			add_popularity = { ideology = neutrality popularity = 0.15 }
+			add_political_power = 50
+		}
+	}
+	focus = {
+		id = ITA_dissolve_the_chamber
+		relative_position_id = ITA_suspend_the_statuto
+		prerequisite = { focus = ITA_suspend_the_statuto }
+		available = {
+			NOT = { has_country_flag = ITA_absolute_transition_done }
+		}
+		bypass = {
+			has_country_flag = ITA_absolute_transition_done
+		}
+		icon = GFX_goal_generic_forceful_treaty
+		x = 0
+		y = 1
+		cost = 5
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		ai_will_do = {
+			factor = 10
+		}
+		completion_reward = {
+			add_political_power = 75
+			add_popularity = { ideology = democratic popularity = -0.08 }
+			add_popularity = { ideology = fascism popularity = -0.08 }
+			add_popularity = { ideology = neutrality popularity = 0.08 }
+			add_stability = -0.03
+			add_war_support = 0.05
+			if = {
+				limit = { has_idea = fpw_ITA_garibaldian_spirit }
+				remove_ideas = fpw_ITA_garibaldian_spirit
+			}
+		}
+	}
+	focus = {
+		id = ITA_royal_prefects
+		relative_position_id = ITA_dissolve_the_chamber
+		prerequisite = { focus = ITA_dissolve_the_chamber }
+		available = {
+		}
+		bypass = {
+		}
+		icon = GFX_focus_generic_improve_the_administration
+		x = -1
+		y = 1
+		cost = 5
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		ai_will_do = {
+			factor = 10
+		}
+		completion_reward = {
+			add_ideas = fpw_ITA_royal_prefects
+			if = {
+				limit = { has_idea = fpw_ITA_autonomist_state }
+				remove_ideas = fpw_ITA_autonomist_state
+			}
+			add_political_power = 25
+			add_popularity = { ideology = neutrality popularity = 0.05 }
+		}
+	}
+	focus = {
+		id = ITA_army_sworn_to_the_crown
+		relative_position_id = ITA_dissolve_the_chamber
+		prerequisite = { focus = ITA_dissolve_the_chamber }
+		available = {
+		}
+		bypass = {
+		}
+		icon = GFX_focus_generic_manpower
+		x = 1
+		y = 1
+		cost = 5
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		ai_will_do = {
+			factor = 10
+		}
+		completion_reward = {
+			army_experience = 25
+			add_manpower = 15000
+			add_ideas = fpw_ITA_crown_army
+			add_popularity = { ideology = neutrality popularity = 0.05 }
+		}
+	}
+	focus = {
+		id = ITA_concordat_of_the_crown
+		relative_position_id = ITA_royal_prefects
+		prerequisite = { focus = ITA_royal_prefects }
+		prerequisite = { focus = ITA_army_sworn_to_the_crown }
+		mutually_exclusive = { focus = ITA_crown_above_the_altar }
+		available = {
+		}
+		bypass = {
+		}
+		icon = GFX_focus_generic_vatican_state
+		x = 0
+		y = 1
+		cost = 5
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		ai_will_do = {
+			factor = 5
+		}
+		completion_reward = {
+			add_ideas = fpw_ITA_throne_and_altar
+			add_stability = 0.05
+			if = {
+				limit = { country_exists = PAP }
+				add_opinion_modifier = { target = PAP modifier = medium_increase }
+				reverse_add_opinion_modifier = { target = PAP modifier = medium_increase }
+			}
+		}
+	}
+	focus = {
+		id = ITA_crown_above_the_altar
+		relative_position_id = ITA_army_sworn_to_the_crown
+		prerequisite = { focus = ITA_royal_prefects }
+		prerequisite = { focus = ITA_army_sworn_to_the_crown }
+		mutually_exclusive = { focus = ITA_concordat_of_the_crown }
+		available = {
+		}
+		bypass = {
+		}
+		icon = GFX_focus_generic_strike_at_democracy1
+		x = 0
+		y = 1
+		cost = 5
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		ai_will_do = {
+			factor = 5
+		}
+		completion_reward = {
+			add_ideas = fpw_ITA_secular_absolutism
+			add_political_power = 50
+			add_stability = -0.02
+			if = {
+				limit = { country_exists = PAP }
+				add_opinion_modifier = { target = PAP modifier = medium_decrease }
+				reverse_add_opinion_modifier = { target = PAP modifier = medium_decrease }
+			}
+		}
+	}
+	focus = {
+		id = ITA_absolute_kingdom_of_italy
+		relative_position_id = ITA_concordat_of_the_crown
+		prerequisite = { focus = ITA_concordat_of_the_crown focus = ITA_crown_above_the_altar }
+		available = {
+			has_country_flag = ITA_absolute_transition_done
+			has_government = neutrality
+		}
+		bypass = {
+		}
+		icon = GFX_focus_ITA_monarchy
+		x = 1
+		y = 1
+		cost = 8
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		ai_will_do = {
+			factor = 10
+		}
+		completion_reward = {
+			add_political_power = 100
+			add_popularity = { ideology = neutrality popularity = 0.1 }
+			add_war_support = 0.05
+			add_stability = 0.03
+		}
+	}
+	focus = {
+		id = ITA_unredeemed_frontier
+		relative_position_id = ITA_absolute_kingdom_of_italy
+		prerequisite = { focus = ITA_absolute_kingdom_of_italy }
+		available = {
+		}
+		bypass = {
+		}
+		icon = GFX_focus_attack_austria
+		x = -1
+		y = 1
+		cost = 5
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		ai_will_do = {
+			factor = 5
+		}
+		completion_reward = {
+			add_war_support = 0.05
+			if = {
+				limit = { NOT = { owns_state = 39 } }
+				add_state_claim = 39
+			}
+			if = {
+				limit = { NOT = { owns_state = 850 } }
+				add_state_claim = 850
+			}
+			if = {
+				limit = { NOT = { owns_state = 736 } }
+				add_state_claim = 736
+			}
+			if = {
+				limit = { NOT = { owns_state = 852 } }
+				add_state_claim = 852
+			}
+		}
+	}
+	focus = {
+		id = ITA_court_the_old_courts
+		relative_position_id = ITA_absolute_kingdom_of_italy
+		prerequisite = { focus = ITA_absolute_kingdom_of_italy }
+		available = {
+		}
+		bypass = {
+		}
+		icon = GFX_goal_generic_improve_relations
+		x = 1
+		y = 1
+		cost = 5
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		ai_will_do = {
+			factor = 5
+		}
+		completion_reward = {
+			add_political_power = 40
+			if = {
+				limit = { country_exists = AUS }
+				add_opinion_modifier = { target = AUS modifier = medium_increase }
+				reverse_add_opinion_modifier = { target = AUS modifier = medium_increase }
+			}
+			if = {
+				limit = { country_exists = PRS }
+				add_opinion_modifier = { target = PRS modifier = medium_increase }
+				reverse_add_opinion_modifier = { target = PRS modifier = medium_increase }
+			}
+		}
+	}
+
+	# --- Expansion / Irredenta ---
+	focus = {
+		id = ITA_irredentist_ambitions
+		relative_position_id = ITA_completion_of_national_unity
+		available = {
+			OR = {
+				has_completed_focus = ITA_unredeemed_frontier
+				has_completed_focus = ITA_completion_of_national_unity
+			}
+		}
+		available = {
+		}
+		bypass = {
+		}
+		icon = GFX_focus_ITA_italian_irredentism
+		x = 9
+		y = -2
+		cost = 5
+		search_filters = { FOCUS_FILTER_ANNEXATION }
+		ai_will_do = {
+			factor = 10
+		}
+		completion_reward = {
+			add_war_support = 0.08
+			add_political_power = 50
+			set_country_flag = ITA_irredentist_path
+			country_event = italy_fpw.50
+		}
+	}
+	focus = {
+		id = ITA_seize_corsica
+		relative_position_id = ITA_irredentist_ambitions
+		prerequisite = { focus = ITA_irredentist_ambitions }
+		available = {
+			country_exists = FRA
+			NOT = { owns_state = 1 }
+		}
+		bypass = {
+			owns_state = 1
+		}
+		will_lead_to_war_with = FRA
+		icon = GFX_focus_generic_mediterranean_sea_focus
+		x = -2
+		y = 1
+		cost = 8
+		search_filters = { FOCUS_FILTER_ANNEXATION }
+		ai_will_do = {
+			factor = 5
+		}
+		completion_reward = {
+			add_state_claim = 1
+			set_country_flag = ITA_corsica_limited_war
+			clr_country_flag = ITA_corsica_war_to_the_end
+			clr_country_flag = ITA_corsica_peace_offer_pending
+			FRA = { clr_country_flag = FRA_sardinia_peace_offer_pending }
+			create_wargoal = {
+				type = take_state_focus
+				target = FRA
+				generator = { 1 }
+				expire = 0
+			}
+			country_event = italy_fpw.51
+			custom_effect_tooltip = ITA_corsica_limited_war_tt
+		}
+	}
+	focus = {
+		id = ITA_reclaim_savoy
+		relative_position_id = ITA_seize_corsica
+		prerequisite = { focus = ITA_seize_corsica }
+		available = {
+			country_exists = FRA
+			NOT = { owns_state = 735 }
+		}
+		bypass = {
+			owns_state = 735
+		}
+		will_lead_to_war_with = FRA
+		icon = GFX_focus_attack_france
+		x = 0
+		y = 1
+		cost = 8
+		search_filters = { FOCUS_FILTER_ANNEXATION }
+		ai_will_do = {
+			factor = 5
+		}
+		completion_reward = {
+			add_state_claim = 735
+			set_country_flag = ITA_savoy_limited_war
+			clr_country_flag = ITA_savoy_war_to_the_end
+			clr_country_flag = ITA_savoy_peace_offer_pending
+			FRA = { clr_country_flag = FRA_piedmont_peace_offer_pending }
+			create_wargoal = {
+				type = take_state_focus
+				target = FRA
+				generator = { 735 }
+				expire = 0
+			}
+			country_event = italy_fpw.54
+			custom_effect_tooltip = ITA_savoy_limited_war_tt
+		}
+	}
+	focus = {
+		id = ITA_trentino_and_south_tyrol
+		relative_position_id = ITA_irredentist_ambitions
+		prerequisite = { focus = ITA_irredentist_ambitions }
+		available = {
+			country_exists = AUS
+			OR = {
+				NOT = { owns_state = 850 }
+				NOT = { owns_state = 39 }
+			}
+		}
+		bypass = {
+			AND = {
+				owns_state = 850
+				owns_state = 39
+			}
+		}
+		will_lead_to_war_with = AUS
+		icon = GFX_focus_attack_austria
+		x = 2
+		y = 1
+		cost = 8
+		search_filters = { FOCUS_FILTER_ANNEXATION }
+		ai_will_do = {
+			factor = 8
+		}
+		completion_reward = {
+			add_state_claim = 850
+			add_state_claim = 39
+			create_wargoal = {
+				type = take_state_focus
+				target = AUS
+				generator = { 850 39 }
+				expire = 0
+			}
+			country_event = italy_fpw.57
+		}
+	}
+	focus = {
+		id = ITA_tyrol_and_vorarlberg
+		relative_position_id = ITA_trentino_and_south_tyrol
+		prerequisite = { focus = ITA_trentino_and_south_tyrol }
+		available = {
+			country_exists = AUS
+			OR = {
+				NOT = { owns_state = 153 }
+				NOT = { owns_state = 848 }
+			}
+		}
+		bypass = {
+			AND = {
+				owns_state = 153
+				owns_state = 848
+			}
+		}
+		will_lead_to_war_with = AUS
+		icon = GFX_focus_generic_mountain_fortification
+		x = 0
+		y = 1
+		cost = 8
+		search_filters = { FOCUS_FILTER_ANNEXATION }
+		ai_will_do = {
+			factor = 5
+		}
+		completion_reward = {
+			add_state_claim = 153
+			add_state_claim = 848
+			create_wargoal = {
+				type = take_state_focus
+				target = AUS
+				generator = { 153 848 }
+				expire = 0
+			}
+			country_event = italy_fpw.58
+		}
+	}
+	focus = {
+		id = ITA_annex_switzerland
+		relative_position_id = ITA_tyrol_and_vorarlberg
+		prerequisite = { focus = ITA_tyrol_and_vorarlberg }
+		available = {
+			country_exists = SWI
+		}
+		bypass = {
+			NOT = { country_exists = SWI }
+		}
+		will_lead_to_war_with = SWI
+		icon = GFX_focus_attack_switzerland
+		x = 0
+		y = 1
+		cost = 10
+		search_filters = { FOCUS_FILTER_ANNEXATION }
+		ai_will_do = {
+			factor = 3
+		}
+		completion_reward = {
+			create_wargoal = {
+				type = annex_everything
+				target = SWI
+				expire = 0
+			}
+			country_event = italy_fpw.59
+		}
+	}
+	focus = {
+		id = ITA_adriatic_ambition
+		relative_position_id = ITA_annex_switzerland
+		prerequisite = { focus = ITA_reclaim_savoy }
+		prerequisite = { focus = ITA_annex_switzerland }
+		available = {
+			country_exists = AUS
+		}
+		bypass = {
+			AND = {
+				owns_state = 736
+				owns_state = 852
+				owns_state = 982
+				owns_state = 103
+				owns_state = 163
+			}
+		}
+		will_lead_to_war_with = AUS
+		icon = GFX_focus_generic_adriatic_sea_focus
+		x = -2
+		y = 1
+		cost = 10
+		search_filters = { FOCUS_FILTER_ANNEXATION }
+		ai_will_do = {
+			factor = 5
+		}
+		completion_reward = {
+			add_state_claim = 736
+			add_state_claim = 852
+			add_state_claim = 982
+			add_state_claim = 103
+			add_state_claim = 163
+			create_wargoal = {
+				type = take_state_focus
+				target = AUS
+				generator = { 736 852 982 103 163 }
+				expire = 0
+			}
+			country_event = italy_fpw.60
+			custom_effect_tooltip = ITA_adriatic_normal_war_tt
+		}
+	}
+	focus = {
 		id = ITA_consolidate_constitutional_monarchy
 		prerequisite = { focus = ITA_a_kingdom_to_consolidate }
+		mutually_exclusive = { focus = ITA_assert_royal_prerogative }
 		available = {
 		}
 		bypass = {
 		}
 		icon = GFX_focus_generic_monarchy_1
-		x = 33
+		x = 26
 		y = 1
 		cost = 5
 		search_filters = { FOCUS_FILTER_POLITICAL }
@@ -1934,7 +2574,7 @@ focus_tree = {
 		}
 		bypass = {
 		}
-		icon = GFX_focus_generic_wip
+		icon = GFX_focus_INS_eventual_autonomy
 		x = 1
 		y = 2
 		cost = 5
@@ -2020,12 +2660,13 @@ focus_tree = {
 		icon = GFX_focus_generic_education
 		x = 0
 		y = 1
-		cost = 7
-		search_filters = { FOCUS_FILTER_HISTORICAL }
+		cost = 8
+		search_filters = { FOCUS_FILTER_RESEARCH }
 		ai_will_do = {
 			factor = 40
 		}
 		completion_reward = {
+			add_research_slot = 1
 			add_tech_bonus = { name = ITA_school_bonus bonus = 0.5 uses = 2 category = industry }
 			add_political_power = 40
 			add_stability = 0.03
@@ -2088,7 +2729,7 @@ focus_tree = {
 		}
 		bypass = {
 		}
-		icon = GFX_focus_generic_wip
+		icon = GFX_goal_generic_national_unity
 		x = 0
 		y = 1
 		cost = 5
@@ -2113,7 +2754,7 @@ focus_tree = {
 		}
 		bypass = {
 		}
-		icon = GFX_focus_generic_wip
+		icon = GFX_focus_generic_deal_with_debt
 		x = 0
 		y = 1
 		cost = 5
@@ -2137,7 +2778,7 @@ focus_tree = {
 		}
 		bypass = {
 		}
-		icon = GFX_focus_generic_wip
+		icon = GFX_goal_generic_forceful_treaty
 		x = 0
 		y = 1
 		cost = 5
@@ -2160,7 +2801,7 @@ focus_tree = {
 		}
 		bypass = {
 		}
-		icon = GFX_focus_generic_wip
+		icon = GFX_focus_ITA_democratic_leadership
 		x = 0
 		y = 1
 		cost = 7

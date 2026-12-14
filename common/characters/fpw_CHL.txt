@@ -8,6 +8,7 @@ characters = {
 			}
 		}
 		country_leader={
+			desc = "CHL_jose_joaquin_perez_leader_desc"
 			ideology =liberalism
 			expire = "1956.01.01" 
 			id = -1 

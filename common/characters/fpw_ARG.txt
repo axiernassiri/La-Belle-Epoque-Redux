@@ -8,6 +8,7 @@ characters = {
 			}
 		}
 		country_leader={
+			desc = "ARG_bartolome_mitre_leader_desc"
 			ideology =autocratic_republic
 			expire = "1956.01.01" 
 			id = -1 

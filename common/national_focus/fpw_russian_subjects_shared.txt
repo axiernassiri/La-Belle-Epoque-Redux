@@ -303,7 +303,7 @@ shared_focus = {
 				}
 				set_nationality = SOV
 			}
-			clr_country_flag = fpw_secondary_leader_fin_alexander_II
+			clr_country_flag = lbe_secondary_leader_fin_alexander_II
 			remove_ideas = fpw_alexander_ii
 			remove_ideas = SOV_russian_investments
 			SOV = {

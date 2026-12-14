@@ -42,6 +42,12 @@ scripted_gui = {
 					}
 					clr_global_flag = fpw_aaw
 				}
+				if = {
+					limit = {
+						has_global_flag = fpw_rcw
+					}
+					clr_global_flag = fpw_rcw
+				}
 			}
 		}
 
@@ -60,6 +66,9 @@ scripted_gui = {
 			}
 			Super_Event_Image_AAW_visible = {
 				has_global_flag = fpw_aaw
+			}
+			Super_Event_Image_RCW_visible = {
+				has_global_flag = fpw_rcw
 			}
 
 		}

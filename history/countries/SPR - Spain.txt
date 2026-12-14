@@ -6,7 +6,7 @@ set_cosmetic_tag = SPR_kingdom
 recruit_character = SPR_leopoldo_o_donnell
 
 recruit_character = SPR_juan_prim
-recruit_character = SPR_juan_iii # in exile tho
+#recruit_character = SPR_juan_iii # in exile tho
 recruit_character = SPR_ramon_maria_narvaez
 
 
@@ -17,6 +17,33 @@ recruit_character = SPR_leopold
 recruit_character = SPR_napoleon_iv
 recruit_character = SPR_victoria_mary_louisa
 recruit_character = SPR_prov_gov
+
+recruit_character = SPR_francisco_navarro_villoslada
+recruit_character = SPR_carlos_vii
+recruit_character = SPR_alfonso_carlos
+recruit_character = SPR_rafael_tristany
+recruit_character = SPR_pascual_cucala
+recruit_character = SPR_francisco_savalls
+recruit_character = SPR_juan_castells
+recruit_character = SPR_cura_santa_cruz
+recruit_character = SPR_antonio_dorregaray
+recruit_character = SPR_torcuato_mendiry
+recruit_character = SPR_nicolas_ollo
+recruit_character = SPR_joaquin_elio
+recruit_character = SPR_antonio_lizarraga
+recruit_character = SPR_juan_nepomuceno_de_orbe
+recruit_character = SPR_castor_de_andechaga
+recruit_character = SPR_juan_de_dios_polo_y_munoz_de_velasco
+recruit_character = SPR_pedro_balanzategui
+recruit_character = SPR_ramon_cabrera
+recruit_character = SPR_jose_estartus
+recruit_character = SPR_gerardo_martinez_de_velasco
+recruit_character = SPR_pascual_gamundi
+recruit_character = SPR_fulgencio_de_carasa
+recruit_character = SPR_francisco_cavero
+recruit_character = SPR_jose_perula
+recruit_character = SPR_federico_anrich_santamaria
+recruit_character = SPR_teodoro_rada
 
 
 set_popularities = {

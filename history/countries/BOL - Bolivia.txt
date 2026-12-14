@@ -16,6 +16,7 @@ set_country_flag = monroe_doctrine
 
 
 
+recruit_character = BOL_mariano_melgarejo
 set_politics = {
 	ruling_party = neutrality
 	last_election = "1934.11.11"

@@ -8,6 +8,7 @@ characters={
 			}
 		}
 		country_leader={
+			desc = "SPR_isabella_ii_leader_desc"
 			ideology=liberal_semi_constitutional_monarchism
 			expire="1956.01.01.01"
 			id=-1
@@ -21,6 +22,7 @@ characters={
 			}
 		}
 		country_leader={
+			desc = "SPR_leopoldo_o_donnell_leader_desc"
 			ideology=liberal_semi_constitutional_monarchism
 			expire="1956.01.01.01"
 			id=-1
@@ -34,6 +36,7 @@ characters={
 			}
 		}
 		country_leader={
+			desc = "SPR_juan_prim_leader_desc"
 			ideology=progressivism
 			expire="1956.01.01.01"
 			id=-1
@@ -47,50 +50,13 @@ characters={
 			}
 		}
 		country_leader={
+			desc = "SPR_ramon_maria_narvaez_leader_desc"
 			ideology=conservative_semi_constitutional_monarchism
 			expire="1956.01.01.01"
 			id=-1
 		}
 	}
-	SPR_francisco_navarro_villoslada={ # CARLIST SECRETARY 1869-1871
-		name="Francisco Navarro Villoslada"
-		portraits={
-			civilian={
-				large="gfx/leaders/SPR/leopoldo.png"
-			}
-		}
-		country_leader={
-			ideology=interim_government
-			expire="1956.01.01.01"
-			id=-1
-		}
-	}
-	SPR_juan_iii={ # CARLIST KING JUAN III/Juan Carlos María Isidro de Borbón y Braganza 1861-1868
-		name="Juan III"
-		portraits={
-			civilian={
-				large="gfx/leaders/SPR/juan_iii.png"
-			}
-		}
-		country_leader={
-			ideology=aboslute_monarchy
-			expire="1956.01.01.01"
-			id=-1
-		}
-	}
-	SPR_carlos_vii={ # CARLIST KING carlos vii/Carlos de Borbón y Austria-Este 1868-1909
-		name="Carlos VII"
-		portraits={
-			civilian={
-				large="gfx/leaders/SPR/leopoldo.png"
-			}
-		}
-		country_leader={
-			ideology=aboslute_monarchy
-			expire="1956.01.01.01"
-			id=-1
-		}
-	}
+	
 
 	SPR_amadeo_i={
 		name="Amadeo I"
@@ -100,6 +66,7 @@ characters={
 			}
 		}
 		country_leader={
+			desc = "SPR_amadeo_i_leader_desc"
 			ideology=monarchism
 			expire="1956.01.01.01"
 			id=-1
@@ -115,6 +82,7 @@ characters={
 			}
 		}
 		country_leader={
+			desc = "SPR_leopold_leader_desc"
 			ideology=monarchism
 			expire="1956.01.01.01"
 			id=-1
@@ -130,6 +98,7 @@ characters={
 			}
 		}
 		country_leader={
+			desc = "SPR_napoleon_iv_leader_desc"
 			ideology=monarchism
 			expire="1956.01.01.01"
 			id=-1
@@ -145,6 +114,7 @@ characters={
 			}
 		}
 		country_leader={
+			desc = "SPR_victoria_mary_louisa_leader_desc"
 			ideology=monarchism
 			expire="1956.01.01.01"
 			id=-1
@@ -160,11 +130,698 @@ characters={
 			}
 		}
 		country_leader={
+			desc = "SPR_prov_gov_leader_desc"
 			ideology=conservatism
 			expire="1956.01.01.01"
 			id=-1
 		}
 	}
 
+
+
+
+
+
+
+	# CARLISTS
+	SPR_francisco_navarro_villoslada={ # CARLIST SECRETARY 1869-1871
+		name="Francisco Navarro Villoslada"
+		portraits={
+			civilian={
+				large="gfx/leaders/SPR/leopoldo.png"
+			}
+		}
+		country_leader={
+			desc = "SPR_francisco_navarro_villoslada_leader_desc"
+			ideology=interim_government
+			expire="1956.01.01.01"
+			id=-1
+		}
+	}
+	SPR_juan_iii={ # CARLIST KING JUAN III/Juan Carlos María Isidro de Borbón y Braganza 1861-1868
+		name="Juan III"
+		portraits={
+			civilian={
+				large="gfx/leaders/SPR/juan_iii.png"
+			}
+		}
+		#country_leader={
+		#	desc = "SPR_juan_iii_leader_desc"
+		#	ideology=aboslute_monarchy
+		#	expire="1956.01.01.01"
+		#	id=-1
+		#}
+	}
+	SPR_carlos_vii={ # CARLIST KING carlos vii/Carlos de Borbón y Austria-Este 1868-1909
+		name="Carlos VII"
+		portraits={
+			civilian={
+				large="gfx/leaders/SPR/spr_carlos_vii.png"
+			}
+		}
+		country_leader={
+			desc = "SPR_carlos_vii_leader_desc"
+			ideology=aboslute_monarchy
+			expire="1956.01.01.01"
+			id=-1
+		}
+		field_marshal = {
+   			traits = {  }
+    		skill = 1
+    		attack_skill = 1
+   			defense_skill = 1
+    		planning_skill = 1
+    		logistics_skill = 1
+			visible = {
+				OR = {
+					has_country_flag = spr_is_carlist_flag
+					FRA = {
+						has_completed_focus = FRA_call_in_the_carlist_exiles
+					}
+				}
+			}
+		}
+	}
+	SPR_alfonso_carlos={
+		name="Alfonso Carlos I"
+		portraits={
+			army={
+				large="gfx/leaders/SPR/spr_alfonso_carlos.png"
+			}
+		}
+		corps_commander = {
+			skill = 1
+			attack_skill = 1
+			defense_skill = 1
+			planning_skill = 1
+			logistics_skill = 1
+			visible = {
+				OR = {
+					has_country_flag = spr_is_carlist_flag
+					FRA = {
+						has_completed_focus = FRA_call_in_the_carlist_exiles
+					}
+				}
+			}
+		}
+	}
+	SPR_rafael_tristany ={ # 
+		name="Rafael Tristany"
+		portraits={
+			civilian={
+				large="gfx/leaders/SPR/spr_rafael_tristany.png"
+			}
+		}
+		corps_commander = {
+    		skill = 1
+    		attack_skill = 1
+    		defense_skill = 1
+    		planning_skill = 1
+    		logistics_skill = 1
+			visible = {
+				OR = {
+					has_country_flag = spr_is_carlist_flag
+					FRA = {
+						has_completed_focus = FRA_call_in_the_carlist_exiles
+					}
+				}
+			}
+			traits = {
+				
+			}
+		}
+	}
+	SPR_pascual_cucala ={ # 
+		name="Pascual Cucala"
+		portraits={
+			civilian={
+				large="gfx/leaders/SPR/spr_pascual_cucala.png"
+			}
+		}
+		corps_commander = {
+    		skill = 1
+    		attack_skill = 1
+    		defense_skill = 1
+    		planning_skill = 1
+    		logistics_skill = 1
+			visible = {
+				OR = {
+					has_country_flag = spr_is_carlist_flag
+					FRA = {
+						has_completed_focus = FRA_call_in_the_carlist_exiles
+					}
+				}
+			}
+			traits = {
+				
+			}
+		}
+	}
+	SPR_francisco_savalls ={ # 
+		name="Francisco Savalls"
+		portraits={
+			civilian={
+				large="gfx/leaders/SPR/spr_francisco_savalls.png"
+			}
+		}
+		corps_commander = {
+    		skill = 1
+    		attack_skill = 1
+    		defense_skill = 1
+    		planning_skill = 1
+    		logistics_skill = 1
+			visible = {
+				OR = {
+					has_country_flag = spr_is_carlist_flag
+					FRA = {
+						has_completed_focus = FRA_call_in_the_carlist_exiles
+					}
+				}
+			}
+			traits = {
+				
+			}
+		}
+	}
+	SPR_juan_castells ={ # 
+		name="Juan Castells"
+		portraits={
+			civilian={
+				large="gfx/leaders/SPR/spr_juan_castells.png"
+			}
+		}
+		corps_commander = {
+    		skill = 1
+    		attack_skill = 1
+    		defense_skill = 1
+    		planning_skill = 1
+    		logistics_skill = 1
+			visible = {
+				OR = {
+					has_country_flag = spr_is_carlist_flag
+					FRA = {
+						has_completed_focus = FRA_call_in_the_carlist_exiles
+					}
+				}
+			}
+			traits = {
+				
+			}
+		}
+	}
+	SPR_cura_santa_cruz ={ # 
+		name="Manuel Ignacio Santa Cruz Loidi"
+		portraits={
+			civilian={
+				large="gfx/leaders/SPR/spr_cura_santa_cruz.png"
+			}
+		}
+		corps_commander = {
+    		skill = 1
+    		attack_skill = 1
+    		defense_skill = 1
+    		planning_skill = 1
+    		logistics_skill = 1
+			visible = {
+				OR = {
+					has_country_flag = spr_is_carlist_flag
+					FRA = {
+						has_completed_focus = FRA_call_in_the_carlist_exiles
+					}
+				}
+			}
+			traits = {
+				
+			}
+		}
+	}
+	SPR_antonio_dorregaray ={ # 
+		name="Antonio Dorregaray"
+		portraits={
+			civilian={
+				large="gfx/leaders/SPR/spr_antonio_dorregaray.png"
+			}
+		}
+		corps_commander = {
+    		skill = 1
+    		attack_skill = 1
+    		defense_skill = 1
+    		planning_skill = 1
+    		logistics_skill = 1
+			visible = {
+				OR = {
+					has_country_flag = spr_is_carlist_flag
+					FRA = {
+						has_completed_focus = FRA_call_in_the_carlist_exiles
+					}
+				}
+			}
+			traits = {
+				
+			}
+		}
+	}
+	SPR_torcuato_mendiry ={ # 
+		name="Torcuato Mendiry"
+		portraits={
+			civilian={
+				large="gfx/leaders/SPR/spr_torcuato_mendiry.png"
+			}
+		}
+		corps_commander = {
+    		skill = 1
+    		attack_skill = 1
+    		defense_skill = 1
+    		planning_skill = 1
+    		logistics_skill = 1
+			visible = {
+				OR = {
+					has_country_flag = spr_is_carlist_flag
+					FRA = {
+						has_completed_focus = FRA_call_in_the_carlist_exiles
+					}
+				}
+			}
+			traits = {
+				
+			}
+		}
+	}
+	SPR_nicolas_ollo ={ # 
+		name="Nicolás Ollo"
+		portraits={
+			civilian={
+				large="gfx/leaders/SPR/spr_nicolas_ollo.png"
+			}
+		}
+		corps_commander = {
+    		skill = 1
+    		attack_skill = 1
+    		defense_skill = 1
+    		planning_skill = 1
+    		logistics_skill = 1
+			visible = {
+				OR = {
+					has_country_flag = spr_is_carlist_flag
+					FRA = {
+						has_completed_focus = FRA_call_in_the_carlist_exiles
+					}
+				}
+			}
+			traits = {
+				
+			}
+		}
+	}
+	SPR_joaquin_elio ={ # 
+		name="Joaquín Elío"
+		portraits={
+			civilian={
+				large="gfx/leaders/SPR/spr_joaquin_elio.png"
+			}
+		}
+		corps_commander = {
+    		skill = 1
+    		attack_skill = 1
+    		defense_skill = 1
+    		planning_skill = 1
+    		logistics_skill = 1
+			visible = {
+				OR = {
+					has_country_flag = spr_is_carlist_flag
+					FRA = {
+						has_completed_focus = FRA_call_in_the_carlist_exiles
+					}
+				}
+			}
+			traits = {
+				
+			}
+		}
+	}
+	SPR_antonio_lizarraga ={ # 
+		name="Antonio Lizárraga"
+		portraits={
+			civilian={
+				large="gfx/leaders/SPR/spr_antonio_lizarraga.png"
+			}
+		}
+		corps_commander = {
+    		skill = 1
+    		attack_skill = 1
+    		defense_skill = 1
+    		planning_skill = 1
+    		logistics_skill = 1
+			visible = {
+				OR = {
+					has_country_flag = spr_is_carlist_flag
+					FRA = {
+						has_completed_focus = FRA_call_in_the_carlist_exiles
+					}
+				}
+			}
+			traits = {
+				
+			}
+		}
+	}
+	SPR_juan_nepomuceno_de_orbe ={ # 
+		name="Juan Nepomuceno de Orbe"
+		portraits={
+			civilian={
+				large="gfx/leaders/SPR/spr_juan_nepomuceno_de_orbe.png"
+			}
+		}
+		corps_commander = {
+    		skill = 1
+    		attack_skill = 1
+    		defense_skill = 1
+    		planning_skill = 1
+    		logistics_skill = 1
+			visible = {
+				OR = {
+					has_country_flag = spr_is_carlist_flag
+					FRA = {
+						has_completed_focus = FRA_call_in_the_carlist_exiles
+					}
+				}
+			}
+			traits = {
+				
+			}
+		}
+	}
+	SPR_castor_de_andechaga ={ # 
+		name="Cástor de Andéchaga"
+		portraits={
+			civilian={
+				large="gfx/leaders/SPR/spr_castor_de_andechaga.png"
+			}
+		}
+		corps_commander = {
+    		skill = 1
+    		attack_skill = 1
+    		defense_skill = 1
+    		planning_skill = 1
+    		logistics_skill = 1
+			visible = {
+				OR = {
+					has_country_flag = spr_is_carlist_flag
+					FRA = {
+						has_completed_focus = FRA_call_in_the_carlist_exiles
+					}
+				}
+			}
+			traits = {
+				
+			}
+		}
+	}
+	SPR_juan_de_dios_polo_y_munoz_de_velasco ={ # 
+		name="Juan de Dios Polo y Muñoz de Velasco"
+		portraits={
+			civilian={
+				large="gfx/leaders/SPR/spr_juan_de_dios_polo_y_munoz_de_velasco.png"
+			}
+		}
+		corps_commander = {
+    		skill = 1
+    		attack_skill = 1
+    		defense_skill = 1
+    		planning_skill = 1
+    		logistics_skill = 1
+			visible = {
+				OR = {
+					has_country_flag = spr_is_carlist_flag
+					FRA = {
+						has_completed_focus = FRA_call_in_the_carlist_exiles
+					}
+				}
+			}
+			traits = {
+				
+			}
+		}
+	}
+	SPR_pedro_balanzategui ={ # 
+		name="Pedro Balanzátegui"
+		portraits={
+			civilian={
+				large="gfx/leaders/SPR/spr_pedro_balanzategui.png"
+			}
+		}
+		corps_commander = {
+    		skill = 1
+    		attack_skill = 1
+    		defense_skill = 1
+    		planning_skill = 1
+    		logistics_skill = 1
+			visible = {
+				OR = {
+					has_country_flag = spr_is_carlist_flag
+					FRA = {
+						has_completed_focus = FRA_call_in_the_carlist_exiles
+					}
+				}
+			}
+			traits = {
+				
+			}
+		}
+	}
+	SPR_ramon_cabrera ={ # 
+		name="Ramón Cabrera"
+		portraits={
+			civilian={
+				large="gfx/leaders/SPR/spr_ramon_cabrera.png"
+			}
+		}
+		corps_commander = {
+    		skill = 1
+    		attack_skill = 1
+    		defense_skill = 1
+    		planning_skill = 1
+    		logistics_skill = 1
+			visible = {
+				OR = {
+					has_country_flag = spr_is_carlist_flag
+					FRA = {
+						has_completed_focus = FRA_call_in_the_carlist_exiles
+					}
+				}
+			}
+			traits = {
+				
+			}
+		}
+	}
+	SPR_jose_estartus ={ # 
+		name="José Estartús"
+		portraits={
+			civilian={
+				large="gfx/leaders/SPR/spr_jose_estartus.png"
+			}
+		}
+		corps_commander = {
+    		skill = 1
+    		attack_skill = 1
+    		defense_skill = 1
+    		planning_skill = 1
+    		logistics_skill = 1
+			visible = {
+				OR = {
+					has_country_flag = spr_is_carlist_flag
+					FRA = {
+						has_completed_focus = FRA_call_in_the_carlist_exiles
+					}
+				}
+			}
+			traits = {
+				
+			}
+		}
+	}
+	SPR_gerardo_martinez_de_velasco ={ # 
+		name="Gerardo Martínez de Velasco"
+		portraits={
+			civilian={
+				large="gfx/leaders/SPR/spr_gerardo_martinez_de_velasco.png"
+			}
+		}
+		corps_commander = {
+    		skill = 1
+    		attack_skill = 1
+    		defense_skill = 1
+    		planning_skill = 1
+    		logistics_skill = 1
+			visible = {
+				OR = {
+					has_country_flag = spr_is_carlist_flag
+					FRA = {
+						has_completed_focus = FRA_call_in_the_carlist_exiles
+					}
+				}
+			}
+			traits = {
+				
+			}
+		}
+	}
+	SPR_pascual_gamundi ={ # 
+		name="Pascual Gamundi"
+		portraits={
+			civilian={
+				large="gfx/leaders/SPR/spr_pascual_gamundi.png"
+			}
+		}
+		corps_commander = {
+    		skill = 1
+    		attack_skill = 1
+    		defense_skill = 1
+    		planning_skill = 1
+    		logistics_skill = 1
+			visible = {
+				OR = {
+					has_country_flag = spr_is_carlist_flag
+					FRA = {
+						has_completed_focus = FRA_call_in_the_carlist_exiles
+					}
+				}
+			}
+			traits = {
+				
+			}
+		}
+	}
+	SPR_fulgencio_de_carasa ={ # 
+		name="Fulgencio de Carasa"
+		portraits={
+			civilian={
+				large="gfx/leaders/SPR/spr_fulgencio_de_carasa.png"
+			}
+		}
+		corps_commander = {
+    		skill = 1
+    		attack_skill = 1
+    		defense_skill = 1
+    		planning_skill = 1
+    		logistics_skill = 1
+			visible = {
+				OR = {
+					has_country_flag = spr_is_carlist_flag
+					FRA = {
+						has_completed_focus = FRA_call_in_the_carlist_exiles
+					}
+				}
+			}
+			traits = {
+				
+			}
+		}
+	}
+	SPR_francisco_cavero ={ # 
+		name="Francisco Cavero"
+		portraits={
+			civilian={
+				large="gfx/leaders/SPR/spr_francisco_cavero.png"
+			}
+		}
+		corps_commander = {
+    		skill = 1
+    		attack_skill = 1
+    		defense_skill = 1
+    		planning_skill = 1
+    		logistics_skill = 1
+			visible = {
+				OR = {
+					has_country_flag = spr_is_carlist_flag
+					FRA = {
+						has_completed_focus = FRA_call_in_the_carlist_exiles
+					}
+				}
+			}
+			traits = {
+				
+			}
+		}
+	}
+	SPR_jose_perula ={ # 
+		name="José Pérula"
+		portraits={
+			civilian={
+				large="gfx/leaders/SPR/spr_jose_perula.png"
+			}
+		}
+		corps_commander = {
+    		skill = 1
+    		attack_skill = 1
+    		defense_skill = 1
+    		planning_skill = 1
+    		logistics_skill = 1
+			visible = {
+				OR = {
+					has_country_flag = spr_is_carlist_flag
+					FRA = {
+						has_completed_focus = FRA_call_in_the_carlist_exiles
+					}
+				}
+			}
+			traits = {
+				
+			}
+		}
+	}
+	SPR_federico_anrich_santamaria ={ # 
+		name="Federico Anrich Santamaría"
+		portraits={
+			civilian={
+				large="gfx/leaders/SPR/spr_federico_anrich_santamaria.png"
+			}
+		}
+		corps_commander = {
+    		skill = 1
+    		attack_skill = 1
+    		defense_skill = 1
+    		planning_skill = 1
+    		logistics_skill = 1
+			visible = {
+				OR = {
+					has_country_flag = spr_is_carlist_flag
+					FRA = {
+						has_completed_focus = FRA_call_in_the_carlist_exiles
+					}
+				}
+			}
+			traits = {
+				
+			}
+		}
+	}
+	SPR_teodoro_rada ={ # 
+		name="Teodoro Rada"
+		portraits={
+			civilian={
+				large="gfx/leaders/SPR/spr_teodoro_rada.png"
+			}
+		}
+		corps_commander = {
+    		skill = 1
+    		attack_skill = 1
+    		defense_skill = 1
+    		planning_skill = 1
+    		logistics_skill = 1
+			visible = {
+				OR = {
+					has_country_flag = spr_is_carlist_flag
+					FRA = {
+						has_completed_focus = FRA_call_in_the_carlist_exiles
+					}
+				}
+			}
+			traits = {
+				
+			}
+		}
+	}
 
 }

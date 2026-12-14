@@ -325,7 +325,7 @@ defined_text = {
 	}
 	text = {
 		trigger = { has_country_leader = { ruling_only = yes character = ITA_vittorio_emanuele_ii } }
-		localization_key = "GFX_portrait_ITA_vittorio_emanuele_III"
+		localization_key = "GFX_portrait_ITA_vittorio_emanuele_II"
 	}
 	text = {
 		trigger = { has_country_leader = { ruling_only = yes character = ITA_giuseppe_mazzini } }

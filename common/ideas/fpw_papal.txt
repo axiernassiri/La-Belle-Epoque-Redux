@@ -159,7 +159,7 @@ ideas = {
 				stability_factor = 0.05
 				consumer_goods_factor = -0.15
 				political_power_gain = -0.1
-				conscription = +0.015
+				conscription = 0.01
 			}
 		}
 		PAP_catholic_traditions_2 = {
@@ -178,7 +178,7 @@ ideas = {
 				stability_factor = 0.1
 				consumer_goods_factor = -0.2
 				political_power_gain = -0.15
-				conscription = +0.015
+				conscription = 0.01
 			}
 		}
 		PAP_catholic_hegemon = {
@@ -202,7 +202,7 @@ ideas = {
 				stability_factor = 0.1
 				consumer_goods_factor = -0.2
 				political_power_gain = -0.15
-				conscription = +0.015
+				conscription = 0.01
 			}
 		}
 		PAP_papal_zouaves = {
