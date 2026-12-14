@@ -103,4 +103,20 @@ spriteTypes = {
 		name = "GFX_AUS_control_italy"
 		texturefile = "gfx/interface/goals/AUS/AUS_control_italy.png"
 	}
+	spriteType = {
+		name = "GFX_AUS_reform_the_army"
+		texturefile = "gfx/interface/goals/AUS/AUS_army_reforms.png"
+	}
+	spriteType = {
+		name = "GFX_AUS_rebuild_the_economy"
+		texturefile = "gfx/interface/goals/AUS/AUS_rebuild_the_economy.png"
+	}
+	spriteType = {
+		name = "GFX_AUS_unified_military"
+		texturefile = "gfx/interface/goals/AUS/AUS_unified_army.png"
+	}
+	spriteType = {
+		name = "GFX_AUS_restructured_army"
+		texturefile = "gfx/interface/goals/AUS/AUS_restructured_army.png"
+	}
 }

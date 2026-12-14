@@ -1083,6 +1083,7 @@ focus_tree = {
 				long_name = FPC_ait_long
 				name = FPC_ait
 			}
+			promote_character = FRA_henri_tolain
 			
 			
 		}
@@ -1484,6 +1485,7 @@ focus_tree = {
 				long_name = FPC_comite_de_salut_public_long
 				name = FPC_comite_de_salut_public
 			}
+			promote_character = FRA_louis_charles_delescluze
 			
 		}
 	}
@@ -1896,6 +1898,7 @@ focus_tree = {
 				long_name = FPC_comite_de_salut_public_long
 				name = FPC_comite_de_salut_public
 			}
+			promote_character = FRA_louis_auguste_blanqui
 			
 		}
 	}
@@ -2371,6 +2374,7 @@ focus_tree = {
 
 		search_filters = {}
 		completion_reward = {
+			promote_character = FRA_victor_hugo
 			
 		}
 	}
@@ -2579,6 +2583,7 @@ focus_tree = {
 
 		search_filters = {}
 		completion_reward = {
+			promote_character = FPC_louis_blanc
 			
 		}
 	}

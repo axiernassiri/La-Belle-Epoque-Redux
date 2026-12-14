@@ -188,6 +188,9 @@ ideologies = {
 			progressivism = {
 				can_be_randomly_selected = no
 			}
+			jacobinism = {
+				can_be_randomly_selected = no
+			}
 
 			socialist_constitutional_monarchism = { #more of a filler until a proper ideology is set up in the monarchy
 				can_be_randomly_selected = no
@@ -288,6 +291,9 @@ ideologies = {
 			sat_satsuma = {
 				can_be_randomly_selected = no
 				color = { 191 0 46 }
+			}
+			revanchism = {
+				can_be_randomly_selected = no
 			}
 
 			interim_government = {

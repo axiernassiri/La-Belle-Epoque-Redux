@@ -233,3 +233,9 @@
  russia_fpw.1000.a: "Let's send our demands"
  
  
+ russia_news_fpw.60.t:0 "Russia Torn in Two"
+ russia_news_fpw.60.d:0 "Grave news reaches us from the Russian Empire. The revolutionary movement has risen in open arms, and at Kiev its leaders have proclaimed a Russian Socialist Federation under [SOV.GetLeader]. Tsar Alexander II holds St. Petersburg and the north with the loyal regiments of the Guard, and has sworn to crush the rising. Every power with interests in Eastern Europe now watches as the Empire divides against itself."
+ russia_news_fpw.60.a:0 "Grave news indeed."
+ russia_news_fpw.61.t:0 "A Union of the Slavs"
+ russia_news_fpw.61.d:0 "Word comes from Russia that the socialist government of [SOV.GetLeader] has proclaimed a Union of Slavic Socialist Republics, claiming every land where a Slavic tongue is spoken, from Bohemia and Poland to Serbia and Bulgaria, along with the peoples of the Caucasus. The Slavs living under Austrian and Ottoman rule have been called upon to rise and join the new union. In Vienna and Constantinople the proclamation is regarded as little short of a declaration of war."
+ russia_news_fpw.61.a:0 "A dangerous proclamation."

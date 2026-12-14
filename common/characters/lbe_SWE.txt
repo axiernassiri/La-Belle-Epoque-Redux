@@ -7,18 +7,21 @@ characters = {
 			}
 		}
 		country_leader={
+			desc = "SWE_karl_xv_leader_desc"
 			ideology=conservative_constitutional_monarchism
 			expire="1956.1.1.1"
 			id=-1
             traits = { lber_kron_kalle }
 		}
         country_leader={
+			desc = "SWE_karl_xv_leader_desc"
 			ideology=liberal_constitutional_monarchism
 			expire="1956.1.1.1"
 			id=-1
             traits = { lber_kron_kalle }
 		}
         country_leader={
+			desc = "SWE_karl_xv_leader_desc"
 			ideology=monarchism
 			expire="1956.1.1.1"
 			id=-1

@@ -1,0 +1,11 @@
+# General Staff report window for unit leader events (interface/eventwindow.gui, EventWindow_leader).
+# Same paper as the letter window: the middle reuses GFX_lbe_letter_mid from lbe_letter.gfx.
+spriteTypes = {
+	spriteType = { name = "GFX_lbe_leader_top" texturefile = "gfx/interface/lbe_leader/lbe_leader_top.dds" alwaystransparent = yes }
+	spriteType = { name = "GFX_lbe_leader_bottom" texturefile = "gfx/interface/lbe_leader/lbe_leader_bottom.dds" alwaystransparent = yes }
+	# cabinet-card mount drawn over the leader portrait (transparent window for the 133x179 portrait at 18,13)
+	spriteType = { name = "GFX_lbe_leader_card" texturefile = "gfx/interface/lbe_leader/lbe_leader_card.dds" alwaystransparent = yes }
+	# operative (spy) event window, EventWindow_Operative: bureau letterhead and footer; portrait mount shared with the leader window
+	spriteType = { name = "GFX_lbe_operative_top" texturefile = "gfx/interface/lbe_leader/lbe_operative_top.dds" alwaystransparent = yes }
+	spriteType = { name = "GFX_lbe_operative_bottom" texturefile = "gfx/interface/lbe_leader/lbe_operative_bottom.dds" alwaystransparent = yes }
+}

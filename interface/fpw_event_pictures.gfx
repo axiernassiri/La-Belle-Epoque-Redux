@@ -66,4 +66,29 @@ spriteTypes = {
 		name = "GFX_news_fpw_ems_dispatch"
 		texturefile = "gfx/news_pictures/ems_dispatch.dds"
 	}
+	# Vereshchagin, "An Afghan" (1869-70, Tretyakov Gallery), public domain
+	spriteType = {
+		name = "GFX_lbe_afghan_envoy"
+		texturefile = "gfx/event_pictures/lbe_afghan_envoy.dds"
+	}
+	# Repin, "Demonstration on October 17, 1905" (1907/1911), cropped clear of its 1905 banner, public domain
+	spriteType = {
+		name = "GFX_news_lbe_russian_civil_war"
+		texturefile = "gfx/news_pictures/lbe_russian_civil_war.dds"
+	}
+	# Mucha, "Apotheosis of the Slavs" (1926), public domain
+	spriteType = {
+		name = "GFX_news_lbe_slavic_union"
+		texturefile = "gfx/news_pictures/lbe_slavic_union.dds"
+	}
+	# Repin, "Barge Haulers on the Volga" (1870-73), public domain
+	spriteType = {
+		name = "GFX_lbe_russia_barge_haulers"
+		texturefile = "gfx/event_pictures/lbe_russia_barge_haulers.dds"
+	}
+	# Vereshchagin, "Shipka-Sheinovo. Skobelev at Shipka" (1878), public domain
+	spriteType = {
+		name = "GFX_lbe_russia_shipka"
+		texturefile = "gfx/event_pictures/lbe_russia_shipka.dds"
+	}
 }

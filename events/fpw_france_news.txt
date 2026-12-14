@@ -674,3 +674,66 @@ news_event = {
 		}
 	}
 }
+# Assassination of henri v
+news_event = {
+	id = lbe_france_news.19
+	title = lbe_france_news.19.title
+	desc = lbe_france_news.19.desc
+	picture = GFX_news_event_generic_sign_treaty3
+	
+	major = yes
+	
+	fire_only_once = yes
+	is_triggered_only = yes
+	
+	option = { # dear god
+		name = lbe_france_news.19.a
+		trigger = {
+			NOT = {
+				tag = FRA
+			}
+		}
+	}
+	option = { # lets fucking go
+		name = lbe_france_news.19.b
+		trigger = {
+			tag = FRA
+		}
+	}
+}
+# Charles XI takes power in france
+news_event = {
+	id = lbe_france_news.20
+	title = lbe_france_news.20.title
+	desc = lbe_france_news.20.desc
+	picture = GFX_news_event_generic_sign_treaty3
+	
+	major = yes
+	
+	fire_only_once = yes
+	is_triggered_only = yes
+	
+	option = { # dear god
+		name = lbe_france_news.20.a
+		trigger = {
+			NOT = {
+				tag = FRA
+			}
+			NOT = {
+				tag = SPR
+			}
+		}
+	}
+	option = { # lets fucking go
+		name = lbe_france_news.20.b
+		trigger = {
+			tag = FRA
+		}
+	}
+	option = { # oh shit...
+		name = lbe_france_news.20.c
+		trigger = {
+			tag = SPR
+		}
+	}
+}
