@@ -16,13 +16,13 @@ state={
 			}
 		}
 		victory_points = {
-			1086 1 
+			1086 15
 		}
 		victory_points = {
-			4206 1 
+			4206 15
 		}
 		victory_points = {
-			1065 1 
+			1065 5
 		}
 		add_core_of = SYR
 	}

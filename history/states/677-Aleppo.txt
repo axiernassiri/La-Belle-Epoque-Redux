@@ -6,7 +6,7 @@ state={
 	history={
 		owner = TUR
 		victory_points = {
-			12473 3 
+			12473 15
 		}
 		victory_points = {
 			1056 1 

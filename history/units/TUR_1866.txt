@@ -1,6 +1,7 @@
 division_template = {
   name = "Militia-Division"
-  is_locked = no
+  is_locked = yes
+  force_allow_recruit = yes
 
   regiments = {
     irregular_infantry = { x = 0 y = 0 }
@@ -11,7 +12,7 @@ division_template = {
 }
 division_template = {
   name = "Infantry-Division"
-  is_locked = no
+  is_locked = yes
 
   regiments = {
     infantry = { x = 0 y = 0 }
