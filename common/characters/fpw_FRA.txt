@@ -51,6 +51,11 @@ characters={
 			available = {
 				is_country_leader = no
 				has_government = communism
+				hidden_trigger = {
+					NOT = {
+						has_country_flag = fra_disable_all_french_flag
+					}
+				}
 			}
 			traits = { GER_pragmatic_trade_unionist }      # Unspecified cost defaults to 150.
 		}
@@ -77,6 +82,11 @@ characters={
 			available = {
 				is_country_leader = no
 				has_government = democratic
+				hidden_trigger = {
+					NOT = {
+						has_country_flag = fra_disable_all_french_flag
+					}
+				}
 			}
 			traits = { lber_democrat_charismatic_orator }      # Unspecified cost defaults to 150.
 		}
@@ -105,6 +115,11 @@ characters={
 				OR = {	
 					has_government = democratic
 					has_government = neutrality
+				}
+				hidden_trigger = {
+					NOT = {
+						has_country_flag = fra_disable_all_french_flag
+					}
 				}
 			}
 			traits = { ARG_conservative_traditionalist }      # Unspecified cost defaults to 150.
@@ -140,6 +155,11 @@ characters={
 				has_government = fascism
 				has_government = neutrality
 				}
+				hidden_trigger = {
+					NOT = {
+						has_country_flag = fra_disable_all_french_flag
+					}
+				}
 			}
 			traits = { lber_reactionary_figurehead }      # Unspecified cost defaults to 150.
 		}
@@ -171,6 +191,11 @@ characters={
 				has_government = democratic
 				has_government = neutrality
 				}
+				hidden_trigger = {
+					NOT = {
+						has_country_flag = fra_disable_all_french_flag
+					}
+				}
 			}
 			traits = { lber_red_prince }      # Unspecified cost defaults to 150.
 		}
@@ -196,6 +221,11 @@ characters={
 			ledger = civilian
 			available = {
 				is_country_leader = no
+				hidden_trigger = {
+					NOT = {
+						has_country_flag = fra_disable_all_french_flag
+					}
+				}
 				
 			}
 			traits = {  }      # Unspecified cost defaults to 150.
@@ -230,6 +260,11 @@ characters={
 			ledger = civilian
 			available = {
 				has_government = fascism
+				hidden_trigger = {
+					NOT = {
+						has_country_flag = fra_disable_all_french_flag
+					}
+				}
 			}
 			traits = { captain_of_industry staunch_monarchist }      # Unspecified cost defaults to 150.
 		}
@@ -249,6 +284,11 @@ characters={
 			ledger = civilian
 			available = {
 				has_government = fascism
+				hidden_trigger = {
+					NOT = {
+						has_country_flag = fra_disable_all_french_flag
+					}
+				}
 				NOT = {
 					has_completed_focus = FRA_emile_olivier_emile_government
 				}
@@ -270,6 +310,11 @@ characters={
 			idea_token = fra_fould_token
 			ledger = civilian
 			available = {
+				hidden_trigger = {
+					NOT = {
+						has_country_flag = fra_disable_all_french_flag
+					}
+				}
 				OR = {
 					has_government = fascism
 				has_government = neutrality
@@ -292,6 +337,11 @@ characters={
 			idea_token = fra_alphonse_delangle_token
 			ledger = civilian
 			available = {
+				hidden_trigger = {
+					NOT = {
+						has_country_flag = fra_disable_all_french_flag
+					}
+				}
 				OR = {
 					has_government = fascism
 				has_government = neutrality
@@ -314,6 +364,11 @@ characters={
 			idea_token = fra_de_moustier_token
 			ledger = civilian
 			available = {
+				hidden_trigger = {
+					NOT = {
+						has_country_flag = fra_disable_all_french_flag
+					}
+				}
 				OR = {
 					has_government = fascism
 				has_government = neutrality
@@ -336,6 +391,11 @@ characters={
 			idea_token = fra_magne_token
 			ledger = civilian
 			available = {
+				hidden_trigger = {
+					NOT = {
+						has_country_flag = fra_disable_all_french_flag
+					}
+				}
 				OR = {
 					has_government = fascism
 				has_government = neutrality
@@ -358,6 +418,11 @@ characters={
 			idea_token = fra_philibert_vaillant_token
 			ledger = civilian
 			available = {
+				hidden_trigger = {
+					NOT = {
+						has_country_flag = fra_disable_all_french_flag
+					}
+				}
 				OR = {
 					has_government = fascism
 				has_government = neutrality
@@ -386,6 +451,11 @@ characters={
 			idea_token = fra_auguste_blanqui_token
 			ledger = civilian
 			available = {
+				hidden_trigger = {
+					NOT = {
+						has_country_flag = fra_disable_all_french_flag
+					}
+				}
 				has_government = communism
 				is_country_leader = no
 			}
@@ -406,6 +476,11 @@ characters={
 			idea_token = fra_eudes_token
 			ledger = civilian
 			available = {
+				hidden_trigger = {
+					NOT = {
+						has_country_flag = fra_disable_all_french_flag
+					}
+				}
 				has_government = communism
 			}
 			traits = { IRQ_militant_politician }      # Unspecified cost defaults to 150.
@@ -425,6 +500,11 @@ characters={
 			idea_token = fra_rigault_token
 			ledger = civilian
 			available = {
+				hidden_trigger = {
+					NOT = {
+						has_country_flag = fra_disable_all_french_flag
+					}
+				}
 				has_government = communism
 			}
 			traits = { prince_of_terror }      # Unspecified cost defaults to 150.
@@ -444,6 +524,11 @@ characters={
 			idea_token = fra_pereire_token
 			ledger = civilian
 			available = {
+				hidden_trigger = {
+					NOT = {
+						has_country_flag = fra_disable_all_french_flag
+					}
+				}
 				has_government = fascism
 			}
 			traits = { financial_expert }      # Unspecified cost defaults to 150.
@@ -463,6 +548,11 @@ characters={
 			idea_token = fra_schneider_token
 			ledger = civilian
 			available = {
+				hidden_trigger = {
+					NOT = {
+						has_country_flag = fra_disable_all_french_flag
+					}
+				}
 				has_government = fascism
 			}
 			traits = { industry_magnate }      # Unspecified cost defaults to 150.
@@ -483,6 +573,11 @@ characters={
 			ledger = civilian
 			can_be_fired = no
 			available = {
+				hidden_trigger = {
+					NOT = {
+						has_country_flag = fra_disable_all_french_flag
+					}
+				}
 				has_government = fascism
 			}
 			traits = { lber_public_works_enthusiast }      # Unspecified cost defaults to 150.
@@ -502,6 +597,11 @@ characters={
 			idea_token = fra_parent_token
 			ledger = civilian
 			available = {
+				hidden_trigger = {
+					NOT = {
+						has_country_flag = fra_disable_all_french_flag
+					}
+				}
 				has_government = communism
 			}
 			traits = { social_reformer }      # Unspecified cost defaults to 150.
@@ -521,6 +621,11 @@ characters={
 			idea_token = fra_lefevre_token
 			ledger = civilian
 			available = {
+				hidden_trigger = {
+					NOT = {
+						has_country_flag = fra_disable_all_french_flag
+					}
+				}
 				has_government = democratic
 			}
 			traits = { SWI_pragmatic_democrat }      # Unspecified cost defaults to 150.
@@ -540,6 +645,11 @@ characters={
 			idea_token = fra_ranc_token
 			ledger = civilian
 			available = {
+				hidden_trigger = {
+					NOT = {
+						has_country_flag = fra_disable_all_french_flag
+					}
+				}
 				has_government = democratic
 			}
 			traits = { pragmatic_socialist }      # Unspecified cost defaults to 150.
@@ -559,6 +669,11 @@ characters={
 			idea_token = fra_flourens_token
 			ledger = civilian
 			available = {
+				hidden_trigger = {
+					NOT = {
+						has_country_flag = fra_disable_all_french_flag
+					}
+				}
 				has_government = communism
 			}
 			traits = { red_army_organizer }      # Unspecified cost defaults to 150.
@@ -578,6 +693,11 @@ characters={
 			idea_token = fra_de_persigny_token
 			ledger = civilian
 			available = {
+				hidden_trigger = {
+					NOT = {
+						has_country_flag = fra_disable_all_french_flag
+					}
+				}
 				has_government = fascism
 			}
 			traits = { staunch_loyalist }      # Unspecified cost defaults to 150.
@@ -603,6 +723,11 @@ characters={
 			idea_token = fra_hugo_token
 			ledger = civilian
 			available = {
+				hidden_trigger = {
+					NOT = {
+						has_country_flag = fra_disable_all_french_flag
+					}
+				}
 				has_government = democratic
 			}
 			traits = { compassionate_gentleman anti_imperialist_thinker }      # Unspecified cost defaults to 150.
@@ -622,6 +747,11 @@ characters={
 			idea_token = fra_ledru_rollin_token
 			ledger = civilian
 			available = {
+				hidden_trigger = {
+					NOT = {
+						has_country_flag = fra_disable_all_french_flag
+					}
+				}
 				has_government = democratic
 			}
 			traits = { democratic_crusader }      # Unspecified cost defaults to 150.
@@ -641,6 +771,11 @@ characters={
 			idea_token = fra_barbes_token
 			ledger = civilian
 			available = {
+				hidden_trigger = {
+					NOT = {
+						has_country_flag = fra_disable_all_french_flag
+					}
+				}
 				has_government = communism
 			}
 			traits = { born_agitator }      # Unspecified cost defaults to 150.
@@ -660,6 +795,11 @@ characters={
 			idea_token = fra_kolb_bernard_token
 			ledger = civilian
 			available = {
+				hidden_trigger = {
+					NOT = {
+						has_country_flag = fra_disable_all_french_flag
+					}
+				}
 				OR = {
 					has_government = fascism
 					has_government = neutrality
@@ -682,6 +822,11 @@ characters={
 			idea_token = fra_chasseloup_laubat_token
 			ledger = civilian
 			available = {
+				hidden_trigger = {
+					NOT = {
+						has_country_flag = fra_disable_all_french_flag
+					}
+				}
 				has_government = fascism
 			}
 			traits = { colonial_lawyer }      # Unspecified cost defaults to 150.
@@ -701,6 +846,11 @@ characters={
 			idea_token = fra_vauchez_token
 			ledger = civilian
 			available = {
+				hidden_trigger = {
+					NOT = {
+						has_country_flag = fra_disable_all_french_flag
+					}
+				}
 				OR = {
 					has_government = democratic
 					has_government = fascism
@@ -738,6 +888,14 @@ characters={
 			idea_token = fra_certain_de_canrobert_token
 			ledger = army
 			traits = { grand_battle_plan_expert }      # Unspecified cost defaults to 150.
+			available = {
+				
+				hidden_trigger = {
+					NOT = {
+						has_country_flag = fra_disable_all_french_flag
+					}
+				}
+			}
 		}
 		field_marshal = {
    			traits = { infantry_officer infantry_leader old_guard war_hero }
@@ -746,6 +904,14 @@ characters={
    			defense_skill = 3
     		planning_skill = 3
     		logistics_skill = 3
+			visible = {
+				
+				hidden_trigger = {
+					NOT = {
+						has_country_flag = fra_disable_all_french_flag
+					}
+				}
+			}
 		}
 
 	}
@@ -764,6 +930,11 @@ characters={
 			available = {
 				has_completed_focus = FRA_adolphe_niels_reform
 				has_country_flag = niel_is_war_minister
+				hidden_trigger = {
+					NOT = {
+						has_country_flag = fra_disable_all_french_flag
+					}
+				}
 			}      # Unspecified cost defaults to 150.
 		}
 		field_marshal = {
@@ -773,6 +944,13 @@ characters={
    			defense_skill = 3
     		planning_skill = 3
     		logistics_skill = 3
+			visible = {
+				hidden_trigger = {
+					NOT = {
+						has_country_flag = fra_disable_all_french_flag
+					}
+				}
+			}
 		}
 
 	}
@@ -790,6 +968,13 @@ characters={
    			defense_skill = 3
     		planning_skill = 1
     		logistics_skill = 2
+			visible = {
+				hidden_trigger = {
+					NOT = {
+						has_country_flag = fra_disable_all_french_flag
+					}
+				}
+			}
 		}
 
 	}
@@ -807,6 +992,13 @@ characters={
    			defense_skill = 2
     		planning_skill = 2
     		logistics_skill = 2
+			visible = {
+				hidden_trigger = {
+					NOT = {
+						has_country_flag = fra_disable_all_french_flag
+					}
+				}
+			}
 		}
 
 	}
@@ -824,6 +1016,13 @@ characters={
    			defense_skill = 2
     		planning_skill = 2
     		logistics_skill = 2
+			visible = {
+				hidden_trigger = {
+					NOT = {
+						has_country_flag = fra_disable_all_french_flag
+					}
+				}
+			}
 		}
 
 	}
@@ -839,6 +1038,13 @@ characters={
 			idea_token = fra_d_angely_token
 			ledger = army
 			traits = { army_cavalry_2 }      # Unspecified cost defaults to 150.
+			available = {
+				hidden_trigger = {
+					NOT = {
+						has_country_flag = fra_disable_all_french_flag
+					}
+				}
+			}
 		}
 		field_marshal = {
    			traits = { cavalry_officer cavalry_leader old_guard }
@@ -847,6 +1053,13 @@ characters={
    			defense_skill = 2
     		planning_skill = 2
     		logistics_skill = 2
+			visible = {
+				hidden_trigger = {
+					NOT = {
+						has_country_flag = fra_disable_all_french_flag
+					}
+				}
+			}
 		}
 
 	}
@@ -864,6 +1077,13 @@ characters={
    			defense_skill = 2
     		planning_skill = 1
     		logistics_skill = 2
+			visible = {
+				hidden_trigger = {
+					NOT = {
+						has_country_flag = fra_disable_all_french_flag
+					}
+				}
+			}
 		}
 
 	}
@@ -886,6 +1106,13 @@ characters={
     		defense_skill = 1
     		planning_skill = 2
     		logistics_skill = 2
+			visible = {
+				hidden_trigger = {
+					NOT = {
+						has_country_flag = fra_disable_all_french_flag
+					}
+				}
+			}
 			traits = {
 				cavalry_officer cavalry_leader irregulars_officer irregular_infantry trickster
 			}
@@ -905,6 +1132,13 @@ characters={
     		defense_skill = 2
     		planning_skill = 2
     		logistics_skill = 1
+			visible = {
+				hidden_trigger = {
+					NOT = {
+						has_country_flag = fra_disable_all_french_flag
+					}
+				}
+			}
 			traits = {
 				infantry_officer infantry_leader
 			}
@@ -924,6 +1158,13 @@ characters={
     		defense_skill = 2
     		planning_skill = 1
     		logistics_skill = 2
+			visible = {
+				hidden_trigger = {
+					NOT = {
+						has_country_flag = fra_disable_all_french_flag
+					}
+				}
+			}
 			traits = {
 				infantry_officer infantry_leader inflexible_strategist
 			}
@@ -943,6 +1184,13 @@ characters={
     		defense_skill = 2
     		planning_skill = 1
     		logistics_skill = 1
+			visible = {
+				hidden_trigger = {
+					NOT = {
+						has_country_flag = fra_disable_all_french_flag
+					}
+				}
+			}
 			traits = {
 				trait_reckless
 			}
@@ -962,6 +1210,13 @@ characters={
     		defense_skill = 2
     		planning_skill = 2
     		logistics_skill = 1
+			visible = {
+				hidden_trigger = {
+					NOT = {
+						has_country_flag = fra_disable_all_french_flag
+					}
+				}
+			}
 			traits = {
 				infantry_officer infantry_leader cavalry_officer cavalry_leader aggressive_assaulter
 			}
@@ -981,6 +1236,13 @@ characters={
     		defense_skill = 2
     		planning_skill = 2
     		logistics_skill = 2
+			visible = {
+				hidden_trigger = {
+					NOT = {
+						has_country_flag = fra_disable_all_french_flag
+					}
+				}
+			}
 			traits = {
 				infantry_officer infantry_leader
 			}
@@ -999,6 +1261,13 @@ characters={
 			idea_token = fra_frossard_token
 			ledger = army
 			traits = { army_artillery_1 }      # Unspecified cost defaults to 150.
+			available = {
+				hidden_trigger = {
+					NOT = {
+						has_country_flag = fra_disable_all_french_flag
+					}
+				}
+			}
 		}
 		corps_commander = {
     		skill = 3
@@ -1006,6 +1275,13 @@ characters={
     		defense_skill = 4
     		planning_skill = 3
     		logistics_skill = 2
+			visible = {
+				hidden_trigger = {
+					NOT = {
+						has_country_flag = fra_disable_all_french_flag
+					}
+				}
+			}
 			traits = {
 				engineer_officer fortress_buster
 			}
@@ -1025,6 +1301,13 @@ characters={
     		defense_skill = 2
     		planning_skill = 1
     		logistics_skill = 1
+			visible = {
+				hidden_trigger = {
+					NOT = {
+						has_country_flag = fra_disable_all_french_flag
+					}
+				}
+			}
 			traits = {
 				bearer_of_artillery
 				organizer
@@ -1045,6 +1328,13 @@ characters={
     		defense_skill = 3
     		planning_skill = 2
     		logistics_skill = 3
+			visible = {
+				hidden_trigger = {
+					NOT = {
+						has_country_flag = fra_disable_all_french_flag
+					}
+				}
+			}
 			traits = {
 				infantry_officer infantry_leader defensive_doctrine
 			}
@@ -1064,6 +1354,13 @@ characters={
     		defense_skill = 1
     		planning_skill = 1
     		logistics_skill = 2
+			visible = {
+				hidden_trigger = {
+					NOT = {
+						has_country_flag = fra_disable_all_french_flag
+					}
+				}
+			}
 			traits = {
 				trait_cautious 
 			}
@@ -1083,6 +1380,13 @@ characters={
     		defense_skill = 2
     		planning_skill = 2
     		logistics_skill = 2
+			visible = {
+				hidden_trigger = {
+					NOT = {
+						has_country_flag = fra_disable_all_french_flag
+					}
+				}
+			}
 			traits = {
 				infantry_officer infantry_leader
 			}
@@ -1101,6 +1405,13 @@ characters={
 			idea_token = fra_farre_token
 			ledger = army
 			traits = { army_entrenchment_2 }      # Unspecified cost defaults to 150.
+			available = {
+				hidden_trigger = {
+					NOT = {
+						has_country_flag = fra_disable_all_french_flag
+					}
+				}
+			}
 		}
 		corps_commander = {
     		skill = 2
@@ -1108,6 +1419,13 @@ characters={
     		defense_skill = 3
     		planning_skill = 2
     		logistics_skill = 2
+			visible = {
+				hidden_trigger = {
+					NOT = {
+						has_country_flag = fra_disable_all_french_flag
+					}
+				}
+			}
 			traits = {
 				engineer_officer organizer
 			}
@@ -1127,6 +1445,13 @@ characters={
     		defense_skill = 4
     		planning_skill = 3
     		logistics_skill = 3
+			visible = {
+				hidden_trigger = {
+					NOT = {
+						has_country_flag = fra_disable_all_french_flag
+					}
+				}
+			}
 			traits = {
 				infantry_officer infantry_leader winter_specialist adaptable militias_officer
 			}
@@ -1146,6 +1471,13 @@ characters={
     		defense_skill = 2
     		planning_skill = 2
     		logistics_skill = 2
+			visible = {
+				hidden_trigger = {
+					NOT = {
+						has_country_flag = fra_disable_all_french_flag
+					}
+				}
+			}
 			traits = {
 				infantry_officer infantry_leader aggressive_assaulter
 			}
@@ -1165,6 +1497,13 @@ characters={
     		defense_skill = 2
     		planning_skill = 2
     		logistics_skill = 2
+			visible = {
+				hidden_trigger = {
+					NOT = {
+						has_country_flag = fra_disable_all_french_flag
+					}
+				}
+			}
 			traits = {
 				infantry_officer infantry_leader
 			}
@@ -1183,6 +1522,13 @@ characters={
 			idea_token = fra_trochu_token
 			ledger = army
 			traits = { army_chief_defensive_1 }      # Unspecified cost defaults to 150.
+			available = {
+				hidden_trigger = {
+					NOT = {
+						has_country_flag = fra_disable_all_french_flag
+					}
+				}
+			}
 		}
 
 		corps_commander = {
@@ -1191,6 +1537,13 @@ characters={
     		defense_skill = 3
     		planning_skill = 3
     		logistics_skill = 2
+			visible = {
+				hidden_trigger = {
+					NOT = {
+						has_country_flag = fra_disable_all_french_flag
+					}
+				}
+			}
 			traits = {
 				unyielding_defender
 			}
@@ -1209,6 +1562,13 @@ characters={
 			idea_token = fra_paladines_token
 			ledger = army
 			traits = { army_regrouping_1 }      # Unspecified cost defaults to 150.
+			available = {
+				hidden_trigger = {
+					NOT = {
+						has_country_flag = fra_disable_all_french_flag
+					}
+				}
+			}
 		}
 		corps_commander = {
     		skill = 3
@@ -1216,6 +1576,13 @@ characters={
     		defense_skill = 3
     		planning_skill = 2
     		logistics_skill = 3
+			visible = {
+				hidden_trigger = {
+					NOT = {
+						has_country_flag = fra_disable_all_french_flag
+					}
+				}
+			}
 			traits = {
 				infantry_officer infantry_leader harsh_leader
 			}
@@ -1234,6 +1601,13 @@ characters={
 			idea_token = fra_chanzy_token
 			ledger = army
 			traits = { army_infantry_2 }      # Unspecified cost defaults to 150.
+			available = {
+				hidden_trigger = {
+					NOT = {
+						has_country_flag = fra_disable_all_french_flag
+					}
+				}
+			}
 		}
 		corps_commander = {
     		skill = 4
@@ -1241,6 +1615,13 @@ characters={
     		defense_skill = 4
     		planning_skill = 3
     		logistics_skill = 3
+			visible = {
+				hidden_trigger = {
+					NOT = {
+						has_country_flag = fra_disable_all_french_flag
+					}
+				}
+			}
 			traits = {
 				infantry_officer infantry_leader unyielding_defender engineer_officer
 			}
@@ -1260,6 +1641,13 @@ characters={
     		defense_skill = 3
     		planning_skill = 2
     		logistics_skill = 2
+			visible = {
+				hidden_trigger = {
+					NOT = {
+						has_country_flag = fra_disable_all_french_flag
+					}
+				}
+			}
 			traits = {
 				infantry_officer infantry_leader urban_assault_specialist
 			}
@@ -1279,6 +1667,13 @@ characters={
     		defense_skill = 1
     		planning_skill = 1
     		logistics_skill = 1
+			visible = {
+				hidden_trigger = {
+					NOT = {
+						has_country_flag = fra_disable_all_french_flag
+					}
+				}
+			}
 			traits = {
 				militias_officer politically_connected
 			}
@@ -1298,6 +1693,13 @@ characters={
     		defense_skill = 2
     		planning_skill = 1
     		logistics_skill = 2
+			visible = {
+				hidden_trigger = {
+					NOT = {
+						has_country_flag = fra_disable_all_french_flag
+					}
+				}
+			}
 			traits = {
 				infantry_officer infantry_leader
 			}
@@ -1338,6 +1740,13 @@ characters={
 			defense_skill = 2
 			maneuvering_skill = 3
 			coordination_skill = 2
+			visible = {
+				hidden_trigger = {
+					NOT = {
+						has_country_flag = fra_disable_all_french_flag
+					}
+				}
+			}
 			
 			traits = {
 				superior_tactician naval_invader
@@ -1364,6 +1773,13 @@ characters={
 			defense_skill = 2
 			maneuvering_skill = 2
 			coordination_skill = 2
+			visible = {
+				hidden_trigger = {
+					NOT = {
+						has_country_flag = fra_disable_all_french_flag
+					}
+				}
+			}
 			
 			traits = {
 				blockade_runner
@@ -1384,6 +1800,13 @@ characters={
 			defense_skill = 1
 			maneuvering_skill = 1
 			coordination_skill = 1
+			visible = {
+				hidden_trigger = {
+					NOT = {
+						has_country_flag = fra_disable_all_french_flag
+					}
+				}
+			}
 			
 			traits = {
 				
@@ -1403,6 +1826,13 @@ characters={
 			defense_skill = 2
 			maneuvering_skill = 3
 			coordination_skill = 3
+			visible = {
+				hidden_trigger = {
+					NOT = {
+						has_country_flag = fra_disable_all_french_flag
+					}
+				}
+			}
 			
 			traits = {
 				naval_invader blue_water_expert
@@ -1428,6 +1858,13 @@ characters={
 			defense_skill = 2
 			maneuvering_skill = 2
 			coordination_skill = 1
+			visible = {
+				hidden_trigger = {
+					NOT = {
+						has_country_flag = fra_disable_all_french_flag
+					}
+				}
+			}
 			
 			traits = {
 				blockade_runner
@@ -1447,6 +1884,13 @@ characters={
 			defense_skill = 2
 			maneuvering_skill = 2
 			coordination_skill = 2
+			visible = {
+				hidden_trigger = {
+					NOT = {
+						has_country_flag = fra_disable_all_french_flag
+					}
+				}
+			}
 			
 			traits = {
 				fleet_protector
