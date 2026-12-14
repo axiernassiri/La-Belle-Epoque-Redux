@@ -16,6 +16,14 @@
  fpw_TUR_girit_nizamnamesi_desc:0 ""
  fpw_TUR_obtain_funds_from_ummah:0 "Obtain Funds from the Ummah"
  fpw_TUR_obtain_funds_from_ummah_desc:0 ""
+
+#####decisions
+ fpw_the_cretian_revolt:0 "The Cretian Revolt"
+ fpw_foriegn_intervention:0 "Impending Foriegn Intervention!"
+
+
+
+
 ###country flags
  TUR_crete_is_lost:0 "Crete is lost!  "
 
@@ -156,7 +164,7 @@
  TUR_postpone_abdulaziz_deposition:0 "Postpone the Sultan's Demise"
  TUR_postpone_abdulaziz_deposition_desc:0 "We can't risk the disastrous consequenses of a radical approach to bringing about a constitution. Instead, we must take a gradual approach and campaign behind the scenes before taking our plans into effect. This will ensure stability in unstable times."
  TUR_select_an_heir:0 "Select an Heir"
- TUR_select_an_heir_desc:0 ""
+ TUR_select_an_heir_desc:0 " "
 
 
 
