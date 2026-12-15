@@ -1,4 +1,23 @@
 ﻿l_english:
+
+ # PARTY TEMPLATES
+ #democratic_party:0 ""
+ #democratic_party_long:0 ""
+ #fascism_party:0 ""
+ #fascism_party_long:0 ""
+ #communism_party:0 ""
+ #communism_party_long:0 ""
+ #neutrality_party:0 ""
+ #neutrality__partylong:0 ""
+
+ lbe_generic_no_party:0 "=== NO PARTY ==="
+ lbe_generic_no_party_long:0 "NO PARTY OF THIS IDEOLOGY EXISTS"
+ independent_party:0 "Independent" # used for cases when there is no political party. sometimes triggered in history files
+ independent_party_long:0 "Independent"
+ interim_government_party:0 "Interim Government" # used for territories
+
+# Conservatism
+
  authoritarian_conservatism:0 "Authoritarian Conservatism"
  authoritarian_conservatism_desc:0 "Rooted in a belief that swift societal transformations may pose inherent risks, authoritarian conservatism embraces a commitment to established authority and traditional values, often favoring a measured approach to change while emphasizing the preservation of core societal structures."
  social_conservatism:0 "Social Conservatism"
@@ -13,31 +32,13 @@
  usa_progressive_conservatism_desc:0 ""
  usa_conservative_democrat:0 "Conservative Democrat"
  usa_conservative_democrat_desc:0 ""
-
- lbe_generic_no_party:0 "=== NO PARTY ==="
- lbe_generic_no_party_long:0 "NO PARTY OF THIS IDEOLOGY EXISTS"
-
- # Parties
- # TEMPLATE
- #democratic_party:0 ""
- #democratic_party_long:0 ""
- #fascism_party:0 ""
- #fascism_party_long:0 ""
- #communism_party:0 ""
- #communism_party_long:0 ""
- #neutrality_party:0 ""
- #neutrality__partylong:0 ""
-
- independent_party:0 "Independent" # used for cases when there is no political party. sometimes triggered in history files
- independent_party_long:0 "Independent"
-
- interim_government_party:0 "Interim Government" # used for territories
+ afghan_nationalist_party:0 "Afghan National Movement"
+ afghan_nationalist_party_desc:0 "The Afghan National Movement Party was created by the more extreme conservatives, they believe in an aboslute rule over the state, and that democracy is a threat to that absolute rule. The National Movement party is an extremly nationalistic party which seeks to insert Afghanistan as a great power through any means necessary. The National Movement Party does not care for their people, they seek to expand their influence for their own greed and will exploit their own people and other minorities in order to solidify and retain absolute power."
 
  # Liberalism
  #liberalism:0 ""
  #liberalism_desc:0 ""
- # Market Socialism
- socialism:0 "Social Liberalism"
+ socialism:0 "Social Liberalism" # Market Socialism
  socialism_desc:0 "Social liberalism is a political philosophy and variety of liberalism that endorses social justice, social services, a mixed economy, and the expansion of civil and political rights, as opposed to classical liberalism which supports unregulated laissez faire capitalism with very few government services."
  market_liberalism:0 "Market Liberalism"
  market_liberalism_desc:0 "At the heart of market liberalism is a commitment to the principles of classical liberalism within the context of a market-driven economy. Advocates of market liberalism prioritize individual liberties, free-market competition, and limited government intervention. This ideology contends that a free-market system, guided by principles such as competition and private property, can best facilitate economic prosperity and individual freedom. Market liberals emphasize the efficiency of markets in meeting the diverse needs of society while safeguarding individual rights and personal autonomy"
@@ -70,8 +71,6 @@
  autocratic_republic_desc:0 "An autocratic republic is a dictatorship that isn't a monarchy."
  theocracy:0 "Theocracy"
  theocracy_desc:0 "Theocracy is a form of government in which one or more deities are recognized as supreme ruling authorities, giving divine guidance to human intermediaries who manage the government's daily affairs."
- afghan_nationalist_party:0 "Afghan National Movement"
- afghan_nationalist_party_desc:0 "The Afghan National Movement Party was created by the more extreme conservatives, they believe in an aboslute rule over the state, and that democracy is a threat to that absolute rule. The National Movement party is an extremly nationalistic party which seeks to insert Afghanistan as a great power through any means necessary. The National Movement Party does not care for their people, they seek to expand their influence for their own greed and will exploit their own people and other minorities in order to solidify and retain absolute power."
 
 # PRS
 
@@ -110,8 +109,8 @@
  lbe_POR_neutrality_party:0 "PL"
  lbe_POR_neutrality_party_long:0 "Partido Legitimista"
 
- lbe_POR_communism_party:0 "=== NO PARTY ==="
- lbe_POR_communism_party_long:0 "=== NO PARTY ==="
+ lbe_POR_communism_party:0 ""
+ lbe_POR_communism_party_long:0 ""
 
  # SWE
 
@@ -121,11 +120,11 @@
  lbe_SWE_fascism_party:0 "Björckarna"
  lbe_SWE_fascism_party_long:0 "Björckarna"
 
- lbe_SWE_neutrality_party:0 "=== NO PARTY ==="
- lbe_SWE_neutrality_party_long:0 "=== NO PARTY ==="
+ lbe_SWE_neutrality_party:0 "BT"
+ lbe_SWE_neutrality_party_long:0 "House of Bernadotte"
 
- lbe_SWE_communism_party:0 "=== NO PARTY ==="
- lbe_SWE_communism_party_long:0 "=== NO PARTY ==="
+ lbe_SWE_communism_party:0 """
+ lbe_SWE_communism_party_long:0 ""
 
  # GRE
 
@@ -138,5 +137,47 @@
  lbe_GRE_neutrality_party:0 "Ottonians"
  lbe_GRE_neutrality_party_long:0 "Ottonian Loyalists"
 
- lbe_GRE_communism_party:0 "=== NO PARTY ==="
- lbe_GRE_communism_party_long:0 "=== NO PARTY ==="
+ lbe_GRE_communism_party:0 ""
+ lbe_GRE_communism_party_long:0 ""
+
+ # BEL
+
+ lbe_BEL_democratic_party:0 "MC"
+ lbe_BEL_democratic_party_long:0 "Mouvement Catholique"
+
+ lbe_BEL_fascism_party:0 "PL"
+ lbe_BEL_fascism_party_long:0 "Parti Libéral"
+
+ lbe_BEL_neutrality_party:0 "SCG"
+ lbe_BEL_neutrality_party_long:0 "House of Saxe-Coburg and Gotha"
+
+ lbe_BEL_communism_party:0 ""
+ lbe_BEL_communism_party_long:0 ""
+
+ # HOL 
+
+ lbe_HOL_democratic_party:0 "CON"
+ lbe_HOL_democratic_party_long:0 "Conservatieven"
+
+ lbe_HOL_fascism_party:0 "LB"
+ lbe_HOL_fascism_party_long:0 "Liberalen"
+
+ lbe_HOL_neutrality_party:0 "ON"
+ lbe_HOL_neutrality_party_long:0 "House of Orange-Nassau"
+
+ lbe_HOL_communism_party:0 ""
+ lbe_HOL_communism_party_long:0 ""
+
+ # DEN
+
+ lbe_DEN_democratic_party:0 "HØ"
+ lbe_DEN_democratic_party_long:0 "Højre"
+
+ lbe_DEN_fascism_party:0 "V"
+ lbe_DEN_fascism_party_long:0 "Venstre"
+
+ lbe_DEN_neutrality_party:0 "AF"
+ lbe_DEN_neutrality_party_long:0 "Augustforeningen"
+
+ lbe_DEN_communism_party:0 ""
+ lbe_DEN_communism_party_long:0 ""

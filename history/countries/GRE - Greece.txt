@@ -16,7 +16,7 @@ add_ideas = {
 
 set_politics = {
 	ruling_party = fascism
-	last_election = "1865.5.14"
+	last_election = "1865.5.14" # Y/M/D
 	election_frequency = 7
 	elections_allowed = yes
 }

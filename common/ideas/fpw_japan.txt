@@ -908,10 +908,10 @@ ideas = {
 			}
 
 			on_add = {
-                set_country_flag = lbe_secondary_leader_jap_komei
+                set_country_flag = lbe_secondary_leader_JAP_komei
             }
 			on_remove = {
-				clr_country_flag = lbe_secondary_leader_jap_komei
+				clr_country_flag = lbe_secondary_leader_JAP_komei
             }
 
 			removal_cost = -1
@@ -928,10 +928,10 @@ ideas = {
 			}
 			
 			on_add = {
-                set_country_flag = lbe_secondary_leader_jap_meiji
+                set_country_flag = lbe_secondary_leader_JAP_meiji
             }
 			on_remove = {
-				clr_country_flag = lbe_secondary_leader_jap_meiji
+				clr_country_flag = lbe_secondary_leader_JAP_meiji
             }
 
 			removal_cost = -1

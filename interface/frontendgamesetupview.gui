@@ -21,7 +21,7 @@ guiTypes = {
 
 		iconType = {
 			name = "icon"
-			spriteType = "GFX_select_date_1936"
+			spriteType = "GFX_select_date_1866"
 			position = { x = -173 y = -13 }
 			alwaystransparent = yes
 		}

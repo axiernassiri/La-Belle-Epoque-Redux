@@ -5,6 +5,9 @@ state={
 
 	history={
 		owner = TUR
+		victory_points = {
+			1969 15
+		}
 		buildings = {
 			infrastructure = 2
 

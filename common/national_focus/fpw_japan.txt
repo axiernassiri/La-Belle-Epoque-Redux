@@ -370,8 +370,8 @@ focus_tree = {
 					# visible = {
 					# 	has_global_flag = super_visible
 					# }
-					clr_country_flag = lbe_secondary_leader_jap_komei
-					clr_country_flag = lbe_secondary_leader_jap_meiji
+					clr_country_flag = lbe_secondary_leader_JAP_komei
+					clr_country_flag = lbe_secondary_leader_JAP_meiji
 				
 				}
 				if = {

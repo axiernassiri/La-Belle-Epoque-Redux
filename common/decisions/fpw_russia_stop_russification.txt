@@ -1861,7 +1861,7 @@ fpw_russification_cat = {
 					target = UKR
 					autonomous_state = autonomy_integrated_puppet
 				}
-				UKR = { set_country_flag = lbe_secondary_leader_sov_alexander_II }
+				UKR = { set_country_flag = lbe_secondary_leader_SOV_alexander_II }
 			}
 			
 			custom_effect_tooltip = ukraine_autonomy_tp
@@ -1958,7 +1958,7 @@ fpw_russification_cat = {
 					target = BLR
 					autonomous_state = autonomy_integrated_puppet
 				}
-				BLR = { set_country_flag = lbe_secondary_leader_sov_alexander_II }
+				BLR = { set_country_flag = lbe_secondary_leader_SOV_alexander_II }
 			}
 			
 			custom_effect_tooltip = belarus_autonomy_tp
@@ -2173,8 +2173,8 @@ fpw_russification_cat = {
 					autonomous_state = autonomy_integrated_puppet
 				}
 				
-				LIT = { set_country_flag = lbe_secondary_leader_sov_alexander_II }
-				LAT = { set_country_flag = lbe_secondary_leader_sov_alexander_II }
+				LIT = { set_country_flag = lbe_secondary_leader_SOV_alexander_II }
+				LAT = { set_country_flag = lbe_secondary_leader_SOV_alexander_II }
 				
 			}
 			
@@ -2292,7 +2292,7 @@ fpw_russification_cat = {
 					target = GEO
 					autonomous_state = autonomy_integrated_puppet
 				}
-				GEO = { set_country_flag = lbe_secondary_leader_sov_alexander_II }
+				GEO = { set_country_flag = lbe_secondary_leader_SOV_alexander_II }
 			}
 			
 			custom_effect_tooltip = caucasus_autonomy_tp

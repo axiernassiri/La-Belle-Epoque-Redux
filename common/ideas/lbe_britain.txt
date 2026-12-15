@@ -11,10 +11,10 @@ ideas = {
 				}	
             }
 			on_add = {
-                set_country_flag = lbe_secondary_leader_eng_victoria
+                set_country_flag = lbe_secondary_leader_ENG_victoria
             }
 			on_remove = {
-				clr_country_flag = lbe_secondary_leader_eng_victoria
+				clr_country_flag = lbe_secondary_leader_ENG_victoria
             }
 			
 			removal_cost = -1
