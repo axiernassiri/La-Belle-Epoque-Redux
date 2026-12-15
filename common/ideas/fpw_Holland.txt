@@ -92,10 +92,10 @@ ideas = {
 				}
             }
 			on_add = {
-                set_country_flag = lbe_secondary_leader_hol_willem_iii
+                set_country_flag = lbe_secondary_leader_HOL_willem_iii
             }
             on_remove = {
-				clr_country_flag = lbe_secondary_leader_hol_willem_iii
+				clr_country_flag = lbe_secondary_leader_HOL_willem_iii
             }
 			
 			removal_cost = -1

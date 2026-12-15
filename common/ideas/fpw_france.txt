@@ -1535,10 +1535,10 @@ ideas = {
 					}
 				}
 				on_add = {
-					set_country_flag = lbe_secondary_leader_fra_emile_ollivier_pm
+					set_country_flag = lbe_secondary_leader_FRA_emile_ollivier_pm
 				}
 				on_remove = {
-					clr_country_flag = lbe_secondary_leader_fra_emile_ollivier_pm
+					clr_country_flag = lbe_secondary_leader_FRA_emile_ollivier_pm
 				}
 
 				removal_cost = -1

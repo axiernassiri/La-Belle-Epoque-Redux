@@ -1,10 +1,6 @@
 capital = 37
 oob = "DEN_1866"
 
-add_ideas = {
-	lost_schleswig
-}
-
 IF = {
 	limit = {
 		OR = {
@@ -23,10 +19,17 @@ IF = {
 }
 
 recruit_character = DEN_christian_emil
+recruit_character = DEN_christian_ix
+
+add_ideas = {
+	lbe_christian_ix
+	lost_schleswig
+}
 
 set_research_slots = 3
 set_stability = 0.9
 set_war_support = 0.1
+
 set_technology = {
     fpw_cavalry_equipment = 1
 	fpw_infantry_weapons = 1
@@ -34,4 +37,42 @@ set_technology = {
 	fpw_cannon_artillery = 1
 	fpw_basic_train = 1
     tech_support = 1
+}
+
+set_politics = {
+	ruling_party = democratic
+	last_election = "1864.6.7" # Y/M/D
+	election_frequency = 48
+	elections_allowed = yes
+}
+
+set_popularities = {
+	democratic = 53
+	fascism = 41
+	communism = 0
+	neutrality = 6
+}
+
+set_party_name = {
+    ideology = democratic
+    name = lbe_DEN_democratic_party
+    long_name = lbe_DEN_democratic_party_long
+}
+
+set_party_name = {
+    ideology = fascism
+    name = lbe_DEN_fascism_party
+    long_name = lbe_DEN_fascism_party_long
+}
+
+set_party_name = {
+	ideology = communism
+	name = lbe_generic_no_party
+	long_name = lbe_generic_no_party_long
+}
+
+set_party_name = {
+    ideology = neutrality
+    name = lbe_DEN_neutrality_party
+    long_name = lbe_DEN_neutrality_party_long
 }

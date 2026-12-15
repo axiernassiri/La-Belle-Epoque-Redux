@@ -1,11 +1,10 @@
 capital = 6
 oob = "BEL_1866"
 
-
-
 set_research_slots = 3
 set_stability = 0.8
-set_war_support = 0.3 #we see what you are doing there Adolf
+set_war_support = 0.3 #we see what you are doing there Adolf; - wtf? dS0
+set_convoys = 80
 
 set_technology = {
     fpw_cavalry_equipment = 1
@@ -17,25 +16,47 @@ set_technology = {
 
 recruit_character = BEL_charles_rogier
 
+add_ideas = {
+	lbe_leopold_ii
+}
+
 set_politics = {
 	ruling_party = fascism
-	last_election = "1932.11.27"
+	last_election = "1864.8.11" # Y/M/D
 	election_frequency = 48
 	elections_allowed = yes
 }
 
 set_popularities = {
-	democratic = 38
-	fascism = 45
-	neutrality = 11
-	communism = 6
+	democratic = 43
+	fascism = 52
+	communism = 0
+	neutrality = 5
 }
 
-add_ideas = {
-	lbe_leopold_ii
+set_party_name = {
+    ideology = democratic
+    name = lbe_BEL_democratic_party
+    long_name = lbe_BEL_democratic_party_long
+}
+
+set_party_name = {
+    ideology = fascism
+    name = lbe_BEL_fascism_party
+    long_name = lbe_BEL_fascism_party_long
+}
+
+set_party_name = {
+	ideology = communism
+	name = lbe_generic_no_party
+	long_name = lbe_generic_no_party_long
+}
+
+set_party_name = {
+    ideology = neutrality
+    name = lbe_BEL_neutrality_party
+    long_name = lbe_BEL_neutrality_party_long
 }
 
 
 
-set_convoys = 80
-set_stability = 0.75

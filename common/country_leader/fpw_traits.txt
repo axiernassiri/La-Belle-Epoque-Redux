@@ -608,4 +608,10 @@ leader_traits = {
 		stability_factor = 0.05
 		improve_relations_maintain_cost_factor = -0.20
 	}
+	lber_the_father_in_law = {
+		random = no
+
+		political_power_gain = 0.15
+		enemy_justify_war_goal_time = 0.30
+	}
 }

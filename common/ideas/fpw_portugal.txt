@@ -19,10 +19,10 @@ ideas = {
 				}
             }
 			on_add = {
-                set_country_flag = lbe_secondary_leader_por_luis_i
+                set_country_flag = lbe_secondary_leader_POR_luis_i
             }
 			on_remove = {
-				clr_country_flag = lbe_secondary_leader_por_luis_i
+				clr_country_flag = lbe_secondary_leader_POR_luis_i
             }
 			
 			removal_cost = -1
