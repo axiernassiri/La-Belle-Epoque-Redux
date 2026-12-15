@@ -10,7 +10,7 @@ wood=1
 	history={
 		owner = TUR
 		victory_points = {
-			11818 5 
+			11818 15
 		}
 		buildings = {
 			infrastructure = 2
