@@ -579,6 +579,16 @@ characters = {
 			traits = {
 				LBER_magyar_statesman
 			}
+			on_add = {
+				owner = {
+					AUS_increse_hungarian_attitude_effect = yes
+				}
+			}
+			on_remove = {
+				owner = {
+					AUS_decrese_hungarian_attitude_effect = yes
+				}
+			}
 			ai_will_do = {
 				factor = 1
 			}
@@ -602,6 +612,16 @@ characters = {
 			}
 			traits = {
 				LBER_supreme_court_president
+			}
+			on_add = {
+				owner = {
+					AUS_decrease_czech_attitude_effect = yes
+				}
+			}
+			on_remove = {
+				owner = {
+					AUS_increase_czech_attitude_effect = yes
+				}
 			}
 			ai_will_do = {
 				factor = 1
@@ -699,6 +719,16 @@ characters = {
 			traits = {
 				LBER_socialist_firebrand
 			}
+			on_add = {
+				owner = {
+					AUS_increse_hungarian_attitude_effect = yes
+				}
+			}
+			on_remove = {
+				owner = {
+					AUS_decrese_hungarian_attitude_effect = yes
+				}
+			}
 			ai_will_do = {
 				factor = 1
 			}
@@ -722,6 +752,17 @@ characters = {
 			}
 			traits = {
 				LBER_conservative_intellectual
+			}
+
+			on_add = {
+				owner = {
+					AUS_increse_czech_attitude_effect = yes
+				}
+			}
+			on_remove = {
+				owner = {
+					AUS_decrese_czech_attitude_effect = yes
+				}
 			}
 			ai_will_do = {
 				factor = 1
