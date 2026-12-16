@@ -214,6 +214,13 @@ spriteTypes = {
 		texturefile = "gfx/interface/ideas/idea_generic_manifest_destiny.dds"
 	}
 	SpriteType = {
+		name = "GFX_idea_generic_no_portrait"
+		texturefile = "gfx/interface/ideas/idea_generic_no_portrait.dds"
+	}
+	#
+	# PAPAL STATES
+	#
+	SpriteType = {
 		name = "GFX_idea_PAP_catholic_traditions"
 		texturefile = "gfx/interface/ideas/catholicism.png"
 	}

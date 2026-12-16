@@ -30,7 +30,7 @@ if = {
 
 set_politics = {
 	ruling_party = democratic
-	last_election = "1865.8.5"
+	last_election = "1865.8.5" # Y/M/D
 	election_frequency = 48
 	elections_allowed = yes
 }

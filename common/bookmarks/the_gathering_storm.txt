@@ -3,21 +3,23 @@ bookmarks = {
 		name = "1866_NAME"
 		desc = "1866_DESC"
 		date = 1866.1.1.12
-		picture = "GFX_select_date_1936"
+		picture = "GFX_select_date_1866"
 		default_country = "PRS"
 		default = yes
 		
-		## NOTMINOR
+########## NOTMINOR
 
 		"PRS"={
 			history = "PRS_1866_DESC"
 			ideology = democratic
 			available = { always = yes }
 			ideas = {
+                prs_fpw_social_unrest
+                prs_fpw_trade_disputes
 			}
 			focuses = {
-				PRS_annex_holstein
-				PRS_pivot_to_the_past	
+				PRS_finalize_the_north_german_confederation
+				PRS_greater_german_solution
 				PRS_bruderkrieg_ending
 			}
 		}
@@ -27,21 +29,48 @@ bookmarks = {
 			ideology = democratic
 			available = { always = yes }
 			ideas = {
+                fpw_idea_austria_shadow_frankfurt
+                AUS_landwehr_unpopular
 			}
 			focuses = {
+                AUS_restitutio_romae
+                AUS_victory_over_prussia
+                AUS_restructured_army
 			}
 		}
 		
 ########## MINOR SELECTION
-		
-		"CHI"={
-            history = "CHI_1866_DESC"
-			minor = yes
+
+        "FRA"={
+            history = "FRA_1866_DESC"
+            minor = yes
             ideology = neutrality
             available = { always = yes }
             ideas = {
+                FRA_intense_political_division
+                FRA_constitutional_reform_of_1862
+                FRA_education_reforms
             }
             focuses = {
+                FRA_rally_the_opposition
+                FRA_rally_of_the_blue_bonapartistes
+                FRA_for_the_extinction_of_pauperism
+            }
+        }
+
+        "ITA"={
+		    minor = yes
+            history = "ITA_1866_DESC"
+            ideology = democratic
+            available = { always = yes }
+            ideas = {
+                fpw_ITA_incomplete_unification
+                fpw_ITA_fiscal_strain
+            }
+            focuses = {
+                ITA_a_kingdom_to_consolidate
+                ITA_alliance_with_prussia
+                ITA_third_war_of_independence
             }
         }
 
@@ -62,48 +91,6 @@ bookmarks = {
             }
         }
 
-        "FRA"={
-		    minor = yes
-            history = "FRA_1866_DESC"
-            ideology = neutrality
-            available = { always = yes }
-            ideas = {
-            }
-            focuses = {
-                FRA_empire_triumphant
-                FRA_strengthen_bonaparte_dynasty
-                FRA_expanding_colonial_empire
-            }
-        }
-
-        "ENG"={
-		    minor = yes
-            history = "ENG_1866_DESC"
-            ideology = fascism
-            available = { always = yes }
-            ideas = {
-            }
-            focuses = {
-            }
-        }
-
-        "ITA"={
-		    minor = yes
-            history = "ITA_1866_DESC"
-            ideology = democratic
-            available = { always = yes }
-            ideas = {
-                vittorio_emanuele
-                fpw_ITA_incomplete_unification
-                fpw_ITA_fiscal_strain
-            }
-            focuses = {
-                ITA_a_kingdom_to_consolidate
-                ITA_alliance_with_prussia
-                ITA_third_war_of_independence
-            }
-        }
-
         "TUR" = {
 		    minor = yes
             history = "TUR_1866_DESC"
@@ -115,7 +102,9 @@ bookmarks = {
                 fpw_TUR_agrarian_economy
             }
             focuses = {
-                TUR_restore_our_legitimacy
+                TUR_power_to_padishah
+                TUR_support_constitutionalists
+                TUR_endorse_karl_marx
             }
         }
 
@@ -133,6 +122,23 @@ bookmarks = {
                 JAP_form_satcho_alliance
                 JAP_proclaim_emperor_meijis_restoration_to_full_power
                 JAP_samurai_spirit
+            }
+        }
+
+        "ENG"={
+		    minor = yes
+            history = "ENG_1866_DESC"
+            ideology = fascism
+            available = { always = yes }
+            ideas = {
+                fpw_eng_blocked_legislation
+                fpw_eng_widespread_malnutrition
+                fpw_eng_splendid_isolation
+            }
+            focuses = {
+                ENG_premiership_of_russell
+                ENG_societal_restructure
+                ENG_the_empire_is_booming
             }
         }
 
@@ -154,8 +160,8 @@ bookmarks = {
 		}
 		
 		"PAP"={
-            minor = yes
 			history = "PAP_1866_DESC"
+            minor = yes
 			ideology = neutrality
             available = { always = yes }
 			ideas = {

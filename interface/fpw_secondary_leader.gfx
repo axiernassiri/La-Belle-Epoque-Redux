@@ -64,6 +64,10 @@ spriteTypes = {
 		texturefile = "gfx/leaders/GRE/Secondary/Portrait_Secondary_GRE_george_i.dds"
 	}
 	spriteType = {
+		name = "GFX_Portrait_Secondary_DEN_christian_ix"
+		texturefile = "gfx/leaders/DEN/Secondary/Portrait_Secondary_DEN_christian_ix.dds"
+	}
+	spriteType = {
 		name = "GFX_Portrait_Secondary_Vacant"
 		texturefile = "gfx/leaders/Portrait_Secondary_Vacant.dds"
 	}

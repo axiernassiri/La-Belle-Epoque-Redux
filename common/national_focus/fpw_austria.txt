@@ -827,14 +827,36 @@ focus_tree = {
 		available = {
 		}
 		completion_reward = {
-			### 
-			create_intelligence_agency = {
-    			name = "Evidenzbureau"
-    			icon = GFX_intelligence_agency_logo_agency
+			if = {
+				limit = {
+					has_dlc = "La Resistance"
+				}
+				if = {
+					limit = {
+						has_intelligence_agency = no
+					}
+					create_intelligence_agency = {
+						name = "Evidenzbureau"
+						icon = GFX_intelligence_agency_logo_agency
+					}
+				}
+				custom_effect_tooltip = generic_skip_one_line_tt
+				if = {
+					limit = {
+						NOT = {
+							has_done_agency_upgrade = upgrade_passive_defense
+						}
+					}
+					upgrade_intelligence_agency = upgrade_passive_defense
+				}
+			}
+			else = {
+				add_political_power = 25
+				add_command_power = 50
+				custom_effect_tooltip = generic_skip_one_line_tt
 			}
 			custom_effect_tooltip = available_political_advisor
 			show_ideas_tooltip = josef_plauenwald
-			
 		}
 	}
 

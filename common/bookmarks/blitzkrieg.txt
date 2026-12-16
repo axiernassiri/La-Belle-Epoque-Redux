@@ -3,7 +3,7 @@ bookmarks = {
 		name = "1870_NAME"
 		desc = "1870_DESC"
 		date = 1870.1.1.12
-		picture = "GFX_select_date_1939"
+		picture = "GFX_select_date_1870"
 		default_country = "PRS"
 
 		"FRA"={

@@ -17,10 +17,10 @@ ideas = {
 				}
             }
 			on_add = {
-                set_country_flag = lbe_secondary_leader_bel_leopold_ii
+                set_country_flag = lbe_secondary_leader_BEL_leopold_ii
             }
 			on_remove = {
-				clr_country_flag = lbe_secondary_leader_bel_leopold_ii
+				clr_country_flag = lbe_secondary_leader_BEL_leopold_ii
             }
 			
 			removal_cost = -1

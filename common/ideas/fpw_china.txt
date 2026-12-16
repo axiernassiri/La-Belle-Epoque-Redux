@@ -51,8 +51,8 @@ ideas = {
 			removal_cost = -1
 			modifier = {
 				surrender_limit = -0.25
-				stability_weekly = -0.002
-				war_support_weekly = -0.002
+				war_support_factor = -0.10
+				conscription_factor = -0.40
 			}
 		}
 		fpw_CHI_disjointed_naval_vessels = {
@@ -137,7 +137,7 @@ ideas = {
 			available = {
 			}
 
-			picture = chi_chinese_support
+			picture = CHI_CHInese_support
 
 			removal_cost = -1
 			modifier = {
@@ -172,10 +172,10 @@ ideas = {
 			}
 
 			on_add = {
-				set_country_flag = lbe_secondary_leader_chi_tongzhi
+				set_country_flag = lbe_secondary_leader_CHI_tongzhi
 			}
 			on_remove = {
-				clr_country_flag = lbe_secondary_leader_chi_tongzhi
+				clr_country_flag = lbe_secondary_leader_CHI_tongzhi
 			}
 
 			removal_cost = -1

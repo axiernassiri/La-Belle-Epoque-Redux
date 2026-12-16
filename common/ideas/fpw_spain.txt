@@ -245,10 +245,10 @@ ideas = {
 			removal_cost = -1
 
 			on_add = {
-				set_country_flag = lbe_secondary_leader_spr_d_isabel_ii
+				set_country_flag = lbe_secondary_leader_SPR_d_isabel_ii
 			}
 			on_remove = {
-				clr_country_flag = lbe_secondary_leader_spr_d_isabel_ii
+				clr_country_flag = lbe_secondary_leader_SPR_d_isabel_ii
             }
 
 			modifier = {
