@@ -42,6 +42,19 @@
  ottoman_fpw.6.t: "Crete is lost!"
  ottoman_fpw.6.d: "The Great Powers have once again stepped in to our domestic affairs. Warships from Britian, France and Russia have encircled Crete while they deliberate on the future of the island. They have collectively agreed that Crete will be handed over to the Kingdom of Greece as a result of our weakness and the success of local Greek coordination on the island."
  fpw_ottoman.6.a: "There is nothing we can do..."
+ ottoman_fpw.8.t: "Midhat Paşa's expedition to al-hassa"
+ ottoman_fpw.8.d: "Midhat Paşa has set off on an expedition to re-establish Ottoman influence in the Arabian Peninsula. He believes that retaking control of al-hassa is a vital step in ensuring future success of his plans. We will surely face resistance from the Saudis who currently hold the region."
+ fpw_ottoman.8.a: "We should observe carefully..."
+ ottoman_fpw.9.t: "Abdullah Al-Sabah Cooperates with our forces"
+ ottoman_fpw.9.d: "The Sheikh of Kuwait, Abdullah Al-Sabah, has offered his forces to assist our men in their campaign in Al-Hasa. Kuwait, which has been slowly slipping into the grip of British influence for decades, seems to be pivoting back towards the Sublime Porte."
+ fpw_ottoman.9.a: "Excellent"
+ ottoman_fpw.10.t: "Success in Al-Hasa!"
+ ottoman_fpw.10.d: "The forces of Midhat Paşa have reported back from Arabia with good news; the last Saudi garrison in Al-Hasa has surrendered and has been routed back into Saudi territory. Now our influence in Arabia will be unquestionable and we will exert our rightful powers as Caliphs of the Muslim world without any defiance."
+ fpw_ottoman.10.a: "Wonderful!"
+ ottoman_fpw.11.t: "Kuwait accepts Ottoman suzerainty"
+ ottoman_fpw.11.d: "Abdullah Al-Sabah has accepted our offer of the title of Kaymakam and has accepted the suzerainty of the Caliph. We have won a great diplomatic victory over the British who have been trying to undermine our authority in Arabia for a while."
+ fpw_ottoman.11.a: "Good."
+
 
 
 

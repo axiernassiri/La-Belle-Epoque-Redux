@@ -10,6 +10,7 @@
 
  fpw_schutz_und_trutz_budniss:0 "Schutz und Trutz Alliance"
  fpw_france_prussia_modifier:0 "Franco-Prussian Friendship"
+ fpw_tur_kuw_cooperation:0 "Ottoman-Kuwaiti Cooperation"
 
  fpw_AUS_loser_of_the_brotherswar:0 "Loser of the Brothers War"
  prestige_modifier_loser_of_brotherswar:0 "Country Base Prestige: §R-15%§!"

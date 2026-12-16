@@ -1855,6 +1855,7 @@ focus_tree = {
 			}
 		}
 	}
+	
 	focus = {
 		id = TUR_religious_minorities
 		icon = GFX_focus_PHI_bill_of_rights_for_veterans
@@ -3330,7 +3331,7 @@ focus_tree = {
 
 
 	focus = {
-		id = TUR_control_over_emirates
+		id = TUR_control_over_vassals
 		icon = GFX_focus_GER_total_control_over_domestic_affairs
 
 		search_filters = { FOCUS_FILTER_HISTORICAL }
@@ -3385,7 +3386,7 @@ focus_tree = {
 		}
 		
 		available_if_capitulated = yes
-		relative_position_id = TUR_control_over_emirates
+		relative_position_id = TUR_control_over_vassals
 		prerequisite = {
 			focus = TUR_endorsements_from_the_patriarchs
 			focus = TUR_endorsement_from_local_imams
@@ -3421,7 +3422,7 @@ focus_tree = {
 		}
 		
 		available_if_capitulated = yes
-		relative_position_id = TUR_control_over_emirates
+		relative_position_id = TUR_control_over_vassals
 		prerequisite = {
 			focus = TUR_a_steady_course
 			
@@ -3462,7 +3463,7 @@ focus_tree = {
 		}
 		
 		available_if_capitulated = yes
-		relative_position_id = TUR_control_over_emirates
+		relative_position_id = TUR_control_over_vassals
 		prerequisite = {
 			focus = TUR_a_steady_course
 			focus = TUR_establish_first_parliament
@@ -3503,7 +3504,7 @@ focus_tree = {
 		}
 		
 		available_if_capitulated = yes
-		relative_position_id = TUR_control_over_emirates
+		relative_position_id = TUR_control_over_vassals
 		prerequisite = {
 			
 			focus = TUR_a_steady_course
@@ -3519,6 +3520,10 @@ focus_tree = {
 			}
 		}
 	}
+
+
+
+	###
 	focus = {
 		id = TUR_restore_the_empire
 		icon = GFX_focus_AFG_quami
@@ -3537,13 +3542,185 @@ focus_tree = {
 		}
 		
 		available_if_capitulated = yes
-		relative_position_id = TUR_control_over_emirates
+		relative_position_id = TUR_control_over_vassals
 		prerequisite = {
 			focus = TUR_endorsements_from_the_patriarchs
 			focus = TUR_endorsement_from_local_imams
 			focus = TUR_establish_first_parliament
 			
 			focus = TUR_ignite_the_revolution
+		}
+		
+       
+
+
+		completion_reward = {
+			182 = {
+				set_demilitarized_zone = no
+			}
+		}
+	}
+	focus = {
+		id = TUR_call_for_loyalists
+		icon = GFX_focus_AFG_quami
+
+		search_filters = { FOCUS_FILTER_HISTORICAL }
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		search_filters = { FOCUS_FILTER_MANPOWER }
+
+		x = 2
+		y = 0
+
+		cost = 5
+
+		ai_will_do = {
+			factor = 1
+		}
+		
+		available_if_capitulated = yes
+		relative_position_id = TUR_control_over_vassals
+		prerequisite = {
+			focus = TUR_restore_the_empire
+			
+		}
+		
+       
+
+
+		completion_reward = {
+			182 = {
+				set_demilitarized_zone = no
+			}
+		}
+	}
+	focus = {
+		id = TUR_look_to_arabia
+		icon = GFX_focus_AFG_quami
+
+		search_filters = { FOCUS_FILTER_HISTORICAL }
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		search_filters = { FOCUS_FILTER_MANPOWER }
+
+		x = -4
+		y = 1
+
+		cost = 5
+
+		ai_will_do = {
+			factor = 1
+		}
+		
+		available_if_capitulated = yes
+		relative_position_id = TUR_control_over_vassals
+		prerequisite = {
+			focus = TUR_call_for_loyalists
+			focus = TUR_control_over_vassals
+			
+		}
+		
+       
+
+
+		completion_reward = {
+			country_event = fpw_ottoman.8
+		}
+	}
+	focus = {
+		id = TUR_occupy_al_hassa
+		icon = GFX_focus_AFG_quami
+
+		search_filters = { FOCUS_FILTER_HISTORICAL }
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		search_filters = { FOCUS_FILTER_MANPOWER }
+
+		x = -5
+		y = 2
+
+		cost = 5
+
+		ai_will_do = {
+			factor = 1
+		}
+		
+		available_if_capitulated = yes
+		relative_position_id = TUR_control_over_vassals
+		prerequisite = {
+			focus = TUR_look_to_arabia
+			
+			
+		}
+		
+       
+
+
+		completion_reward = {
+			TUR = {
+				transfer_state = 859
+			}
+		}
+	}
+
+
+
+
+
+	focus = {
+		id = TUR_look_to_europe_2
+		icon = GFX_focus_AFG_quami
+
+		search_filters = { FOCUS_FILTER_HISTORICAL }
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		search_filters = { FOCUS_FILTER_MANPOWER }
+
+		x = 6
+		y = 1
+
+		cost = 5
+
+		ai_will_do = {
+			factor = 1
+		}
+		
+		available_if_capitulated = yes
+		relative_position_id = TUR_control_over_vassals
+		prerequisite = {
+			focus = TUR_call_for_loyalists
+			focus = TUR_control_over_vassals
+			
+		}
+		
+       
+
+
+		completion_reward = {
+			182 = {
+				set_demilitarized_zone = no
+			}
+		}
+	}
+	focus = {
+		id = TUR_look_to_africa
+		icon = GFX_focus_AFG_quami
+
+		search_filters = { FOCUS_FILTER_HISTORICAL }
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		search_filters = { FOCUS_FILTER_MANPOWER }
+
+		x = 1
+		y = 1
+
+		cost = 5
+
+		ai_will_do = {
+			factor = 1
+		}
+		
+		available_if_capitulated = yes
+		relative_position_id = TUR_control_over_vassals
+		prerequisite = {
+			focus = TUR_call_for_loyalists
+			focus = TUR_control_over_vassals
+			
 		}
 		
        

@@ -106,20 +106,23 @@ if = {
 		target = EGY
 		autonomous_state = autonomy_puppet
 	}
+	
+	
 	set_autonomy = {
-		target = KUW
+		target = TUN
 		autonomous_state = autonomy_puppet
 	}
 	set_autonomy = {
-		target = TUN
+		target = JAB
 		autonomous_state = autonomy_puppet
 	}
 	else = {
 		puppet = EGY
 		puppet = SER
 		puppet = ROM
-		puppet = KUW
+
 		puppet = TUN
+		puppet = JAB
 	}
 }
 
