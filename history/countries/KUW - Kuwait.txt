@@ -12,6 +12,10 @@ set_technology = {
 set_convoys = 5
 
 
+add_ideas = {
+	KUW_ottoman_ties
+}
+
 recruit_character = KUW_sabah_ii
 set_politics = {
 	ruling_party = democratic

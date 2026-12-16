@@ -146,8 +146,8 @@ country_event = {
 #####Russian deal with the devil
 country_event = {
 	id = fpw_ottoman.7
-	title = ottoman_fpw.7t
-	desc = ottoman_fpw.7d  
+	title = ottoman_fpw.7.t
+	desc = ottoman_fpw.7.d  
 	
 	is_triggered_only = yes
 
@@ -156,7 +156,7 @@ country_event = {
 	
 
 	option = {
-		name = fpw_ottoman.7a
+		name = fpw_ottoman.7.a
 		ai_chance =  {factor = 100}
 		GRE = {
 				transfer_state = 182
@@ -165,6 +165,122 @@ country_event = {
 				set_demilitarized_zone = no
 			}
 		
+	}
+	
+}
+
+######look to TUR_look_to_arabia
+country_event = {
+	id = fpw_ottoman.8
+	title = ottoman_fpw.8.t
+	desc = ottoman_fpw.8.d  
+	
+	is_triggered_only = yes
+
+	fire_only_once=yes
+
+	
+
+	option = {
+		name = fpw_ottoman.8.a
+		ai_chance =  {factor = 100}
+		add_war_support = 0.02
+		add_manpower = -5000
+
+		country_event = {
+			id = fpw_ottoman.9
+			days = 7
+		}
+
+		
+	}
+	
+}
+
+###abdullah al-sabah cooperation with campaign
+country_event = {
+	id = fpw_ottoman.9
+	title = ottoman_fpw.9.t
+	desc = ottoman_fpw.9.d  
+	
+	is_triggered_only = yes
+
+	fire_only_once=yes
+
+	
+
+	option = {
+		name = fpw_ottoman.9.a
+		ai_chance =  {factor = 100}
+		
+		add_manpower = 4800
+
+		TUR = {
+			add_opinion_modifier = {
+				target = KUW
+				modifier = fpw_tur_kuw_cooperation
+			}
+			reverse_add_opinion_modifier = {
+				target = KUW
+				modifier = fpw_tur_kuw_cooperation
+			}
+		}
+		country_event = {
+			id = fpw_ottoman.10
+			days = 7
+		}
+	}
+	
+}
+
+#####success in al hasa
+country_event = {
+	id = fpw_ottoman.10
+	title = ottoman_fpw.10.t
+	desc = ottoman_fpw.10.d  
+	
+	is_triggered_only = yes
+
+	fire_only_once=yes
+
+	
+
+	option = {
+		name = fpw_ottoman.10.a
+		ai_chance =  {factor = 100}
+		
+		TUR = {
+			transfer_state = 859
+		}
+		country_event = {
+			id = fpw_ottoman.11
+			days = 7
+		}
+	}
+	
+	
+}
+
+#####abdullah al sabah accepts ottoman suzereignty
+country_event = {
+	id = fpw_ottoman.11
+	title = ottoman_fpw.11.t
+	desc = ottoman_fpw.11.d  
+	
+	is_triggered_only = yes
+
+	fire_only_once=yes
+
+	
+
+	option = {
+		name = fpw_ottoman.11.a
+		ai_chance =  {factor = 100}
+		
+		set_autonomy = {
+			target = KUW
+			autonomy_state = autonomy_puppet
+		}
 	}
 	
 }

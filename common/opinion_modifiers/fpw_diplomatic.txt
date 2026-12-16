@@ -44,6 +44,11 @@ opinion_modifiers = {
         	value = -25
 	}
 
+	fpw_tur_kuw_cooperation = {
+		trade = no
+		value = 70
+	}
+
 	fpw_papal_doesnt_like = {
 		trade = no
 		value = -75
