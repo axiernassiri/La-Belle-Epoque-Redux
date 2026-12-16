@@ -795,10 +795,10 @@ ideas = {
 				}	
             }
 			on_add = {
-                set_country_flag = lbe_secondary_leader_tur_abdulaziz
+                set_country_flag = lbe_secondary_leader_TUR_abdulaziz
             }
 			on_remove = {
-				clr_country_flag = lbe_secondary_leader_tur_abdulaziz
+				clr_country_flag = lbe_secondary_leader_TUR_abdulaziz
             }
 
 			removal_cost = -1

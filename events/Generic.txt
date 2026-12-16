@@ -1981,5 +1981,6 @@ country_event = {
 	
 	option = {
 		name = generic.26.a
+		name = generic.26.b
 	}
 }

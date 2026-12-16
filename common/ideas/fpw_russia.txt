@@ -1243,10 +1243,10 @@ ideas = {
 			}
 
 			on_add = {
-				set_country_flag = lbe_secondary_leader_sov_alexander_II
+				set_country_flag = lbe_secondary_leader_SOV_alexander_II
 			}
 			on_remove = {
-				clr_country_flag = lbe_secondary_leader_sov_alexander_II
+				clr_country_flag = lbe_secondary_leader_SOV_alexander_II
             }
 
 			removal_cost = -1

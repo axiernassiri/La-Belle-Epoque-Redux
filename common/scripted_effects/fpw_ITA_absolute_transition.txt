@@ -221,7 +221,7 @@ ITA_peaceful_absolute_transition = {
 		limit = { has_idea = vittorio_emanuele }
 		remove_ideas = vittorio_emanuele
 	}
-	clr_country_flag = lbe_secondary_leader_ita_vittorio_emanuele_III
+	clr_country_flag = lbe_secondary_leader_ITA_vittorio_emanuele_III
 	if = {
 		limit = { NOT = { has_idea = fpw_ITA_personal_rule } }
 		add_ideas = fpw_ITA_personal_rule
@@ -244,7 +244,7 @@ ITA_absolute_civil_war_transition = {
 		limit = { has_idea = vittorio_emanuele }
 		remove_ideas = vittorio_emanuele
 	}
-	clr_country_flag = lbe_secondary_leader_ita_vittorio_emanuele_III
+	clr_country_flag = lbe_secondary_leader_ITA_vittorio_emanuele_III
 	if = {
 		limit = { NOT = { has_idea = fpw_ITA_personal_rule } }
 		add_ideas = fpw_ITA_personal_rule

@@ -527,9 +527,8 @@ leader_traits = {
 		sprite = 13
 		random = no
 
-		political_power_gain = 0.10
+		political_power_gain = 0.15
 		compliance_gain = 0.05
-		# increase Hungarian happiness
 	}
 	LBER_supreme_court_president = { # Anton von Schmerling
 		sprite = 13
@@ -607,5 +606,11 @@ leader_traits = {
 
 		stability_factor = 0.05
 		improve_relations_maintain_cost_factor = -0.20
+	}
+	lber_the_father_in_law = {
+		random = no
+
+		political_power_gain = 0.15
+		enemy_justify_war_goal_time = 0.30
 	}
 }

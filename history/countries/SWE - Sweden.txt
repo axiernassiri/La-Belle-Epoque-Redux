@@ -28,15 +28,15 @@ set_technology = {
 
 set_politics = {
 	ruling_party = fascism
-	last_election = "1863.1.1"
+	last_election = "1863.1.1" # Y/M/D
 	election_frequency = 48
 	elections_allowed = yes
 }
 set_popularities = {
-	democratic = 45
-	fascism = 55
+	democratic = 40
+	fascism = 51
 	communism = 0
-	neutrality = 0
+	neutrality = 9
 }
 
 set_party_name = {
@@ -53,8 +53,8 @@ set_party_name = {
 
 set_party_name = {
     ideology = neutrality
-    name = lbe_generic_no_party
-    long_name = lbe_generic_no_party_long
+    name = lbe_SWE_neutrality_party
+    long_name = lbe_SWE_neutrality_party_long
 }
 
 set_party_name = {

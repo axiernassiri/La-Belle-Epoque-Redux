@@ -17,4 +17,36 @@ ideas = {
             picture = GFX_idea_wip
         }
     }
+    hidden_ideas = {
+        lbe_christian_ix = {
+			allowed = {
+				original_tag = DEN
+			}
+			cancel = {
+				OR = {
+					NOT = {
+						has_government = democratic
+						has_government = fascism
+					}
+					has_country_leader = {
+						character = DEN_christian_ix
+						ruling_only = yes
+					}
+				}
+            }
+			on_add = {
+                set_country_flag = lbe_secondary_leader_DEN_christian_ix
+            }
+			on_remove = {
+				clr_country_flag = lbe_secondary_leader_DEN_christian_ix
+            }
+			
+			removal_cost = -1
+			
+			modifier = {
+		        political_power_gain = 0.15
+		        enemy_justify_war_goal_time = 0.30
+			}
+		}
+    }
 }

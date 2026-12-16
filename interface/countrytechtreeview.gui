@@ -617,7 +617,7 @@ guiTypes = {
 
 				instantTextBoxType = {
 					name = "cavalry_year5_left"
-					position = { x = 0 y = 610 }
+					position = { x = 0 y = 640 }
 					textureFile = ""
 					font = "hoi_36header"
 					borderSize = {x = 0 y = 4}

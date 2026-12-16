@@ -1,16 +1,31 @@
-characters={
-	DEN_christian_emil={
-		name="Christian Emil"
-		portraits={
-			civilian={
-				large=GFX_portrait_DEN_christian_emil
+characters = {
+	DEN_christian_emil = {
+		name = "Christian Emil"
+		portraits = {
+			civilian = {
+				large = GFX_portrait_DEN_christian_emil
+			}
+		}
+		country_leader = {
+			desc = "DEN_christian_emil_leader_desc"
+			ideology = conservatism
+			expire = "1956.01.01.01"
+			id = -1
+		}
+	}
+	DEN_christian_ix = {
+		name = "Christian IX"
+		portraits = {
+			civilian = {
+				large = GFX_Portrait_DEN_christian_ix
 			}
 		}
 		country_leader={
-			desc = "DEN_christian_emil_leader_desc"
-			ideology=conservatism
-			expire="1956.01.01.01"
+            desc = "DEN_christian_ix_leader_desc"
+			ideology=monarchism
+			expire="1956.1.1.1"
 			id=-1
+            traits = { lber_the_father_in_law }
 		}
 	}
 }
