@@ -1772,6 +1772,11 @@ focus_tree = {
 				complete_national_focus = PRS_franco_prussian_war
 			}
 			news_event = { hours = 6 id = lbe_france_news.5 }
+			country_event = franco_prussian_fpw.6
+			country_event = {
+				id = franco_prussian_fpw.14
+				days = 9
+			}
 			
 		}
 	}
@@ -1796,7 +1801,11 @@ focus_tree = {
 
 		search_filters = {}
 		completion_reward = {
-			
+			remove_ideas = FRA_patriotic_fervour
+			country_event = {
+				id = franco_prussian_fpw.15
+				days = 3
+			}
 		}
 	}
 	focus = {
@@ -1821,6 +1830,10 @@ focus_tree = {
 		search_filters = {}
 		completion_reward = {
 			
+			modify_timed_idea = {
+				idea = FRA_patriotic_fervour
+				days = 90
+			}
 		}
 	}
 	focus = {
@@ -1844,7 +1857,10 @@ focus_tree = {
 
 		search_filters = {}
 		completion_reward = {
-			
+			country_event = {
+				id = franco_prussian_fpw.17
+				days = 3
+			}
 		}
 	}
 	focus = {
@@ -1868,7 +1884,19 @@ focus_tree = {
 
 		search_filters = {}
 		completion_reward = {
-			
+			every_core_state = {
+				limit = {
+					is_on_continent = europe
+					NOT = {
+						state = 16
+						state = 28
+					}
+				}
+				add_dynamic_modifier = {
+					modifier = FRA_presence_of_french_guerrillas
+					scope = PRS
+				}
+			}
 		}
 	}
 	focus = {
@@ -1893,7 +1921,35 @@ focus_tree = {
 
 		search_filters = {}
 		completion_reward = {
-			
+			set_politics = {
+			ruling_party = democratic
+			elections_allowed = no
+		}
+		retire_country_leader = yes
+		create_country_leader = {
+			name = "Louis Trochu"
+			desc = ""
+			picture = "gfx/leaders/fra_trochu.png"
+			expire = "1965.1.1"
+			ideology = conservatism
+			traits = {
+			}
+		}
+		set_party_name = {
+			ideology = democratic	
+			long_name = FRA_gouvernement_de_la_defense_nationale_long
+			name = FRA_gouvernement_de_la_defense_nationale
+		}
+		drop_cosmetic_tag = yes
+		set_cosmetic_tag = FRA_french_republic
+		add_victory_points = {
+			province = 3671
+			value = 15
+		}
+			set_capital = {
+				state = 24
+				remember_old_capital = no
+			}
 		}
 	}
 	focus = {
@@ -1917,7 +1973,15 @@ focus_tree = {
 
 		search_filters = {}
 		completion_reward = {
-			
+			16 = {
+				add_dynamic_modifier = {
+					modifier = FRA_french_communards
+				}
+			}
+			country_event = {
+				id = franco_prussian_fpw.20
+				days = 1
+			}
 		}
 	}
 	focus = {
@@ -1925,6 +1989,30 @@ focus_tree = {
 		prerequisite = { focus = FRA_government_of_national_defence }
 		prerequisite = { focus = FRA_insurrection_of_the_communes }
 		relative_position_id = FRA_insurrection_of_the_communes
+
+		available = {
+			
+		}
+
+		bypass = {
+			
+		}
+
+
+		icon = GFX_goal_generic_forceful_treaty
+		x = -1
+		y = 1
+		cost = 5
+
+		search_filters = {}
+		completion_reward = {
+			
+		}
+	}
+	focus = {
+		id = FRA_bordeaux_pact
+		prerequisite = { focus = FRA_government_of_national_defence }
+		relative_position_id = FRA_government_of_national_defence
 
 		available = {
 			

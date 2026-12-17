@@ -177,4 +177,56 @@ on_Actions = {
 				}
 			}
 		}
+		on_war = {
+			effect = {
+				IF = {
+					limit = {
+						PRS = {
+							controls_province = 3560
+						}
+						FRA = {
+							has_country_flag = FRA_napoleon_iii_can_now_be_captured
+						}
+					}
+					country_event = franco_prussian_fpw.16
+				}
+			
+				IF = {
+					limit = {
+						PRS = {
+							controls_province = 9559
+							
+						}
+						FRA = {
+							has_completed_focus = FRA_government_of_national_defence
+						}
+					}
+					country_event = {
+						id = franco_prussian_fpw.18
+						days = 3
+					} 
+				}
+				IF = {
+					limit = {
+						PRS = {
+							controls_province = 512
+							
+						}
+						FRA = {
+							has_completed_focus = FRA_government_of_national_defence
+						}
+					}
+					country_event = franco_prussian_fpw.21
+				}
+				IF = {
+					limit = {
+						PRS = {
+							controls_province = 11506
+							
+						}
+					}
+					country_event = franco_prussian_fpw.22
+				}
+			}
+		}
 	}

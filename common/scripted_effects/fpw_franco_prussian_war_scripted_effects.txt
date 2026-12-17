@@ -183,6 +183,7 @@ france_surrender = {
 		add_dynamic_modifier = { 
 			modifier = fpw_FRA_loser_of_1871
 		}
+		
 
 	}
 }
@@ -190,6 +191,10 @@ france_surrender = {
 fpw_treaty_of_frankfurt = {
 	FRA = {
 		add_ideas = fpw_FRA_indemnity_debts_4
+		country_event = {
+			id = french_empire_events.84
+			days = 18
+		}
 	}
 	if = {
 		limit = {

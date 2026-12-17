@@ -32,6 +32,82 @@ fpw_treaty_of_frankfurt_category = {
 
 fpw_franco_prussian_war_category = {
 
+	FRA_second_frossard_fortification_program = {
+		icon = GFX_decision_generic_mountain_fortification
+
+		highlight_states = {
+			highlight_state_targets = {
+       			state = 28
+    		}
+			highlight_provinces = { 
+				9559 11502 3629 549 9503 6529 678
+			}
+		}
+
+		on_map_mode = map_and_decisions_view
+	
+		days_remove = 195
+
+		available = {
+			has_completed_focus = FRA_preparatives_for_the_inevitable
+			28 = {
+				is_fully_controlled_by = ROOT
+			}
+			NOT = {
+				has_country_flag = CZE_fortification_decision_inprogress
+			}
+		}
+
+		cancel_trigger = {
+			28 = {
+					NOT = {
+						is_fully_controlled_by = ROOT
+					}
+				}
+		}
+
+		cancel_effect = {
+			clr_country_flag = CZE_fortification_decision_inprogress
+		}
+
+		visible = {
+			NOT = {
+				has_country_flag = FRA_second_frossard_fortification_program_was_finished
+			}
+				28 = {
+					any_province_building_level = {
+						province = {
+							all_provinces = yes
+						}
+						building = bunker
+						level < 3
+					}
+				}
+		}
+
+		modifier = {
+			civilian_factory_use = 1
+			production_speed_bunker_factor = -0.25
+		}
+
+		complete_effect = {
+			set_country_flag = CZE_fortification_decision_inprogress
+			hidden_effect = {
+				country_event = { id = french_empire_events.64 days = 195 } #days NEEDS to be same as the above days_remove
+			}
+		}
+
+		custom_cost_trigger = {
+			command_power > 24
+		}
+		custom_cost_text = decision_cost_cp_25
+
+
+		remove_effect = {
+			
+		}
+	}
+
 	fpw_side_with_germany = {
 
 		icon = GFX_decision_side_with_germany

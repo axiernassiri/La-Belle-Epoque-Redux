@@ -43,6 +43,9 @@ FRA_orleanist_party: "Maison d'Orléans"
 FRA_orleanist_party_long: "Maison d'Orléans\n\n§8House of Orléans§!\n\n§LW.I.P§!\n\n"
 FRA_legitimist_party: "Maison de Bourbon"
 FRA_legitimist_party_long: "Maison de Bourbon\n\n§8House of Bourbon§!\n\n§LW.I.P§!\n\n"
+FRA_gouvernement_de_la_defense_nationale: "Gouvernement de la Défense Nationale"
+FRA_gouvernement_de_la_defense_nationale_long: "Gouvernement de la Défense Nationale\n\n§8Government of National Defense§!\n\n§LW.I.P§!\n\n"
+
 
 FPC_communism_party: "Communes Françaises"
 FPC_communism_party_long: "Communes Françaises\n\n§8French Communes§!\n\n§LW.I.P§!\n\n"
@@ -91,6 +94,17 @@ FRA_reorganization_process_of_the_army: "Reorganizing the Army"
 FRA_threat_of_revolution: "Spectre of Revolution"
 FRA_victoire_finale: "Victoire Finale"
 FRA_victoire_finale_prs: "Endsieg"
+FRA_presence_of_french_guerrillas: "Presence of Francs-tireurs"
+
+
+
+
+
+
+
+
+
+
 
 # Commune
 FRA_concerning_support_from_the_republicans: "Growing Republican Dissent"
@@ -676,8 +690,71 @@ french_empire_events.45.title: "Prussia Accepts the Proposal"
 french_empire_events.45.desc: ""
 french_empire_events.46.title: "Prussia Rejects the Proposal"
 french_empire_events.46.desc: ""
-
-
+french_empire_events.47.title: "France Proposes a Tripple Alliance"
+french_empire_events.47.a: "Aight Sure bro"
+french_empire_events.47.b: "Hm... we will think of it, Under a Few Conditions..."
+french_empire_events.47.c: "No bro"
+french_empire_events.48.title: "Austria Accepts!"
+french_empire_events.49.title: "[FROM.GetNameDef] Rejects Alliance"
+french_empire_events.50.title: "Italy Demands Cutting Support For Papal States"
+french_empire_events.50.a: "Ugh, Fine..."
+french_empire_events.47.b: "No, are you crazy?"
+french_empire_events.51.title: "France Accepts Conditions!"
+french_empire_events.52.title: "France Refuses the Conditions"
+french_empire_events.53.title: "Revive the 1859 Entente?"
+french_empire_events.53.a: "Hm... Sure..."
+french_empire_events.53.b: "No"
+french_empire_events.54.title: "Russia Accepts Reviving the Entente!"
+french_empire_events.55.title: "Russia Refuses Reviving the Entente"
+french_empire_events.56.title: "France Invites Us to the Entente"
+french_empire_events.56.a: "Aight, Aslong as we are Allied with Russia..."
+french_empire_events.56.b: "Nah, I'll Pass"
+french_empire_events.57.title: "[FROM.GetNameDef] Accepts the Invitation!"
+french_empire_events.58.title: "[FROM.GetNameDef] Rejects the Invitation!"
+french_empire_events.59.title: "Franco-Ottoman Alliance?"
+french_empire_events.60.title: "Ottomans Accepts!"
+french_empire_events.61.title: "Ottomans Refuse!"
+french_empire_events.62.title: "Frossard's Reforms"
+french_empire_events.63.title: "The Metrailleuse"
+french_empire_events.64.title: "Finished Frossard's Fortification Program"
+french_empire_events.65.title: "Situation of the Imperial Navy"
+french_empire_events.66.title: "Information of The Project 'Plongeur'"
+french_empire_events.67.title: "The Blue Bonapartistes Faction"
+french_empire_events.68.title: "Street Clashes Between Socialists and Bonapartists!"
+french_empire_events.69.title: "The Opposition Causes Chaos Around France!"
+french_empire_events.70.title: "Times Up!"
+french_empire_events.71.title: "Question of the Succession"
+french_empire_events.71.a: "The Red Prince!"
+french_empire_events.71.b: "The Return of the Legitimists!"
+french_empire_events.71.c: "Unpopular, However Our True Legitimists, The Orleanists!"
+french_empire_events.72.title: "Matter of the Liberal Reforms of Napoleon III"
+french_empire_events.73.title: "Reorganizing Iberia"
+french_empire_events.74.title: "Which Orleanist King Though?"
+french_empire_events.74.a: "Louis-Philippe II!"
+french_empire_events.74.b: "Robert I!"
+french_empire_events.75.title: "Matter of the White Flag"
+french_empire_events.75.a: "No, The White Flag Stays"
+french_empire_events.75.b: "Okay, Accept the Tricolor"
+french_empire_events.76.title: "Widespread Unrest Around France!"
+french_empire_events.76.a: "Send the Army!"
+french_empire_events.76.b: "Nothing to Worry About, They will Calm Down by Themselves"
+french_empire_events.76.c: "Send the Army!"
+french_empire_events.77.title: "Orleanists Push Us to Accept the Tricolor"
+french_empire_events.77.a: "Fine, Accept The Tricolor"
+french_empire_events.77.b: "Do these bozos think they can make us change our minds?"
+french_empire_events.78.title: "Assassination of Henri V!"
+french_empire_events.79.title: "The Successor Arrives, Charles XI"
+french_empire_events.79.a: "The fuck is this paella onda vital doing here"
+french_empire_events.80.title: "The Entire French Advisors and Military Resigns!"
+french_empire_events.80.a: "Fucking bastards"
+french_empire_events.81.title: "Carlists Arrive to France!"
+french_empire_events.82.title: "Alfonso Carlos Travels to France"
+french_empire_events.82.a: "Fuck."
+french_empire_events.83.title: "Another Flag Question..."
+french_empire_events.83.a: "Keep the flag as it is"
+french_empire_events.83.b: "Restore the Cross of Burgundy" # TNO TNO TNO TNO
+french_empire_events.84.title: "Bloody Week"
+french_empire_events.85.title: "Mokrani Revolt"
 
 lbe_france_news.1.title: "Exposition Universelle de 1867"
 lbe_france_news.2.title: "Luxembourg Crisis"
@@ -703,15 +780,23 @@ lbe_france_news.15.title: "Internationale Secures Power in France!"
 lbe_france_news.16.title: "Radical Socialists Take Power in France!"
 lbe_france_news.17.title: "Radical Republicans Elected in France!"
 lbe_france_news.18.title: "French Proudhonists Announce Liberation of Belgium"
-
-
-
+lbe_france_news.19.title: "Assassination of Henri V"
+lbe_france_news.20.title: "Charles XI, Successor of Henri V"
+lbe_france_news.20.a: "Wait, Isnt that guy a Carlist?"
+lbe_france_news.20.b: "Lets Hope this goes well..."
+lbe_france_news.20.c: "OH SHIT"
+lbe_france_news.21.title: "Denmark Strikes Prussia!"
+lbe_france_news.21.a: "Ayo, What the fuck?"
+lbe_france_news.21.b: "Hopefully the Danish will distract the Prussians enough..."
+lbe_france_news.21.c: "Avenge 1864!"
+lbe_france_news.21.d: "What the hell?"
 
 french_commune_events.1.title: "Declaration to the French People"
 french_commune_events.2.title: "Aftermath of the Revolution"
 french_commune_events.3.title: "The Factions of the Federation"
 french_commune_events.4.title: "The Federative Elections"
 french_commune_events.5.title: "The Proudhonists, And its two Factions"
+french_commune_events.6.title: "Elections In the Radical Party"
 
 ###
 ### Decisions

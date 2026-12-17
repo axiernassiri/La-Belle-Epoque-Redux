@@ -162,3 +162,20 @@ FPC_uniting_europe_cat = {
 		has_completed_focus = FPC_dreams_of_a_united_europe
 	}
 }
+FRA_franco_prussian_war_cat = {
+
+	icon = GFX_decision_category_gre_paying_ifc_debt
+	priority = 1500
+	allowed = {
+		OR = {
+			tag = FRA
+			tag = FPC
+		}
+	}
+	visible = {
+		OR = {
+			has_completed_focus = FRA_guerre_de_1870
+			has_country_flag = fra_fpw_began
+		}
+	}
+}

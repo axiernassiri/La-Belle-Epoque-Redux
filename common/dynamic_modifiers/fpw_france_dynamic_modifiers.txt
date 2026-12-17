@@ -74,12 +74,10 @@ FRA_latin_monetary_union_modifier = { #NATIONAL SPIRIT
 FRA_mulhouse_strike = { #STATE MODIFIER
 	enable = { 
 		FRA = {
-			OR = {
-				NOT = {
-					has_completed_focus = FRA_begin_the_final_strike
-					has_completed_focus = FRA_enforce_national_security
-					has_completed_focus = FRA_rally_the_opposition
-				}
+			NOT = {
+				has_completed_focus = FRA_begin_the_final_strike
+				has_completed_focus = FRA_enforce_national_security
+				has_completed_focus = FRA_rally_the_opposition
 			}
 		}
 	}
@@ -113,4 +111,30 @@ FRA_the_napoleon_battery = { #STATE MODIFIER
 	dig_in_speed_factor = 0.35
 	max_dig_in_factor = 0.25
 	pocket_penalty = -0.25
+}
+FRA_military_offensive = { #STATE MODIFIER
+	enable = { always = yes }
+
+	icon = GFX_modifiers_JAP_japanese_offensive
+
+	breakthrough_factor = 0.1
+	army_attack_factor = 0.1
+}
+FRA_presence_of_french_guerrillas = { #STATE MODIFIER
+	enable = { always = yes }
+
+	icon = GFX_modifiers_SOV_armored_battery
+	
+	
+	army_attack_factor = -0.1
+	enemy_army_speed_factor = -0.1
+	local_supplies_for_controller = -0.1
+	local_org_regain = -0.05
+}
+
+FRA_french_communards = { #STATE MODIFIER
+	enable = { always = yes }
+
+	icon = GFX_modifiers_SOV_armored_battery
+	
 }
