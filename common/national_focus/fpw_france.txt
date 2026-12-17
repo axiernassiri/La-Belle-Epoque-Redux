@@ -6105,7 +6105,7 @@ focus_tree = {
 		icon = GFX_goal_generic_political_pressure
 		x = -2
 		y = 1
-		cost = 58
+		cost = 8
 
 		search_filters = {}
 		completion_reward = {
