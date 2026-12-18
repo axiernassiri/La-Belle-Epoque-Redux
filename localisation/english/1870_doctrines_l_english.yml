@@ -121,6 +121,4 @@
  cat_nap_legacy:0 "Napoleons Legacy"
 
 
-
-
- DOCTRINE_TRACK_ARMOR:"Cavalry"
+ DOCTRINE_TRACK_CAVALRY:"Cavalry"

@@ -192,6 +192,15 @@ characters={
 			}
         }
 
+        advisor = {
+            cost = 150
+            slot = high_command
+            idea_token = PRS_hans_von_kotze
+            available = {
+            }
+            traits = { army_infantry_1 }
+        }
+
 		corps_commander = {
             traits = {  }
             skill = 2
@@ -227,6 +236,15 @@ characters={
 	        army = {
 				large = GFX_portrait_PRS_Gustav_von_Stiehle
 			}
+        }
+
+        advisor = {
+            cost = 150
+            slot = high_command
+            idea_token = PRS_gustav_von_stiehle
+            available = {
+            }
+            traits = { army_entrenchment_2 }
         }
 
 		corps_commander = {
@@ -298,6 +316,15 @@ characters={
 	        army = {
 				large = GFX_portrait_PRS_Albrecht_Roon
 			}
+        }
+
+        advisor = {
+            cost = 150
+            slot = high_command
+            idea_token = PRS_albrecht_roon
+            available = {
+            }
+            traits = { army_logistics_2 }
         }
 
 		field_marshal = {

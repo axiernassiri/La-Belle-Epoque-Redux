@@ -43,6 +43,12 @@ characters = {
 				original_tag = ITA
 			}
 			available = {
+				NOT = {
+    				has_country_leader = {
+        				character = ITA_Alfonso_Ferrero
+        				ruling_only = yes
+    				}	
+				}
 			}
 			traits = { army_chief_organizational_2 }
 		}

@@ -1,5 +1,5 @@
 armored_spearhead = {
-    track = armor
+    track = cavalry
     name = SUBDOCTRINE_CAVALRY_SPEARHEAD
     description = SUBDOCTRINE_CAVALRY_SPEARHEAD_DESC
     icon = GFX_doctrine_armored_spearhead_medium
@@ -68,7 +68,7 @@ armored_spearhead = {
 }
 
 armored_infantry_support = {
-    track = armor
+    track = cavalry
     name = SUBDOCTRINE_RAPID_DOMINENCE
     description = SUBDOCTRINE_RAPID_DOMINENCE_DESC
     icon = GFX_doctrine_armored_infantry_support_medium
@@ -144,7 +144,7 @@ armored_infantry_support = {
     }
 }
 mobile_defense = {
-    track = armor
+    track = cavalry
     name = SUBDOCTRINE_SUPPORT_CAVALRY
     description = SUBDOCTRINE_SUPPORTCAVALRY_DESC
     icon = GFX_doctrine_mobile_defense_medium

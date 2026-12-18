@@ -23,7 +23,7 @@ new_mobile_warfare = {
     tracks = {
         infantry
         combat_support
-        armor
+        cavalry
         operations
     }
 
@@ -143,7 +143,7 @@ superior_firepower = {
     tracks = {
         infantry
         combat_support
-        armor
+        cavalry
         operations
     }
 
@@ -272,7 +272,7 @@ grand_battleplan = {
     tracks = {
         infantry
         combat_support
-        armor
+        cavalry
         operations
     }
 
@@ -389,7 +389,7 @@ mass_assault = {
     tracks = {
         infantry
         combat_support
-        armor
+        cavalry
         operations
     }
 
