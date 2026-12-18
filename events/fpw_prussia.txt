@@ -1,6 +1,6 @@
 # NOT YET TRIGGERED by any focus, decision, event or on_action (kept for the team to hook up):
 #   prussia_fpw.10 Spanish Glorious Revolution, prussia_fpw.11 Modified Ems-Dispatch, prussia_fpw.15 German Unification,
-#   prussia_fpw.23 German North Unifies!, prussia_fpw.33 [FROM] declines ultimatum!, prussia_fpw.41 Liberal Front Prevails
+#   prussia_fpw.23 German North Unifies!, prussia_fpw.41 Liberal Front Prevails
 
 add_namespace = prussia_fpw
 add_namespace = prussia_fpw_news
@@ -990,6 +990,9 @@ country_event = {
 				}
 			}
         }
+		PRS = {
+			puppet = ROOT
+		}
 		if = {
 			limit = {
 				OR = {
@@ -1003,14 +1006,10 @@ country_event = {
 					autonomous_state = autonomy_integrated_puppet
 					freedom_level = 0.2
 				}
-				country_event = prussia_fpw.32
 			}
-			else = {
-				PRS = {
-					puppet = ROOT
-					country_event = prussia_fpw.32
-				}
-			}
+		}
+		PRS = {
+			country_event = prussia_fpw.32
 		}
 		#PRS = {
 		#	annex_country = {
@@ -1043,6 +1042,9 @@ country_event = {
 				factor = 0
 				is_historical_focus_on = yes
 			}
+		}
+		PRS = {
+			country_event = prussia_fpw.33
 		}
 	}
 }
