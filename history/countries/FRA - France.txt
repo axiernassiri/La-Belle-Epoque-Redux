@@ -154,6 +154,7 @@ recruit_character = FRA_armand_barbes
 recruit_character = FRA_charles_kolb_bernard
 recruit_character = FRA_prosper_de_chasseloup_laubat
 recruit_character = FRA_emmanuel_vauchez
+recruit_character = FRA_louis_pasteur
 
 recruit_character = FRA_francois_certain_de_canrobert
 recruit_character = FRA_francois_achille_bazaine

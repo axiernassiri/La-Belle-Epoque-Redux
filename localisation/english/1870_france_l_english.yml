@@ -805,6 +805,7 @@ lber_foreign_minister: "Foreign Minister"
 lber_reactionary_figurehead: "Reactionary Figurehead"
 lber_public_works_enthusiast: "Public Works Wizard"
 lber_democrat_charismatic_orator: "Conservative Chauvinist"
+lber_scientific_wonder: "Scientific Wonder"
 
 # Misc
 banned_party_party_loc: "§R-- BANNED PARTY --§!"

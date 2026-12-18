@@ -19,7 +19,6 @@ spriteTypes = {
 		name = "GFX_idea_prs_victor_of_1871"
 		texturefile = "gfx/interface/ideas/prestige_modifiers/idea_prs_victor_of_1871.dds"
 	}
-
 	SpriteType = {
 		name = "GFX_idea_tur_sick_man_of_europe"
 		texturefile = "gfx/interface/ideas/prestige_modifiers/idea_tur_sick_man_of_europe.dds"
@@ -235,5 +234,13 @@ spriteTypes = {
 	SpriteType = {
 		name = "GFX_idea_stupid_people"
 		texturefile = "gfx/interface/ideas/stupid_people.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PAP_giacomo_antonelli"
+		texturefile = "gfx/interface/ideas/PAP/idea_PAP_giacomo_antonelli.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_PAP_hermann_kanzler"
+		texturefile = "gfx/interface/ideas/PAP/idea_PAP_hermann_kanzler.dds"
 	}
 }

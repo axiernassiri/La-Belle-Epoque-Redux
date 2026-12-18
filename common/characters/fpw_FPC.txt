@@ -132,4 +132,330 @@ characters={
 			traits = { economic_reformer }      # Unspecified cost defaults to 150.
 		}
 	}
+	FPC_henri_tolain = {
+		name="Henri Tolain"
+		portraits = {
+			civilian = {
+				large="gfx/leaders/FPC/fpc_henri_tolain.png"
+			}
+		}
+		country_leader = {
+			desc = "FRA_henri_tolain_leader_desc"
+			ideology=communism_subideology
+			traits = { GER_pragmatic_trade_unionist }
+			expire="1965.1.1.1"
+			id=-1
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = fra_tolain_token
+			ledger = civilian
+			available = {
+				is_country_leader = no
+				has_government = communism
+				hidden_trigger = {
+					NOT = {
+						has_country_flag = fra_disable_all_french_flag
+					}
+				}
+			}
+			traits = { GER_pragmatic_trade_unionist }      # Unspecified cost defaults to 150.
+		}
+
+	}
+	FPC_louis_auguste_blanqui = {
+		name="Auguste Blanqui"
+		portraits = {
+			civilian = {
+				large="gfx/leaders/FPC/fpc_auguste_blanqui.png"
+			}
+		}
+		country_leader = {
+			ideology=communism_subideology
+			traits = { PHI_revolutionary_president }
+			expire="1965.1.1.1"
+			id=-1
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = fra_auguste_blanqui_token
+			ledger = civilian
+			available = {
+				hidden_trigger = {
+					NOT = {
+						has_country_flag = fra_disable_all_french_flag
+					}
+				}
+				has_government = communism
+				is_country_leader = no
+			}
+			traits = { veteran_guerrilla_fighter }      # Unspecified cost defaults to 150.
+		}
+
+
+	}
+	FPC_victor_hugo = {
+		name="Victor Hugo"
+		portraits = {
+			civilian = {
+				large="gfx/leaders/FPC/fpc_victor_hugo.png"
+			}
+		}
+		country_leader = {
+			ideology=democratic_socialism
+			traits = {  }
+			expire="1965.1.1.1"
+			id=-1
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = fra_hugo_token
+			ledger = civilian
+			available = {
+				hidden_trigger = {
+					NOT = {
+						has_country_flag = fra_disable_all_french_flag
+					}
+				}
+				has_government = democratic
+			}
+			traits = { compassionate_gentleman anti_imperialist_thinker }      # Unspecified cost defaults to 150.
+		}
+
+
+	}
+	FPC_louis_charles_delescluze = { # voy a guardarlo pa despues debido a que participo en una tratado con japon pa ayuda economica
+		name="Louis Charles Delescluze"
+		portraits = {
+			civilian = {
+				large="gfx/leaders/FPC/fpc_charles_delescluze.png"
+			}
+		}
+		country_leader = {
+			ideology=jacobinism
+			traits = {  }
+			expire="1965.1.1.1"
+			id=-1
+		}
+		advisor = {
+			slot = theorist
+			idea_token = fra_delescluze_token
+			ledger = army
+			available = {
+				
+				is_country_leader = no
+			}
+			traits = { mass_assault_expert }      # Unspecified cost defaults to 150.
+		}
+		field_marshal = {
+   			traits = { politically_connected militias_officer inflexible_strategist }
+    		skill = 1
+    		attack_skill = 1
+   			defense_skill = 2
+    		planning_skill = 1
+    		logistics_skill = 1
+		}
+
+	}
+
+	# GENERALS
+
+	FPC_louis_rossel = { # voy a guardarlo pa despues debido a que participo en una tratado con japon pa ayuda economica
+		name="Louis Rossel"
+		portraits = {
+			civilian = {
+				large="gfx/leaders/FPC/Portrait_FPC_louis_rossel.dds"
+			}
+		}
+		advisor = {
+			slot = army_chief
+			idea_token = fra_rossel_token
+			ledger = army
+			traits = { army_chief_drill_2 }      # Unspecified cost defaults to 150.
+		}
+		field_marshal = {
+   			traits = { engineer_officer militias_officer organizer }
+    		skill = 3
+    		attack_skill = 2
+   			defense_skill = 3
+    		planning_skill = 3
+    		logistics_skill = 2
+		}
+
+	}
+	FPC_jaroslaw_dabroswki = {
+		name="Jarosław Dąbrowski"
+		portraits = {
+			civilian = {
+				large="gfx/leaders/FPC/Portrait_FPC_jaroslaw_dabrowski.dds"
+			}
+		}
+		advisor = {
+			slot = high_command
+			idea_token = fra_dabrowski_token
+			ledger = army
+			traits = { army_infantry_2 }      # Unspecified cost defaults to 150.
+		}
+		corps_commander = {
+    		skill = 4
+    		attack_skill = 4
+    		defense_skill = 4
+    		planning_skill = 3
+    		logistics_skill = 2
+			traits = {
+				infantry_officer infantry_leader urban_assault_specialist aggressive_assaulter adaptable militias_officer
+			}
+		}
+
+	}
+	FPC_walery_wroblewski = {
+		name="Walery Wroblewski"
+		portraits = {
+			civilian = {
+				large="gfx/leaders/FPC/Portrait_FPC_walery_wroblewski.dds"
+			}
+		}
+		advisor = {
+			slot = high_command
+			idea_token = fra_wrobleski_token
+			ledger = army
+			traits = { army_cavalry_2 }      # Unspecified cost defaults to 150.
+		}
+		corps_commander = {
+    		skill = 4
+    		attack_skill = 3
+    		defense_skill = 4
+    		planning_skill = 3
+    		logistics_skill = 3
+			traits = {
+				cavalry_officer cavalry_leader urban_assault_specialist unyielding_defender militias_officer
+			}
+		}
+
+	}
+	FPC_napoleon_la_cecilia = {
+		name="Napoléon La Cécilia"
+		portraits = {
+			civilian = {
+				large="gfx/leaders/FPC/Portrait_FPC_napoleon_cecilie.dds"
+			}
+		}
+		advisor = {
+			slot = theorist
+			idea_token = fra_napoleon_la_cecilia_token
+			ledger = army
+			traits = { grand_battle_plan_expert }      # Unspecified cost defaults to 150.
+		}
+		corps_commander = {
+    		skill = 3
+    		attack_skill = 2
+    		defense_skill = 3
+    		planning_skill = 3
+    		logistics_skill = 2
+			traits = {
+				militias_officer infantry_officer infantry_leader 
+			}
+		}
+
+	}
+	FPC_paul_antoine_brunel = {
+		name="Paul Antoine Brunel"
+		portraits = {
+			civilian = {
+				large="gfx/leaders/FPC/Portrait_FPC_paul_brunel.dds"
+			}
+		}
+		corps_commander = {
+    		skill = 2
+    		attack_skill = 3
+    		defense_skill = 2
+    		planning_skill = 1
+    		logistics_skill = 1
+			traits = {
+				militias_officer aggressive_assaulter urban_assault_specialist
+			}
+		}
+
+	}
+	FPC_emile_gois = {
+		name="Émile Gois"
+		portraits = {
+			civilian = {
+				large="gfx/leaders/FPC/Portrait_FPC_emile_gois.dds"
+			}
+		}
+		corps_commander = {
+    		skill = 1
+    		attack_skill = 2
+    		defense_skill = 1
+    		planning_skill = 1
+    		logistics_skill = 1
+			traits = {
+				militias_officer harsh_leader politically_connected
+			}
+		}
+
+	}
+	FPC_gaston_cremieux = {
+		name="Gaston Crémieux"
+		portraits = {
+			civilian = {
+				large="gfx/leaders/FPC/Portrait_FPC_gaston_cremieux.dds"
+			}
+		}
+		corps_commander = {
+    		skill = 1
+    		attack_skill = 1
+    		defense_skill = 2
+    		planning_skill = 1
+    		logistics_skill = 1
+			traits = {
+				politically_connected militias_officer 
+			}
+		}
+
+	}
+	FPC_emile_digeon = {
+		name="Émile Digeon"
+		portraits = {
+			civilian = {
+				large="gfx/leaders/FPC/Portrait_FPC_emile_digeon.dds"
+			}
+		}
+		advisor = {
+			slot = high_command
+			idea_token = fra_digeon_token
+			ledger = army
+			traits = { army_entrenchment_3 }      # Unspecified cost defaults to 150.
+		}
+		corps_commander = {
+    		skill = 2
+    		attack_skill = 2
+    		defense_skill = 2
+    		planning_skill = 2
+    		logistics_skill = 1
+			traits = {
+				militias_officer irregulars_officer irregular_infantry unyielding_defender
+			}
+		}
+
+	}
+	FPC_jean_baptiste_dumay = {
+		name="Jean-Baptiste Dumay"
+		portraits = {
+			civilian = {
+				large="gfx/leaders/FPC/Portrait_FPC_jean_dumay.dds"
+			}
+		}
+		corps_commander = {
+    		skill = 1
+    		attack_skill = 1
+    		defense_skill = 2
+    		planning_skill = 1
+    		logistics_skill = 2
+			traits = {
+				politically_connected militias_officer organizer
+			}
+		}
+	}
 }

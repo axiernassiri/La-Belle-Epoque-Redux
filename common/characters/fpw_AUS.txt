@@ -615,12 +615,12 @@ characters = {
 			}
 			on_add = {
 				owner = {
-					AUS_decrease_czech_attitude_effect = yes
+					AUS_decrese_czech_attitude_effect = yes
 				}
 			}
 			on_remove = {
 				owner = {
-					AUS_increase_czech_attitude_effect = yes
+					AUS_increse_czech_attitude_effect = yes
 				}
 			}
 			ai_will_do = {

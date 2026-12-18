@@ -4,7 +4,7 @@
 # Political advisors
 every_possible_country = {
 	limit = {
-		NOT = { OR = { tag = PRS tag = AUS tag = SOV tag = ITA tag = FRA } }
+		NOT = { OR = { tag = PRS tag = AUS tag = SOV tag = ITA tag = FRA tag = FPC } }
 		# avoid generic advisors in temporary countries
 		is_dynamic_country = no
 		NOT = {
@@ -40,7 +40,7 @@ every_possible_country = {
 
 every_possible_country = {
 	limit = {
-		NOT = { OR = { tag = PRS tag = AUS tag = SOV tag = ITA tag = FRA } }
+		NOT = { OR = { tag = PRS tag = AUS tag = SOV tag = ITA tag = FRA tag = FPC } }
 		is_dynamic_country = no
 		NOT = {
 			has_allowed_idea_with_traits = { idea = democratic_reformer characters = yes }
@@ -75,7 +75,7 @@ every_possible_country = {
 
 every_possible_country = {
 	limit = {
-		NOT = { OR = { tag = PRS tag = AUS tag = SOV tag = ITA tag = FRA } }
+		NOT = { OR = { tag = PRS tag = AUS tag = SOV tag = ITA tag = FRA tag = FPC } }
 		is_dynamic_country = no
 		NOT = {
 			has_allowed_idea_with_traits = { idea = fascist_demagogue characters = yes }
@@ -118,7 +118,7 @@ every_possible_country = {
 every_possible_country = {
 	limit = {
 		has_dlc = "La Resistance"
-		NOT = { OR = { tag = PRS tag = AUS tag = SOV tag = ITA tag = FRA } }
+		NOT = { OR = { tag = PRS tag = AUS tag = SOV tag = ITA tag = FRA tag = FPC } }
 
 		NOT = {
 			has_allowed_idea_with_traits = { idea = head_of_intelligence characters = yes }

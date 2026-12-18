@@ -300,18 +300,59 @@ spriteTypes = {
 		name = "GFX_portrait_FRA_napoleon_iii"
 		texturefile = "gfx/leaders/FRA/Portrait_FRA_napoleon_III.dds"
 	}
-
 	spriteType = {
 		name = "GFX_portrait_FRA_prov_gov"
 		texturefile = "gfx/leaders/FRA/Portrait_FRA_provisional_government.dds"
 	}
-
+	spriteType = {
+		name = "GFX_Portrait_FRA_louis_trochu"
+		texturefile = "gfx/leaders/FRA/Portrait_FRA_louis_trochu.dds"
+	}
+	spriteType = {
+		name = "GFX_Portrait_FRA_francois_canrobert"
+		texturefile = "gfx/leaders/FRA/Portrait_FRA_francois_certain_de_canrobert.png"
+	}
+	# FPC
 	spriteType = {
 		name = "GFX_portrait_FRA_paris_commune"
 		texturefile = "gfx/leaders/FRA/Portrait_FRA_paris_commune.dds"
 	}
-
-
+	spriteType = {
+		name = "GFX_Portrait_FPC_walery_wroblevski"
+		texturefile = "gfx/leaders/FPC/Portrait_FPC_walery_wroblevski.dds"
+	}
+	spriteType = {
+		name = "GFX_Portrait_FPC_emile_gois"
+		texturefile = "gfx/leaders/FPC/Portrait_FPC_emile_gois.dds"
+	}
+	spriteType = {
+		name = "GFX_Portrait_FPC_jean_dumay"
+		texturefile = "gfx/leaders/FPC/Portrait_FPC_jean_dumay.dds"
+	}
+	spriteType = {
+		name = "GFX_Portrait_FPC_emile_digeon"
+		texturefile = "gfx/leaders/FPC/Portrait_FPC_emile_digeon.dds"
+	}
+	spriteType = {
+		name = "GFX_Portrait_FPC_louis_rossel"
+		texturefile = "gfx/leaders/FPC/Portrait_FPC_louis_rossel.dds"
+	}
+	spriteType = {
+		name = "GFX_Portrait_FPC_jaroslaw_dabrowski"
+		texturefile = "gfx/leaders/FPC/Portrait_FPC_jaroslaw_dabrowski.dds"
+	}
+	spriteType = {
+		name = "GFX_Portrait_FPC_gaston_crenieux"
+		texturefile = "gfx/leaders/FPC/Portrait_FPC_gaston_crenieux.dds"
+	}
+	spriteType = {
+		name = "GFX_Portrait_FPC_napoleon_cecilie"
+		texturefile = "gfx/leaders/FPC/Portrait_FPC_napoleon_cecilie.dds"
+	}
+	spriteType = {
+		name = "GFX_Portrait_FPC_paul_brunel"
+		texturefile = "gfx/leaders/FPC/Portrait_FPC_paul_brunel.dds"
+	}
 	# SOV
 	spriteType = {
 		name = "GFX_portrait_SOV_alexander_ii"
@@ -385,13 +426,19 @@ spriteTypes = {
 		name = "GFX_portrait_SOV_alexander_hilferding"
 		texturefile = "gfx/leaders/SOV/Portrait_SOV_alexander_hilferding.dds"
 	}
-	
+	spriteType = {
+		name = "GFX_Portrait_SOV_pyotr_tkachev"
+		texturefile = "gfx/leaders/SOV/Portrait_SOV_pyotr_tkachev.dds"
+	}
+	spriteType = {
+		name = "GFX_Portrait_SOV_sergei_nechaev"
+		texturefile = "gfx/leaders/SOV/Portrait_SOV_sergei_nechaev.dds"
+	}
 	# POL
 	spriteType = {
 		name = "GFX_portrait_POL_wladyslaw_czartoryski"
 		texturefile = "gfx/leaders/POL/Portrait_POL_wladyslaw_czartoryski.dds"
 	}
-	
 	# TUR
 	spriteType = {
 		name = "GFX_portrait_TUR_murad_v"
@@ -413,7 +460,6 @@ spriteTypes = {
 		name = "GFX_portrait__TUR_mehmed_reshad"
 		texturefile = "gfx/leaders/TUR/Portrait_TUR_mehmed_reshad_.dds"
 	}
-
 	# ITA
 	spriteType = {
 		name = "GFX_portrait_ITA_alfonso_ferrero"
@@ -435,8 +481,7 @@ spriteTypes = {
 		name = "GFX_portrait_ITA_giuseppe_mazzini"
 		texturefile = "gfx/leaders/ITA/Portrait_ITA_giuseppe_mazzini.dds"
 	}
-	### GENERALS
-		# Generals
+	### ITA GENERALS
 	spriteType = {
 		name = "GFX_portrait_ITA_giuseppe_garibaldi"
 		texturefile = "gfx/leaders/ITA/Portrait_ITA_giuseppe_garibaldi.dds"
@@ -518,23 +563,18 @@ spriteTypes = {
 		name = "GFX_portrait_ANH_leopold_iv"
 		texturefile = "gfx/leaders/german_minors/ANH/Portrait_ANH_leopold_IV.dds"
 	}
-
 	spriteType = {
 		name = "GFX_portrait_BAD_frederick_i"
 		texturefile = "gfx/leaders/german_minors/BAD/Portrait_BAD_frederick_I.dds"
 	}
-
 	spriteType = {
 		name = "GFX_portrait_BRU_william"
 		texturefile = "gfx/leaders/german_minors/BRU/Portrait_BRU_william.dds"
 	}
-
-
 	spriteType = {
 		name = "GFX_portrait_LIP_leopold_iii"
 		texturefile = "gfx/leaders/german_minors/LIP/Portrait_LIP_leopold_III.dds"
 	}
-
 	spriteType = {
 		name = "GFX_portrait_BAV_ludwig_ii"
 		texturefile = "gfx/leaders/german_minors/BAV/portrait_BAV_ludwig_II.dds"
@@ -547,131 +587,91 @@ spriteTypes = {
 		name = "GFX_portrait_BAV_chlodwig"
 		texturefile = "gfx/leaders/german_minors/BAV/portrait_BAV_chlodwig.dds"
 	}
-
 	spriteType = {
 		name = "GFX_portrait_HES_louis_iii"
 		texturefile = "gfx/leaders/german_minors/HES/Portrait_HES_louis_III.dds"
 	}
-
-
 	spriteType = {
 		name = "GFX_portrait_HNV_george_v"
 		texturefile = "gfx/leaders/german_minors/HNV/Portrait_HNV_george_V.dds"
 	}
-
-
 	spriteType = {
 		name = "GFX_portrait_MCK_frederick_francis_ii"
 		texturefile = "gfx/leaders/german_minors/MCK/Portrait_MCK_frederick_francis_II.dds"
 	}
-
-
 	spriteType = {
 		name = "GFX_portrait_SCG_leopold"
 		texturefile = "gfx/leaders/german_minors/SCG/Portrait_SCG_leopold.dds"
 	}
-
-
 	spriteType = {
 		name = "GFX_portrait_SXM_bernhard_ii"
 		texturefile = "gfx/leaders/german_minors/SXM/Portrait_SXM_bernhard_II.dds"
 	}
-
-
 	spriteType = {
 		name = "GFX_portrait_SXW_charles_alexander"
 		texturefile = "gfx/leaders/german_minors/SXW/Portrait_SXW_charles_alexander.dds"
 	}
-
-
 	spriteType = {
 		name = "GFX_portrait_SXY_john_i"
 		texturefile = "gfx/leaders/german_minors/SXY/Portrait_SXY_john_I.dds"
 	}
-
-
 	spriteType = {
 		name = "GFX_portrait_WLD_george_victor"
 		texturefile = "gfx/leaders/german_minors/WLD/Portrait_WLD_goerge_victor.dds"
 	}
-
-
 	spriteType = {
 		name = "GFX_portrait_SBG_friedrich_guenther"
 		texturefile = "gfx/leaders/german_minors/SBG/Portrait_SBG_friedrich_guenther.dds"
 	}
-
-
 	spriteType = {
 		name = "GFX_portrait_OLD_peter_ii"
 		texturefile = "gfx/leaders/german_minors/OLD/Portrait_OLD_peter_II.dds"
 	}
-
-
 	spriteType = {
 		name = "GFX_portrait_SBL_adolf_i"
 		texturefile = "gfx/leaders/german_minors/SBL/Portrait_SBL_adolf_I.dds"
 	}
-
-
 	spriteType = {
 		name = "GFX_portrait_MKS_frederick_william"
 		texturefile = "gfx/leaders/german_minors/MKS/Portrait_MKS_frederick_william.dds"
 	}
-
-
 	spriteType = {
 		name = "GFX_portrait_HEK_friedrich_wilhelm"
 		texturefile = "gfx/leaders/german_minors/HEK/Portrait_HEK_friedrich_wilhelm.dds"
 	}
-
-
 	spriteType = {
 		name = "GFX_portrait_BRE_arnold_duckwitz"
 		texturefile = "gfx/leaders/german_minors/BRE/Portrait_BRE_arnold_duckwitz.dds"
 	}
-
-
 	spriteType = {
 		name = "GFX_portrait_FRK_karl_fellner"
 		texturefile = "gfx/leaders/german_minors/FRK/Portrait_FRK_karl_konstanz_viktor_fellner.dds"
 	}
-
-
 	spriteType = {
 		name = "GFX_portrait_HAM_senate"
 		texturefile = "gfx/leaders/german_minors/HAM/Portrait_HAM_senate.dds"
 	}
-
-
 	spriteType = {
 		name = "GFX_portrait_NAS_august_ludwig"
 		texturefile = "gfx/leaders/german_minors/NAS/Portrait_NAS_august_ludwig.dds"
 	}
-
-
 	spriteType = {
 		name = "GFX_portrait_LUE_heinrich_brehmer"
 		texturefile = "gfx/leaders/german_minors/LUE/Portrait_LUE_heinrich_brehmer.dds"
 	}
-
-
 	spriteType = {
 		name = "GFX_portrait_WRT_karl_friedrich_august"
 		texturefile = "gfx/leaders/german_minors/WRT/Portrait_WRT_karl_friedrich_august.dds"
 	}
-	
 	spriteType = {
 		name = "GFX_portrait_LUX_victor_de_tornaco"
 		texturefile = "gfx/leaders/german_minors/LUX/Portrait_LUX_victor_de_tornaco.dds"
 	}
-	
 	# ROM
 	spriteType = {
 		name = "GFX_Portrait_ROM_alexandru"
 		texturefile = "gfx/leaders/ROM/Portrait_ROM_alexandru.dds"
 	}
-	
 	# SER
 	spriteType = {
 		name = "GFX_portrait_SER_prince"
@@ -792,7 +792,7 @@ spriteTypes = {
 		name = "GFX_Portrait_AFG_mahmud_tarzi"
 		texturefile = "gfx/leaders/AFG/Portrait_AFG_mahmud_tarzi.dds"
 	}
-	# OTHER
+	# PAP
 	spriteType = {
 		name = "GFX_portrait_PAP_pope"
 		texturefile = "gfx/leaders/PAP/Portrait_PAP_pope.dds"
@@ -804,14 +804,6 @@ spriteTypes = {
 	spriteType = {
 		name = "GFX_Portrait_PAP_hermann_kanzler"
 		texturefile = "gfx/leaders/PAP/Portrait_PAP_hermann_kanzler.dds"
-	}
-	spriteType = {
-		name = "GFX_idea_PAP_giacomo_antonelli"
-		texturefile = "gfx/leaders/PAP/idea_PAP_giacomo_antonelli.png"
-	}
-	spriteType = {
-		name = "GFX_idea_PAP_hermann_kanzler"
-		texturefile = "gfx/leaders/PAP/idea_PAP_hermann_kanzler.png"
 	}
 	spriteType = {
 		name = "GFX_Portrait_PAP_alfonso_carlos"

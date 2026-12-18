@@ -65,7 +65,7 @@ characters={
 		name="Léon Gambetta"
 		portraits = {
 			civilian = {
-				large="gfx/leaders/FRA/fra_napoleon_iii.png"
+				small = GFX_idea_FRA_leon_gambetta
 			}
 		}
 		country_leader = {
@@ -90,13 +90,12 @@ characters={
 			}
 			traits = { lber_democrat_charismatic_orator }      # Unspecified cost defaults to 150.
 		}
-
 	}
 	FRA_adolphe_thiers = {
 		name="Adolphe Thiers"
 		portraits = {
 			civilian = {
-				large="gfx/leaders/FRA/fra_adolphe_thiers.png"
+				small = GFX_idea_FRA_adolphe_thiers
 			}
 		}
 		country_leader = {
@@ -130,6 +129,7 @@ characters={
 
 
 
+
 ##########################################################
 ##########################################################
 ##########################################################
@@ -142,7 +142,7 @@ characters={
 		name="Henri d'Artois"
 		portraits = {
 			civilian = {
-				large="gfx/leaders/FRA/fra_napoleon_iii.png"
+				small = GFX_idea_FRA_henri_d_artois
 			}
 		}
 		advisor = {
@@ -171,6 +171,7 @@ characters={
 		portraits = {
 			civilian = {
 				large="gfx/leaders/FRA/fra_jerome_napoleon.png"
+				small = GFX_idea_FRA_jerome_napoleon
 			}
 		}
 		
@@ -251,7 +252,7 @@ characters={
 		name="Eugène Rouher"
 		portraits = {
 			civilian = {
-				large="gfx/leaders/FRA/fra_napoleon_iii.png"
+				small = GFX_idea_generic_no_portrait
 			}
 		}
 		advisor = {
@@ -275,7 +276,7 @@ characters={
 		name="Émile Ollivier"
 		portraits = {
 			civilian = {
-				large="gfx/leaders/FRA/fra_napoleon_iii.png"
+				small = GFX_idea_generic_no_portrait
 			}
 		}
 		advisor = {
@@ -302,7 +303,7 @@ characters={
 		name="Achille Fould"
 		portraits = {
 			civilian = {
-				large="gfx/leaders/FRA/fra_napoleon_iii.png"
+				small = GFX_idea_generic_no_portrait
 			}
 		}
 		advisor = {
@@ -329,7 +330,7 @@ characters={
 		name="Claude Alphonse Delangle"
 		portraits = {
 			civilian = {
-				large="gfx/leaders/FRA/fra_napoleon_iii.png"
+				small = GFX_idea_generic_no_portrait
 			}
 		}
 		advisor = {
@@ -356,7 +357,7 @@ characters={
 		name="Lionel de Moustier"
 		portraits = {
 			civilian = {
-				large="gfx/leaders/FRA/fra_napoleon_iii.png"
+				small = GFX_idea_generic_no_portrait
 			}
 		}
 		advisor = {
@@ -383,7 +384,7 @@ characters={
 		name="Pierre Magne"
 		portraits = {
 			civilian = {
-				large="gfx/leaders/FRA/fra_napoleon_iii.png"
+				small = GFX_idea_generic_no_portrait
 			}
 		}
 		advisor = {
@@ -410,7 +411,7 @@ characters={
 		name="Jean-Baptiste Philibert Vaillant"
 		portraits = {
 			civilian = {
-				large="gfx/leaders/FRA/fra_napoleon_iii.png"
+				small = GFX_idea_generic_no_portrait
 			}
 		}
 		advisor = {
@@ -468,7 +469,7 @@ characters={
 		name="Émile Eudes"
 		portraits = {
 			civilian = {
-				large="gfx/leaders/FRA/fra_napoleon_iii.png"
+				small = GFX_idea_generic_no_portrait
 			}
 		}
 		advisor = {
@@ -492,7 +493,7 @@ characters={
 		name="Raoul Rigault"
 		portraits = {
 			civilian = {
-				large="gfx/leaders/FRA/fra_napoleon_iii.png"
+				small = GFX_idea_generic_no_portrait
 			}
 		}
 		advisor = {
@@ -516,7 +517,7 @@ characters={
 		name="Émile Pereire"
 		portraits = {
 			civilian = {
-				large="gfx/leaders/FRA/fra_napoleon_iii.png"
+				small = GFX_idea_generic_no_portrait
 			}
 		}
 		advisor = {
@@ -540,7 +541,7 @@ characters={
 		name="Eugène Schneider"
 		portraits = {
 			civilian = {
-				large="gfx/leaders/FRA/fra_napoleon_iii.png"
+				small = GFX_idea_generic_no_portrait
 			}
 		}
 		advisor = {
@@ -564,7 +565,7 @@ characters={
 		name="Georges-Eugène Haussmann"
 		portraits = {
 			civilian = {
-				large="gfx/leaders/FRA/fra_napoleon_iii.png"
+				small = GFX_idea_FRA_georges_eugene_haussmann
 			}
 		}
 		advisor = {
@@ -589,7 +590,7 @@ characters={
 		name="Ulysse Parent"
 		portraits = {
 			civilian = {
-				large="gfx/leaders/FRA/fra_napoleon_iii.png"
+				small = GFX_idea_generic_no_portrait
 			}
 		}
 		advisor = {
@@ -613,7 +614,7 @@ characters={
 		name="Ernest Lefèvre"
 		portraits = {
 			civilian = {
-				large="gfx/leaders/FRA/fra_napoleon_iii.png"
+				small = GFX_idea_generic_no_portrait
 			}
 		}
 		advisor = {
@@ -637,7 +638,7 @@ characters={
 		name="Arthur Ranc"
 		portraits = {
 			civilian = {
-				large="gfx/leaders/FRA/fra_napoleon_iii.png"
+				small = GFX_idea_generic_no_portrait
 			}
 		}
 		advisor = {
@@ -661,7 +662,7 @@ characters={
 		name="Gustave Flourens"
 		portraits = {
 			civilian = {
-				large="gfx/leaders/FRA/fra_napoleon_iii.png"
+				small = GFX_idea_generic_no_portrait
 			}
 		}
 		advisor = {
@@ -685,7 +686,7 @@ characters={
 		name="Victor de Persigny"
 		portraits = {
 			civilian = {
-				large="gfx/leaders/FRA/fra_napoleon_iii.png"
+				small = GFX_idea_generic_no_portrait
 			}
 		}
 		advisor = {
@@ -739,7 +740,7 @@ characters={
 		name="Alexandre-Auguste Ledru-Rollin"
 		portraits = {
 			civilian = {
-				large="gfx/leaders/FRA/fra_napoleon_iii.png"
+				small = GFX_idea_generic_no_portrait
 			}
 		}
 		advisor = {
@@ -763,7 +764,7 @@ characters={
 		name="Armand Barbès"
 		portraits = {
 			civilian = {
-				large="gfx/leaders/FRA/fra_napoleon_iii.png"
+				small = GFX_idea_generic_no_portrait
 			}
 		}
 		advisor = {
@@ -787,7 +788,7 @@ characters={
 		name="Charles Kolb-Bernard"
 		portraits = {
 			civilian = {
-				large="gfx/leaders/FRA/fra_napoleon_iii.png"
+				small = GFX_idea_generic_no_portrait
 			}
 		}
 		advisor = {
@@ -814,7 +815,7 @@ characters={
 		name="Prosper de Chasseloup-Laubat"
 		portraits = {
 			civilian = {
-				large="gfx/leaders/FRA/fra_napoleon_iii.png"
+				small = GFX_idea_generic_no_portrait
 			}
 		}
 		advisor = {
@@ -838,7 +839,7 @@ characters={
 		name="Emmanuel Vauchez"
 		portraits = {
 			civilian = {
-				large="gfx/leaders/FRA/fra_napoleon_iii.png"
+				small = GFX_idea_generic_no_portrait
 			}
 		}
 		advisor = {
@@ -862,6 +863,23 @@ characters={
 
 	}
 
+	FRA_louis_pasteur = {
+		name="Louis Pasteur"
+		portraits = {
+			civilian = {
+				small = GFX_idea_FRA_louis_pasteur
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = fra_louis_pasteur
+			ledger = civilian
+			available = {
+			}
+			traits = { lber_scientific_wonder }      # Unspecified cost defaults to 150.
+		}
+	}
+
 
 
 
@@ -879,8 +897,9 @@ characters={
 	FRA_francois_certain_de_canrobert = { # voy a guardarlo pa despues debido a que participo en una tratado con japon pa ayuda economica
 		name="François Certain de Canrobert"
 		portraits = {
-			civilian = {
-				large="gfx/leaders/FRA/fra_francois_certain_de_canrobert.png"
+			army = {
+				large = GFX_Portrait_FRA_francois_canrobert
+				small = GFX_idea_FRA_francois_canrobert
 			}
 		}
 		advisor = {
@@ -920,6 +939,7 @@ characters={
 		portraits = {
 			civilian = {
 				large="gfx/leaders/FRA/fra_niel.png"
+				small = GFX_idea_FRA_adolphe_niel
 			}
 		}
 		advisor = {
@@ -1031,6 +1051,7 @@ characters={
 		portraits = {
 			civilian = {
 				large="gfx/leaders/FRA/fra_de_angely.png"
+				small = GFX_idea_FRA_de_angely
 			}
 		}
 		advisor = {
@@ -1254,6 +1275,7 @@ characters={
 		portraits = {
 			civilian = {
 				large="gfx/leaders/FRA/fra_frossard.png"
+				small = GFX_idea_FRA_frossard
 			}
 		}
 		advisor = {
@@ -1398,6 +1420,7 @@ characters={
 		portraits = {
 			civilian = {
 				large="gfx/leaders/FRA/fra_farre.png"
+				small = GFX_idea_FRA_farre
 			}
 		}
 		advisor = {
@@ -1514,7 +1537,8 @@ characters={
 		name="Louis Jules Trochu"
 		portraits = {
 			civilian = {
-				large="gfx/leaders/FRA/fra_trochu.png"
+				large="gfx/leaders/FRA/Portrait_FRA_louis_trochu.dds"
+				small = GFX_idea_FRA_louis_trochu
 			}
 		}
 		advisor = {
@@ -1555,6 +1579,7 @@ characters={
 		portraits = {
 			civilian = {
 				large="gfx/leaders/FRA/fra_paladines.png"
+				small = GFX_idea_FRA_paladines
 			}
 		}
 		advisor = {
@@ -1594,6 +1619,7 @@ characters={
 		portraits = {
 			civilian = {
 				large="gfx/leaders/FRA/fra_chanzy.png"
+				small = GFX_idea_FRA_chanzy
 			}
 		}
 		advisor = {
@@ -1844,6 +1870,7 @@ characters={
 		portraits = {
 			civilian = {
 				large="gfx/leaders/FRA/fra_roze.png"
+				small = GFX_idea_FRA_pierre_roze
 			}
 		}
 		advisor = {

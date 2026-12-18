@@ -2,5 +2,41 @@ spriteTypes = {
 	spriteType = {
 		name = "GFX_idea_risorgimento"
 		texturefile = "gfx/interface/ideas/risorgimento.dds"
-	}	
+	}
+	#
+	# ADVISORS
+	#
+	# Military Advisors
+	spriteType = {
+		name = "GFX_idea_ITA_alfonso_ferrero"
+		texturefile = "gfx/interface/ideas/ITA/idea_ITA_alfonso_ferrero.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_ITA_giuseppe_garibaldi"
+		texturefile = "gfx/interface/ideas/ITA/idea_ITA_giuseppe_garibaldi.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_ITA_enrico_cialdini"
+		texturefile = "gfx/interface/ideas/ITA/idea_ITA_enrico_cialdini.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_ITA_giuseppe_pianell"
+		texturefile = "gfx/interface/ideas/ITA/idea_ITA_giuseppe_pianell.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_ITA_maurizio_sonnaz"
+		texturefile = "gfx/interface/ideas/ITA/idea_ITA_maurizio_sonnaz.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_ITA_raffaele_cadorna"
+		texturefile = "gfx/interface/ideas/ITA/idea_ITA_raffaele_cadorna.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_ITA_enrico_cosenz"
+		texturefile = "gfx/interface/ideas/ITA/idea_ITA_enrico_cosenz.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_ITA_agostino_roreto"
+		texturefile = "gfx/interface/ideas/ITA/idea_ITA_agostino_roreto.dds"
+	}
 }

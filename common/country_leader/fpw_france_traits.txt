@@ -15,6 +15,8 @@ leader_traits = {
 
 	lber_charismatic_orator = {
 		random = no
+		sprite = 13
+
 		war_support_factor = 0.1
 		drift_defence_factor = 0.1
 		mobilization_speed = 0.1
@@ -25,6 +27,8 @@ leader_traits = {
 	}
 	lber_democrat_charismatic_orator = {
 		random = no
+		sprite = 13
+
 		war_support_factor = 0.1
 		drift_defence_factor = 0.25
 		democratic_drift = 0.01
@@ -36,8 +40,17 @@ leader_traits = {
 			factor = 1
 		}
 	}
+	lber_scientific_wonder = {
+		random = no
+		sprite = 13
+
+		research_speed_factor = 0.10
+		monthly_population = 0.20
+	}
 	lber_ruthless_pacifier = {
 		random = no
+		sprite = 13
+
 		political_power_factor = 0.1
 		stability_factor = -0.1
 		compliance_growth_on_our_occupied_states = 0.05
@@ -49,6 +62,8 @@ leader_traits = {
 	}
 	lber_foreign_minister = {
 		random = no
+		sprite = 13
+
 		#enemy_justify_war_goal_time = 0.3
 		request_lease_tension = -0.5
 		lend_lease_tension = -0.5
@@ -58,6 +73,8 @@ leader_traits = {
 	}
 	lber_red_emperor = {
 		random = no
+		sprite = 11
+
 		political_power_factor = -0.1
 		stability_factor = 0.1
 		war_support_factor = 0.1
@@ -71,6 +88,8 @@ leader_traits = {
 	}
 	lber_red_prince = {
 		random = no
+		sprite = 11
+
 		political_power_factor = 0.1
 		stability_factor = -0.05
 		communism_drift = 0.01
@@ -79,6 +98,7 @@ leader_traits = {
 	lber_public_works_enthusiast = {
 		sprite = 10
 		random = no
+
 		political_power_factor = -0.1
 		stability_factor = -0.05
 		production_speed_infrastructure_factor = 0.1
@@ -88,12 +108,14 @@ leader_traits = {
 	lber_reactionary_figurehead = {
 		random = no
 		sprite = 13
+
 		stability_factor = -0.05
 		army_core_defence_factor = 0.1
 		conscription_factor = 0.05
 	}
 	lber_fra_the_reformist_emperor = {
 		random = no
+
 		political_power_factor = -0.05
 		war_support_factor = -0.05
 		army_advisor_cost_factor = -0.15

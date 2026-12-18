@@ -34,8 +34,9 @@ spriteTypes = {
 
 
 
-
+    #
     # ADVISORS
+    #
     SpriteType = {
 		name = "GFX_idea_FRA_louis_pasteur"
 		texturefile = "gfx/interface/ideas/FRA/idea_FRA_louis_pasteur.png"
@@ -43,5 +44,62 @@ spriteTypes = {
 	SpriteType = {
 		name = "GFX_idea_FRA_leon_gambetta"
 		texturefile = "gfx/interface/ideas/FRA/idea_FRA_leon_gambetta.png"
+	}
+    SpriteType = {
+		name = "GFX_idea_FRA_georges_eugene_haussmann"
+		texturefile = "gfx/interface/ideas/FRA/idea_FRA_georges_eugene_haussmann.png"
+	}
+    SpriteType = {
+		name = "GFX_idea_FRA_adolphe_thiers"
+		texturefile = "gfx/interface/ideas/FRA/idea_FRA_adolphe_thiers.dds"
+	}
+    SpriteType = {
+		name = "GFX_idea_FRA_jerome_napoleon"
+		texturefile = "gfx/interface/ideas/FRA/idea_FRA_jerome_napoleon.dds"
+	}
+    SpriteType = {
+		name = "GFX_idea_FRA_henri_d_artois"
+		texturefile = "gfx/interface/ideas/FRA/idea_FRA_henri_d_artois.dds"
+	}
+    # MILITARY ADVISORS
+    SpriteType = {
+		name = "GFX_idea_FRA_francois_canrobert"
+		texturefile = "gfx/interface/ideas/FRA/idea_FRA_francois_canrobert.dds"
+	}
+    SpriteType = {
+		name = "GFX_idea_FRA_adolphe_niel"
+		texturefile = "gfx/interface/ideas/FRA/idea_FRA_adolphe_niel.dds"
+	}
+    SpriteType = {
+		name = "GFX_idea_FRA_chanzy"
+		texturefile = "gfx/interface/ideas/FRA/idea_FRA_chanzy.dds"
+	}
+    SpriteType = {
+		name = "GFX_idea_FRA_de_angely"
+		texturefile = "gfx/interface/ideas/FRA/idea_FRA_de_angely.dds"
+	}
+    SpriteType = {
+		name = "GFX_idea_FRA_farre"
+		texturefile = "gfx/interface/ideas/FRA/idea_FRA_farre.dds"
+	}
+    SpriteType = {
+		name = "GFX_idea_FRA_frossard"
+		texturefile = "gfx/interface/ideas/FRA/idea_FRA_frossard.dds"
+	}
+    SpriteType = {
+		name = "GFX_idea_FRA_paladines"
+		texturefile = "gfx/interface/ideas/FRA/idea_FRA_paladines.dds"
+	}
+    SpriteType = {
+		name = "GFX_idea_FRA_louis_trochu"
+		texturefile = "gfx/interface/ideas/FRA/idea_FRA_louis_trochu.dds"
+	}
+    SpriteType = {
+		name = "GFX_idea_FRA_louis_trochu"
+		texturefile = "gfx/interface/ideas/FRA/idea_FRA_louis_trochu.dds"
+	}
+    SpriteType = {
+		name = "GFX_idea_FRA_pierre_roze"
+		texturefile = "gfx/interface/ideas/FRA/idea_FRA_pierre_roze.dds"
 	}
 }
