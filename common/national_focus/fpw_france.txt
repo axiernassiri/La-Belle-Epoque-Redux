@@ -46,7 +46,7 @@ focus_tree = {
 		icon = GFX_
 		x = 0
 		y = 1
-		cost = 4
+		cost = 5
 
 		search_filters = { FOCUS_FILTER_HISTORICAL }
 		completion_reward = {
@@ -77,7 +77,7 @@ focus_tree = {
 		icon = GFX_focus_FRA_imperial_army_reforms
 		x = 3
 		y = 0
-		cost = 3
+		cost = 5
 
 		search_filters = { FOCUS_FILTER_HISTORICAL }
 		completion_reward = {
@@ -111,7 +111,7 @@ focus_tree = {
 		icon = GFX_
 		x = -1
 		y = 1
-		cost = 3
+		cost = 5
 
 		search_filters = {FOCUS_FILTER_HISTORICAL}
 		completion_reward = {
@@ -155,7 +155,7 @@ focus_tree = {
 		icon = GFX_goal_fortify_the_westwall
 		x = 1
 		y = 1
-		cost = 3
+		cost = 5
 
 		search_filters = {}
 		completion_reward = {
@@ -201,7 +201,7 @@ focus_tree = {
 		icon = GFX_goal_fortify_the_westwall
 		x = 3
 		y = 1
-		cost = 8
+		cost = 10
 
 		search_filters = {FOCUS_FILTER_HISTORICAL}
 		completion_reward = {
@@ -381,7 +381,7 @@ focus_tree = {
 		icon = GFX_focus_CHL_departemento_de_las_tropas_nacistas_de_asalto
 		x = -1
 		y = 1
-		cost = 5
+		cost = 8
 
 		search_filters = {FOCUS_FILTER_HISTORICAL}
 		completion_reward = {
@@ -426,7 +426,7 @@ focus_tree = {
 		icon = GFX_focus_PRC_equipment_from_copper_coins
 		x = 1
 		y = 1
-		cost = 5
+		cost = 8
 
 		search_filters = {}
 		completion_reward = {
@@ -466,7 +466,7 @@ focus_tree = {
 		icon = GFX_focus_SWE_rations
 		x = -1
 		y = 1
-		cost = 5
+		cost = 8
 
 		search_filters = {}
 		completion_reward = {
@@ -650,7 +650,7 @@ focus_tree = {
 		icon = GFX_focus_generic_advanced_military_studies
 		x = -1
 		y = 1
-		cost = 5
+		cost = 10
 
 		search_filters = {}
 		completion_reward = {
@@ -694,7 +694,7 @@ focus_tree = {
 		icon = GFX_focus_RAJ_a_private_military
 		x = -1
 		y = 1
-		cost = 5
+		cost = 8
 
 		search_filters = {}
 		completion_reward = {
@@ -732,7 +732,7 @@ focus_tree = {
 		icon = GFX_
 		x = 0
 		y = 1
-		cost = 5
+		cost = 10
 
 		search_filters = {}
 		completion_reward = {
@@ -792,7 +792,7 @@ focus_tree = {
 		icon = GFX_focus_SOV_mobilization_plan
 		x = 0
 		y = 1
-		cost = 5
+		cost = 8
 
 		search_filters = {}
 		completion_reward = {
@@ -963,7 +963,7 @@ focus_tree = {
 		icon = GFX_focus_CHI_popular_army
 		x = -1
 		y = 1
-		cost = 5
+		cost = 8
 
 		search_filters = {}
 		completion_reward = {
@@ -1007,7 +1007,7 @@ focus_tree = {
 		icon = GFX_focus_generic_full_social_mobilization
 		x = 0
 		y = 1
-		cost = 5
+		cost = 8
 
 		search_filters = {}
 		completion_reward = {
@@ -1136,7 +1136,7 @@ focus_tree = {
 		icon = GFX_goal_generic_army_artillery2
 		x = 0
 		y = 1
-		cost = 5
+		cost = 8
 
 		search_filters = {}
 		completion_reward = {
@@ -1221,7 +1221,7 @@ focus_tree = {
 		icon = GFX_focus_attack_prussia
 		x = 1
 		y = 1
-		cost = 5
+		cost = 8
 
 		search_filters = {}
 		completion_reward = {
@@ -1238,9 +1238,25 @@ focus_tree = {
 			add_stability = -0.1
 			add_war_support = 0.15
 				custom_effect_tooltip = generic_skip_one_line_tt	
-			add_ideas = limited_conscription
+			if = {
+				limit = {
+					has_idea = disarmed_nation
+				}
+				add_ideas = limited_conscription
+			}
+			if = {
+				limit = {
+					has_idea = volunteer_only
+				}
+				add_ideas = limited_conscription
+			}
 			custom_effect_tooltip = generic_skip_one_line_tt
-			add_ideas = low_economic_mobilisation
+			if = {
+				limit = {
+					has_idea = civilian_economy
+				}
+				add_ideas = low_economic_mobilisation
+			}
 			custom_effect_tooltip = generic_skip_one_line_tt
 			custom_effect_tooltip = FRA_modify_army_tt
 			add_to_variable = { 
@@ -1282,7 +1298,7 @@ focus_tree = {
 		icon = GFX_focus_SWE_hedgehog_defense
 		x = 1
 		y = 1
-		cost = 5
+		cost = 8
 
 		search_filters = {}
 		completion_reward = {
@@ -1340,7 +1356,7 @@ focus_tree = {
 		icon = GFX_focus_FIN_coastal_defense
 		x = 3
 		y = 1
-		cost = 5
+		cost = 8
 
 		search_filters = {}
 		completion_reward = {
@@ -1391,7 +1407,7 @@ focus_tree = {
 		icon = GFX_focus_generic_limited_social_mobilization
 		x = -3
 		y = 1
-		cost = 5
+		cost = 8
 
 		search_filters = {}
 		completion_reward = {
@@ -1406,9 +1422,21 @@ focus_tree = {
 				custom_effect_tooltip = generic_skip_one_line_tt	
 			}
 			add_stability = -0.1
+			
 			add_ideas = extensive_conscription
 				custom_effect_tooltip = generic_skip_one_line_tt	
-			add_ideas = partial_economic_mobilisation
+			if = {
+				limit = {
+					has_idea = civilian_economy
+				}
+				add_ideas = partial_economic_mobilisation
+			}
+			if = {
+				limit = {
+					has_idea = low_economic_mobilisation
+				}
+				add_ideas = partial_economic_mobilisation
+			}
 				custom_effect_tooltip = generic_skip_one_line_tt	
 			custom_effect_tooltip = FRA_modify_army_tt
 			add_to_variable = { 
@@ -1439,7 +1467,7 @@ focus_tree = {
 		icon = GFX_
 		x = -1
 		y = 1
-		cost = 5
+		cost = 10
 
 		search_filters = {}
 		completion_reward = {
@@ -1503,7 +1531,7 @@ focus_tree = {
 		icon = GFX_focus_generic_reorient_production
 		x = -1
 		y = 1
-		cost = 5
+		cost = 8
 
 		search_filters = {}
 		completion_reward = {
@@ -1567,7 +1595,7 @@ focus_tree = {
 		icon = GFX_
 		x = 0
 		y = 1
-		cost = 5
+		cost = 10
 
 		search_filters = {}
 		completion_reward = {
@@ -1627,7 +1655,7 @@ focus_tree = {
 		icon = GFX_focus_fra_le_deluge
 		x = -3
 		y = 1
-		cost = 5
+		cost = 10
 
 		search_filters = {}
 		completion_reward = {
@@ -1772,6 +1800,11 @@ focus_tree = {
 				complete_national_focus = PRS_franco_prussian_war
 			}
 			news_event = { hours = 6 id = lbe_france_news.5 }
+			country_event = franco_prussian_fpw.6
+			country_event = {
+				id = franco_prussian_fpw.14
+				days = 9
+			}
 			
 		}
 	}
@@ -1781,7 +1814,7 @@ focus_tree = {
 		relative_position_id = FRA_guerre_de_1870
 
 		available = {
-			
+			always = no
 		}
 
 		bypass = {
@@ -1796,7 +1829,11 @@ focus_tree = {
 
 		search_filters = {}
 		completion_reward = {
-			
+			remove_ideas = FRA_patriotic_fervour
+			country_event = {
+				id = franco_prussian_fpw.15
+				days = 3
+			}
 		}
 	}
 	focus = {
@@ -1805,6 +1842,7 @@ focus_tree = {
 		relative_position_id = FRA_guerre_de_1870
 
 		available = {
+			always = no
 			
 		}
 
@@ -1821,6 +1859,10 @@ focus_tree = {
 		search_filters = {}
 		completion_reward = {
 			
+			modify_timed_idea = {
+				idea = FRA_patriotic_fervour
+				days = 90
+			}
 		}
 	}
 	focus = {
@@ -1829,6 +1871,7 @@ focus_tree = {
 		relative_position_id = FRA_beginning_of_setbacks
 
 		available = {
+			always = no
 			
 		}
 
@@ -1844,7 +1887,10 @@ focus_tree = {
 
 		search_filters = {}
 		completion_reward = {
-			
+			country_event = {
+				id = franco_prussian_fpw.17
+				days = 3
+			}
 		}
 	}
 	focus = {
@@ -1868,7 +1914,19 @@ focus_tree = {
 
 		search_filters = {}
 		completion_reward = {
-			
+			every_core_state = {
+				limit = {
+					is_on_continent = europe
+					NOT = {
+						state = 16
+						state = 28
+					}
+				}
+				add_dynamic_modifier = {
+					modifier = FRA_presence_of_french_guerrillas
+					scope = PRS
+				}
+			}
 		}
 	}
 	focus = {
@@ -1878,6 +1936,7 @@ focus_tree = {
 		relative_position_id = FRA_desperate_mobilization
 
 		available = {
+			always = no
 			
 		}
 
@@ -1893,7 +1952,35 @@ focus_tree = {
 
 		search_filters = {}
 		completion_reward = {
-			
+			set_politics = {
+			ruling_party = democratic
+			elections_allowed = no
+		}
+		retire_country_leader = yes
+		create_country_leader = {
+			name = "Louis Trochu"
+			desc = ""
+			picture = "gfx/leaders/fra_trochu.png"
+			expire = "1965.1.1"
+			ideology = conservatism
+			traits = {
+			}
+		}
+		set_party_name = {
+			ideology = democratic	
+			long_name = FRA_gouvernement_de_la_defense_nationale_long
+			name = FRA_gouvernement_de_la_defense_nationale
+		}
+		drop_cosmetic_tag = yes
+		set_cosmetic_tag = FRA_french_republic
+		add_victory_points = {
+			province = 3671
+			value = 15
+		}
+			set_capital = {
+				state = 24
+				remember_old_capital = no
+			}
 		}
 	}
 	focus = {
@@ -1902,6 +1989,7 @@ focus_tree = {
 		relative_position_id = FRA_desperate_mobilization
 
 		available = {
+			always = no
 			
 		}
 
@@ -1917,7 +2005,15 @@ focus_tree = {
 
 		search_filters = {}
 		completion_reward = {
-			
+			16 = {
+				add_dynamic_modifier = {
+					modifier = FRA_french_communards
+				}
+			}
+			country_event = {
+				id = franco_prussian_fpw.20
+				days = 1
+			}
 		}
 	}
 	focus = {
@@ -1925,6 +2021,31 @@ focus_tree = {
 		prerequisite = { focus = FRA_government_of_national_defence }
 		prerequisite = { focus = FRA_insurrection_of_the_communes }
 		relative_position_id = FRA_insurrection_of_the_communes
+
+		available = {
+			always = no
+			
+		}
+
+		bypass = {
+			
+		}
+
+
+		icon = GFX_goal_generic_forceful_treaty
+		x = -1
+		y = 1
+		cost = 5
+
+		search_filters = {}
+		completion_reward = {
+			
+		}
+	}
+	focus = {
+		id = FRA_bordeaux_pact
+		prerequisite = { focus = FRA_government_of_national_defence }
+		relative_position_id = FRA_government_of_national_defence
 
 		available = {
 			
@@ -1938,7 +2059,7 @@ focus_tree = {
 		icon = GFX_goal_generic_forceful_treaty
 		x = -1
 		y = 1
-		cost = 5
+		cost = 3
 
 		search_filters = {}
 		completion_reward = {
@@ -1962,7 +2083,7 @@ focus_tree = {
 		icon = GFX_
 		x = 1
 		y = 1
-		cost = 5
+		cost = 8
 
 		search_filters = {}
 		completion_reward = {
@@ -2004,7 +2125,7 @@ focus_tree = {
 		icon = GFX_focus_FRA_imperial_navy_reforms
 		x = 14
 		y = 0
-		cost = 4
+		cost = 5
 
 		search_filters = { FOCUS_FILTER_HISTORICAL }
 		completion_reward = {
@@ -2042,7 +2163,7 @@ focus_tree = {
 		icon = GFX_focus_generic_naval_discipline
 		x = -3
 		y = 1
-		cost = 5
+		cost = 8
 
 		search_filters = {}
 		completion_reward = {
@@ -2079,7 +2200,7 @@ focus_tree = {
 		icon = GFX_focus_generic_navy_battleship2
 		x = 1
 		y = 1
-		cost = 4
+		cost = 8
 
 		search_filters = {}
 		completion_reward = {
@@ -2137,7 +2258,7 @@ focus_tree = {
 		icon = GFX_focus_generic_coastal_fort
 		x = -1
 		y = 1
-		cost = 8
+		cost = 10
 
 		search_filters = {}
 		completion_reward = {
@@ -2253,7 +2374,7 @@ focus_tree = {
 		icon = GFX_focus_PRC_submarines
 		x = 1
 		y = 1
-		cost = 3
+		cost = 5
 
 		search_filters = {FOCUS_FILTER_HISTORICAL}
 		completion_reward = {
@@ -2279,7 +2400,7 @@ focus_tree = {
 		icon = GFX_SOV_naval_infantry_ccp_2d_sov_compatibility
 		x = -1
 		y = 1
-		cost = 4
+		cost = 5
 
 		search_filters = {FOCUS_FILTER_HISTORICAL}
 		completion_reward = {
@@ -2336,7 +2457,7 @@ focus_tree = {
 		icon = GFX_goal_generic_construct_naval_dockyard
 		x = -1
 		y = 1
-		cost = 8
+		cost = 10
 
 		search_filters = {}
 		completion_reward = {
@@ -2387,7 +2508,7 @@ focus_tree = {
 		icon = GFX_goal_generic_construct_naval_dockyard
 		x = 1
 		y = 1
-		cost = 8
+		cost = 10
 
 		search_filters = {}
 		completion_reward = {
@@ -2444,7 +2565,7 @@ focus_tree = {
 		icon = GFX_
 		x = 0
 		y = 1
-		cost = 8
+		cost = 10
 
 		search_filters = {}
 		completion_reward = {
@@ -2485,7 +2606,7 @@ focus_tree = {
 		icon = GFX_
 		x = -2
 		y = 1
-		cost = 8
+		cost = 10
 
 		search_filters = {}
 		completion_reward = {
@@ -2554,7 +2675,7 @@ focus_tree = {
 		icon = GFX_
 		x = -2
 		y = 1
-		cost = 8
+		cost = 10
 
 		search_filters = {}
 		completion_reward = {
@@ -2596,7 +2717,7 @@ focus_tree = {
 		icon = GFX_
 		x = -1
 		y = 1
-		cost = 5
+		cost = 8
 
 		search_filters = {}
 		completion_reward = {
@@ -2676,7 +2797,7 @@ focus_tree = {
 		icon = GFX_
 		x = 19
 		y = 0
-		cost = 8
+		cost = 10
 
 		search_filters = { FOCUS_FILTER_HISTORICAL }
 		completion_reward = {
@@ -2744,7 +2865,7 @@ focus_tree = {
 		icon = GFX_focus_PER_national_bank
 		x = 23
 		y = 0
-		cost = 5
+		cost = 8
 
 		search_filters = { FOCUS_FILTER_HISTORICAL }
 		completion_reward = {
@@ -2790,11 +2911,11 @@ focus_tree = {
 		icon = GFX_focus_generic_public_works
 		x = 25
 		y = 0
-		cost = 5
+		cost = 8
 
 		search_filters = { FOCUS_FILTER_HISTORICAL }
 		completion_reward = {
-			add_political_power = 100
+			add_political_power = 150
 			unlock_decision_tooltip = FRA_utilize_bonds_from_the_paris_works_fund
 			unlock_decision_tooltip = FRA_raise_investments_from_the_pereire_investment_bank
 			unlock_decision_tooltip = FRA_taking_out_loans
@@ -2891,7 +3012,7 @@ focus_tree = {
 		icon = GFX_focus_FRA_napoleonic_social_policy
 		x = 1
 		y = 1
-		cost = 5
+		cost = 8
 
 		search_filters = { FOCUS_FILTER_HISTORICAL }
 		completion_reward = {
@@ -2915,7 +3036,7 @@ focus_tree = {
 		icon = GFX_focus_FIN_finnish_federation_of_trade_unions
 		x = -1
 		y = 1
-		cost = 5
+		cost = 8
 
 		search_filters = { FOCUS_FILTER_HISTORICAL }
 		completion_reward = {
@@ -2947,7 +3068,7 @@ focus_tree = {
 		icon = GFX_focus_RAJ_institutional_money_laundering
 		x = 1
 		y = 1
-		cost = 5
+		cost = 8
 
 		search_filters = { FOCUS_FILTER_HISTORICAL }
 		completion_reward = {
@@ -2980,7 +3101,7 @@ focus_tree = {
 		icon = GFX_focus_generic_worker_administration
 		x = -1
 		y = 1
-		cost = 5
+		cost = 8
 
 		search_filters = {  }
 		completion_reward = {
@@ -3009,7 +3130,7 @@ focus_tree = {
 		icon = GFX_focus_FRA_latin_monetary_union
 		x = 3
 		y = 1
-		cost = 5
+		cost = 8
 
 		search_filters = { FOCUS_FILTER_HISTORICAL }
 		completion_reward = {
@@ -3056,7 +3177,7 @@ focus_tree = {
 		icon = GFX_focus_generic_steel_mill
 		x = 1
 		y = 1
-		cost = 5
+		cost = 10
 
 		search_filters = { FOCUS_FILTER_HISTORICAL }
 		completion_reward = {
@@ -3146,7 +3267,7 @@ focus_tree = {
 		icon = GFX_focus_FRA_renovation_of_paris
 		x = -1
 		y = 1
-		cost = 2
+		cost = 4
 
 		search_filters = { FOCUS_FILTER_HISTORICAL }
 		completion_reward = {
@@ -3172,7 +3293,7 @@ focus_tree = {
 		icon = GFX_goal_generic_construct_infrastructure
 		x = 1
 		y = 1
-		cost = 8
+		cost = 10
 
 		search_filters = {  }
 		completion_reward = {
@@ -3225,7 +3346,7 @@ focus_tree = {
 		icon = GFX_focus_generic_education
 		x = -3
 		y = 1
-		cost = 8
+		cost = 10
 
 		search_filters = { FOCUS_FILTER_HISTORICAL }
 		completion_reward = {
@@ -3253,7 +3374,7 @@ focus_tree = {
 		icon = GFX_focus_generic_resource_extraction
 		x = -1
 		y = 1
-		cost = 8
+		cost = 10
 
 		search_filters = {  }
 		completion_reward = {
@@ -3315,7 +3436,7 @@ focus_tree = {
 		icon = GFX_
 		x = -3
 		y = 1
-		cost = 8
+		cost = 10
 
 		search_filters = {  }
 		completion_reward = {
@@ -3392,7 +3513,7 @@ focus_tree = {
 		icon = GFX_
 		x = -5
 		y = 1
-		cost = 5
+		cost = 8
 
 		search_filters = { FOCUS_FILTER_HISTORICAL }
 		completion_reward = {
@@ -3713,7 +3834,7 @@ focus_tree = {
 				tooltip = stability_factor_tt
 			}
 			add_to_variable = { 
-				fra_economy_consumer_goods_factor = -0.2
+				fra_economy_consumer_goods_factor = -0.35
 				tooltip = consumer_goods_factor_tt
 			}
 			custom_effect_tooltip = generic_skip_one_line_tt
@@ -3813,7 +3934,7 @@ focus_tree = {
 		icon = GFX_
 		x = 40
 		y = 0
-		cost = 4
+		cost = 5
 
 		search_filters = { FOCUS_FILTER_HISTORICAL }
 		completion_reward = {
@@ -3845,7 +3966,7 @@ focus_tree = {
 		icon = GFX_
 		x = 6
 		y = 1
-		cost = 5
+		cost = 8
 
 		search_filters = {FOCUS_FILTER_HISTORICAL}
 		completion_reward = {
@@ -3895,12 +4016,12 @@ focus_tree = {
 		icon = GFX_focus_generic_court
 		x = -1
 		y = 1
-		cost = 4
+		cost = 5
 
 		search_filters = {FOCUS_FILTER_HISTORICAL}
 		completion_reward = {
-			country_event = french_empire_events.15
-			custom_effect_tooltip = generic_skip_one_line_tt
+			#country_event = french_empire_events.15 # SCRAPPED
+			#custom_effect_tooltip = generic_skip_one_line_tt
 			add_popularity = {
 				ideology = fascism
 				popularity = 0.03
@@ -3936,8 +4057,8 @@ focus_tree = {
 
 		search_filters = {FOCUS_FILTER_HISTORICAL}
 		completion_reward = {
-			country_event = french_empire_events.16
-			custom_effect_tooltip = generic_skip_one_line_tt
+			#country_event = french_empire_events.16 SCRAPPED
+			#custom_effect_tooltip = generic_skip_one_line_tt
 			swap_ideas = {
 				remove_idea = FRA_intense_political_division
 				add_idea = FRA_intense_political_division_2
@@ -4007,7 +4128,7 @@ focus_tree = {
 		icon = GFX_focus_generic_improve_the_administration_2
 		x = -1
 		y = 1
-		cost = 8
+		cost = 10
 
 		search_filters = {FOCUS_FILTER_HISTORICAL}
 		completion_reward = {
@@ -4042,7 +4163,7 @@ focus_tree = {
 		icon = GFX_focus_generic_happy_cheer
 		x = -3
 		y = 1
-		cost = 5
+		cost = 8
 
 		search_filters = {FOCUS_FILTER_HISTORICAL}
 		completion_reward = {
@@ -4076,7 +4197,7 @@ focus_tree = {
 		icon = GFX_
 		x = -1
 		y = 1
-		cost = 5
+		cost = 8
 
 		search_filters = {FOCUS_FILTER_HISTORICAL}
 		completion_reward = {
@@ -4115,7 +4236,7 @@ focus_tree = {
 		icon = GFX_focus_generic_printing_press
 		x = 1
 		y = 1
-		cost = 5
+		cost = 8
 
 		search_filters = {FOCUS_FILTER_HISTORICAL}
 		completion_reward = {
@@ -4187,7 +4308,7 @@ focus_tree = {
 		icon = GFX_focus_GER_end_european_communism
 		x = -3
 		y = 1
-		cost = 3
+		cost = 8
 
 		search_filters = {FOCUS_FILTER_HISTORICAL}
 		completion_reward = {
@@ -4255,7 +4376,7 @@ focus_tree = {
 		icon = GFX_focus_generic_treaty
 		x = -1
 		y = 1
-		cost = 5
+		cost = 8
 
 		search_filters = {FOCUS_FILTER_HISTORICAL}
 		completion_reward = {
@@ -4320,7 +4441,7 @@ focus_tree = {
 		icon = GFX_focus_SWE_attack_landsorganisationen
 		x = -1
 		y = 1
-		cost = 4
+		cost = 3
 
 		search_filters = {FOCUS_FILTER_HISTORICAL}
 		completion_reward = {
@@ -4375,7 +4496,7 @@ focus_tree = {
 		icon = GFX_focus_focus_fra_border
 		x = 0
 		y = 1
-		cost = 5
+		cost = 8
 
 		search_filters = {FOCUS_FILTER_HISTORICAL}
 		completion_reward = {
@@ -4421,7 +4542,7 @@ focus_tree = {
 		icon = GFX_focus_FRA_blue_bonapartistes
 		x = 0
 		y = 1
-		cost = 5
+		cost = 8
 
 		search_filters = {}
 		completion_reward = {
@@ -4476,7 +4597,7 @@ focus_tree = {
 		icon = GFX_goal_anti_comintern_pact
 		x = -2
 		y = 1
-		cost = 4
+		cost = 5
 
 		search_filters = {}
 		completion_reward = {
@@ -4525,7 +4646,7 @@ focus_tree = {
 		icon = GFX_focus_SWE_attack_landsorganisationen
 		x = 0
 		y = 1
-		cost = 5
+		cost = 8
 
 		search_filters = {}
 		completion_reward = {
@@ -4558,7 +4679,7 @@ focus_tree = {
 		icon = GFX_focus_generic_no_icon
 		x = 2
 		y = 1
-		cost = 5
+		cost = 8
 
 		search_filters = {}
 		completion_reward = {
@@ -4602,7 +4723,7 @@ focus_tree = {
 		icon = GFX_focus_generic_monarchist_sentiment
 		x = -1
 		y = 1
-		cost = 5
+		cost = 8
 
 		search_filters = {}
 		completion_reward = {
@@ -4661,7 +4782,7 @@ focus_tree = {
 		icon = GFX_focus_generic_military_mission
 		x = -1
 		y = 1
-		cost = 5
+		cost = 8
 
 		search_filters = {}
 		completion_reward = {
@@ -4721,7 +4842,8 @@ focus_tree = {
 		icon = GFX_
 		x = 1
 		y = 1
-		cost = 5
+		cost = 8
+		continue_if_invalid = yes
 
 		search_filters = {}
 		completion_reward = {
@@ -4773,14 +4895,38 @@ focus_tree = {
 		icon = GFX_focus_generic_advanced_military_studies
 		x = -2
 		y = 1
-		cost = 5
+		cost = 8
 
 		search_filters = {}
 		completion_reward = {
-			add_ideas = limited_conscription
-			custom_effect_tooltip = generic_skip_one_line_tt
-			add_ideas = partial_economic_mobilisation
-			custom_effect_tooltip = generic_skip_one_line_tt
+			if = {
+				limit = {
+					has_idea = disarmed_nation
+				}
+				add_ideas = limited_conscription
+				custom_effect_tooltip = generic_skip_one_line_tt
+			}
+			if = {
+				limit = {
+					has_idea = volunteer_only
+				}
+				add_ideas = limited_conscription
+				custom_effect_tooltip = generic_skip_one_line_tt
+			}
+			if = {
+				limit = {
+					has_idea = civilian_economy
+				}
+				add_ideas = partial_economic_mobilisation
+				custom_effect_tooltip = generic_skip_one_line_tt
+			}
+			if = {
+				limit = {
+					has_idea = low_economic_mobilisation
+				}
+				add_ideas = partial_economic_mobilisation
+				custom_effect_tooltip = generic_skip_one_line_tt
+			}
 			add_timed_idea = {
 				idea = FRA_remilitarization_policy
 				days = 180
@@ -4828,7 +4974,7 @@ focus_tree = {
 		icon = GFX_focus_eng_move_to_secure_the_dominions
 		x = 2
 		y = 1
-		cost = 5
+		cost = 8
 
 		search_filters = {}
 		completion_reward = {
@@ -4864,7 +5010,7 @@ focus_tree = {
 		icon = GFX_focus_focus_fra_border
 		x = -1
 		y = 1
-		cost = 5
+		cost = 8
 
 		search_filters = {}
 		completion_reward = {
@@ -4909,7 +5055,7 @@ focus_tree = {
 		icon = GFX_
 		x = -3
 		y = 1
-		cost = 5
+		cost = 8
 
 		search_filters = {}
 		completion_reward = {
@@ -4934,7 +5080,7 @@ focus_tree = {
 		icon = GFX_
 		x = 1
 		y = 1
-		cost = 5
+		cost = 8
 
 		search_filters = {}
 		completion_reward = {
@@ -4973,7 +5119,7 @@ focus_tree = {
 		icon = GFX_
 		x = 2
 		y = 1
-		cost = 5
+		cost = 8
 
 		search_filters = {}
 		completion_reward = {
@@ -5022,7 +5168,7 @@ focus_tree = {
 		icon = GFX_focus_focus_fra_third_empire
 		x = 4
 		y = 1
-		cost = 5
+		cost = 8
 
 		search_filters = {}
 		completion_reward = {
@@ -5141,7 +5287,7 @@ focus_tree = {
 		icon = GFX_
 		x = -1
 		y = 1
-		cost = 5
+		cost = 8
 
 		search_filters = {}
 		completion_reward = {
@@ -5317,7 +5463,7 @@ focus_tree = {
 		icon = GFX_focus_generic_free_iberia
 		x = -1
 		y = 1
-		cost = 5
+		cost = 8
 
 		search_filters = {}
 		completion_reward = {
@@ -5384,7 +5530,7 @@ focus_tree = {
 		icon = GFX_
 		x = -1
 		y = 1
-		cost = 5
+		cost = 8
 
 		search_filters = {}
 		completion_reward = {
@@ -5408,10 +5554,18 @@ focus_tree = {
 		icon = GFX_focus_ITA_italian_irredentism
 		x = 1
 		y = 1
-		cost = 5
+		cost = 8
 
 		search_filters = {}
 		completion_reward = {
+			create_wargoal = {
+				type = annex_everything
+				target = ITA
+			}
+			add_timed_idea = {
+				idea = FRA_italian_campaign
+				days = 90
+			}
 			unlock_decision_tooltip = FRA_question_of_italy_states
 			
 		}
@@ -5434,7 +5588,7 @@ focus_tree = {
 		icon = GFX_focus_generic_attack_austria
 		x = 1
 		y = 1
-		cost = 5
+		cost = 8
 
 		search_filters = {}
 		completion_reward = {
@@ -5469,7 +5623,7 @@ focus_tree = {
 		icon = GFX_focus_generic_monetary_union
 		x = 1
 		y = 1
-		cost = 5
+		cost = 10
 
 		search_filters = {}
 		completion_reward = {
@@ -5518,7 +5672,7 @@ focus_tree = {
 		icon = GFX_focus_GER_support_the_proletarian_uprising
 		x = 0
 		y = 1
-		cost = 5
+		cost = 8
 
 		search_filters = {}
 		completion_reward = {
@@ -5547,7 +5701,7 @@ focus_tree = {
 		icon = GFX_focus_AUS_raid_military_storages
 		x = 1
 		y = 1
-		cost = 5
+		cost = 8
 
 		search_filters = {}
 		completion_reward = {
@@ -5628,7 +5782,7 @@ focus_tree = {
 		icon = GFX_focus_fra_le_deluge
 		x = 1
 		y = 1
-		cost = 5
+		cost = 10
 
 		search_filters = {}
 		completion_reward = {
@@ -5751,7 +5905,7 @@ focus_tree = {
 		icon = GFX_goal_generic_political_pressure
 		x = -1
 		y = 1
-		cost = 5
+		cost = 8
 
 		search_filters = {}
 		completion_reward = {
@@ -5815,7 +5969,7 @@ focus_tree = {
 		icon = GFX_goal_generic_political_pressure
 		x = 0
 		y = 1
-		cost = 5
+		cost = 8
 
 		search_filters = {}
 		completion_reward = {
@@ -5841,7 +5995,7 @@ focus_tree = {
 		icon = GFX_goal_generic_political_pressure
 		x = 0
 		y = 1
-		cost = 5
+		cost = 8
 
 		search_filters = {}
 		completion_reward = {
@@ -5873,7 +6027,7 @@ focus_tree = {
 		icon = GFX_goal_generic_political_pressure
 		x = 1
 		y = 1
-		cost = 5
+		cost = 8
 
 		search_filters = {}
 		completion_reward = {
@@ -5925,7 +6079,7 @@ focus_tree = {
 		icon = GFX_goal_generic_political_pressure
 		x = 1
 		y = 1
-		cost = 5
+		cost = 8
 
 		search_filters = {}
 		completion_reward = {
@@ -5951,7 +6105,7 @@ focus_tree = {
 		icon = GFX_goal_generic_political_pressure
 		x = -2
 		y = 1
-		cost = 5
+		cost = 8
 
 		search_filters = {}
 		completion_reward = {
@@ -5977,7 +6131,7 @@ focus_tree = {
 		icon = GFX_goal_generic_political_pressure
 		x = 0
 		y = 1
-		cost = 5
+		cost = 8
 
 		search_filters = {}
 		completion_reward = {
@@ -6004,7 +6158,7 @@ focus_tree = {
 		icon = GFX_goal_generic_political_pressure
 		x = -1
 		y = 1
-		cost = 5
+		cost = 8
 
 		search_filters = {}
 		completion_reward = {
@@ -6030,7 +6184,7 @@ focus_tree = {
 		icon = GFX_goal_generic_political_pressure
 		x = -2
 		y = 1
-		cost = 5
+		cost = 8
 
 		search_filters = {}
 		completion_reward = {
@@ -6056,7 +6210,7 @@ focus_tree = {
 		icon = GFX_goal_generic_political_pressure
 		x = 0
 		y = 1
-		cost = 5
+		cost = 8
 
 		search_filters = {}
 		completion_reward = {
@@ -6082,6 +6236,20 @@ focus_tree = {
 
 		search_filters = {}
 		completion_reward = {
+			add_state_claim = 51
+			add_state_claim = 1963
+			add_state_claim = 1009
+			add_state_claim = 42
+			create_wargoal = {
+				type = take_state_focus
+				target = PRS
+				generator = { 42 1963 1009 51 }
+			}
+			custom_effect_tooltip = generic_skip_one_line_tt
+			add_timed_idea = {
+				idea = FRA_the_lightning_strike
+				days = 60
+			}
 		}
 	}
 	focus = {
@@ -6164,7 +6332,7 @@ focus_tree = {
 		icon = GFX_goal_generic_political_pressure
 		x = -1
 		y = 1
-		cost = 5
+		cost = 8
 
 		search_filters = {}
 		completion_reward = {
@@ -6186,7 +6354,7 @@ focus_tree = {
 		icon = GFX_goal_generic_political_pressure
 		x = -3
 		y = 1
-		cost = 5
+		cost = 8
 
 		search_filters = {}
 		completion_reward = {
@@ -6208,7 +6376,7 @@ focus_tree = {
 		icon = GFX_goal_generic_political_pressure
 		x = -1
 		y = 1
-		cost = 5
+		cost = 8
 
 		search_filters = {}
 		completion_reward = {
@@ -6230,7 +6398,7 @@ focus_tree = {
 		icon = GFX_goal_generic_political_pressure
 		x = 0
 		y = 2
-		cost = 5
+		cost = 8
 
 		search_filters = {}
 		completion_reward = {
@@ -6274,7 +6442,7 @@ focus_tree = {
 		icon = GFX_goal_WIP
 		x = -1
 		y = 1
-		cost = 5
+		cost = 8
 
 		search_filters = {}
 		completion_reward = {
@@ -6297,7 +6465,7 @@ focus_tree = {
 		icon = GFX_goal_WIP
 		x = 0
 		y = 2
-		cost = 5
+		cost = 8
 
 		search_filters = {}
 		completion_reward = {
@@ -6321,7 +6489,7 @@ focus_tree = {
 		icon = GFX_goal_WIP
 		x = 0
 		y = 2
-		cost = 5
+		cost = 8
 
 		search_filters = {}
 		completion_reward = {
@@ -6344,7 +6512,7 @@ focus_tree = {
 		icon = GFX_goal_WIP
 		x = -1
 		y = 1
-		cost = 5
+		cost = 8
 
 		search_filters = {}
 		completion_reward = {
@@ -6391,7 +6559,7 @@ focus_tree = {
 		icon = GFX_goal_WIP
 		x = 0
 		y = 2
-		cost = 5
+		cost = 8
 
 		search_filters = {}
 		completion_reward = {
@@ -6414,7 +6582,7 @@ focus_tree = {
 		icon = GFX_goal_WIP
 		x = 1
 		y = 1
-		cost = 5
+		cost = 8
 
 		search_filters = {}
 		completion_reward = {
@@ -6437,7 +6605,7 @@ focus_tree = {
 		icon = GFX_goal_WIP
 		x = -1
 		y = 1
-		cost = 5
+		cost = 8
 
 		search_filters = {}
 		completion_reward = {
@@ -6482,7 +6650,7 @@ focus_tree = {
 		icon = GFX_goal_generic_political_pressure
 		x = 1
 		y = 1
-		cost = 5
+		cost = 4
 
 		search_filters = {}
 		completion_reward = {
@@ -6504,7 +6672,7 @@ focus_tree = {
 		icon = GFX_goal_generic_political_pressure
 		x = -1
 		y = 1
-		cost = 5
+		cost = 3
 
 		search_filters = {}
 		completion_reward = {
@@ -6528,7 +6696,7 @@ focus_tree = {
 		icon = GFX_goal_generic_political_pressure
 		x = 1
 		y = 1
-		cost = 5
+		cost = 8
 
 		search_filters = {}
 		completion_reward = {
@@ -6550,7 +6718,7 @@ focus_tree = {
 		icon = GFX_goal_generic_political_pressure
 		x = -1
 		y = 1
-		cost = 5
+		cost = 8
 
 		search_filters = {}
 		completion_reward = {
@@ -6572,7 +6740,7 @@ focus_tree = {
 		icon = GFX_goal_generic_political_pressure
 		x = 1
 		y = 1
-		cost = 5
+		cost = 8
 
 		search_filters = {}
 		completion_reward = {
@@ -6594,7 +6762,7 @@ focus_tree = {
 		icon = GFX_goal_generic_political_pressure
 		x = 1
 		y = 1
-		cost = 5
+		cost = 8
 
 		search_filters = {}
 		completion_reward = {
@@ -6617,10 +6785,18 @@ focus_tree = {
 		icon = GFX_goal_generic_political_pressure
 		x = -1
 		y = 1
-		cost = 5
+		cost = 8
 
 		search_filters = {}
 		completion_reward = {
+			create_wargoal = {
+				type = annex_everything
+				target = ITA
+			}
+			add_timed_idea = {
+				idea = FRA_italian_campaign
+				days = 140
+			}
 		}
 	}
 	focus = {
@@ -6640,10 +6816,22 @@ focus_tree = {
 		icon = GFX_goal_generic_political_pressure
 		x = -1
 		y = 1
-		cost = 5
+		cost = 8
 
 		search_filters = {}
 		completion_reward = {
+			create_wargoal = {
+				type = annex_everything
+				target = LUX
+			}
+			create_wargoal = {
+				type = annex_everything
+				target = BEL
+			}
+			create_wargoal = {
+				type = annex_everything
+				target = HOL
+			}
 		}
 	}
 	focus = {
@@ -6686,7 +6874,7 @@ focus_tree = {
 		icon = GFX_goal_generic_political_pressure
 		x = -1
 		y = 1
-		cost = 5
+		cost = 3
 
 		search_filters = {}
 		completion_reward = {
@@ -6753,7 +6941,7 @@ focus_tree = {
 		icon = GFX_goal_generic_political_pressure
 		x = 1
 		y = 1
-		cost = 5
+		cost = 8
 
 		search_filters = {}
 		completion_reward = {
@@ -6775,7 +6963,7 @@ focus_tree = {
 		icon = GFX_goal_generic_political_pressure
 		x = 1
 		y = 1
-		cost = 5
+		cost = 8
 
 		search_filters = {}
 		completion_reward = {
@@ -6797,7 +6985,7 @@ focus_tree = {
 		icon = GFX_goal_generic_political_pressure
 		x = -1
 		y = 1
-		cost = 5
+		cost = 8
 
 		search_filters = {}
 		completion_reward = {
@@ -6820,7 +7008,7 @@ focus_tree = {
 		icon = GFX_goal_generic_political_pressure
 		x = 1
 		y = 1
-		cost = 5
+		cost = 8
 
 		search_filters = {}
 		completion_reward = {
@@ -6865,7 +7053,7 @@ focus_tree = {
 		icon = GFX_goal_generic_political_pressure
 		x = 0
 		y = 1
-		cost = 5
+		cost = 8
 
 		search_filters = {}
 		completion_reward = {
@@ -6888,7 +7076,7 @@ focus_tree = {
 		icon = GFX_goal_generic_political_pressure
 		x = 1
 		y = 1
-		cost = 5
+		cost = 8
 
 		search_filters = {}
 		completion_reward = {

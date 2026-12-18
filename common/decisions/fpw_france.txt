@@ -5607,6 +5607,32 @@ FRA_france_debug_stuff_cat = {
 			clr_country_flag = fra_opposition_fights_military_reforms
 		} 
 	}
+	FRA_debug_add_fpw_flag = {
+
+		icon = GFX_decision_gre_paying_ifc_debt
+	
+		allowed = {
+			tag = FRA
+		}
+
+		available = {
+			#has_completed_focus = SPA_preparatives_for_new_offensives
+			
+		} 
+
+		visible = { 
+			has_debug = yes
+			#has_completed_focus = SPA_preparatives_for_new_offensives
+			
+		}
+
+		fire_only_once = no
+		
+		complete_effect = {
+			set_global_flag = fpw_franco_prussian_war_flag
+			set_country_flag = fra_fpw_began
+		} 
+	}
 	FRA_debug_make_france_commune = {
 
 		icon = GFX_decision_gre_paying_ifc_debt
@@ -7045,6 +7071,298 @@ FPC_uniting_europe_cat = {
 		complete_effect = {
 			drop_cosmetic_tag = yes
 			set_cosmetic_tag = FPC_union_of_socialist_european_republics
+		}
+	}
+}
+FRA_franco_prussian_war_cat = {
+	FRA_offensive_through_baden = {
+		icon = GFX_decision_generic_mountain_fortification
+	
+		days_remove = 14
+
+		available = {
+			has_completed_focus = FRA_guerre_de_1870
+			28 = {
+				is_fully_controlled_by = ROOT
+			}
+		}
+
+		cancel_trigger = {
+			
+			NOT = {
+				28 = {
+					is_fully_controlled_by = ROOT
+				}
+			}
+		}
+
+		visible = {
+			
+		}
+
+		custom_cost_trigger = {
+			command_power > 25
+		}
+		custom_cost_text = decision_cost_CP_25
+
+
+		remove_effect = {
+			935 = {
+				add_dynamic_modifier = {
+					modifier = FRA_military_offensive
+					scope = FRA
+					days = 60
+				}
+			}
+		}
+	}
+	FRA_hold_alsace_lorraine = {
+
+		icon = generic_civil_support
+
+		allowed = {
+			original_tag = FRA
+		}
+
+		#Fail trigger
+		available = {
+			NOT = { controls_state = 28 }
+		}
+
+		days_mission_timeout = 60
+
+		fire_only_once = yes
+
+		is_good = yes
+
+		activation = {
+			has_war_with = PRS
+			has_civil_war = no
+			28 = {
+				is_controlled_by = ROOT
+				OR = {
+					any_neighbor_state = {
+						CONTROLLER = {
+							has_war_with = ROOT
+						}
+						OWNER = { tag = ROOT }
+					}
+					NOT = { is_fully_controlled_by = ROOT }
+				}
+			}
+		}
+
+		#Success
+		timeout_effect = {
+			add_stability = 0.05
+			add_war_support = 0.1
+			country_event = franco_prussian_fpw.11
+		}
+		#Fail
+		complete_effect = {
+			country_event = franco_prussian_fpw.12
+		}
+	}
+	FRA_denmark_takes_the_chance = {
+
+		priority = 100
+
+		icon = generic_ignite_civil_war
+
+		available = {
+			hidden_trigger = { always = no }
+		}
+
+		days_mission_timeout = 30
+
+		fire_only_once = yes
+
+		activation = {
+			has_global_flag = fpw_franco_prussian_war_flag
+			OR = {
+				42 = {
+					is_controlled_by = FRA
+				}
+				936 = {
+					is_controlled_by = FRA
+				}
+				935 = {
+					is_controlled_by = FRA
+				}
+			}
+		}
+
+		visible = {
+			tag = FRA
+			has_global_flag = fpw_franco_prussian_war_flag
+			OR = {
+				42 = {
+					is_controlled_by = FRA
+				}
+				936 = {
+					is_controlled_by = FRA
+				}
+				935 = {
+					is_controlled_by = FRA
+				}
+			}
+		}
+
+		cancel_if_not_visible = yes
+
+		is_good = no
+
+		timeout_effect = {
+			country_event = franco_prussian_fpw.8
+		}
+	}
+	FRA_quick_mobilization_of_parisians = {
+		icon = GFX_decision_generic_mountain_fortification
+	
+		days_remove = 14
+
+		available = {
+			has_completed_focus = FRA_desperate_mobilization
+		}
+
+		cancel_trigger = {
+			
+			785 = {
+				is_fully_controlled_by = ROOT
+			}
+			24 = {
+				is_fully_controlled_by = ROOT
+			}
+		}
+
+		visible = {
+			has_completed_focus = FRA_desperate_mobilization
+			
+		}
+
+		custom_cost_trigger = {
+			command_power > 15	
+		}
+		custom_cost_text = decision_cost_CP_15
+
+
+		remove_effect = {
+			
+		}
+	}
+	FRA_leon_gambettas_reliance_on_charles_de_freycinet = {
+		icon = GFX_decision_generic_mountain_fortification
+	
+		days_remove = 14
+
+		available = {
+			has_completed_focus = FRA_government_of_national_defence
+			
+		}
+
+		cancel_trigger = {
+			NOT = {
+				has_government = democratic
+			}
+		}
+
+		visible = {
+			has_completed_focus = FRA_government_of_national_defence
+			
+		}
+
+		custom_cost_trigger = {
+			command_power > 15	
+		}
+		custom_cost_text = decision_cost_CP_15
+
+
+		remove_effect = {
+			
+		}
+	}
+	FRA_purchase_weapons_from_england = {
+		icon = GFX_decision_generic_mountain_fortification
+	
+		days_remove = 14
+
+		available = {
+			has_completed_focus = FRA_desperate_mobilization
+			
+		}
+
+		cancel_trigger = {
+			NOT = {
+				has_war_with = PRS
+			}
+		}
+
+		visible = {
+			has_completed_focus = FRA_desperate_mobilization
+			
+		}
+
+		cost = 15
+
+
+		remove_effect = {
+			
+		}
+	}
+	FRA_purchase_weapons_from_belgium = {
+		icon = GFX_decision_generic_mountain_fortification
+	
+		days_remove = 14
+
+		available = {
+			has_completed_focus = FRA_desperate_mobilization
+			
+		}
+
+		cancel_trigger = {
+			NOT = {
+				has_war_with = PRS
+			}
+		}
+
+		visible = {
+			has_completed_focus = FRA_desperate_mobilization
+			
+		}
+
+		cost = 15
+
+
+		remove_effect = {
+			
+		}
+	}
+	FRA_purchase_weapons_from_united_states = {
+		icon = GFX_decision_generic_mountain_fortification
+	
+		days_remove = 14
+
+		available = {
+			has_completed_focus = FRA_desperate_mobilization
+			
+		}
+
+		cancel_trigger = {
+			NOT = {
+				has_war_with = PRS
+			}
+		}
+
+		visible = {
+			has_completed_focus = FRA_desperate_mobilization
+			
+		}
+
+		cost = 15
+
+
+		remove_effect = {
+			
 		}
 	}
 }

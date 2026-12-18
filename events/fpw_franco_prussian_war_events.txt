@@ -185,143 +185,93 @@ country_event = {
 	}
 }
 
-# Napoleon III captured
-country_event = {
+country_event = { # Patriotic Fervour rises throughtout france
 	id = franco_prussian_fpw.6
-	title = franco_prussian_fpw.6.t
-	desc = franco_prussian_fpw.6.d
-	picture = GFX_report_event_generic_handshake
+	title = franco_prussian_fpw.6.title
+	desc = franco_prussian_fpw.6.desc
+	picture = GFX_report_event_tank_factory
+
+	fire_only_once = yes
 
 	is_triggered_only = yes
 
-	fire_only_once=yes
-
-	major = yes
-
-	# Prov Gov
-	option = {
+	option = { # 
 		name = franco_prussian_fpw.6.a
-		diplomatic_relation = {
-			country = PAP
-			relation = guarantee
-			active = no
-		}
-		effect_tooltip = {	
-			FRA_prov_gov = {
-				add_country_leader_role = {
-					promote_leader = yes
-					country_leader = {
-						ideology = conservatism
-						expire = "1965.1.1.1"
-						traits = {}
-					}
-				}
-			}
-		}
-		hidden_effect = {
-			complete_national_focus = FRA_government_of_national_defence
-			# German event saying that the new gov wont surrender
-			# dec.a = Then we will have to take Paris!
-			#country_event = { id=franco_prussian_fpw.4 days = 1 }
-			if = {
-				limit = {
-					has_country_leader = {
-						character = FRA_napoleon_iii
-						ruling_only = yes
-					}
-				}
-				kill_country_leader = yes
-			}
-			else = {
-				retire_character = FRA_napoleon_iii
-			}
-			set_politics = {
-				ruling_party = democratic
-				last_election = "1936.1.1"
-				election_frequency = 48
-				elections_allowed = no
-			}
-			set_popularities = {
-				democratic = 33
-				fascism = 10
-				neutrality = 57
-			}
-			FRA_prov_gov = {
-				add_country_leader_role = {
-					promote_leader = yes
-					country_leader = {
-						ideology = conservatism
-						expire = "1965.1.1.1"
-						traits = {}
-					}
-				}
-			}
-			news_event = { hours = 6 id = news_fpw.2 }
+		add_timed_idea = {
+			idea = FRA_patriotic_fervour
+			days = 90
 		}
 	}
 }
-
-# Fall of Paris
-country_event = {
+country_event = { # loss of alsace from advancing prussian forces
 	id = franco_prussian_fpw.7
-	title = franco_prussian_fpw.7.t
-	desc = franco_prussian_fpw.7.d
-	picture = GFX_report_event_generic_handshake
+	title = franco_prussian_fpw.7.title
+	desc = franco_prussian_fpw.7.desc
+	picture = GFX_report_event_tank_factory
+
+	fire_only_once = yes
 
 	is_triggered_only = yes
 
-	fire_only_once=yes
-
-	major = yes
-
-	# Prov Gov will resign, adolphe thiers get leader
-	option = {
+	option = { # 
 		name = franco_prussian_fpw.7.a
-		news_event = { hours = 6 id = news_fpw.3 }
+		custom_effect_tooltip = fra_modify_economy_tt
+		add_to_variable = { 
+			fra_economy_political_power_gain = -0.1
+			tooltip = political_power_gain_tt
+		}
+		add_to_variable = { 
+			fra_economy_stability_factor = -0.1
+			tooltip = stability_factor_tt
+		}
+		add_to_variable = { 
+			fra_economy_consumer_goods_factor = 0.1
+			tooltip = consumer_goods_factor_tt
+		}
+		
 	}
 }
-
-# Paris Commune
-country_event = {
+country_event = { # Danish Entry into the FPW!
 	id = franco_prussian_fpw.8
-	title = franco_prussian_fpw.8.t
-	desc = franco_prussian_fpw.8.d
-	picture = GFX_report_event_generic_handshake
+	title = franco_prussian_fpw.8.title
+	desc = franco_prussian_fpw.8.desc
+	picture = GFX_report_event_tank_factory
+
+	fire_only_once = yes
 
 	is_triggered_only = yes
 
-	fire_only_once=yes
-
-	major = yes
-
-	option = {
+	option = { # 
 		name = franco_prussian_fpw.8.a
-		16 = {
-			transfer_state_to = FPC
-			add_core_of = FPC
-		}
-		hidden_effect = {
-			FPC = {
-				load_oob = "FPC_1871"
+		set_global_flag = fra_fpw_treaty_denmark_is_in_war_now
+		DEN = {
+			add_ideas = FRA_DEN_avenge_1864
+			declare_war_on = {
+				target = PRS
+				type = take_state_focus
+				generator = { 912 909 58 956 }
 			}
+		}
+		news_event = {
+			id = lbe_france_news.21
+			hours = 12
 		}
 	}
+}
+country_event = { # Alsace has been held off, morale boosts
+	id = franco_prussian_fpw.11
+	title = franco_prussian_fpw.11.title
+	desc = franco_prussian_fpw.11.desc
+	picture = GFX_report_event_tank_factory
 
-	option = {
-		name = franco_prussian_fpw.8.b
-		custom_effect_tooltip = change_to_fpc_tt
-		16 = {
-			transfer_state_to = FPC
-			add_core_of = FPC
-		}
-		hidden_effect = {
-			FPC = {
-				load_oob = "FPC_1871"
-			}
-			FPC = {
-				change_tag_from = ROOT
-			}
-		}
+	fire_only_once = yes
+
+	is_triggered_only = yes
+
+	option = { # 
+		name = franco_prussian_fpw.11.a
+		complete_national_focus = FRA_a_berlin
+		
 	}
 }
 
@@ -342,7 +292,7 @@ country_event = {
 		name = franco_prussian_fpw.9.a
 		FRA = {
 			transfer_state = 16
-			country_event = { id=franco_prussian_fpw.8 days = 15 }
+			#country_event = { id=franco_prussian_fpw.8 days = 15 }
 		}
 		# News event about prussian victory
 	}
@@ -369,3 +319,330 @@ country_event = {
 	}
 }
  
+country_event = { # Alsace has been lost, theres nothing we can do
+	id = franco_prussian_fpw.12
+	title = franco_prussian_fpw.12.title
+	desc = franco_prussian_fpw.12.desc
+	picture = GFX_report_event_tank_factory
+
+	fire_only_once = yes
+
+	is_triggered_only = yes
+
+	option = { # 
+		name = franco_prussian_fpw.12.a
+		complete_national_focus = FRA_beginning_of_setbacks
+		
+	}
+}
+country_event = { # the government of emile ollvier gets overthrown
+	id = franco_prussian_fpw.13
+	title = franco_prussian_fpw.13.title
+	desc = franco_prussian_fpw.13.desc
+	picture = GFX_report_event_tank_factory
+
+	fire_only_once = yes
+
+	is_triggered_only = yes
+
+	option = { # 
+		name = franco_prussian_fpw.13.a
+		remove_ideas = FRA_emile_ollivier_pm_idea
+		
+	}
+}
+country_event = { # Napoleon III goes to the battlefield
+	id = franco_prussian_fpw.14
+	title = franco_prussian_fpw.14.title
+	desc = franco_prussian_fpw.14.desc
+	picture = GFX_report_event_tank_factory
+
+	fire_only_once = yes
+
+	is_triggered_only = yes
+
+	option = { # 
+		name = franco_prussian_fpw.14.a
+		remove_country_leader_role = {
+			character = FRA_napoleon_iii
+			ideology = fascism
+		}
+		create_country_leader = {
+			name = "Eugénie de Montijo"
+			desc = ""
+			picture = "gfx/leaders/.png"
+			expire = "1965.1.1"
+			ideology = liberal_constitutional_monarchism
+			traits = {
+			}
+		}
+		
+	}
+}
+country_event = { # Retreat to Paris and Defend, or go to metz
+	id = franco_prussian_fpw.15
+	title = franco_prussian_fpw.15.title
+	desc = franco_prussian_fpw.15.desc
+	picture = GFX_report_event_tank_factory
+
+	fire_only_once = yes
+
+	is_triggered_only = yes
+
+	option = { # retreat to paris
+		ai_chance = {
+			base = 10
+        }
+		name = franco_prussian_fpw.15.a
+		
+	}
+	option = { # go Metz to Bazaine's aid
+		ai_chance = {
+			base = 10
+			modifier = {
+				add = 100
+				is_historical_focus_on = yes
+			}
+        }
+		name = franco_prussian_fpw.15.b
+			set_country_flag = FRA_napoleon_iii_can_now_be_captured
+		
+	}
+}
+
+country_event = { # Battle of Sedan - Capture of Napoleon III
+	id = franco_prussian_fpw.16
+	title = franco_prussian_fpw.16.title
+	desc = franco_prussian_fpw.16.desc
+	picture = GFX_report_event_tank_factory
+
+	fire_only_once = yes
+
+	is_triggered_only = yes
+
+	option = { # 
+		name = franco_prussian_fpw.16.a
+		complete_national_focus = FRA_disaster_of_sedan
+		
+	}
+}
+country_event = { # Capture of Napoleon, News reach paris and the provisional government forms
+	id = franco_prussian_fpw.17
+	title = franco_prussian_fpw.17.title
+	desc = franco_prussian_fpw.17.desc
+	picture = GFX_report_event_tank_factory
+
+	fire_only_once = yes
+
+	is_triggered_only = yes
+
+	option = { # National Defense Forms, France still doesnt surrender
+		name = franco_prussian_fpw.17.a
+		complete_national_focus = FRA_government_of_national_defence
+		
+	}
+}
+country_event = { # Popular uprising after metz fall, Uprising of October 31, 1870
+	id = franco_prussian_fpw.18
+	title = franco_prussian_fpw.18.title
+	desc = franco_prussian_fpw.18.desc
+	picture = GFX_report_event_tank_factory
+
+	fire_only_once = yes
+
+	is_triggered_only = yes
+
+	option = { # National Defense Forms, France still doesnt surrender
+		name = franco_prussian_fpw.18.a
+		complete_national_focus = FRA_insurrection_of_the_communes
+		
+	}
+}
+# Im scrapping this event since i found it very crude and rough for a player to read, Still Rest in peace, he did not deserve what he was tortured with
+#country_event = { # Hautefaye Affair
+#	id = franco_prussian_fpw.19
+#	title = franco_prussian_fpw.19.title
+#	desc = franco_prussian_fpw.19.desc
+#	picture = GFX_report_event_tank_factory
+#
+#	fire_only_once = yes
+#
+#	is_triggered_only = yes
+#
+#	option = { # Rest in Peace
+#		name = franco_prussian_fpw.19.a
+#		
+#		
+#	}
+#}
+country_event = { # marseille commune
+	id = franco_prussian_fpw.20
+	title = franco_prussian_fpw.20.title
+	desc = franco_prussian_fpw.20.desc
+	picture = GFX_report_event_tank_factory
+
+	fire_only_once = yes
+
+	is_triggered_only = yes
+
+	option = { # 
+		name = franco_prussian_fpw.20.a
+		21 = {
+			add_dynamic_modifier = {
+				modifier = FRA_french_communards
+			}
+		}
+		hidden_effect = {
+			country_event = {
+				id = franco_prussian_fpw.23
+				days = 144
+			}
+		}
+		
+	}
+}
+country_event = { # moves capital to bordeaux
+	id = franco_prussian_fpw.21
+	title = franco_prussian_fpw.21.title
+	desc = franco_prussian_fpw.21.desc
+	picture = GFX_report_event_tank_factory
+
+	fire_only_once = yes
+
+	is_triggered_only = yes
+
+	option = { # 
+		name = franco_prussian_fpw.21.a
+		set_capital = {
+				state = 19
+				remember_old_capital = no
+			}
+			hidden_effect = {
+				country_event = {
+					id = franco_prussian_fpw.25
+					days = 70
+				}
+			}
+		
+	}
+}
+country_event = { # surrender?
+	id = franco_prussian_fpw.22
+	title = franco_prussian_fpw.22.title
+	desc = franco_prussian_fpw.22.desc
+	picture = GFX_report_event_tank_factory
+
+	fire_only_once = yes
+
+	is_triggered_only = yes
+
+	option = { # yes
+		ai_chance = {
+			base = 10
+			modifier = {
+				add = 100
+				is_historical_focus_on = yes
+			}
+        }
+		name = franco_prussian_fpw.22.a
+		PRS = {
+			country_event = franco_prussian_fpw.1
+		}
+		
+	}
+	option = { # no!1111
+		name = franco_prussian_fpw.22.b
+		ai_chance = {
+			base = 10
+        }
+		
+	}
+}
+country_event = { # lyon, Saint-Étienne, Narbonne and Le Creusot communes
+	id = franco_prussian_fpw.23
+	title = franco_prussian_fpw.23.title
+	desc = franco_prussian_fpw.23.desc
+	picture = GFX_report_event_tank_factory
+
+	fire_only_once = yes
+
+	is_triggered_only = yes
+
+	option = { # 
+		name = franco_prussian_fpw.23.a
+		20 = {
+			add_dynamic_modifier = {
+				modifier = FRA_french_communards
+			}
+		}
+		27 = {
+			add_dynamic_modifier = {
+				modifier = FRA_french_communards
+			}
+		}
+		hidden_effect = {
+			country_event = {
+				id = franco_prussian_fpw.23
+				days = 4
+			}
+		}
+		
+	}
+}
+country_event = { # Uprising of March 18, 1871
+	id = franco_prussian_fpw.24
+	title = franco_prussian_fpw.24.title
+	desc = franco_prussian_fpw.24.desc
+	picture = GFX_report_event_tank_factory
+
+	fire_only_once = yes
+
+	is_triggered_only = yes
+
+	option = { # 
+		name = franco_prussian_fpw.24.a
+		16 = {
+			transfer_state_to = FPC
+		}
+		FPC = {
+			add_ideas = FRA_commune_historical_month_uprising
+			declare_war_on = {
+				targer = FRA
+				type = annex_everything
+			}
+		}
+		
+	}
+}
+
+country_event = { # adolphe thiers takes power
+	id = franco_prussian_fpw.25
+	title = franco_prussian_fpw.25.title
+	desc = franco_prussian_fpw.25.desc
+	picture = GFX_report_event_tank_factory
+
+	fire_only_once = yes
+
+	is_triggered_only = yes
+
+	option = { # 
+		name = franco_prussian_fpw.25.a
+		retire_country_leader = yes
+		create_country_leader = {
+			name = "Adolphe Thiers"
+			desc = ""
+			picture = "gfx/leaders/fra_adolphe_thiers.png"
+			expire = "1965.1.1"
+			ideology = conservatism
+			traits = {
+			}
+		}
+		hidden_effect = {
+			country_event = {
+				id = french_empire_events.85
+				days = 26
+			}
+		}
+		
+	}
+}

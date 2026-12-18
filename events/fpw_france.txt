@@ -1044,7 +1044,7 @@ country_event = { # Tripple Alliance
 		}
 	}
 	option = { # No
-		name = french_empire_events.47.b
+		name = french_empire_events.47.c
 		ai_chance = {
 			base = 0.25
 			modifier = { #Speer is preferred for Historical plan
@@ -2374,11 +2374,54 @@ country_event = { # another flag question
 		name = french_empire_events.83.a
 		
 	}
-	option = { # restore the cross of burgundy flag
+	option = { # restore the cross of burgundy flag  # TNO TNO TNO TNO TNO TNO TNO TNO TNO TNO TNO TNO TNO TNO TNO TNO TNO TNO TNO TNO
 		name = french_empire_events.83.b
 		drop_cosmetic_tag = yes
 			set_cosmetic_tag = fra_kingdom_of_france_cross_of_burgundy
 		
+	}
+}
+country_event = { # POST-FPW / bloody week
+	id = french_empire_events.84
+	title = french_empire_events.84.title
+	desc = french_empire_events.84.desc
+	picture = GFX_report_event_tank_factory
+
+	fire_only_once = yes
+
+	is_triggered_only = yes
+
+	option = { # keep the white flag as it is
+		name = french_empire_events.84.a
+		annex_country = {
+			target = FPC
+			transfer_troops = no
+		}
+		add_political_power = 75
+		add_stability = 0.1
+		every_state = {
+			limit = {
+				has_dynamic_modifier = {
+					modifier = FRA_french_communards
+				}
+			}
+			remove_dynamic_modifier = { modifier = FRA_french_communards }
+		}
+	}
+}
+
+country_event = { # POST-FPW / Mokrani Revolt
+	id = french_empire_events.85
+	title = french_empire_events.85.title
+	desc = french_empire_events.85.desc
+	picture = GFX_report_event_tank_factory
+
+	fire_only_once = yes
+
+	is_triggered_only = yes
+
+	option = { # keep the white flag as it is
+		name = french_empire_events.85.a
 	}
 }
 
@@ -2418,7 +2461,7 @@ country_event = {
 		complete_national_focus = FRA_guerre_de_1870
 	}
 
-	# Napoleon third ignores the state of the french country
+	# Napoleon third pushes his paficism
 	option = {
 		name = france_fpw.1.b
 		ai_chance = {

@@ -749,6 +749,25 @@ ideas = {
 				defense_bonus_against = 0.1
 			}
 		}
+		FRA_the_lightning_strike = {
+
+			picture = GER_fan_prussian_militarism
+
+			allowed = {
+				original_tag = FRA
+			}
+
+
+			modifier = {
+				war_support_factor = 0.15
+				army_speed_factor = 0.1
+			}
+			targeted_modifier = {
+				tag = PRS    # this can also take a variable that stores a scope
+				attack_bonus_against = 0.15
+				defense_bonus_against = 0.15
+			}
+		}
 		FRA_emile_ollivier_pm_idea_SHOW_TOOLTIP = { # used for effect tooltip, doesnt actually gets addded
 			allowed = {
 				original_tag = FRA
@@ -1494,6 +1513,66 @@ ideas = {
 				root_out_resistance_effectiveness_factor = 0.1
 				non_core_manpower = -0.1
 				conscription_factor = -0.05
+			}
+		}
+		
+		FRA_patriotic_fervour = { # GUERRE DE 1870
+
+			picture = tfv_can_conscription_crisis
+
+			removal_cost = -1
+
+			allowed = {
+				always = no 
+			}
+
+			modifier = {
+				mobilization_speed = 0.25
+				surrender_limit = 0.1
+				minimum_training_level = -0.15
+				training_time_factor = -0.15
+				war_support_factor = 0.25
+			}
+		}
+		FRA_DEN_avenge_1864 = {
+
+			picture = GER_fan_prussian_militarism
+
+			allowed = {
+				original_tag = FRA
+			}
+
+
+			modifier = {
+				war_support_factor = 0.1
+				mobilization_speed = 0.25
+				surrender_limit = 0.1
+				minimum_training_level = -0.15
+				training_time_factor = -0.15
+				dig_in_speed_factor = 0.15
+				max_dig_in_factor = 0.2
+			}
+			targeted_modifier = {
+				tag = PRS    # this can also take a variable that stores a scope
+				attack_bonus_against = 0.15
+				defense_bonus_against = 0.1
+			}
+		}
+		FRA_commune_historical_month_uprising = {
+
+			picture = GER_fan_prussian_militarism
+
+			allowed = {
+				original_tag = FRA
+			}
+
+
+			modifier = {
+				war_support_factor = 0.25
+				mobilization_speed = 0.25
+				surrender_limit = 1
+				army_defence_factor = 0.75
+				army_attack_factor = -0.35
 			}
 		}
 
