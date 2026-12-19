@@ -12,8 +12,8 @@ spriteTypes = {
 		texturefile = "gfx/leaders/SOV/secondary/Portrait_Secondary_SOV_alexander_II.dds"
 	}
 	spriteType = {
-		name = "GFX_Portrait_Secondary_ITA_vittorio_emanuele_III"
-		texturefile = "gfx/leaders/ITA/Secondary/Portrait_Secondary_ITA_vittorio_emanuele_III.dds"
+		name = "GFX_Portrait_Secondary_ITA_vittorio_emanuele_II"
+		texturefile = "gfx/leaders/ITA/Secondary/Portrait_Secondary_ITA_vittorio_emanuele_II.dds"
 	}
 	spriteType = {
 		name = "GFX_Portrait_Secondary_JAP_komei"
