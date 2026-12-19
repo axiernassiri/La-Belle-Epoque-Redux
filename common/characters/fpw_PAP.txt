@@ -31,6 +31,22 @@ characters={
 			logistics_skill = 2
 		}
 	}
+	PAP_athanase_de_charette={
+		name="Athanase de Charette"
+		portraits={
+			civilian = {
+				small = GFX_idea_PAP_athanase_de_charette
+			}
+		}
+		corps_commander = {
+			traits = { }
+			skill = 1
+			attack_skill = 1
+			defense_skill = 1
+			planning_skill = 2
+			logistics_skill = 1
+		}
+	}
 	PAP_hermann_kanzler={
 		name="Hermann Kanzler"
 		portraits={
@@ -45,7 +61,7 @@ characters={
 			slot = army_chief
 			idea_token = PAP_hermann_kanzler
 			ledger = army
-			traits = { army_chief_drill_1 }      # Unspecified cost defaults to 150.
+			traits = { army_chief_organizational_2 }      # Unspecified cost defaults to 150.
 		}
 		corps_commander = {
 			traits = { infantry_leader }
@@ -54,6 +70,26 @@ characters={
 			defense_skill = 2
 			planning_skill = 2
 			logistics_skill = 2
+		}
+		advisor = {
+			slot = theorist
+			idea_token = PAP_hermann_kanzler
+			ledger = army
+			traits = { military_theorist }      # Unspecified cost defaults to 150.
+		}
+	}
+	PAP_frederic_xavier_de_merode={
+		name="Frédéric-Xavier de Mérode"
+		portraits={
+			civilian = {
+				small = GFX_idea_PAP_frederic_xavier_de_merode
+			}
+		}
+		advisor = {
+			slot = high_command
+			idea_token = PAP_frederic_xavier_de_merode
+			ledger = military
+			traits = { army_chief_reform_1 }      # Unspecified cost defaults to 150.
 		}
 	}
 	PAP_giacomo_antonelli={
@@ -69,4 +105,18 @@ characters={
 			traits = { skillful_diplomat }
 		}
 	}
+	PAP_lorenzo_randi={
+		name="Lorenzo Randi"
+		portraits={
+			civilian = {
+				small = GFX_idea_PAP_lorenzo_randi
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = PAP_lorenzo_randi
+			traits = { BRA_head_of_political_police } #custom trait to do
+		}
+	}
+	
 }

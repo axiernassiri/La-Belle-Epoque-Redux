@@ -3,8 +3,11 @@ oob = "PAP_1866"
 set_cosmetic_tag = PAP_neutrality
 recruit_character = PAP_pope
 recruit_character = PAP_general
+recruit_character = PAP_athanase_de_charette
 recruit_character = PAP_hermann_kanzler
 recruit_character = PAP_giacomo_antonelli
+recruit_character = PAP_lorenzo_randi
+recruit_character = PAP_frederic_xavier_de_merode
 
 set_research_slots = 3
 set_stability = 0.45
