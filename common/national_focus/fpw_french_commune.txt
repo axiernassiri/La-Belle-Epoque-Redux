@@ -437,6 +437,15 @@ focus_tree = {
 		search_filters = {}
 		completion_reward = {
 			add_ideas = FPC_italophobia
+			create_wargoal = {
+				type = puppet_wargoal_focus
+				target = ITA
+			}
+			
+			create_wargoal = {
+				type = puppet_wargoal_focus
+				target = PAP
+			}
 		}
 	}
 	focus = {
@@ -1598,6 +1607,19 @@ focus_tree = {
 		completion_reward = {
 			add_manpower = 200000
 			add_ideas = FPC_revolutionary_wars_spirit
+			add_threat = 15
+			create_wargoal = {
+				type = puppet_wargoal_focus
+				target = BEL
+			}
+			create_wargoal = {
+				type = puppet_wargoal_focus
+				target = HOL
+			}
+			create_wargoal = {
+				type = puppet_wargoal_focus
+				target = LUX
+			}
 		}
 	}
 	focus = {
@@ -1691,6 +1713,18 @@ focus_tree = {
 			swap_ideas = {
 				remove_idea = FPC_revolutionary_wars_spirit
 				add_idea = FPC_revolutionary_wars_spirit_2
+			}
+			create_wargoal = {
+				type = puppet_wargoal_focus
+				target = PRS
+			}
+			create_wargoal = {
+				type = puppet_wargoal_focus
+				target = AUS
+			}
+			create_wargoal = {
+				type = puppet_wargoal_focus
+				target = ITA
 			}
 			
 		}
@@ -2360,6 +2394,7 @@ focus_tree = {
 		relative_position_id = FPC_secure_the_radical_party
 
 		available = {
+			always = no
 		}
 
 		bypass = {
@@ -2569,6 +2604,7 @@ focus_tree = {
 		relative_position_id = FPC_secure_the_radical_party
 
 		available = {
+			always = no
 		}
 
 		bypass = {
@@ -2778,6 +2814,118 @@ focus_tree = {
 		search_filters = {}
 		completion_reward = {
 			add_ideas = FPC_fraternite
+		}
+	}
+	
+	focus = {
+		id = FPC_bring_socialism_to_the_benelux
+		prerequisite = { focus = FPC_internationale_victory focus = FPC_blanquists_victory focus = FPC_republican_socialists_victory }
+		relative_position_id = FPC_blanquists_victory
+
+		available = {
+		}
+
+		bypass = {
+			
+		}
+
+
+		icon = GFX_
+		x = -2
+		y = 1
+		cost = 8
+
+		search_filters = {}
+		completion_reward = {
+			add_threat = 10
+			create_wargoal = {
+				type = puppet_wargoal_focus
+				target = BEL
+			}
+			create_wargoal = {
+				type = puppet_wargoal_focus
+				target = HOL
+			}
+			create_wargoal = {
+				type = puppet_wargoal_focus
+				target = LUX
+			}
+			
+			
+		}
+	}
+	focus = {
+		id = FPC_instigate_war_against_the_west
+		prerequisite = { focus = FPC_bring_socialism_to_the_benelux }
+		relative_position_id = FPC_bring_socialism_to_the_benelux
+
+		available = {
+		}
+
+		bypass = {
+			
+		}
+
+
+		icon = GFX_
+		x = -1
+		y = 1
+		cost = 8
+
+		search_filters = {}
+		completion_reward = {
+			add_threat = 10
+			create_wargoal = {
+				type = puppet_wargoal_focus
+				target = ENG
+			}
+			create_wargoal = {
+				type = puppet_wargoal_focus
+				target = POR
+			}
+			create_wargoal = {
+				type = puppet_wargoal_focus
+				target = SPR
+			}
+			
+			
+		}
+	}
+	focus = {
+		id = FPC_liberate_the_german_workers
+		prerequisite = { focus = FPC_instigate_war_against_the_west }
+		relative_position_id = FPC_instigate_war_against_the_west
+
+		available = {
+		}
+
+		bypass = {
+			
+		}
+
+
+		icon = GFX_
+		x = 1
+		y = 1
+		cost = 8
+
+		search_filters = {}
+		completion_reward = {
+			add_threat = 10
+			create_wargoal = {
+				type = puppet_wargoal_focus
+				target = ENG
+			}
+			create_wargoal = {
+				type = puppet_wargoal_focus
+				target = POR
+			}
+			create_wargoal = {
+				type = puppet_wargoal_focus
+				target = SPR
+			}
+			
+			
 		}
 	}
 	focus = {

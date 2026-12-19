@@ -5607,7 +5607,7 @@ FRA_france_debug_stuff_cat = {
 			clr_country_flag = fra_opposition_fights_military_reforms
 		} 
 	}
-	FRA_debug_add_fpw_flag = {
+	FRA_debug_franco_prussian_war_testing = {
 
 		icon = GFX_decision_gre_paying_ifc_debt
 	
@@ -5631,6 +5631,204 @@ FRA_france_debug_stuff_cat = {
 		complete_effect = {
 			set_global_flag = fpw_franco_prussian_war_flag
 			set_country_flag = fra_fpw_began
+			#country_event = france_fpw.1
+			PRS = {
+				complete_national_focus = PRS_ems_dispatch
+				complete_national_focus = PRS_franco_prussian_war
+				complete_national_focus = PRS_continue_bismarcks_plan
+				complete_national_focus = PRS_annex_hostile_nothern_states
+				complete_national_focus = PRS_invite_remaing_nothern_states
+				complete_national_focus = PRS_finalize_the_north_german_confederation
+				complete_national_focus = PRS_secure_russian_friendship
+				annex_country = {
+					target = OLD
+					transfer_troops = yes
+				}
+				annex_country = {
+					target = BRE
+					transfer_troops = yes
+				}
+				annex_country = {
+					target = HAM
+					transfer_troops = yes
+				}
+				annex_country = {
+					target = LUE
+					transfer_troops = yes
+				}
+				annex_country = {
+					target = MCK
+					transfer_troops = yes
+				}
+				annex_country = {
+					target = MKS
+					transfer_troops = yes
+				}
+				annex_country = {
+					target = BRU
+					transfer_troops = yes
+				}
+				annex_country = {
+					target = LIP
+					transfer_troops = yes
+				}
+				annex_country = {
+					target = SBL
+					transfer_troops = yes
+				}
+				annex_country = {
+					target = WLD
+					transfer_troops = yes
+				}
+				annex_country = {
+					target = SXM
+					transfer_troops = yes
+				}
+				annex_country = {
+					target = SCG
+					transfer_troops = yes
+				}
+				annex_country = {
+					target = SBG
+					transfer_troops = yes
+				}
+				annex_country = {
+					target = SXW
+					transfer_troops = yes
+				}
+				annex_country = {
+					target = ANH
+					transfer_troops = yes
+				}
+				annex_country = {
+					target = SXY
+					transfer_troops = yes
+				}
+				division_template = {
+					name = "Franco-Prussian War Testing Division"
+					is_locked = yes
+					regiments = {
+						infantry = { x = 0 y = 0 }
+						infantry = { x = 0 y = 1 }
+						infantry = { x = 0 y = 2 }
+						infantry = { x = 1 y = 0 }
+						infantry = { x = 1 y = 1 }
+						infantry = { x = 1 y = 2 }
+						infantry = { x = 2 y = 0 }
+						infantry = { x = 2 y = 1 }
+						infantry = { x = 2 y = 2 }
+					}
+					support = {
+						engineer = { x = 0 y = 0 }
+						cannon_artillery = { x = 0 y = 1 }
+					}
+				}
+				
+			}
+			BAD = {
+				division_template = {
+					name = "Franco-Prussian War Testing Division"
+					is_locked = yes
+					regiments = {
+						infantry = { x = 0 y = 0 }
+						infantry = { x = 0 y = 1 }
+						infantry = { x = 0 y = 2 }
+						infantry = { x = 1 y = 0 }
+						infantry = { x = 1 y = 1 }
+						infantry = { x = 1 y = 2 }
+						infantry = { x = 2 y = 0 }
+						infantry = { x = 2 y = 1 }
+						infantry = { x = 2 y = 2 }
+					}
+					support = {
+						engineer = { x = 0 y = 0 }
+						cannon_artillery = { x = 0 y = 1 }
+					}
+				}
+			}
+			BAV = {
+				division_template = {
+					name = "Franco-Prussian War Testing Division"
+					is_locked = yes
+					regiments = {
+						infantry = { x = 0 y = 0 }
+						infantry = { x = 0 y = 1 }
+						infantry = { x = 0 y = 2 }
+						infantry = { x = 1 y = 0 }
+						infantry = { x = 1 y = 1 }
+						infantry = { x = 1 y = 2 }
+						infantry = { x = 2 y = 0 }
+						infantry = { x = 2 y = 1 }
+						infantry = { x = 2 y = 2 }
+					}
+					support = {
+						engineer = { x = 0 y = 0 }
+						cannon_artillery = { x = 0 y = 1 }
+					}
+				}
+			}
+			42 = {
+				create_unit = {
+					division = "name = \"Franco-Prussian War Testing Division\" division_template = \"Franco-Prussian War Testing Division\" start_experience_factor = 0.3 start_equipment_factor = 1 start_manpower_factor = 1"
+					owner = PRS
+					count = 4
+					prioritize_location = 9575
+					allow_spawning_on_enemy_provs = yes
+				}
+				create_unit = {
+					division = "name = \"Franco-Prussian War Testing Division\" division_template = \"Franco-Prussian War Testing Division\" start_experience_factor = 0.3 start_equipment_factor = 1 start_manpower_factor = 1"
+					owner = PRS
+					count = 4
+					prioritize_location = 11531
+					allow_spawning_on_enemy_provs = yes
+				}
+			}
+			936 = {
+				create_unit = {
+					division = "name = \"Franco-Prussian War Testing Division\" division_template = \"Franco-Prussian War Testing Division\" start_experience_factor = 0.3 start_equipment_factor = 1 start_manpower_factor = 1"
+					owner = PRS
+					count = 2
+					prioritize_location = 563
+					allow_spawning_on_enemy_provs = yes
+				}
+				create_unit = {
+					division = "name = \"Franco-Prussian War Testing Division\" division_template = \"Franco-Prussian War Testing Division\" start_experience_factor = 0.3 start_equipment_factor = 1 start_manpower_factor = 1"
+					owner = PRS
+					count = 2
+					prioritize_location = 3558
+					allow_spawning_on_enemy_provs = yes
+				}
+			}
+			935 = {
+				create_unit = {
+					division = "name = \"Franco-Prussian War Testing Division\" division_template = \"Franco-Prussian War Testing Division\" start_experience_factor = 0.3 start_equipment_factor = 1 start_manpower_factor = 1"
+					owner = PRS
+					count = 2
+					prioritize_location = 6712
+					allow_spawning_on_enemy_provs = yes
+				}
+				create_unit = {
+					division = "name = \"Franco-Prussian War Testing Division\" division_template = \"Franco-Prussian War Testing Division\" start_experience_factor = 0.3 start_equipment_factor = 1 start_manpower_factor = 1"
+					owner = PRS
+					count = 2
+					prioritize_location = 11640
+					allow_spawning_on_enemy_provs = yes
+				}
+				create_unit = {
+					division = "name = \"Franco-Prussian War Testing Division\" division_template = \"Franco-Prussian War Testing Division\" start_experience_factor = 0.3 start_equipment_factor = 1 start_manpower_factor = 1"
+					owner = PRS
+					count = 2
+					prioritize_location = 3530
+					allow_spawning_on_enemy_provs = yes
+				}
+				create_unit = {
+					division = "name = \"Franco-Prussian War Testing Division\" division_template = \"Franco-Prussian War Testing Division\" start_experience_factor = 0.3 start_equipment_factor = 1 start_manpower_factor = 1"
+					owner = PRS
+					count = 2
+					prioritize_location = 6542
+					allow_spawning_on_enemy_provs = yes
+				}
+			}
 		} 
 	}
 	FRA_debug_make_france_commune = {
@@ -7126,7 +7324,7 @@ FRA_franco_prussian_war_cat = {
 
 		#Fail trigger
 		available = {
-			NOT = { controls_state = 28 }
+			NOT = { has_full_control_of_state = 28 }
 		}
 
 		days_mission_timeout = 60
@@ -7140,15 +7338,7 @@ FRA_franco_prussian_war_cat = {
 			has_civil_war = no
 			28 = {
 				is_controlled_by = ROOT
-				OR = {
-					any_neighbor_state = {
-						CONTROLLER = {
-							has_war_with = ROOT
-						}
-						OWNER = { tag = ROOT }
-					}
-					NOT = { is_fully_controlled_by = ROOT }
-				}
+				
 			}
 		}
 
@@ -7161,6 +7351,7 @@ FRA_franco_prussian_war_cat = {
 		#Fail
 		complete_effect = {
 			country_event = franco_prussian_fpw.12
+			country_event = franco_prussian_fpw.7
 		}
 	}
 	FRA_denmark_takes_the_chance = {
@@ -7210,7 +7401,7 @@ FRA_franco_prussian_war_cat = {
 
 		cancel_if_not_visible = yes
 
-		is_good = no
+		is_good = yes
 
 		timeout_effect = {
 			country_event = franco_prussian_fpw.8

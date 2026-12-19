@@ -1,7 +1,7 @@
 capital = 126
 oob = "ENG_1866"
 
-give_guarantee = BEL
+#give_guarantee = BEL  - Fuck you, I want to have fun as france
 
 set_politics = {
 	ruling_party = fascism

@@ -798,6 +798,27 @@ french_commune_events.4.title: "The Federative Elections"
 french_commune_events.5.title: "The Proudhonists, And its two Factions"
 french_commune_events.6.title: "Elections In the Radical Party"
 
+franco_prussian_fpw.6.title: "Patriotic Fervour Rises Throughout France!"
+franco_prussian_fpw.7.title: "Economic Impact of Loosing Alsace-Lorraine"
+franco_prussian_fpw.8.title: "The Danes Enter the Franco-Prussian War!"
+franco_prussian_fpw.11.title: "Heroic Defense of Alsace-Lorraine"
+franco_prussian_fpw.12.title: "Germans Breakthrough Alsace-Lorraine"
+franco_prussian_fpw.13.title: "Government of Ollivier Gets Overthrown"
+franco_prussian_fpw.14.title: "Napoleon III Trip Towards the Frontlines"
+franco_prussian_fpw.15.title: "Retreat to Paris, Or Go to Metz?"
+franco_prussian_fpw.15.a: "Go to Paris"
+franco_prussian_fpw.15.b: "Go Metz to Bazaine's Aid"
+franco_prussian_fpw.16.title: "Battle of Sedan"
+franco_prussian_fpw.17.title: "News Reach Paris About Napoleon's Capture"
+franco_prussian_fpw.18.title: "Popular Uprising!"
+franco_prussian_fpw.20.title: "Formation of the Marseille Commune"
+franco_prussian_fpw.21.title: "Moving the Government to Bordeaux"
+franco_prussian_fpw.22.title: "Surrender to Prussia?"
+franco_prussian_fpw.23.title: "Formation of the Lyon, Saint-Étienne, Narbonne and Le Creusot Communes"
+franco_prussian_fpw.24.title: "Uprising of [GetMonth]!"
+franco_prussian_fpw.25.title: "Adolphe Thiers Takes Charge"
+
+
 ###
 ### Decisions
 ###
