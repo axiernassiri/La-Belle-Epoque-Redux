@@ -2279,8 +2279,8 @@ focus_tree = {
 		}
 		completion_reward = {
 			## this focus will counteract the outdated military spirit
-			custom_effect_tooltip = AUS_modernize_mil_tt
 			add_war_support = 0.15
+			custom_effect_tooltip = AUS_modernize_mil_tt
 			add_to_variable = {
 				var = aus_org_dm
 				value = 0.10
@@ -2449,13 +2449,14 @@ focus_tree = {
 		available = {
 		}
 		completion_reward = {
-			remove_dynamic_modifier = {
-				modifier = fpw_outdated_military
-			}
+			
 			add_ideas = AUS_modern_army
 			hidden_effect = {
 				complete_national_focus = AUS_landwehr
 				complete_national_focus = AUS_honved
+				remove_dynamic_modifier = {
+					modifier = fpw_outdated_military
+				}
 			}
 		}
 	}
