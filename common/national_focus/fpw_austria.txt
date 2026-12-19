@@ -2229,15 +2229,16 @@ focus_tree = {
 			}
 		}
 		completion_reward = {
-			custom_effect_tooltip = AUS_modernize_mil_tt
 			add_doctrine_cost_reduction = {
 				cost_reduction = 0.5
 				uses = 2
 				category = land_doctrine
 			}
+			custom_effect_tooltip = AUS_modernize_mil_tt
 			add_to_variable = {
 				var = aus_atk_dm
 				value = 0.05
+				tooltip = army_attack_factor_tt
 			}
 		}
 	}
@@ -2332,10 +2333,12 @@ focus_tree = {
 			add_to_variable = {
 				var = aus_breakthru_dm
 				value = 0.05
+				tooltip = breakthrough_factor_tt
 			}
 			add_to_variable = {
 				var = aus_org_dm
 				value = 0.05
+				tooltip = army_org_factor_tt
 			}
 		}
 	}
@@ -2374,22 +2377,27 @@ focus_tree = {
 			add_to_variable = {
 				var = aus_breakthru_dm
 				value = 0.10
+				tooltip = breakthrough_factor_tt
 			}
 			add_to_variable = {
 				var = aus_org_dm
 				value = 0.10
+				tooltip = army_org_factor_tt
 			}
 			add_to_variable = {
 				var = aus_atk_dm
 				value = 0.10
+				tooltip = army_attack_factor_tt
 			}
 			add_to_variable = {
 				var = aus_def_dm
 				value = 0.05
+				tooltip = army_defence_factor_tt
 			}
 			add_to_variable = {
 				var = aus_morale_dm
 				value = 0.15
+				tooltip = army_morale_factor_tt
 			}
 		}
 	}

@@ -451,7 +451,7 @@
  AUS_liberalization_of_companies_law_idea_desc: ""
  AUS_landwehr_unpopular: "Landwehr Unpopular"
  AUS_landwehr_unpopular_desc: ""
-
+ AUS_landstrum_law_idea: "Landstrum Law"
 
 
 
@@ -674,16 +674,6 @@
  AUS_GER_demand_hanover: "Demand Hanover's Vassalage"
  AUS_GER_demand_hanover_desc: "The Guelph king in Hanover has always looked to London as much as to Vienna. It is time he chose: rule as the Emperor's vassal, or not at all."
  AUS_GER_demand_hanover_tt: "[HNV.GetNameDef] will be asked to become our §Yvassal§!.\nIf it §Gaccepts§!, it becomes our subject and joins our faction.\nIf it §Rrefuses§!, we get a §Rwar goal§! to make it our vassal by force."
- fpw_austria.44.t: "Austria Demands Our Vassalage"
- fpw_austria.44.d: "The Austrian ambassador has delivered Vienna's terms. With Prussia beaten and the princes of Germany falling in line, the Emperor demands that Hanover become an Austrian vassal. If we refuse, Austria will force the matter."
- fpw_austria.44.a: "We have no choice. Hanover submits to the Emperor."
- fpw_austria.44.b: "Hanover will not bow to Vienna!"
- fpw_austria.45.t: "Hanover Submits"
- fpw_austria.45.d: "The King of Hanover has accepted our terms. Hanover is now an Austrian vassal."
- fpw_austria.45.a: "Another crown for the Empire."
- fpw_austria.46.t: "Hanover Refuses"
- fpw_austria.46.d: "The King of Hanover has rejected our demands. If Hanover will not submit willingly, our army will make it submit."
- fpw_austria.46.a: "Then it will be war."
 
 #Events
  fpw_austria.1.t: "Austria Asks for Our Support"
@@ -817,6 +807,21 @@
  fpw_austria.43.t: "Rhine in Chaos"
  fpw_austria.43.d: ""
  fpw_austria.43.a: "All is failing."
+ fpw_austria.44.t: "Austria Demands Our Vassalage"
+ fpw_austria.44.d: "The Austrian ambassador has delivered Vienna's terms. With Prussia beaten and the princes of Germany falling in line, the Emperor demands that Hanover become an Austrian vassal. If we refuse, Austria will force the matter."
+ fpw_austria.44.a: "We have no choice. Hanover submits to the Emperor."
+ fpw_austria.44.b: "Hanover will not bow to Vienna!"
+ fpw_austria.45.t: "Hanover Submits"
+ fpw_austria.45.d: "The King of Hanover has accepted our terms. Hanover is now an Austrian vassal."
+ fpw_austria.45.a: "Another crown for the Empire."
+ fpw_austria.46.t: "Hanover Refuses"
+ fpw_austria.46.d: "The King of Hanover has rejected our demands. If Hanover will not submit willingly, our army will make it submit."
+ fpw_austria.46.a: "Then it will be war."
+ fpw_austria.47.t: "Hungarian Artillery Question"
+ fpw_austria.47.d: ""
+ fpw_austria.47.a: "Approve the grant"
+ fpw_austria.47.b: "Hold the ban"
+
 
 #Custom tt
    #Populations of the Empire tt
@@ -925,6 +930,7 @@
  AUS_victory_over_russia_tt: "§GThe Galician attitude toward the empire improves.§!"
  AUS_russian_peace_tt: "The war with Russia is over."
  AUS_ten_year_settlement_tt: "Unlocks custom settlement decisions"
+ AUS_modernize_mil_tt: "Modify §YOutdated Military§! by:"
 
    #trigger tooltips (Germanification)
  AUS_all_illyria_cored_tt: "Every §YIllyrian§! state we own is an §YAustrian core§!."
@@ -1025,4 +1031,3 @@
  
 #opinion modifiers
  fpw_rejected_congress_of_berlin: "Rejected Congress of Berlin"
-
