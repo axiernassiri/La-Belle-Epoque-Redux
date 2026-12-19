@@ -101,7 +101,7 @@ characters = {
 		name = "Central Committee of the Communes"
 		portraits = {
 			civilian = {
-				large = GFX_portrait_SWI_federal_council
+				large = GFX_portrait_ITA_central_committee_of_the_communes
 			}
 		}
 		country_leader = {

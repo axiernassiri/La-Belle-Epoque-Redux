@@ -481,6 +481,10 @@ spriteTypes = {
 		name = "GFX_portrait_ITA_giuseppe_mazzini"
 		texturefile = "gfx/leaders/ITA/Portrait_ITA_giuseppe_mazzini.dds"
 	}
+	spriteType = {
+		name = "GFX_portrait_ITA_central_committee_of_the_communes"
+		texturefile = "gfx/leaders/ITA/Portrait_ITA_central_committee_of_the_communes.dds"
+	}
 	### ITA GENERALS
 	spriteType = {
 		name = "GFX_portrait_ITA_giuseppe_garibaldi"
