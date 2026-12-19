@@ -1,0 +1,62 @@
+guiTypes = {
+	# Kept because other air UI can reference this container.
+	containerWindowType = {
+		name = "air_combat_damage_received"
+		position = { x = 0 y = 0 }
+		size = { width = 50 height = 23 }
+
+		iconType = {
+			name = "damage_type"
+			spriteType = "GFX_damage_types_strip"
+			position = { x = 3 y = 3 }
+			frame = 1
+		}
+
+		instantTextboxType = {
+			name = "count_txt"
+			position = { x = 35 y = 6 }
+			font = "hoi_16mbs"
+			maxWidth = 40
+			maxHeight = 14
+			format = center
+		}
+	}
+
+	# Colonial replacement for the strategic air region window.
+	# region_name and close_button stay: the engine writes the region title and closes the window.
+	containerWindowType = {
+		name = "strategicairview"
+		position = { x = -4000 y = -4000 }
+		size = { width = 552 height = 230 }
+		orientation = center
+		clipping = no
+		moveable = yes
+		show_sound = menu_open_window
+
+		background = {
+			name = "strategic_air_bg"
+			spriteType = "GFX_tiled_window_1b_thin_border"
+		}
+
+		instantTextboxType = {
+			name = "region_name"
+			position = { x = 0 y = 6 }
+			font = "hoi_18mbs"
+			text = ""
+			maxWidth = 500
+			maxHeight = 23
+			format = center
+			alwaystransparent = yes
+		}
+
+		buttonType = {
+			name = "close_button"
+			position = { x = 516 y = 4 }
+			spriteType = "GFX_closebutton_small"
+			orientation = "UPPER_LEFT"
+			clicksound = click_close
+			shortcut = "ESCAPE"
+			pdx_tooltip = "CLOSE"
+		}
+	}
+}

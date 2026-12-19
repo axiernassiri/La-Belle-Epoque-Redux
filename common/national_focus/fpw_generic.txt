@@ -2461,13 +2461,7 @@ focus_tree = {
 		}
 
 		completion_reward = {
-			add_to_variable = { 
-				ROOT.colonists = 1 
-			}
-			custom_effect_tooltip = {
-				localization_key = generic_add_colonist_tt
-				AMOUNT = 1
-			}
+			add_political_power = 50
 			custom_effect_tooltip = generic_skip_one_line_tt
 			custom_effect_tooltip = generic_skip_one_line_tt
 			add_war_support = 0.05
@@ -2487,13 +2481,7 @@ focus_tree = {
 		available_if_capitulated = yes
 
 		completion_reward = {
-			add_to_variable = { 
-				ROOT.colonists = 1
-			}
-			custom_effect_tooltip = {
-				localization_key = generic_add_colonist_tt
-				AMOUNT = "1"
-			}
+			add_political_power = 50
 			custom_effect_tooltip = generic_skip_one_line_tt
 			custom_effect_tooltip = generic_skip_one_line_tt
 			add_tech_bonus = {

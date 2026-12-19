@@ -1,0 +1,118 @@
+lbe_cancel_region_colonization = {
+	clr_country_flag = lbe_colonizing
+	set_variable = { lbe_colonizing_region = 0 }
+	add_political_power = 150
+}
+
+# Sum natural resources in the selected colonial region and pack the icons left to right.
+lbe_refresh_colonial_resources = {
+	set_variable = { lbe_col_oil = 0 }
+	set_variable = { lbe_col_aluminium = 0 }
+	set_variable = { lbe_col_wood = 0 }
+	set_variable = { lbe_col_rubber = 0 }
+	set_variable = { lbe_col_steel = 0 }
+	set_variable = { lbe_col_tungsten = 0 }
+	set_variable = { lbe_col_coal = 0 }
+
+	every_state = {
+		limit = {
+			check_variable = { lbe_strategic_region = ROOT.lbe_selected_colonial_region }
+		}
+		ROOT = {
+			add_to_variable = { lbe_col_oil = PREV.resource@oil }
+			add_to_variable = { lbe_col_aluminium = PREV.resource@aluminium }
+			add_to_variable = { lbe_col_wood = PREV.resource@wood }
+			add_to_variable = { lbe_col_rubber = PREV.resource@rubber }
+			add_to_variable = { lbe_col_steel = PREV.resource@steel }
+			add_to_variable = { lbe_col_tungsten = PREV.resource@tungsten }
+			add_to_variable = { lbe_col_coal = PREV.resource@coal }
+		}
+	}
+
+	set_variable = { lbe_col_res_count = 0 }
+	if = {
+		limit = { check_variable = { lbe_col_oil > 0 } }
+		add_to_variable = { lbe_col_res_count = 1 }
+	}
+	if = {
+		limit = { check_variable = { lbe_col_aluminium > 0 } }
+		add_to_variable = { lbe_col_res_count = 1 }
+	}
+	if = {
+		limit = { check_variable = { lbe_col_wood > 0 } }
+		add_to_variable = { lbe_col_res_count = 1 }
+	}
+	if = {
+		limit = { check_variable = { lbe_col_rubber > 0 } }
+		add_to_variable = { lbe_col_res_count = 1 }
+	}
+	if = {
+		limit = { check_variable = { lbe_col_steel > 0 } }
+		add_to_variable = { lbe_col_res_count = 1 }
+	}
+	if = {
+		limit = { check_variable = { lbe_col_tungsten > 0 } }
+		add_to_variable = { lbe_col_res_count = 1 }
+	}
+	if = {
+		limit = { check_variable = { lbe_col_coal > 0 } }
+		add_to_variable = { lbe_col_res_count = 1 }
+	}
+
+	# Center the row on the 552px window: start = 276 - count * 34.
+	# Each slot is a 27px icon plus the amount beside it.
+	set_variable = { lbe_col_res_half = lbe_col_res_count }
+	multiply_variable = { lbe_col_res_half = 34 }
+	set_variable = { lbe_col_res_cursor = 276 }
+	subtract_from_variable = { lbe_col_res_cursor = lbe_col_res_half }
+
+	if = {
+		limit = { check_variable = { lbe_col_oil > 0 } }
+		set_variable = { lbe_col_oil_x = lbe_col_res_cursor }
+		set_variable = { lbe_col_oil_amt_x = lbe_col_res_cursor }
+		add_to_variable = { lbe_col_oil_amt_x = 30 }
+		add_to_variable = { lbe_col_res_cursor = 68 }
+	}
+	if = {
+		limit = { check_variable = { lbe_col_aluminium > 0 } }
+		set_variable = { lbe_col_aluminium_x = lbe_col_res_cursor }
+		set_variable = { lbe_col_aluminium_amt_x = lbe_col_res_cursor }
+		add_to_variable = { lbe_col_aluminium_amt_x = 30 }
+		add_to_variable = { lbe_col_res_cursor = 68 }
+	}
+	if = {
+		limit = { check_variable = { lbe_col_wood > 0 } }
+		set_variable = { lbe_col_wood_x = lbe_col_res_cursor }
+		set_variable = { lbe_col_wood_amt_x = lbe_col_res_cursor }
+		add_to_variable = { lbe_col_wood_amt_x = 30 }
+		add_to_variable = { lbe_col_res_cursor = 68 }
+	}
+	if = {
+		limit = { check_variable = { lbe_col_rubber > 0 } }
+		set_variable = { lbe_col_rubber_x = lbe_col_res_cursor }
+		set_variable = { lbe_col_rubber_amt_x = lbe_col_res_cursor }
+		add_to_variable = { lbe_col_rubber_amt_x = 30 }
+		add_to_variable = { lbe_col_res_cursor = 68 }
+	}
+	if = {
+		limit = { check_variable = { lbe_col_steel > 0 } }
+		set_variable = { lbe_col_steel_x = lbe_col_res_cursor }
+		set_variable = { lbe_col_steel_amt_x = lbe_col_res_cursor }
+		add_to_variable = { lbe_col_steel_amt_x = 30 }
+		add_to_variable = { lbe_col_res_cursor = 68 }
+	}
+	if = {
+		limit = { check_variable = { lbe_col_tungsten > 0 } }
+		set_variable = { lbe_col_tungsten_x = lbe_col_res_cursor }
+		set_variable = { lbe_col_tungsten_amt_x = lbe_col_res_cursor }
+		add_to_variable = { lbe_col_tungsten_amt_x = 30 }
+		add_to_variable = { lbe_col_res_cursor = 68 }
+	}
+	if = {
+		limit = { check_variable = { lbe_col_coal > 0 } }
+		set_variable = { lbe_col_coal_x = lbe_col_res_cursor }
+		set_variable = { lbe_col_coal_amt_x = lbe_col_res_cursor }
+		add_to_variable = { lbe_col_coal_amt_x = 30 }
+		add_to_variable = { lbe_col_res_cursor = 68 }
+	}
+}

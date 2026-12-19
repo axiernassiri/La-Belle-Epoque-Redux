@@ -242,9 +242,6 @@ technologies = {
 		# Add tt
 
 		consumer_goods_factor = 0.05
-		on_research_complete = {
-			add_to_variable = { ROOT.colonists = 1 }
-		}
 		
 		path = {
 			leads_to_tech = fpw_colonial_effort_two
@@ -274,9 +271,6 @@ technologies = {
 		# Add tt
 
 		consumer_goods_factor = 0.05
-		on_research_complete = {
-			add_to_variable = { ROOT.colonists = 1 }
-		}
 		
 		path = {
 			leads_to_tech = fpw_colonial_effort_three
@@ -305,9 +299,6 @@ technologies = {
 		# Add tt
 
 		consumer_goods_factor = 0.05
-		on_research_complete = {
-			add_to_variable = { ROOT.colonists = 1 }
-		}
 		
 		path = {
 			leads_to_tech = fpw_colonial_effort_four
@@ -335,9 +326,6 @@ technologies = {
 		#production_factory_max_efficiency_factor = 0.1
 		# Add tt
 		consumer_goods_factor = 0.05
-		on_research_complete = {
-			add_to_variable = { ROOT.colonists = 1 }
-		}
 		
 		path = {
 			#leads_to_tech = fpw_improved_settling_two

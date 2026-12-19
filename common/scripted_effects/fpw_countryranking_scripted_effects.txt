@@ -377,5 +377,6 @@ calculate_prestige = {
 		add_to_variable = { country_prestige = country_army_score }
 		add_to_variable = { country_prestige = country_navy_score }
 		add_to_variable = { country_prestige = country_size_score }
+		add_to_variable = { country_prestige = lbe_colonization_prestige }
 	}
 }

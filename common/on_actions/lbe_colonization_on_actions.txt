@@ -1,0 +1,33 @@
+on_actions = {
+	on_startup = {
+		effect = {
+			TRB = {
+				lbe_colonization_setup_regions = yes
+				lbe_colonization_build_region_list = yes
+			}
+			every_country = {
+				if = {
+					limit = {
+						NOT = { check_variable = { lbe_colonization_prestige > 0 } }
+					}
+					set_variable = { lbe_colonization_prestige = 0 }
+				}
+				set_variable = { lbe_selected_colonial_region = 0 }
+				set_variable = { lbe_colonial_list_version = 1 }
+				clr_country_flag = lbe_colonial_claim_issued
+				clr_country_flag = lbe_colonial_ui_open
+				if = {
+					limit = {
+						has_tech = fpw_basic_train
+						NOT = { has_equipment = { train_equipment > 9 } }
+					}
+					add_equipment_to_stockpile = {
+						type = train_equipment_1
+						amount = 10
+						producer = THIS
+					}
+				}
+			}
+		}
+	}
+}

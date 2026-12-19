@@ -1,0 +1,52 @@
+defined_text = {
+	name = lbe_colonization_region_body_loc
+	text = {
+		localization_key = lbe_colonization_region_body_text
+	}
+}
+
+defined_text = {
+	name = lbe_colonization_region_status_loc
+	text = {
+		trigger = {
+			has_country_flag = lbe_colonial_claim_issued
+			lbe_saved_region_fully_claimed = yes
+		}
+		localization_key = lbe_colonization_claim_done
+	}
+	text = {
+		trigger = {
+			NOT = { check_variable = { lbe_selected_colonial_region > 0 } }
+		}
+		localization_key = lbe_colonization_status_need_marker
+	}
+	text = {
+		trigger = {
+			NOT = { lbe_saved_region_has_trb = yes }
+		}
+		localization_key = lbe_colonization_no_wilderness
+	}
+	text = {
+		trigger = {
+			lbe_saved_region_fully_claimed = yes
+		}
+		localization_key = lbe_colonization_already_claimed
+	}
+	text = {
+		trigger = {
+			lbe_saved_region_has_unclaimed_trb = yes
+			NOT = { lbe_can_pursue_colonization = yes }
+		}
+		localization_key = lbe_colonization_blocked
+	}
+	text = {
+		trigger = {
+			lbe_saved_region_has_unclaimed_trb = yes
+			lbe_can_pursue_colonization = yes
+		}
+		localization_key = lbe_colonization_claimable
+	}
+	text = {
+		localization_key = lbe_colonization_no_wilderness
+	}
+}

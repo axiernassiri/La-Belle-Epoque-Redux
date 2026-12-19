@@ -1,0 +1,27 @@
+# Colonization rework. Region membership is checked by explicit state ids
+# in lbe_colonization_region_triggers.txt.
+
+lbe_can_pursue_colonization = {
+	NOT = { original_tag = TRB }
+	has_war = no
+	is_puppet = no
+}
+
+# Country scope. FROM is a state in the target region.
+lbe_region_needs_convoys = {
+	any_state = {
+		check_variable = { lbe_strategic_region = FROM.lbe_strategic_region }
+		is_owned_by = TRB
+		is_coastal = yes
+	}
+}
+
+lbe_region_logistics_ready = {
+	if = {
+		limit = { lbe_region_needs_convoys = yes }
+		has_navy_size = { size > 9 type = convoy }
+	}
+	else = {
+		has_equipment = { train_equipment > 4 }
+	}
+}

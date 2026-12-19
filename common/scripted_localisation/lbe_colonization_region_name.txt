@@ -1,0 +1,422 @@
+defined_text = {
+	name = lbe_colonial_open_region_name
+	text = {
+		trigger = { check_variable = { lbe_selected_colonial_region = 289 } }
+		localization_key = STATE_1013
+	}
+	text = {
+		trigger = { check_variable = { lbe_selected_colonial_region = 290 } }
+		localization_key = STATE_1014
+	}
+	text = {
+		trigger = { check_variable = { lbe_selected_colonial_region = 291 } }
+		localization_key = STATE_1016
+	}
+	text = {
+		trigger = { check_variable = { lbe_selected_colonial_region = 292 } }
+		localization_key = STATE_1017
+	}
+	text = {
+		trigger = { check_variable = { lbe_selected_colonial_region = 293 } }
+		localization_key = STATE_1018
+	}
+	text = {
+		trigger = { check_variable = { lbe_selected_colonial_region = 294 } }
+		localization_key = STATE_1019
+	}
+	text = {
+		trigger = { check_variable = { lbe_selected_colonial_region = 295 } }
+		localization_key = STATE_1020
+	}
+	text = {
+		trigger = { check_variable = { lbe_selected_colonial_region = 296 } }
+		localization_key = STATE_1021
+	}
+	text = {
+		trigger = { check_variable = { lbe_selected_colonial_region = 297 } }
+		localization_key = STATE_1023
+	}
+	text = {
+		trigger = { check_variable = { lbe_selected_colonial_region = 298 } }
+		localization_key = STATE_1024
+	}
+	text = {
+		trigger = { check_variable = { lbe_selected_colonial_region = 299 } }
+		localization_key = STATE_1026
+	}
+	text = {
+		trigger = { check_variable = { lbe_selected_colonial_region = 300 } }
+		localization_key = STATE_1027
+	}
+	text = {
+		trigger = { check_variable = { lbe_selected_colonial_region = 301 } }
+		localization_key = STATE_1028
+	}
+	text = {
+		trigger = { check_variable = { lbe_selected_colonial_region = 302 } }
+		localization_key = STATE_1029
+	}
+	text = {
+		trigger = { check_variable = { lbe_selected_colonial_region = 303 } }
+		localization_key = STATE_269
+	}
+	text = {
+		trigger = { check_variable = { lbe_selected_colonial_region = 304 } }
+		localization_key = STATE_273
+	}
+	text = {
+		trigger = { check_variable = { lbe_selected_colonial_region = 305 } }
+		localization_key = STATE_274
+	}
+	text = {
+		trigger = { check_variable = { lbe_selected_colonial_region = 306 } }
+		localization_key = STATE_275
+	}
+	text = {
+		trigger = { check_variable = { lbe_selected_colonial_region = 307 } }
+		localization_key = STATE_286
+	}
+	text = {
+		trigger = { check_variable = { lbe_selected_colonial_region = 308 } }
+		localization_key = STATE_293
+	}
+	text = {
+		trigger = { check_variable = { lbe_selected_colonial_region = 309 } }
+		localization_key = STATE_295
+	}
+	text = {
+		trigger = { check_variable = { lbe_selected_colonial_region = 310 } }
+		localization_key = STATE_297
+	}
+	text = {
+		trigger = { check_variable = { lbe_selected_colonial_region = 311 } }
+		localization_key = STATE_333
+	}
+	text = {
+		trigger = { check_variable = { lbe_selected_colonial_region = 312 } }
+		localization_key = STATE_336
+	}
+	text = {
+		trigger = { check_variable = { lbe_selected_colonial_region = 313 } }
+		localization_key = STATE_507
+	}
+	text = {
+		trigger = { check_variable = { lbe_selected_colonial_region = 314 } }
+		localization_key = STATE_511
+	}
+	text = {
+		trigger = { check_variable = { lbe_selected_colonial_region = 315 } }
+		localization_key = STATE_512
+	}
+	text = {
+		trigger = { check_variable = { lbe_selected_colonial_region = 316 } }
+		localization_key = STATE_514
+	}
+	text = {
+		trigger = { check_variable = { lbe_selected_colonial_region = 317 } }
+		localization_key = STATE_515
+	}
+	text = {
+		trigger = { check_variable = { lbe_selected_colonial_region = 318 } }
+		localization_key = STATE_523
+	}
+	text = {
+		trigger = { check_variable = { lbe_selected_colonial_region = 319 } }
+		localization_key = STATE_536
+	}
+	text = {
+		trigger = { check_variable = { lbe_selected_colonial_region = 320 } }
+		localization_key = STATE_537
+	}
+	text = {
+		trigger = { check_variable = { lbe_selected_colonial_region = 321 } }
+		localization_key = STATE_538
+	}
+	text = {
+		trigger = { check_variable = { lbe_selected_colonial_region = 322 } }
+		localization_key = STATE_539
+	}
+	text = {
+		trigger = { check_variable = { lbe_selected_colonial_region = 323 } }
+		localization_key = STATE_541
+	}
+	text = {
+		trigger = { check_variable = { lbe_selected_colonial_region = 324 } }
+		localization_key = STATE_542
+	}
+	text = {
+		trigger = { check_variable = { lbe_selected_colonial_region = 325 } }
+		localization_key = STATE_544
+	}
+	text = {
+		trigger = { check_variable = { lbe_selected_colonial_region = 326 } }
+		localization_key = STATE_545
+	}
+	text = {
+		trigger = { check_variable = { lbe_selected_colonial_region = 327 } }
+		localization_key = STATE_546
+	}
+	text = {
+		trigger = { check_variable = { lbe_selected_colonial_region = 328 } }
+		localization_key = STATE_547
+	}
+	text = {
+		trigger = { check_variable = { lbe_selected_colonial_region = 329 } }
+		localization_key = STATE_548
+	}
+	text = {
+		trigger = { check_variable = { lbe_selected_colonial_region = 330 } }
+		localization_key = STATE_549
+	}
+	text = {
+		trigger = { check_variable = { lbe_selected_colonial_region = 331 } }
+		localization_key = STATE_556
+	}
+	text = {
+		trigger = { check_variable = { lbe_selected_colonial_region = 332 } }
+		localization_key = STATE_557
+	}
+	text = {
+		trigger = { check_variable = { lbe_selected_colonial_region = 333 } }
+		localization_key = STATE_558
+	}
+	text = {
+		trigger = { check_variable = { lbe_selected_colonial_region = 334 } }
+		localization_key = STATE_559
+	}
+	text = {
+		trigger = { check_variable = { lbe_selected_colonial_region = 335 } }
+		localization_key = STATE_627
+	}
+	text = {
+		trigger = { check_variable = { lbe_selected_colonial_region = 336 } }
+		localization_key = STATE_630
+	}
+	text = {
+		trigger = { check_variable = { lbe_selected_colonial_region = 337 } }
+		localization_key = STATE_631
+	}
+	text = {
+		trigger = { check_variable = { lbe_selected_colonial_region = 338 } }
+		localization_key = STATE_632
+	}
+	text = {
+		trigger = { check_variable = { lbe_selected_colonial_region = 339 } }
+		localization_key = STATE_634
+	}
+	text = {
+		trigger = { check_variable = { lbe_selected_colonial_region = 340 } }
+		localization_key = STATE_638
+	}
+	text = {
+		trigger = { check_variable = { lbe_selected_colonial_region = 341 } }
+		localization_key = STATE_642
+	}
+	text = {
+		trigger = { check_variable = { lbe_selected_colonial_region = 342 } }
+		localization_key = STATE_645
+	}
+	text = {
+		trigger = { check_variable = { lbe_selected_colonial_region = 343 } }
+		localization_key = STATE_648
+	}
+	text = {
+		trigger = { check_variable = { lbe_selected_colonial_region = 344 } }
+		localization_key = STATE_660
+	}
+	text = {
+		trigger = { check_variable = { lbe_selected_colonial_region = 345 } }
+		localization_key = STATE_669
+	}
+	text = {
+		trigger = { check_variable = { lbe_selected_colonial_region = 346 } }
+		localization_key = STATE_678
+	}
+	text = {
+		trigger = { check_variable = { lbe_selected_colonial_region = 347 } }
+		localization_key = STATE_718
+	}
+	text = {
+		trigger = { check_variable = { lbe_selected_colonial_region = 348 } }
+		localization_key = STATE_727
+	}
+	text = {
+		trigger = { check_variable = { lbe_selected_colonial_region = 349 } }
+		localization_key = STATE_737
+	}
+	text = {
+		trigger = { check_variable = { lbe_selected_colonial_region = 350 } }
+		localization_key = STATE_767
+	}
+	text = {
+		trigger = { check_variable = { lbe_selected_colonial_region = 351 } }
+		localization_key = STATE_769
+	}
+	text = {
+		trigger = { check_variable = { lbe_selected_colonial_region = 352 } }
+		localization_key = STATE_770
+	}
+	text = {
+		trigger = { check_variable = { lbe_selected_colonial_region = 353 } }
+		localization_key = STATE_771
+	}
+	text = {
+		trigger = { check_variable = { lbe_selected_colonial_region = 354 } }
+		localization_key = STATE_772
+	}
+	text = {
+		trigger = { check_variable = { lbe_selected_colonial_region = 355 } }
+		localization_key = STATE_773
+	}
+	text = {
+		trigger = { check_variable = { lbe_selected_colonial_region = 356 } }
+		localization_key = STATE_774
+	}
+	text = {
+		trigger = { check_variable = { lbe_selected_colonial_region = 357 } }
+		localization_key = STATE_775
+	}
+	text = {
+		trigger = { check_variable = { lbe_selected_colonial_region = 358 } }
+		localization_key = STATE_776
+	}
+	text = {
+		trigger = { check_variable = { lbe_selected_colonial_region = 359 } }
+		localization_key = STATE_777
+	}
+	text = {
+		trigger = { check_variable = { lbe_selected_colonial_region = 360 } }
+		localization_key = STATE_778
+	}
+	text = {
+		trigger = { check_variable = { lbe_selected_colonial_region = 361 } }
+		localization_key = STATE_779
+	}
+	text = {
+		trigger = { check_variable = { lbe_selected_colonial_region = 362 } }
+		localization_key = STATE_780
+	}
+	text = {
+		trigger = { check_variable = { lbe_selected_colonial_region = 363 } }
+		localization_key = STATE_781
+	}
+	text = {
+		trigger = { check_variable = { lbe_selected_colonial_region = 364 } }
+		localization_key = STATE_782
+	}
+	text = {
+		trigger = { check_variable = { lbe_selected_colonial_region = 365 } }
+		localization_key = STATE_786
+	}
+	text = {
+		trigger = { check_variable = { lbe_selected_colonial_region = 366 } }
+		localization_key = STATE_796
+	}
+	text = {
+		trigger = { check_variable = { lbe_selected_colonial_region = 367 } }
+		localization_key = STATE_835
+	}
+	text = {
+		trigger = { check_variable = { lbe_selected_colonial_region = 368 } }
+		localization_key = STATE_836
+	}
+	text = {
+		trigger = { check_variable = { lbe_selected_colonial_region = 369 } }
+		localization_key = STATE_837
+	}
+	text = {
+		trigger = { check_variable = { lbe_selected_colonial_region = 370 } }
+		localization_key = STATE_970
+	}
+	text = {
+		trigger = { check_variable = { lbe_selected_colonial_region = 371 } }
+		localization_key = STATE_844
+	}
+	text = {
+		trigger = { check_variable = { lbe_selected_colonial_region = 372 } }
+		localization_key = STATE_858
+	}
+	text = {
+		trigger = { check_variable = { lbe_selected_colonial_region = 373 } }
+		localization_key = STATE_884
+	}
+	text = {
+		trigger = { check_variable = { lbe_selected_colonial_region = 374 } }
+		localization_key = STATE_885
+	}
+	text = {
+		trigger = { check_variable = { lbe_selected_colonial_region = 375 } }
+		localization_key = STATE_887
+	}
+	text = {
+		trigger = { check_variable = { lbe_selected_colonial_region = 376 } }
+		localization_key = STATE_888
+	}
+	text = {
+		trigger = { check_variable = { lbe_selected_colonial_region = 377 } }
+		localization_key = STATE_889
+	}
+	text = {
+		trigger = { check_variable = { lbe_selected_colonial_region = 378 } }
+		localization_key = STATE_890
+	}
+	text = {
+		trigger = { check_variable = { lbe_selected_colonial_region = 379 } }
+		localization_key = STATE_891
+	}
+	text = {
+		trigger = { check_variable = { lbe_selected_colonial_region = 380 } }
+		localization_key = STATE_893
+	}
+	text = {
+		trigger = { check_variable = { lbe_selected_colonial_region = 381 } }
+		localization_key = STATE_894
+	}
+	text = {
+		trigger = { check_variable = { lbe_selected_colonial_region = 382 } }
+		localization_key = STATE_895
+	}
+	text = {
+		trigger = { check_variable = { lbe_selected_colonial_region = 383 } }
+		localization_key = STATE_898
+	}
+	text = {
+		trigger = { check_variable = { lbe_selected_colonial_region = 384 } }
+		localization_key = STATE_899
+	}
+	text = {
+		trigger = { check_variable = { lbe_selected_colonial_region = 385 } }
+		localization_key = STATE_900
+	}
+	text = {
+		trigger = { check_variable = { lbe_selected_colonial_region = 386 } }
+		localization_key = STATE_901
+	}
+	text = {
+		trigger = { check_variable = { lbe_selected_colonial_region = 387 } }
+		localization_key = STATE_902
+	}
+	text = {
+		trigger = { check_variable = { lbe_selected_colonial_region = 388 } }
+		localization_key = STATE_903
+	}
+	text = {
+		trigger = { check_variable = { lbe_selected_colonial_region = 389 } }
+		localization_key = STATE_904
+	}
+	text = {
+		trigger = { check_variable = { lbe_selected_colonial_region = 390 } }
+		localization_key = STATE_905
+	}
+	text = {
+		trigger = { check_variable = { lbe_selected_colonial_region = 391 } }
+		localization_key = STATE_969
+	}
+	text = {
+		trigger = { check_variable = { lbe_selected_colonial_region = 392 } }
+		localization_key = STATE_2716
+	}
+	text = {
+		localization_key = lbe_colonization_region_header
+	}
+}

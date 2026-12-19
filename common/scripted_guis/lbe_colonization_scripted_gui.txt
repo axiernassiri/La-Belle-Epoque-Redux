@@ -1,0 +1,497 @@
+scripted_gui = {
+	lbe_colonization_region_gui = {
+		context_type = player_context
+		window_name = "lbe_colonization_region_window"
+		parent_window_name = "strategicairview"
+
+		visible = {
+			always = no
+		}
+
+		effects = {
+			lbe_claim_region_button_click = {
+				if = {
+					limit = {
+						lbe_can_pursue_colonization = yes
+						lbe_saved_region_has_unclaimed_trb = yes
+					}
+					lbe_claim_saved_region = yes
+					set_country_flag = lbe_colonial_claim_issued
+				}
+			}
+		}
+
+		triggers = {
+			lbe_claim_region_button_visible = {
+				always = yes
+			}
+			lbe_claim_region_button_click_enabled = {
+				lbe_can_pursue_colonization = yes
+				lbe_saved_region_has_unclaimed_trb = yes
+			}
+			lbe_status_need_visible = {
+				NOT = { check_variable = { lbe_selected_colonial_region > 0 } }
+			}
+			lbe_status_claimable_visible = {
+				lbe_saved_region_has_unclaimed_trb = yes
+				lbe_can_pursue_colonization = yes
+				NOT = { has_country_flag = lbe_colonial_claim_issued }
+			}
+			lbe_status_done_visible = {
+				has_country_flag = lbe_colonial_claim_issued
+				lbe_saved_region_fully_claimed = yes
+			}
+			lbe_status_blocked_visible = {
+				lbe_saved_region_has_unclaimed_trb = yes
+				NOT = { lbe_can_pursue_colonization = yes }
+			}
+			lbe_status_none_visible = {
+				check_variable = { lbe_selected_colonial_region > 0 }
+				NOT = { lbe_saved_region_has_trb = yes }
+			}
+		}
+
+		ai_enabled = {
+			always = no
+		}
+	}
+
+	lbe_colonization_popup_gui = {
+		context_type = player_context
+		window_name = "lbe_colonization_popup_window"
+
+		visible = {
+			is_ai = no
+			has_country_flag = lbe_colonial_ui_open
+		}
+
+		properties = {
+			lbe_popup_res_oil_icon = { x = var:lbe_col_oil_x }
+			lbe_popup_res_oil_amount = { x = var:lbe_col_oil_amt_x }
+			lbe_popup_res_aluminium_icon = { x = var:lbe_col_aluminium_x }
+			lbe_popup_res_aluminium_amount = { x = var:lbe_col_aluminium_amt_x }
+			lbe_popup_res_wood_icon = { x = var:lbe_col_wood_x }
+			lbe_popup_res_wood_amount = { x = var:lbe_col_wood_amt_x }
+			lbe_popup_res_rubber_icon = { x = var:lbe_col_rubber_x }
+			lbe_popup_res_rubber_amount = { x = var:lbe_col_rubber_amt_x }
+			lbe_popup_res_steel_icon = { x = var:lbe_col_steel_x }
+			lbe_popup_res_steel_amount = { x = var:lbe_col_steel_amt_x }
+			lbe_popup_res_tungsten_icon = { x = var:lbe_col_tungsten_x }
+			lbe_popup_res_tungsten_amount = { x = var:lbe_col_tungsten_amt_x }
+			lbe_popup_res_coal_icon = { x = var:lbe_col_coal_x }
+			lbe_popup_res_coal_amount = { x = var:lbe_col_coal_amt_x }
+		}
+
+		effects = {
+			lbe_popup_claim_region_button_click = {
+				if = {
+					limit = {
+						lbe_can_pursue_colonization = yes
+						lbe_saved_region_has_unclaimed_trb = yes
+					}
+					lbe_claim_saved_region = yes
+					set_country_flag = lbe_colonial_claim_issued
+				}
+			}
+			lbe_colonization_popup_close_click = {
+				clr_country_flag = lbe_colonial_ui_open
+			}
+		}
+
+		triggers = {
+			lbe_popup_region_289_visible = {
+				check_variable = { lbe_selected_colonial_region = 289 }
+			}
+			lbe_popup_region_290_visible = {
+				check_variable = { lbe_selected_colonial_region = 290 }
+			}
+			lbe_popup_region_291_visible = {
+				check_variable = { lbe_selected_colonial_region = 291 }
+			}
+			lbe_popup_region_292_visible = {
+				check_variable = { lbe_selected_colonial_region = 292 }
+			}
+			lbe_popup_region_293_visible = {
+				check_variable = { lbe_selected_colonial_region = 293 }
+			}
+			lbe_popup_region_294_visible = {
+				check_variable = { lbe_selected_colonial_region = 294 }
+			}
+			lbe_popup_region_295_visible = {
+				check_variable = { lbe_selected_colonial_region = 295 }
+			}
+			lbe_popup_region_296_visible = {
+				check_variable = { lbe_selected_colonial_region = 296 }
+			}
+			lbe_popup_region_297_visible = {
+				check_variable = { lbe_selected_colonial_region = 297 }
+			}
+			lbe_popup_region_298_visible = {
+				check_variable = { lbe_selected_colonial_region = 298 }
+			}
+			lbe_popup_region_299_visible = {
+				check_variable = { lbe_selected_colonial_region = 299 }
+			}
+			lbe_popup_region_300_visible = {
+				check_variable = { lbe_selected_colonial_region = 300 }
+			}
+			lbe_popup_region_301_visible = {
+				check_variable = { lbe_selected_colonial_region = 301 }
+			}
+			lbe_popup_region_302_visible = {
+				check_variable = { lbe_selected_colonial_region = 302 }
+			}
+			lbe_popup_region_303_visible = {
+				check_variable = { lbe_selected_colonial_region = 303 }
+			}
+			lbe_popup_region_304_visible = {
+				check_variable = { lbe_selected_colonial_region = 304 }
+			}
+			lbe_popup_region_305_visible = {
+				check_variable = { lbe_selected_colonial_region = 305 }
+			}
+			lbe_popup_region_306_visible = {
+				check_variable = { lbe_selected_colonial_region = 306 }
+			}
+			lbe_popup_region_307_visible = {
+				check_variable = { lbe_selected_colonial_region = 307 }
+			}
+			lbe_popup_region_308_visible = {
+				check_variable = { lbe_selected_colonial_region = 308 }
+			}
+			lbe_popup_region_309_visible = {
+				check_variable = { lbe_selected_colonial_region = 309 }
+			}
+			lbe_popup_region_310_visible = {
+				check_variable = { lbe_selected_colonial_region = 310 }
+			}
+			lbe_popup_region_311_visible = {
+				check_variable = { lbe_selected_colonial_region = 311 }
+			}
+			lbe_popup_region_312_visible = {
+				check_variable = { lbe_selected_colonial_region = 312 }
+			}
+			lbe_popup_region_313_visible = {
+				check_variable = { lbe_selected_colonial_region = 313 }
+			}
+			lbe_popup_region_314_visible = {
+				check_variable = { lbe_selected_colonial_region = 314 }
+			}
+			lbe_popup_region_315_visible = {
+				check_variable = { lbe_selected_colonial_region = 315 }
+			}
+			lbe_popup_region_316_visible = {
+				check_variable = { lbe_selected_colonial_region = 316 }
+			}
+			lbe_popup_region_317_visible = {
+				check_variable = { lbe_selected_colonial_region = 317 }
+			}
+			lbe_popup_region_318_visible = {
+				check_variable = { lbe_selected_colonial_region = 318 }
+			}
+			lbe_popup_region_319_visible = {
+				check_variable = { lbe_selected_colonial_region = 319 }
+			}
+			lbe_popup_region_320_visible = {
+				check_variable = { lbe_selected_colonial_region = 320 }
+			}
+			lbe_popup_region_321_visible = {
+				check_variable = { lbe_selected_colonial_region = 321 }
+			}
+			lbe_popup_region_322_visible = {
+				check_variable = { lbe_selected_colonial_region = 322 }
+			}
+			lbe_popup_region_323_visible = {
+				check_variable = { lbe_selected_colonial_region = 323 }
+			}
+			lbe_popup_region_324_visible = {
+				check_variable = { lbe_selected_colonial_region = 324 }
+			}
+			lbe_popup_region_325_visible = {
+				check_variable = { lbe_selected_colonial_region = 325 }
+			}
+			lbe_popup_region_326_visible = {
+				check_variable = { lbe_selected_colonial_region = 326 }
+			}
+			lbe_popup_region_327_visible = {
+				check_variable = { lbe_selected_colonial_region = 327 }
+			}
+			lbe_popup_region_328_visible = {
+				check_variable = { lbe_selected_colonial_region = 328 }
+			}
+			lbe_popup_region_329_visible = {
+				check_variable = { lbe_selected_colonial_region = 329 }
+			}
+			lbe_popup_region_330_visible = {
+				check_variable = { lbe_selected_colonial_region = 330 }
+			}
+			lbe_popup_region_331_visible = {
+				check_variable = { lbe_selected_colonial_region = 331 }
+			}
+			lbe_popup_region_332_visible = {
+				check_variable = { lbe_selected_colonial_region = 332 }
+			}
+			lbe_popup_region_333_visible = {
+				check_variable = { lbe_selected_colonial_region = 333 }
+			}
+			lbe_popup_region_334_visible = {
+				check_variable = { lbe_selected_colonial_region = 334 }
+			}
+			lbe_popup_region_335_visible = {
+				check_variable = { lbe_selected_colonial_region = 335 }
+			}
+			lbe_popup_region_336_visible = {
+				check_variable = { lbe_selected_colonial_region = 336 }
+			}
+			lbe_popup_region_337_visible = {
+				check_variable = { lbe_selected_colonial_region = 337 }
+			}
+			lbe_popup_region_338_visible = {
+				check_variable = { lbe_selected_colonial_region = 338 }
+			}
+			lbe_popup_region_339_visible = {
+				check_variable = { lbe_selected_colonial_region = 339 }
+			}
+			lbe_popup_region_340_visible = {
+				check_variable = { lbe_selected_colonial_region = 340 }
+			}
+			lbe_popup_region_341_visible = {
+				check_variable = { lbe_selected_colonial_region = 341 }
+			}
+			lbe_popup_region_342_visible = {
+				check_variable = { lbe_selected_colonial_region = 342 }
+			}
+			lbe_popup_region_343_visible = {
+				check_variable = { lbe_selected_colonial_region = 343 }
+			}
+			lbe_popup_region_344_visible = {
+				check_variable = { lbe_selected_colonial_region = 344 }
+			}
+			lbe_popup_region_345_visible = {
+				check_variable = { lbe_selected_colonial_region = 345 }
+			}
+			lbe_popup_region_346_visible = {
+				check_variable = { lbe_selected_colonial_region = 346 }
+			}
+			lbe_popup_region_347_visible = {
+				check_variable = { lbe_selected_colonial_region = 347 }
+			}
+			lbe_popup_region_348_visible = {
+				check_variable = { lbe_selected_colonial_region = 348 }
+			}
+			lbe_popup_region_349_visible = {
+				check_variable = { lbe_selected_colonial_region = 349 }
+			}
+			lbe_popup_region_350_visible = {
+				check_variable = { lbe_selected_colonial_region = 350 }
+			}
+			lbe_popup_region_351_visible = {
+				check_variable = { lbe_selected_colonial_region = 351 }
+			}
+			lbe_popup_region_352_visible = {
+				check_variable = { lbe_selected_colonial_region = 352 }
+			}
+			lbe_popup_region_353_visible = {
+				check_variable = { lbe_selected_colonial_region = 353 }
+			}
+			lbe_popup_region_354_visible = {
+				check_variable = { lbe_selected_colonial_region = 354 }
+			}
+			lbe_popup_region_355_visible = {
+				check_variable = { lbe_selected_colonial_region = 355 }
+			}
+			lbe_popup_region_356_visible = {
+				check_variable = { lbe_selected_colonial_region = 356 }
+			}
+			lbe_popup_region_357_visible = {
+				check_variable = { lbe_selected_colonial_region = 357 }
+			}
+			lbe_popup_region_358_visible = {
+				check_variable = { lbe_selected_colonial_region = 358 }
+			}
+			lbe_popup_region_359_visible = {
+				check_variable = { lbe_selected_colonial_region = 359 }
+			}
+			lbe_popup_region_360_visible = {
+				check_variable = { lbe_selected_colonial_region = 360 }
+			}
+			lbe_popup_region_361_visible = {
+				check_variable = { lbe_selected_colonial_region = 361 }
+			}
+			lbe_popup_region_362_visible = {
+				check_variable = { lbe_selected_colonial_region = 362 }
+			}
+			lbe_popup_region_363_visible = {
+				check_variable = { lbe_selected_colonial_region = 363 }
+			}
+			lbe_popup_region_364_visible = {
+				check_variable = { lbe_selected_colonial_region = 364 }
+			}
+			lbe_popup_region_365_visible = {
+				check_variable = { lbe_selected_colonial_region = 365 }
+			}
+			lbe_popup_region_366_visible = {
+				check_variable = { lbe_selected_colonial_region = 366 }
+			}
+			lbe_popup_region_367_visible = {
+				check_variable = { lbe_selected_colonial_region = 367 }
+			}
+			lbe_popup_region_368_visible = {
+				check_variable = { lbe_selected_colonial_region = 368 }
+			}
+			lbe_popup_region_369_visible = {
+				check_variable = { lbe_selected_colonial_region = 369 }
+			}
+			lbe_popup_region_370_visible = {
+				check_variable = { lbe_selected_colonial_region = 370 }
+			}
+			lbe_popup_region_371_visible = {
+				check_variable = { lbe_selected_colonial_region = 371 }
+			}
+			lbe_popup_region_372_visible = {
+				check_variable = { lbe_selected_colonial_region = 372 }
+			}
+			lbe_popup_region_373_visible = {
+				check_variable = { lbe_selected_colonial_region = 373 }
+			}
+			lbe_popup_region_374_visible = {
+				check_variable = { lbe_selected_colonial_region = 374 }
+			}
+			lbe_popup_region_375_visible = {
+				check_variable = { lbe_selected_colonial_region = 375 }
+			}
+			lbe_popup_region_376_visible = {
+				check_variable = { lbe_selected_colonial_region = 376 }
+			}
+			lbe_popup_region_377_visible = {
+				check_variable = { lbe_selected_colonial_region = 377 }
+			}
+			lbe_popup_region_378_visible = {
+				check_variable = { lbe_selected_colonial_region = 378 }
+			}
+			lbe_popup_region_379_visible = {
+				check_variable = { lbe_selected_colonial_region = 379 }
+			}
+			lbe_popup_region_380_visible = {
+				check_variable = { lbe_selected_colonial_region = 380 }
+			}
+			lbe_popup_region_381_visible = {
+				check_variable = { lbe_selected_colonial_region = 381 }
+			}
+			lbe_popup_region_382_visible = {
+				check_variable = { lbe_selected_colonial_region = 382 }
+			}
+			lbe_popup_region_383_visible = {
+				check_variable = { lbe_selected_colonial_region = 383 }
+			}
+			lbe_popup_region_384_visible = {
+				check_variable = { lbe_selected_colonial_region = 384 }
+			}
+			lbe_popup_region_385_visible = {
+				check_variable = { lbe_selected_colonial_region = 385 }
+			}
+			lbe_popup_region_386_visible = {
+				check_variable = { lbe_selected_colonial_region = 386 }
+			}
+			lbe_popup_region_387_visible = {
+				check_variable = { lbe_selected_colonial_region = 387 }
+			}
+			lbe_popup_region_388_visible = {
+				check_variable = { lbe_selected_colonial_region = 388 }
+			}
+			lbe_popup_region_389_visible = {
+				check_variable = { lbe_selected_colonial_region = 389 }
+			}
+			lbe_popup_region_390_visible = {
+				check_variable = { lbe_selected_colonial_region = 390 }
+			}
+			lbe_popup_region_391_visible = {
+				check_variable = { lbe_selected_colonial_region = 391 }
+			}
+			lbe_popup_region_392_visible = {
+				check_variable = { lbe_selected_colonial_region = 392 }
+			}
+			lbe_popup_claim_region_button_visible = {
+				lbe_saved_region_has_unclaimed_trb = yes
+			}
+			lbe_popup_claim_region_button_click_enabled = {
+				lbe_can_pursue_colonization = yes
+				lbe_saved_region_has_unclaimed_trb = yes
+			}
+			lbe_popup_claimed_button_visible = {
+				lbe_saved_region_fully_claimed = yes
+			}
+			lbe_popup_claimed_button_click_enabled = {
+				always = no
+			}
+			lbe_popup_status_claimable_visible = {
+				lbe_saved_region_has_unclaimed_trb = yes
+				lbe_can_pursue_colonization = yes
+				NOT = { has_country_flag = lbe_colonial_claim_issued }
+			}
+			lbe_popup_status_done_visible = {
+				lbe_saved_region_fully_claimed = yes
+			}
+			lbe_popup_status_blocked_visible = {
+				lbe_saved_region_has_unclaimed_trb = yes
+				NOT = { lbe_can_pursue_colonization = yes }
+			}
+			lbe_popup_status_none_visible = {
+				check_variable = { lbe_selected_colonial_region > 0 }
+				NOT = { lbe_saved_region_has_unclaimed_trb = yes }
+				NOT = { lbe_saved_region_fully_claimed = yes }
+			}
+			lbe_popup_res_oil_icon_visible = { check_variable = { lbe_col_oil > 0 } }
+			lbe_popup_res_oil_amount_visible = { check_variable = { lbe_col_oil > 0 } }
+			lbe_popup_res_aluminium_icon_visible = { check_variable = { lbe_col_aluminium > 0 } }
+			lbe_popup_res_aluminium_amount_visible = { check_variable = { lbe_col_aluminium > 0 } }
+			lbe_popup_res_wood_icon_visible = { check_variable = { lbe_col_wood > 0 } }
+			lbe_popup_res_wood_amount_visible = { check_variable = { lbe_col_wood > 0 } }
+			lbe_popup_res_rubber_icon_visible = { check_variable = { lbe_col_rubber > 0 } }
+			lbe_popup_res_rubber_amount_visible = { check_variable = { lbe_col_rubber > 0 } }
+			lbe_popup_res_steel_icon_visible = { check_variable = { lbe_col_steel > 0 } }
+			lbe_popup_res_steel_amount_visible = { check_variable = { lbe_col_steel > 0 } }
+			lbe_popup_res_tungsten_icon_visible = { check_variable = { lbe_col_tungsten > 0 } }
+			lbe_popup_res_tungsten_amount_visible = { check_variable = { lbe_col_tungsten > 0 } }
+			lbe_popup_res_coal_icon_visible = { check_variable = { lbe_col_coal > 0 } }
+			lbe_popup_res_coal_amount_visible = { check_variable = { lbe_col_coal > 0 } }
+		}
+
+		ai_enabled = {
+			always = no
+		}
+	}
+
+	lbe_colonization_region_pick = {
+		context_type = state_mapicon
+		window_name = "lbe_colonization_region_pick_icon"
+		mapmode = strategic_air
+
+		visible = {
+			ROOT = { is_ai = no }
+		}
+
+		mapicon_targets = {
+			target_array = TRB.owned_states
+			target_trigger = {
+				FROM = { is_owned_by = TRB }
+			}
+		}
+
+		effects = {
+			lbe_colonial_region_pick_click = {
+				ROOT = {
+					set_variable = { lbe_selected_colonial_region = 0 }
+					clr_country_flag = lbe_colonial_claim_issued
+					set_country_flag = lbe_colonial_ui_open
+				}
+				lbe_select_colonial_region_from_scope = yes
+				ROOT = { lbe_refresh_colonial_resources = yes }
+			}
+		}
+
+		ai_enabled = {
+			always = no
+		}
+	}
+}

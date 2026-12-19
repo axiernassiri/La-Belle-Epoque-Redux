@@ -1,12 +1,15 @@
 scripted_gui = {
-
 	colonist_topbar = {
 		context_type = player_context
-		
 		window_name = "colonist_container"
-		
+		parent_window_token = top_bar
+
 		visible = {
-            always = yes
+			always = no
+		}
+
+		ai_enabled = {
+			always = no
 		}
 	}
 }

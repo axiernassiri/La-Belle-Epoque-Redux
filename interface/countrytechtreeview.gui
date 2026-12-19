@@ -5497,7 +5497,7 @@ guiTypes = {
 
 			buttonType = {
 				name = "fpw_colonist_folder_tab"
-				position = { x = 739 y = 0 }
+				position = { x = -2000 y = 0 }
 				quadTextureSprite = "GFX_fpw_colonist_folder_tab"
 				frame = 1
 				clicksound = ui_research_tab_artillery
