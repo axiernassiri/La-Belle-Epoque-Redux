@@ -388,6 +388,8 @@
  austro_prussian_war:0 "Austro-Prussian War underway"
 
  ### Tooltips
+ ITA_army_reform_unlock_tt:0 "Completed one of: §YLessons of Custoza and Lissa§!, §YA Diplomatic Settlement§!, §YPeace of Vienna§!, or §YA Kingdom to Consolidate§!."
+ ITA_navy_reform_unlock_tt:0 "Completed one of: §YLessons of Custoza and Lissa§!, §YA Diplomatic Settlement§!, §YPeace of Vienna§!, or §YA Kingdom to Consolidate§!."
  ITA_territorial_events_tt:0 "Territorial outcomes are handled by existing war and peace events."
  ITA_venetia_integration_tt:0 "Venetia and associated Alpine territories are secured through existing settlement events."
  ITA_rome_annexation_external_tt:0 "Annex the Papal States through §YThe Breach of Porta Pia§!."

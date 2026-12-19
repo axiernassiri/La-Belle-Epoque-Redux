@@ -669,23 +669,26 @@ focus_tree = {
 	}
 	focus = {
 		id = ITA_reform_the_royal_army
+		icon = GFX_goal_generic_allies_build_infantry
 		allow_branch = {
 			NOT = { has_country_flag = ITA_chose_commune_path }
 		}
+		x = 6
+		y = 0
+		cost = 5
 		available = {
-			OR = {
-				has_completed_focus = ITA_lessons_of_custoza_and_lissa
-				has_completed_focus = ITA_a_diplomatic_settlement
-				has_completed_focus = ITA_peace_of_vienna
-				has_completed_focus = ITA_a_kingdom_to_consolidate
+			custom_trigger_tooltip = {
+				tooltip = ITA_army_reform_unlock_tt
+				OR = {
+					has_completed_focus = ITA_lessons_of_custoza_and_lissa
+					has_completed_focus = ITA_a_diplomatic_settlement
+					has_completed_focus = ITA_peace_of_vienna
+					has_completed_focus = ITA_a_kingdom_to_consolidate
+				}
 			}
 		}
 		bypass = {
 		}
-		icon = GFX_goal_generic_allies_build_infantry
-		x = 6
-		y = 0
-		cost = 5
 		search_filters = { FOCUS_FILTER_ARMY_XP }
 		ai_will_do = {
 			factor = 70
@@ -1047,23 +1050,26 @@ focus_tree = {
 	}
 	focus = {
 		id = ITA_lessons_of_lissa
+		icon = GFX_goal_generic_navy_doctrines_tactics
 		allow_branch = {
 			NOT = { has_country_flag = ITA_chose_commune_path }
 		}
+		x = 1
+		y = 0
+		cost = 5
 		available = {
-			OR = {
-				has_completed_focus = ITA_lessons_of_custoza_and_lissa
-				has_completed_focus = ITA_a_diplomatic_settlement
-				has_completed_focus = ITA_peace_of_vienna
-				has_completed_focus = ITA_a_kingdom_to_consolidate
+			custom_trigger_tooltip = {
+				tooltip = ITA_navy_reform_unlock_tt
+				OR = {
+					has_completed_focus = ITA_lessons_of_custoza_and_lissa
+					has_completed_focus = ITA_a_diplomatic_settlement
+					has_completed_focus = ITA_peace_of_vienna
+					has_completed_focus = ITA_a_kingdom_to_consolidate
+				}
 			}
 		}
 		bypass = {
 		}
-		icon = GFX_goal_generic_navy_doctrines_tactics
-		x = 1
-		y = 0
-		cost = 5
 		search_filters = { FOCUS_FILTER_NAVY_XP }
 		ai_will_do = {
 			factor = 50
@@ -1788,7 +1794,6 @@ focus_tree = {
 		}
 		completion_reward = {
 			add_political_power = 25
-			# fiscal strain already at start
 		}
 	}
 	focus = {
@@ -2319,24 +2324,21 @@ focus_tree = {
 		}
 	}
 
-	# --- Expansion / Irredenta ---
 	focus = {
 		id = ITA_irredentist_ambitions
-		relative_position_id = ITA_completion_of_national_unity
-		available = {
-			OR = {
-				has_completed_focus = ITA_unredeemed_frontier
-				has_completed_focus = ITA_completion_of_national_unity
-			}
+		icon = GFX_focus_ITA_italian_irredentism
+		prerequisite = {
+			focus = ITA_unredeemed_frontier
+			focus = ITA_completion_of_national_unity
 		}
+		x = 9
+		y = -2
+		relative_position_id = ITA_completion_of_national_unity
+		cost = 5
 		available = {
 		}
 		bypass = {
 		}
-		icon = GFX_focus_ITA_italian_irredentism
-		x = 9
-		y = -2
-		cost = 5
 		search_filters = { FOCUS_FILTER_ANNEXATION }
 		ai_will_do = {
 			factor = 10
@@ -2994,8 +2996,6 @@ focus_tree = {
 			add_political_power = 100
 		}
 	}
-	### COMMUNE TREE ###
-	# Layout: wide horizontal forks; rewards parity with monarchy industry/research path
 	focus = {
 		id = ITA_commune_a_new_idea
 		mutually_exclusive = { focus = ITA_a_kingdom_to_consolidate }
@@ -3048,7 +3048,6 @@ focus_tree = {
 		}
 	}
 
-	# --- Republican Movement ---
 	focus = {
 		id = ITA_commune_republic_movement
 		mutually_exclusive = { focus = ITA_commune_workers_movement focus = ITA_commune_agrarian_federalist_movement }
@@ -3132,7 +3131,6 @@ focus_tree = {
 		}
 	}
 
-	# --- Workers' Movement ---
 	focus = {
 		id = ITA_commune_workers_movement
 		mutually_exclusive = { focus = ITA_commune_republic_movement focus = ITA_commune_agrarian_federalist_movement }
@@ -3217,13 +3215,6 @@ focus_tree = {
 		}
 	}
 
-	# --- Pre-CW army + Porta Pia (wide layout: parallel columns, shallow depth) ---
-	# Row1: Arm Sections
-	# Row2: Staff | Militias | Logistics  (all from Arm)
-	# Row3: Army for All Italy —— Breach of Porta Pia (same row)
-	# Row4: Occupy | Roman Garrisons
-	# Row5: Dissolve | Confiscate | Civic Committees
-	# Row6: Rome Capital | National Unity (parallel finales)
 	focus = {
 		id = ITA_commune_arm_the_revolutionary_sections
 		relative_position_id = ITA_commune_a_new_idea
@@ -3343,7 +3334,6 @@ focus_tree = {
 		}
 	}
 
-	# Porta Pia sits beside Army for All Italy (same row), then fans out wide
 	focus = {
 		id = ITA_commune_breach_of_porta_pia
 		relative_position_id = ITA_commune_an_army_for_all_italy
@@ -3575,7 +3565,6 @@ focus_tree = {
 		}
 	}
 
-	# --- Agrarian and Federalist Movement ---
 	focus = {
 		id = ITA_commune_agrarian_federalist_movement
 		mutually_exclusive = { focus = ITA_commune_republic_movement focus = ITA_commune_workers_movement }
@@ -3659,7 +3648,6 @@ focus_tree = {
 		}
 	}
 
-	# --- Convergence: Union + League (Echoes gated later by FPC) ---
 	focus = {
 		id = ITA_commune_the_italian_revolutionary_union
 		relative_position_id = ITA_commune_a_new_idea
@@ -3789,7 +3777,6 @@ focus_tree = {
 	}
 
 
-	# --- Red Internationale (always available after Proclaim) ---
 	focus = {
 		id = ITA_commune_the_red_internationale
 		relative_position_id = ITA_commune_proclaim_the_italian_commune
@@ -4066,7 +4053,6 @@ focus_tree = {
 		}
 	}
 
-	# --- Aid to the French Commune (Condor Legion style — hidden unless FPC/FR commune exists) ---
 	focus = {
 		id = ITA_commune_echoes_of_the_paris_commune
 		relative_position_id = ITA_commune_proclaim_the_italian_commune
@@ -4243,7 +4229,6 @@ focus_tree = {
 		}
 	}
 
-	# --- Political pillar ---
 	focus = {
 		id = ITA_commune_smash_the_savoyard_state
 		relative_position_id = ITA_commune_proclaim_the_italian_commune
@@ -4336,7 +4321,6 @@ focus_tree = {
 		}
 	}
 
-	# --- Economic / social pillar ---
 	focus = {
 		id = ITA_commune_rebuild_as_communes
 		relative_position_id = ITA_commune_proclaim_the_italian_commune
@@ -4426,7 +4410,6 @@ focus_tree = {
 		}
 	}
 
-	# --- Military pillar ---
 	focus = {
 		id = ITA_commune_forge_the_red_army
 		relative_position_id = ITA_commune_proclaim_the_italian_commune
@@ -4492,7 +4475,6 @@ focus_tree = {
 			add_war_support = 0.03
 		}
 	}
-	# Navy pillar (right of Forge the Red Army)
 	focus = {
 		id = ITA_commune_forge_the_red_fleet
 		relative_position_id = ITA_commune_forge_the_red_army
@@ -4718,7 +4700,6 @@ focus_tree = {
 		}
 	}
 
-	# --- The question of authority ---
 	focus = {
 		id = ITA_commune_the_question_of_authority
 		relative_position_id = ITA_commune_proclaim_the_italian_commune

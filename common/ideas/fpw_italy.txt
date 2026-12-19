@@ -400,7 +400,6 @@ ideas = {
 			}
 		}
 
-		### Commune branch ###
 		fpw_ITA_commune_ferment = {
 			picture = generic_communism_drift_bonus
 			allowed = {
