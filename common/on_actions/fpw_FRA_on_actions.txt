@@ -179,16 +179,6 @@ on_Actions = {
 		}
 		on_state_control_changed = {
 			effect = {
-<<<<<<< Updated upstream
-				# Global on_war — must only fire French FPW events for France
-				IF = {
-					limit = {
-						original_tag = FRA
-						PRS = {
-							controls_province = 3560
-						}
-						has_country_flag = FRA_napoleon_iii_can_now_be_captured
-=======
 				if = {
 					limit = {   # Execute if Italy captures Corsica or Savoy from France
 						tag = PRS
@@ -196,7 +186,6 @@ on_Actions = {
 						PRS = {
 							controls_province = 3560
 						}
->>>>>>> Stashed changes
 					}
 					FROM = {
 						country_event = franco_prussian_fpw.16
@@ -204,13 +193,6 @@ on_Actions = {
 				}
 				if = {
 					limit = {
-<<<<<<< Updated upstream
-						original_tag = FRA
-						PRS = {
-							controls_province = 9559
-						}
-						has_completed_focus = FRA_government_of_national_defence
-=======
 						tag = PRS
 						PRS = {
 							controls_province = 9559
@@ -226,18 +208,10 @@ on_Actions = {
 							id = franco_prussian_fpw.18
 							days = 3
 						} 
->>>>>>> Stashed changes
 					}
 				}
 				if = {
 					limit = {
-<<<<<<< Updated upstream
-						original_tag = FRA
-						PRS = {
-							controls_province = 512
-						}
-						has_completed_focus = FRA_government_of_national_defence
-=======
 						tag = PRS
 						PRS = {
 							controls_province = 512
@@ -250,22 +224,14 @@ on_Actions = {
 					}
 					FROM = {
 						country_event = franco_prussian_fpw.21
->>>>>>> Stashed changes
 					}
 				}
 				
 				if = {
 					limit = {
-<<<<<<< Updated upstream
-						original_tag = FRA
-						PRS = {
-							controls_province = 11506
-=======
 						tag = PRS
 						PRS = {
 							controls_state = 16
-							
->>>>>>> Stashed changes
 						}
 						FROM = { tag = FRA }
 					}
