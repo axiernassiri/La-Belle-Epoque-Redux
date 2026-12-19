@@ -602,7 +602,7 @@ country_event = { # lyon, Saint-Étienne, Narbonne and Le Creusot communes
 		}
 		hidden_effect = {
 			country_event = {
-				id = franco_prussian_fpw.23
+				id = franco_prussian_fpw.24
 				days = 4
 			}
 		}

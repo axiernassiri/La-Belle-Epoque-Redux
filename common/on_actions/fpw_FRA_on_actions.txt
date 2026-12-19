@@ -24,23 +24,23 @@ on_Actions = {
 						disband = yes #will refund equipment and manpower
 					}
 				}
-				if = {
-					limit = {
-						FROM = {
-							original_tag = FPC
-						}
-						ROOT = {
-							original_tag = FRA
-						}
-					}
-					add_ideas = FPC_the_cost_of_victory #keep the spirit on historical mode, keeping them out of the war
-					clr_global_flag = fra_french_revolution
-					set_global_flag = fra_french_revolution_over
-					news_event = {
-						id = ugl_news.2
-						days = 2
-					}
-				}
+				#if = {
+				#	limit = {
+				#		FROM = {
+				#			original_tag = FPC
+				#		}
+				#		ROOT = {
+				#			original_tag = FRA
+				#		}
+				#	}
+				#	add_ideas = FPC_the_cost_of_victory #keep the spirit on historical mode, keeping them out of the war
+				#	clr_global_flag = fra_french_revolution
+				#	set_global_flag = fra_french_revolution_over
+				#	news_event = {
+				#		id = ugl_news.2
+				#		days = 2
+				#	}
+				#}
 			
 			}
 		}
@@ -177,8 +177,9 @@ on_Actions = {
 				}
 			}
 		}
-		on_war = {
+		on_state_control_changed = {
 			effect = {
+<<<<<<< Updated upstream
 				# Global on_war — must only fire French FPW events for France
 				IF = {
 					limit = {
@@ -187,41 +188,90 @@ on_Actions = {
 							controls_province = 3560
 						}
 						has_country_flag = FRA_napoleon_iii_can_now_be_captured
+=======
+				if = {
+					limit = {   # Execute if Italy captures Corsica or Savoy from France
+						tag = PRS
+						FROM = { tag = FRA has_country_flag = FRA_napoleon_iii_can_now_be_captured }
+						PRS = {
+							controls_province = 3560
+						}
+>>>>>>> Stashed changes
 					}
-					country_event = franco_prussian_fpw.16
+					FROM = {
+						country_event = franco_prussian_fpw.16
+					}
 				}
-			
-				IF = {
+				if = {
 					limit = {
+<<<<<<< Updated upstream
 						original_tag = FRA
 						PRS = {
 							controls_province = 9559
 						}
 						has_completed_focus = FRA_government_of_national_defence
+=======
+						tag = PRS
+						PRS = {
+							controls_province = 9559
+							
+						}
+						FROM = { tag = FRA }
+						#FRA = {
+						#	has_completed_focus = FRA_government_of_national_defence
+						#}
 					}
-					country_event = {
-						id = franco_prussian_fpw.18
-						days = 3
-					} 
+					FROM = {
+						country_event = {
+							id = franco_prussian_fpw.18
+							days = 3
+						} 
+>>>>>>> Stashed changes
+					}
 				}
-				IF = {
+				if = {
 					limit = {
+<<<<<<< Updated upstream
 						original_tag = FRA
 						PRS = {
 							controls_province = 512
 						}
 						has_completed_focus = FRA_government_of_national_defence
+=======
+						tag = PRS
+						PRS = {
+							controls_province = 512
+							
+						}
+						FROM = { tag = FRA }
+					#	FRA = {
+					#		has_completed_focus = FRA_government_of_national_defence
+						#}
 					}
-					country_event = franco_prussian_fpw.21
+					FROM = {
+						country_event = franco_prussian_fpw.21
+>>>>>>> Stashed changes
+					}
 				}
-				IF = {
+				
+				if = {
 					limit = {
+<<<<<<< Updated upstream
 						original_tag = FRA
 						PRS = {
 							controls_province = 11506
+=======
+						tag = PRS
+						PRS = {
+							controls_state = 16
+							
+>>>>>>> Stashed changes
 						}
+						FROM = { tag = FRA }
 					}
-					country_event = franco_prussian_fpw.22
+					FROM = {
+						country_event = franco_prussian_fpw.22
+					}
 				}
 			}
 		}
