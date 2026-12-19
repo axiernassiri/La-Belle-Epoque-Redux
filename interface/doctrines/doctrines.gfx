@@ -754,43 +754,6 @@ spriteTypes = {
 		texturefile = "gfx/interface/doctrines/icons/doctrine_special_forces_2.dds"
 		alwaystransparent = yes
 	}
-
-
-###
-### LBER Doctrines
-###
-	spriteType = {
-		name = "GFX_doctrine_nap_legacy"
-		texturefile = "gfx/interface/doctrines/lber_icons/doctrine_napoleons_legacy.png"
-		alwaystransparent = yes
-	}
-# Subtrack Cavalry Icon
-	spriteType = {
-		name = "GFX_doctrine_milestone_cavalry_land"
-		texturefile = "gfx/interface/doctrines/doctrine_milestone_cavalry_land.dds"
-		noOfFrames = 2
-	}
-# Backgrounds
-	spriteType = {
-		name = "GFX_cav_bg"
-		texturefile = "gfx/interface/doctrines/doctrine_cav_bg.png"
-		legacy_lazy_load = no
-	}
-	spriteType = {
-		name = "GFX_infantry_bg"
-		texturefile = "gfx/interface/doctrines/doctrine_infantry_bg.png"
-		legacy_lazy_load = no
-	}
-	spriteType = {
-		name = "GFX_combat_support_bg"
-		texturefile = "gfx/interface/doctrines/doctrine_combat_support_bg.png"
-		legacy_lazy_load = no
-	}
-	spriteType = {
-		name = "GFX_operations_bg"
-		texturefile = "gfx/interface/doctrines/doctrine_operations_bg.png"
-		legacy_lazy_load = no
-	}
 }
 
 

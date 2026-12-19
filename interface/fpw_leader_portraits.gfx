@@ -840,5 +840,10 @@ spriteTypes = {
 		name = "GFX_Portrait_GRE_dimitrios_voulgaris"
 		texturefile = "gfx/leaders/GRE/Portrait_GRE_dimitrios_voulgaris.dds"
 	}
+	# SWI
+	spriteType = {
+		name = "GFX_Portrait_SWI_federal_council"
+		texturefile = "gfx/leaders/SWI/Portrait_SWI_federal_council.dds"
+	}
 }
 

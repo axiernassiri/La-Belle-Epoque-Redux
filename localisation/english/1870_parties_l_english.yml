@@ -98,7 +98,7 @@
  AFG_democratic_party:0 "ANMP"
  AFG_democratic_party_long:0 "Afghan National Movement Party"
 
- # ITA
+# ITA
 
  lbe_ITA_democratic_party:0 "Right"
  lbe_ITA_democratic_party_long:0 "Destra storica"
@@ -195,3 +195,17 @@
 
  lbe_DEN_communism_party:0 ""
  lbe_DEN_communism_party_long:0 ""
+
+ # SWI
+
+ lbe_SWI_democratic_party:0 "KK"
+ lbe_SWI_democratic_party_long:0 "Katholisch-Konservative"
+
+ lbe_SWI_fascism_party:0 "FL"
+ lbe_SWI_fascism_party_long:0 "Freisinnige Linke"
+
+ lbe_SWI_neutrality_party:0 "UA"
+ lbe_SWI_neutrality_party_long:0 "Unabhängige"
+
+ lbe_SWI_communism_party:0 "DL"
+ lbe_SWI_communism_party_long:0 "Demokratische Linke"

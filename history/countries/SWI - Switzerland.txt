@@ -1,6 +1,52 @@
 capital = 3
 oob = "SWI_1866"
 
+set_cosmetic_tag = SWI_republic
+
+recruit_character = SWI_federal_council
+
+add_ideas = {
+	lbe_josef_knusel
+}
+
+set_politics = {
+	ruling_party = fascism
+	last_election = "1863.10.28"
+	election_frequency = 36
+	elections_allowed = yes
+}
+
+set_popularities = {
+	democratic = 24
+	fascism = 68
+	communism = 6
+	neutrality = 2
+}
+
+set_party_name = {
+    ideology = democratic
+    name = lbe_SWI_democratic_party
+    long_name = lbe_SWI_democratic_party_long
+}
+
+set_party_name = {
+    ideology = fascism
+    name = lbe_SWI_fascism_party
+    long_name = lbe_SWI_fascism_party_long
+}
+
+set_party_name = {
+    ideology = neutrality
+    name = lbe_SWI_neutrality_party
+    long_name = lbe_SWI_neutrality_party_long
+}
+
+set_party_name = {
+    ideology = communism
+    name = lbe_SWI_communism_party
+    long_name = lbe_SWI_communism_party_long
+}
+
 set_research_slots = 3
 
 set_technology = {
@@ -11,18 +57,5 @@ set_technology = {
     tech_support = 1
 }
 
-recruit_character = SWI_josef_martin_knusel
-
-set_politics = {
-	ruling_party = democratic
-	last_election = "1935.10.27"
-	election_frequency = 48
-	elections_allowed = yes
-}
-set_popularities = {
-	democratic = 96
-	neutrality = 2
-	communism = 2
-}
-
-set_stability = 0.85
+set_stability = 0.74
+set_war_support = 0.28

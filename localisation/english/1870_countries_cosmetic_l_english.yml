@@ -238,3 +238,21 @@
  south_german_confederation: "South German Confederation"
  south_german_confederation_DEF: "the South German Confederation"
  south_german_confederation_ADJ: "South German"
+
+# GRE
+ GRE_kingdom:0 "Kingdom of Greece"
+ GRE_kingdom_DEF:0 "the Kingdom of Greece"
+ GRE_kingdom_ADJ:0 "Greek"
+
+# SWI
+ SWI_republic:0 "Swiss Confederation"
+ SWI_republic_DEF:0 "the Swiss Confederation"
+ SWI_republic_ADJ:0 "Swiss"
+
+# POR
+
+ POR_kingdom:0 "Kingdom of Portugal"
+ POR_kingdom_DEF:0 "the Kingdom of Portugal"
+ POR_kingdom_ADJ:0 "Portoguese"
+
+

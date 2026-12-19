@@ -2,16 +2,6 @@
 # No portraits yet: the game shows its default silhouette. Recruited in each history/countries file.
 characters={
 
-	SWI_josef_martin_knusel={
-		name="Josef Martin Knüsel"
-		country_leader={
-			desc = "SWI_josef_martin_knusel_leader_desc"
-			ideology=conservatism
-			expire="1956.01.01.01"
-			id=-1
-		}
-	}
-
 	BOL_mariano_melgarejo={
 		name="Mariano Melgarejo"
 		country_leader={

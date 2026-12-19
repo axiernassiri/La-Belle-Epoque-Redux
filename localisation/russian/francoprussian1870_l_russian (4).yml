@@ -5,7 +5,7 @@
  lbe_secondary_leader_sov_alexander_II: "§YАлександр II§!\nИмператор §Y@SOV[SOV.GetNameDefCap]§!\n\n§YЦарь России§!\n- :\n" #NT!
  lbe_secondary_leader_fin_alexander_II: "§YАлександр II§!\nВеликий князь §Y@FIN[FIN.GetNameDefCap]§!\n\n§YЦарь России§!\n- Прирост политической власти: §G+5%§!\n- Стабильность: §G+5.00%§!\n- Поддержка войны: §G+10.00%§!" #NT!
  lbe_secondary_leader_pol_alexander_II: "§YАлександр II§!\nКороль §Y@POL[POL.GetNameDefCap]§!\n\n§YЦарь России§!\n- Прирост политической власти: §G+5%§!\n- Стабильность: §G+5.00%§!\n- Поддержка войны: §G+10.00%§!" #NT!
- lbe_secondary_leader_ita_vittorio_emanuele_III: "§YВитторио Эммануил III§!\nКороль §Y@ITA[ITA.GetNameDefCap]§!\n\n§YОтец Отечества§!\n- Поддержка войны: §G+5.00%§!\n- Принятие авторитарной дипломатии: §G+50§!" #NT!
+ lbe_secondary_leader_ita_vittorio_emanuele_II: "§YВитторио Эммануил III§!\nКороль §Y@ITA[ITA.GetNameDefCap]§!\n\n§YОтец Отечества§!\n- Поддержка войны: §G+5.00%§!\n- Принятие авторитарной дипломатии: §G+50§!" #NT!
  lbe_secondary_leader_jap_komei: "§YKōmei§!\nИмператор §Y@JAP[JAP.GetNameDefCap]§!\n\n§YКомэй Тэнно§!\n- Стабильность: §G+15.00%§!\n- Поддержка войны: §G+20.00%§!" #NT!
  lbe_secondary_leader_jap_meiji: "§YMeiji§!\nИмператор §Y@JAP[JAP.GetNameDefCap]§!\n\n§YОтец современной Японии§!\n- Стабильность: §G+15.00%§!\n- Поддержка войны: §G+20.00%§!" #NT!
  lbe_secondary_leader_eng_victoria: "§YVictoria§!\nКоролева §Y@ENG[ENG.GetNameDefCap]§!" #NT!

@@ -210,7 +210,7 @@ on_actions = {
 				set_country_flag = lbe_secondary_leader_FIN_alexander_II
 			}	
 			ITA = {
-				set_country_flag = lbe_secondary_leader_ITA_vittorio_emanuele_III
+				set_country_flag = lbe_secondary_leader_ITA_vittorio_emanuele_II
 			}				
 			ENG = {
 				set_country_flag = lbe_secondary_leader_ENG_victoria
@@ -244,6 +244,9 @@ on_actions = {
 			}
 			DEN = {
 				set_country_flag = lbe_secondary_leader_DEN_christian_ix
+			}
+			SWI = {
+				set_country_flag = lbe_secondary_leader_SWI_josef_knusel
 			}
 		}
 	}

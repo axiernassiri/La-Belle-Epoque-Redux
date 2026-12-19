@@ -377,6 +377,9 @@ characters = {
 				original_tag = AUS
 			}
 			available = {
+				NOT = {
+					has_idea = franz_kuhnenfeld_minister
+				}
 			}
 			cost = 150
 			traits = { army_chief_offensive_2 }
@@ -391,7 +394,9 @@ characters = {
 				original_tag = AUS
 			}
 			available = {
-
+				NOT = {
+					has_idea = franz_kuhnenfeld_chief
+				}
 			}
 			traits = {
 				LBER_kriegsminister

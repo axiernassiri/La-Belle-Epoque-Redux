@@ -85,19 +85,19 @@ defined_text = {
 	}
 	text = {
 		trigger = {
-			has_country_flag = lbe_secondary_leader_ITA_vittorio_emanuele_III
+			has_country_flag = lbe_secondary_leader_ITA_vittorio_emanuele_II
 			NOT = {
 				OR = {
 					has_government = communism
 					has_government = neutrality
 					has_country_leader = {
-						character = ITA_vittorio_emanuele_III
+						character = ITA_vittorio_emanuele_II
 						ruling_only = yes
 					}
 				}
 			}
 		}
-		localization_key = GFX_Portrait_Secondary_ITA_vittorio_emanuele_III
+		localization_key = GFX_Portrait_Secondary_ITA_vittorio_emanuele_II
 	}
 	text = {
 		trigger = {
@@ -323,6 +323,12 @@ defined_text = {
 		}
 		localization_key = GFX_Portrait_Secondary_DEN_christian_ix
 	}
+	text = {
+		trigger = {
+			has_country_flag = lbe_secondary_leader_SWI_josef_knusel
+		}
+		localization_key = GFX_Portrait_Secondary_SWI_josef_knusel
+	}
 	text = { 
 		trigger = { ### DO NOT CHANGE THIS EVER :D
 		}
@@ -418,7 +424,7 @@ defined_text = {
 	}
 	text = {
 		trigger = {
-			has_country_flag = lbe_secondary_leader_ITA_vittorio_emanuele_III
+			has_country_flag = lbe_secondary_leader_ITA_vittorio_emanuele_II
 			NOT = {
 				OR = {
 					has_government = communism
@@ -430,7 +436,7 @@ defined_text = {
 				}
 			}
 		}
-		localization_key = lbe_secondary_leader_ITA_vittorio_emanuele_III
+		localization_key = lbe_secondary_leader_ITA_vittorio_emanuele_II
 	}
 	text = {
 		trigger = {
@@ -655,6 +661,12 @@ defined_text = {
 			}
 		}
 		localization_key = lbe_secondary_leader_DEN_christian_ix
+	}
+	text = {
+		trigger = {
+			has_country_flag = lbe_secondary_leader_SWI_josef_knusel
+		}
+		localization_key = lbe_secondary_leader_SWI_josef_knusel
 	}
 	text = {
 		trigger = { ### DO NOT CHANGE THIS EVER :D
