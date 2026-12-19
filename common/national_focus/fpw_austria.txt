@@ -2354,6 +2354,7 @@ focus_tree = {
 		}
 		completion_reward = {
 			## This focus will unlock a event that triggers at the start of every year that allows you to trade political power for army experience
+			custom_effect_tooltip = AUS_imperial_awards_tt
 		}
 	}
 

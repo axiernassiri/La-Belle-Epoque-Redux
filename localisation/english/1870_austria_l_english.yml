@@ -264,9 +264,9 @@
  AUS_modernize_military_command_desc: "The army's command structure must be modernized to improve communication, coordination, and decision-making. By implementing new organizational principles and training programs, Austria can ensure that its military leaders are prepared for the challenges of contemporary warfare."
  AUS_military_studies: "Military Studies"
  AUS_military_studies_desc: "The study of military history, strategy, and tactics is essential for the development of effective commanders. By establishing military academies and research institutions, Austria can cultivate a new generation of officers capable of leading the army to victory."
- AUS_study_german_doctrine: "Study German Doctrine"
- AUS_study_german_doctrine_desc: "Since we established new military academies and research institutions, we can now study the German military doctrine to improve our own army."
- AUS_apline_warefare: "Alpine Warfare"
+ AUS_lessons_from_konigratz: "Lessons from Königgrätz"
+ AUS_lessons_from_konigratz_desc: "The defeat at Königgrätz has revealed the weaknesses in Austria's military strategy and tactics. We need to analyze the battle and think about how to improve our army to prevent such a disaster from happening again."
+ AUS_apline_warefare: "The war in the Alps"
  AUS_apline_warefare_desc: "Since many of our provinces are in the Alps, we must train our soldiers to fight in the mountains. By developing specialized tactics, equipment, and training programs, Austria can ensure that its forces are prepared for the unique challenges of alpine warfare."
  AUS_lessons_from_italian_front: "Lessons from the Italian Front"
  AUS_lessons_from_italian_front_desc: "Since we also fought against Italy, we must learn from our mistakes and improve our army. By analyzing the successes and failures of the Italian campaign, Austria can refine its military strategy and tactics for future conflicts."
@@ -274,8 +274,6 @@
  AUS_for_the_emporer_desc: "Every soldier must be trained to fight for the emperor and the empire. By instilling a sense of loyalty, discipline, and duty, Austria can ensure that its army remains a formidable force on the battlefield."
  AUS_imperial_awards: "Imperial Awards" 
  AUS_imperial_awards_desc: "Every year, the emperor will award the most loyal and brave soldiers with medals and awards. This will encourage our soldiers to fight for the empire and the emperor."
- AUS_unified_military: "Unified Military"
- AUS_unified_military_desc: "The monarchy's military forces must be unified under a single command structure. By integrating the various branches of the army and navy, Austria can ensure that its armed forces operate effectively and efficiently in defense of the empire."
  AUS_wanzel_and_holeb_rifle: "Werndl and Holub Rifle"
  AUS_wanzel_and_holeb_rifle_desc: "The Werndl and Holub rifle is a modern firearm that will improve the effectiveness of the monarchy's infantry. By equipping our soldiers with this advanced weapon, Austria can enhance its combat capabilities and maintain a technological edge over potential adversaries."
  AUS_restructured_army: "Restructured Army"
@@ -286,6 +284,9 @@
  AUS_traditional_ways_desc: "The army must not forget the lessons of the past. By preserving traditional tactics, discipline, and esprit de corps, Austria can maintain the strengths that have long defined its military heritage."
  AUS_modernized_austrian_military: "Modernized Austrian Military"
  AUS_modernized_austrian_military_desc: "We finally have a modernized army that can compete with the best in Europe. With improved training, equipment, and organization, Austria is now prepared to defend its interests and assert its influence on the continent."
+      
+      #extended military branch
+ 
 
   #Economy
     #Civilian Industry
@@ -321,9 +322,9 @@
  AUS_austrian_coal_mining: "Austrian Coal Mining"
  AUS_austrian_coal_mining_desc: "Coal is a vital resource for the monarchy's industrial and military sectors. By expanding coal mining operations, Austria can ensure a steady supply of this essential energy source."
 
-  #Grunderzeit
+  #Grunderzeit (Es heißt GRÜNDER!!!!)
  AUS_grunderzeit: "Gründerzeit"
- AUS_grunderzeit_desc: ""
+ AUS_grunderzeit_desc: "The Gründerzeit was a period of rapid industrial expansion and economic growth in Austria and Germany during the late 19th century. It ended with the Gründerkrach in 1873, a stock market crash that led to a severe economic depression."
  AUS_vienna_market: "Vienna Market"
  AUS_vienna_market_desc: ""
  AUS_connecting_the_empire: "Connecting the Empire"
@@ -863,9 +864,8 @@
  AUS_french_neutrality_tt: "§YFrance§! will join the §Rwar§! againt §YItaly§! if we do not complete this focus"
  AUS_thurgianian_revolt_tt: "This §YFocus§! will cause §YThüringen§! to revolt againt §YPrussia§! when we declare war"  
  AUS_rhineland_revolt_tt: "This §YFocus§! will cause The §YRhineland§! to revolt againt §YPrussia§! when we declare war"
-   
-   
-   
+ AUS_imperial_awards_tt: "This §Yfocus§! will unlock an event that triggers at the start of every §Yyear§!, allowing you to exchange §Ypolitical power§! for §Garmy experience§!."
+
    #Custom effect tt
  hungarian_protests_effect: "Set the §YHungarian§! attitude to §RHostile§! \nEvery §YHungarian§! state stops being a core of §YAustria§! \n Start §RResistance§!: 60.% \n Start §CCompliance§!: 20.% \n"
  slavic_revolts_effect: "Set the §YBohemian§! attitude to §RHostile§! \nSet the §YGalician§! attitude to §RHostile§! \nSet the §YIllyrian§! attitude to §RHostile§! \nEvery §YSlavic§! state stops being a core of §YAustria§! \n Start §RResistance§! \n Start §CCompliance§!"
