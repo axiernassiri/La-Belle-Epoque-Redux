@@ -98,6 +98,20 @@
  AFG_democratic_party:0 "ANMP"
  AFG_democratic_party_long:0 "Afghan National Movement Party"
 
+ # ITA
+
+ lbe_ITA_democratic_party:0 "Right"
+ lbe_ITA_democratic_party_long:0 "Destra storica"
+
+ lbe_ITA_fascism_party:0 "Left"
+ lbe_ITA_fascism_party_long:0 "Sinistra storica"
+
+ lbe_ITA_neutrality_party:0 "House of Savoy"
+ lbe_ITA_neutrality_party_long:0 "House of Savoy"
+
+ lbe_ITA_communism_party:0 "Italian Socialists"
+ lbe_ITA_communism_party_long:0 "League of Italian Socialists"
+
  # POR
 
  lbe_POR_democratic_party:0 "PR"
