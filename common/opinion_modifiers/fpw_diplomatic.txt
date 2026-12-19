@@ -63,4 +63,14 @@ opinion_modifiers = {
 		trade = no
 		value = -75
 	}
+
+	fpw_ITA_supported_paris_commune = {
+		trade = no
+		value = 35
+	}
+
+	fpw_ITA_aided_commune_civil_war = {
+		trade = no
+		value = 50
+	}
 }

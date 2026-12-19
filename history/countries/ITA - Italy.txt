@@ -6,6 +6,9 @@ recruit_character = ITA_bettino_ricasoli
 recruit_character = ITA_vittorio_emanuele_ii
 recruit_character = ITA_comitato_di_liberazione_nazionale
 recruit_character = ITA_giuseppe_mazzini
+recruit_character = ITA_central_committee_of_the_communes
+recruit_character = ITA_andrea_costa
+recruit_character = ITA_giuseppe_fanelli
 recruit_character = ITA_giovanni_lanza
 recruit_character = ITA_marco_minghetti
 recruit_character = ITA_agostino_depretis
@@ -76,16 +79,16 @@ add_dynamic_modifier = {
 }
 
 
-# COMMUNIST VARIABLES
-set_variable = { ITA_tcm_political_power_factor = -0.15 }
-set_variable = { ITA_tcm_stability_factor = -0.1 }
-set_variable = { ITA_tcm_war_support_factor = 0.05 }
+# COMMUNIST VARIABLES (Central Committee rule — applied on commune transition)
+set_variable = { ITA_tcm_political_power_factor = -0.2 }
+set_variable = { ITA_tcm_stability_factor = -0.15 }
+set_variable = { ITA_tcm_war_support_factor = -0.1 }
 set_variable = { ITA_tcm_offensive_war_stability_factor = 0 }
 set_variable = { ITA_tcm_defensive_war_stability_factor = 0 }
-set_variable = { ITA_tcm_party_popularity_stability_factor = 0.1 }
-set_variable = { ITA_tcm_communism_drift = 0.05 }
+set_variable = { ITA_tcm_party_popularity_stability_factor = 0.05 }
+set_variable = { ITA_tcm_communism_drift = 0.02 }
 set_variable = { ITA_tcm_justify_war_goal_time = 0 }
-set_variable = { ITA_tcm_consumer_goods_factor = -0.1 }
+set_variable = { ITA_tcm_consumer_goods_factor = 0 }
 set_variable = { ITA_tcm_weekly_manpower = 0 }
 set_variable = { ITA_tcm_conscription_factor = 0 }
 

@@ -56,3 +56,4 @@
 
  fpw_FRA_cultural_heritage:0 "Cultural Heritage"
  prestige_modifier_cultural_heritage:0 "Country Base Prestige: §G+20%§!"
+ prestige_modifier_committee_rule:0 "Country Base Prestige: §R-10%§!"

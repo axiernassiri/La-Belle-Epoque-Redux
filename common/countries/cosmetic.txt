@@ -1018,6 +1018,11 @@ ITA_socialist_republic = { #200 56 10 #114 47 55
 	color_ui = rgb { 200 56 10 }
 }
 
+ITA_communism = {
+	color = rgb { 150 50 20 }
+	color_ui = rgb { 200 56 10 }
+}
+
 ITA_italian_empire = {
 	color = rgb { 10 100 70 }
 	color_ui = rgb { 10 30 50 }

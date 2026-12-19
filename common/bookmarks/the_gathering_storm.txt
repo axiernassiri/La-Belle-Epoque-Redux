@@ -68,9 +68,9 @@ bookmarks = {
                 fpw_ITA_fiscal_strain
             }
             focuses = {
-                ITA_a_kingdom_to_consolidate
-                ITA_alliance_with_prussia
-                ITA_third_war_of_independence
+                ITA_assert_royal_prerogative
+                ITA_consolidate_constitutional_monarchy
+                ITA_commune_a_new_idea
             }
         }
 

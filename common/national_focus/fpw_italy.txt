@@ -21,19 +21,38 @@ focus_tree = {
 
 	focus = {
 		id = ITA_a_kingdom_to_consolidate
+		mutually_exclusive = { focus = ITA_commune_a_new_idea }
+		allow_branch = {
+			NOT = { has_country_flag = ITA_chose_commune_path }
+		}
 		available = {
 		}
 		bypass = {
 		}
 		icon = GFX_focus_ITA_monarchy
-		x = 16
+		x = 36
 		y = 0
 		cost = 3
 		search_filters = { FOCUS_FILTER_HISTORICAL }
 		ai_will_do = {
 			factor = 100
+			modifier = {
+				factor = 0
+				OR = {
+					has_game_rule = {
+						rule = ITA_ai_behavior
+						option = COMMUNIST_ANARCHISM
+					}
+					has_game_rule = {
+						rule = ITA_ai_behavior
+						option = COMMUNIST_COLLECTIVISM
+					}
+				}
+			}
 		}
 		completion_reward = {
+			set_country_flag = ITA_chose_kingdom_path
+			clr_country_flag = ITA_chose_commune_path
 			add_political_power = 50
 			if = {
 				limit = { NOT = { has_idea = fpw_ITA_incomplete_unification } }
@@ -44,16 +63,18 @@ focus_tree = {
 	}
 	focus = {
 		id = ITA_alliance_with_prussia
+		icon = GFX_focus_befriend_prussia
+		prerequisite = {
+			focus = ITA_a_kingdom_to_consolidate
+		}
+		x = 0
+		y = 1
 		relative_position_id = ITA_a_kingdom_to_consolidate
-		prerequisite = { focus = ITA_a_kingdom_to_consolidate }
+		cost = 5
 		available = {
 		}
 		bypass = {
 		}
-		icon = GFX_focus_befriend_prussia
-		x = 0
-		y = 1
-		cost = 5
 		search_filters = { FOCUS_FILTER_HISTORICAL }
 		ai_will_do = {
 			factor = 100
@@ -67,9 +88,15 @@ focus_tree = {
 	}
 	focus = {
 		id = ITA_national_mobilisation
-		relative_position_id = ITA_alliance_with_prussia
-		prerequisite = { focus = ITA_alliance_with_prussia }
+		icon = GFX_focus_generic_manpower
+		prerequisite = {
+			focus = ITA_alliance_with_prussia
+		}
 		mutually_exclusive = { focus = ITA_diplomatic_road_to_venetia }
+		x = -2
+		y = 1
+		relative_position_id = ITA_alliance_with_prussia
+		cost = 5
 		available = {
 		}
 		bypass = {
@@ -78,10 +105,6 @@ focus_tree = {
 				has_country_flag = ITA_diplomatic_venetia
 			}
 		}
-		icon = GFX_focus_generic_manpower
-		x = -2
-		y = 1
-		cost = 5
 		search_filters = { FOCUS_FILTER_HISTORICAL }
 		ai_will_do = {
 			factor = 80
@@ -189,19 +212,21 @@ focus_tree = {
 
 	focus = {
 		id = ITA_diplomatic_road_to_venetia
-		relative_position_id = ITA_alliance_with_prussia
-		prerequisite = { focus = ITA_alliance_with_prussia }
+		icon = GFX_focus_befriend_austria
+		prerequisite = {
+			focus = ITA_alliance_with_prussia
+		}
 		mutually_exclusive = { focus = ITA_national_mobilisation }
+		x = 2
+		y = 1
+		relative_position_id = ITA_alliance_with_prussia
+		cost = 5
 		available = {
 			NOT = { has_war_with = AUS }
 		}
 		bypass = {
 			owns_state = 160
 		}
-		icon = GFX_focus_befriend_austria
-		x = 2
-		y = 1
-		cost = 5
 		search_filters = { FOCUS_FILTER_POLITICAL }
 		ai_will_do = {
 			factor = 20
@@ -491,6 +516,8 @@ focus_tree = {
 		available = {
 			OR = {
 				has_global_flag = fpw_franco_prussian_war_flag
+				has_global_flag = fpw_prussia_won
+				has_global_flag = fpw_france_won
 				date > 1870.7.1
 			}
 		}
@@ -510,16 +537,46 @@ focus_tree = {
 		}
 	}
 	focus = {
-		id = ITA_end_of_french_protection
+		id = ITA_breach_of_porta_pia
 		relative_position_id = ITA_franco_prussian_war_opportunity
 		prerequisite = { focus = ITA_franco_prussian_war_opportunity }
+		available = {
+			country_exists = PAP
+			NOT = { owns_state = 2 }
+			NOT = { has_country_flag = ITA_rome_secured }
+		}
+		bypass = {
+			OR = {
+				owns_state = 2
+				has_country_flag = ITA_rome_secured
+				NOT = { country_exists = PAP }
+			}
+		}
+		will_lead_to_war_with = PAP
+		icon = GFX_focus_attack_france
+		x = 0
+		y = 1
+		cost = 5
+		search_filters = { FOCUS_FILTER_ANNEXATION FOCUS_FILTER_HISTORICAL }
+		ai_will_do = {
+			factor = 100
+		}
+		completion_reward = {
+			add_war_support = 0.05
+			ITA_start_porta_pia_operation = yes
+		}
+	}
+	focus = {
+		id = ITA_end_of_french_protection
+		relative_position_id = ITA_breach_of_porta_pia
+		prerequisite = { focus = ITA_breach_of_porta_pia }
 		available = {
 			OR = { owns_state = 2 NOT = { country_exists = PAP } has_country_flag = ITA_rome_secured }
 		}
 		bypass = {
 			owns_state = 2
 		}
-		icon = GFX_focus_attack_france
+		icon = GFX_focus_generic_vatican_state
 		x = 0
 		y = 1
 		cost = 5
@@ -530,7 +587,6 @@ focus_tree = {
 		completion_reward = {
 			add_political_power = 50
 			set_country_flag = ITA_rome_secured
-			custom_effect_tooltip = ITA_rome_annexation_external_tt
 		}
 	}
 	focus = {
@@ -613,6 +669,9 @@ focus_tree = {
 	}
 	focus = {
 		id = ITA_reform_the_royal_army
+		allow_branch = {
+			NOT = { has_country_flag = ITA_chose_commune_path }
+		}
 		available = {
 			OR = {
 				has_completed_focus = ITA_lessons_of_custoza_and_lissa
@@ -624,7 +683,7 @@ focus_tree = {
 		bypass = {
 		}
 		icon = GFX_goal_generic_allies_build_infantry
-		x = 9
+		x = 6
 		y = 0
 		cost = 5
 		search_filters = { FOCUS_FILTER_ARMY_XP }
@@ -732,64 +791,6 @@ focus_tree = {
 		}
 	}
 	focus = {
-		id = ITA_common_infantry_training
-		relative_position_id = ITA_consolidate_conscription
-		prerequisite = { focus = ITA_consolidate_conscription }
-		available = {
-		}
-		bypass = {
-		}
-		icon = GFX_goal_generic_small_arms
-		x = 0
-		y = 1
-		cost = 5
-		search_filters = { FOCUS_FILTER_HISTORICAL }
-		ai_will_do = {
-			factor = 50
-		}
-		completion_reward = {
-			custom_effect_tooltip = fpw_ITA_disorganised_army_intro_tt
-			add_to_variable = {
-				ITA_army_experience_gain_army_factor = 0.1
-				tooltip = experience_gain_army_factor_tt
-			}
-			add_to_variable = {
-				ITA_army_morale_factor = 0.05
-				tooltip = army_morale_factor_tt
-			}
-			add_tech_bonus = { name = ITA_infantry_bonus bonus = 0.5 uses = 1 category = infantry_weapons }
-		}
-	}
-	focus = {
-		id = ITA_modernise_infantry_units
-		relative_position_id = ITA_common_infantry_training
-		prerequisite = { focus = ITA_common_infantry_training }
-		available = {
-		}
-		bypass = {
-		}
-		icon = GFX_goal_generic_allies_build_infantry
-		x = 0
-		y = 1
-		cost = 7
-		search_filters = { FOCUS_FILTER_HISTORICAL }
-		ai_will_do = {
-			factor = 50
-		}
-		completion_reward = {
-			custom_effect_tooltip = fpw_ITA_disorganised_army_intro_tt
-			add_to_variable = {
-				ITA_army_attack_factor = 0.05
-				tooltip = army_attack_factor_tt
-			}
-			add_to_variable = {
-				ITA_breakthrough_factor = 0.05
-				tooltip = breakthrough_factor_tt
-			}
-			add_tech_bonus = { name = ITA_infantry_mod_bonus bonus = 0.75 uses = 1 category = infantry_weapons }
-		}
-	}
-	focus = {
 		id = ITA_engineering_and_land_logistics
 		relative_position_id = ITA_reorganise_military_districts
 		prerequisite = { focus = ITA_reorganise_military_districts }
@@ -820,9 +821,92 @@ focus_tree = {
 		}
 	}
 	focus = {
-		id = ITA_prepare_alpine_defence
-		relative_position_id = ITA_engineering_and_land_logistics
+		id = ITA_common_infantry_training
+		relative_position_id = ITA_consolidate_conscription
+		prerequisite = { focus = ITA_consolidate_conscription }
+		available = {
+		}
+		bypass = {
+		}
+		icon = GFX_goal_generic_small_arms
+		x = 0
+		y = 1
+		cost = 5
+		search_filters = { FOCUS_FILTER_HISTORICAL }
+		ai_will_do = {
+			factor = 50
+		}
+		completion_reward = {
+			custom_effect_tooltip = fpw_ITA_disorganised_army_intro_tt
+			add_to_variable = {
+				ITA_army_experience_gain_army_factor = 0.1
+				tooltip = experience_gain_army_factor_tt
+			}
+			add_to_variable = {
+				ITA_army_morale_factor = 0.05
+				tooltip = army_morale_factor_tt
+			}
+			add_tech_bonus = { name = ITA_infantry_bonus bonus = 0.5 uses = 1 category = infantry_weapons }
+		}
+	}
+	focus = {
+		id = ITA_an_army_for_all_italy
+		relative_position_id = ITA_reorganise_military_districts
+		prerequisite = { focus = ITA_common_infantry_training }
 		prerequisite = { focus = ITA_engineering_and_land_logistics }
+		available = {
+		}
+		bypass = {
+		}
+		icon = GFX_goal_generic_army_doctrines
+		x = 1
+		y = 3
+		cost = 8
+		search_filters = { FOCUS_FILTER_HISTORICAL }
+		ai_will_do = {
+			factor = 70
+		}
+		completion_reward = {
+			custom_effect_tooltip = ITA_transition_to_army_for_italy_tt
+			hidden_effect = {
+				ITA_transition_to_army_for_italy = yes
+			}
+			army_experience = 25
+		}
+	}
+	focus = {
+		id = ITA_modernise_infantry_units
+		relative_position_id = ITA_an_army_for_all_italy
+		prerequisite = { focus = ITA_an_army_for_all_italy }
+		available = {
+		}
+		bypass = {
+		}
+		icon = GFX_goal_generic_allies_build_infantry
+		x = -2
+		y = 1
+		cost = 7
+		search_filters = { FOCUS_FILTER_HISTORICAL }
+		ai_will_do = {
+			factor = 50
+		}
+		completion_reward = {
+			custom_effect_tooltip = fpw_ITA_army_for_italy_intro_tt
+			add_to_variable = {
+				ITA_army_attack_factor = 0.05
+				tooltip = army_attack_factor_tt
+			}
+			add_to_variable = {
+				ITA_breakthrough_factor = 0.05
+				tooltip = breakthrough_factor_tt
+			}
+			add_tech_bonus = { name = ITA_infantry_mod_bonus bonus = 0.75 uses = 1 category = infantry_weapons }
+		}
+	}
+	focus = {
+		id = ITA_prepare_alpine_defence
+		relative_position_id = ITA_an_army_for_all_italy
+		prerequisite = { focus = ITA_an_army_for_all_italy }
 		available = {
 			OR = {
 				has_completed_focus = ITA_integrate_new_provinces
@@ -841,7 +925,7 @@ focus_tree = {
 			factor = 40
 		}
 		completion_reward = {
-			custom_effect_tooltip = fpw_ITA_disorganised_army_intro_tt
+			custom_effect_tooltip = fpw_ITA_army_for_italy_intro_tt
 			add_to_variable = {
 				ITA_army_defence_factor = 0.05
 				tooltip = army_defence_factor_tt
@@ -867,6 +951,35 @@ focus_tree = {
 		}
 	}
 	focus = {
+		id = ITA_national_military_reserve
+		relative_position_id = ITA_modernise_infantry_units
+		prerequisite = { focus = ITA_modernise_infantry_units }
+		available = {
+		}
+		bypass = {
+		}
+		icon = GFX_focus_generic_manpower
+		x = 0
+		y = 1
+		cost = 7
+		search_filters = { FOCUS_FILTER_HISTORICAL }
+		ai_will_do = {
+			factor = 40
+		}
+		completion_reward = {
+			custom_effect_tooltip = fpw_ITA_army_for_italy_intro_tt
+			add_to_variable = {
+				ITA_army_conscription_factor = 0.05
+				tooltip = conscription_factor_tt
+			}
+			add_to_variable = {
+				ITA_army_org_factor = 0.04
+				tooltip = army_org_factor_tt
+			}
+			add_manpower = 40000
+		}
+	}
+	focus = {
 		id = ITA_create_the_alpini
 		relative_position_id = ITA_prepare_alpine_defence
 		prerequisite = { focus = ITA_prepare_alpine_defence }
@@ -887,6 +1000,15 @@ focus_tree = {
 			add_ideas = fpw_ITA_alpini
 			army_experience = 20
 			add_manpower = 10000
+			custom_effect_tooltip = fpw_ITA_army_for_italy_intro_tt
+			add_to_variable = {
+				ITA_army_defence_factor = 0.03
+				tooltip = army_defence_factor_tt
+			}
+			add_to_variable = {
+				ITA_army_morale_factor = 0.03
+				tooltip = army_morale_factor_tt
+			}
 		}
 	}
 	focus = {
@@ -908,87 +1030,26 @@ focus_tree = {
 		completion_reward = {
 			army_experience = 10
 			add_manpower = 15000
-			custom_effect_tooltip = fpw_ITA_disorganised_army_intro_tt
+			custom_effect_tooltip = fpw_ITA_army_for_italy_intro_tt
 			add_to_variable = {
-				ITA_army_defence_factor = 0.03
+				ITA_army_defence_factor = 0.04
 				tooltip = army_defence_factor_tt
 			}
-		}
-	}
-	focus = {
-		id = ITA_national_military_reserve
-		relative_position_id = ITA_modernise_infantry_units
-		prerequisite = { focus = ITA_modernise_infantry_units }
-		available = {
-		}
-		bypass = {
-		}
-		icon = GFX_focus_generic_manpower
-		x = 0
-		y = 1
-		cost = 7
-		search_filters = { FOCUS_FILTER_HISTORICAL }
-		ai_will_do = {
-			factor = 40
-		}
-		completion_reward = {
-			custom_effect_tooltip = fpw_ITA_disorganised_army_intro_tt
 			add_to_variable = {
-				ITA_army_conscription_factor = 0.05
-				tooltip = conscription_factor_tt
-			}
-			add_manpower = 40000
-		}
-	}
-	focus = {
-		id = ITA_an_army_for_all_italy
-		relative_position_id = ITA_expand_alpine_companies
-		prerequisite = { focus = ITA_national_military_reserve }
-		prerequisite = { focus = ITA_expand_alpine_companies }
-		available = {
-		}
-		bypass = {
-		}
-		icon = GFX_goal_generic_army_doctrines
-		x = -1
-		y = 1
-		cost = 10
-		search_filters = { FOCUS_FILTER_HISTORICAL }
-		ai_will_do = {
-			factor = 50
-		}
-		completion_reward = {
-			add_ideas = fpw_ITA_army_for_italy
-			custom_effect_tooltip = fpw_ITA_disorganised_army_intro_tt
-			add_to_variable = {
-				ITA_army_attack_factor = 0.07
+				ITA_army_attack_factor = 0.03
 				tooltip = army_attack_factor_tt
 			}
 			add_to_variable = {
-				ITA_army_defence_factor = 0.07
-				tooltip = army_defence_factor_tt
-			}
-			add_to_variable = {
-				ITA_army_org_factor = 0.06
-				tooltip = army_org_factor_tt
-			}
-			add_to_variable = {
-				ITA_army_morale_factor = 0.05
-				tooltip = army_morale_factor_tt
-			}
-			add_to_variable = {
-				ITA_army_experience_gain_army_factor = 0.15
+				ITA_army_experience_gain_army_factor = 0.1
 				tooltip = experience_gain_army_factor_tt
 			}
-			add_to_variable = {
-				ITA_army_attrition = -0.1
-				tooltip = attrition_tt
-			}
-			army_experience = 50
 		}
 	}
 	focus = {
 		id = ITA_lessons_of_lissa
+		allow_branch = {
+			NOT = { has_country_flag = ITA_chose_commune_path }
+		}
 		available = {
 			OR = {
 				has_completed_focus = ITA_lessons_of_custoza_and_lissa
@@ -1000,7 +1061,7 @@ focus_tree = {
 		bypass = {
 		}
 		icon = GFX_goal_generic_navy_doctrines_tactics
-		x = 2
+		x = 1
 		y = 0
 		cost = 5
 		search_filters = { FOCUS_FILTER_NAVY_XP }
@@ -1252,13 +1313,14 @@ focus_tree = {
 	}
 	focus = {
 		id = ITA_unify_national_market
+		relative_position_id = ITA_a_kingdom_to_consolidate
 		prerequisite = { focus = ITA_a_kingdom_to_consolidate }
 		available = {
 		}
 		bypass = {
 		}
 		icon = GFX_goal_generic_trade
-		x = 39
+		x = 23
 		y = 1
 		cost = 5
 		search_filters = { FOCUS_FILTER_INDUSTRY }
@@ -1710,13 +1772,14 @@ focus_tree = {
 	}
 	focus = {
 		id = ITA_reform_public_finances
+		relative_position_id = ITA_a_kingdom_to_consolidate
 		prerequisite = { focus = ITA_a_kingdom_to_consolidate }
 		available = {
 		}
 		bypass = {
 		}
 		icon = GFX_focus_generic_deal_with_debt
-		x = 33
+		x = 17
 		y = 1
 		cost = 5
 		search_filters = { FOCUS_FILTER_POLITICAL }
@@ -1979,6 +2042,7 @@ focus_tree = {
 	}
 	focus = {
 		id = ITA_assert_royal_prerogative
+		relative_position_id = ITA_a_kingdom_to_consolidate
 		prerequisite = { focus = ITA_a_kingdom_to_consolidate }
 		mutually_exclusive = { focus = ITA_consolidate_constitutional_monarchy }
 		available = {
@@ -1986,7 +2050,7 @@ focus_tree = {
 		bypass = {
 		}
 		icon = GFX_focus_ITA_monarchy
-		x = 22
+		x = 6
 		y = 1
 		cost = 5
 		search_filters = { FOCUS_FILTER_POLITICAL }
@@ -2504,6 +2568,7 @@ focus_tree = {
 	}
 	focus = {
 		id = ITA_consolidate_constitutional_monarchy
+		relative_position_id = ITA_a_kingdom_to_consolidate
 		prerequisite = { focus = ITA_a_kingdom_to_consolidate }
 		mutually_exclusive = { focus = ITA_assert_royal_prerogative }
 		available = {
@@ -2511,7 +2576,7 @@ focus_tree = {
 		bypass = {
 		}
 		icon = GFX_focus_generic_monarchy_1
-		x = 26
+		x = 10
 		y = 1
 		cost = 5
 		search_filters = { FOCUS_FILTER_POLITICAL }
@@ -2929,4 +2994,1951 @@ focus_tree = {
 			add_political_power = 100
 		}
 	}
+	### COMMUNE TREE ###
+	# Layout: wide horizontal forks; rewards parity with monarchy industry/research path
+	focus = {
+		id = ITA_commune_a_new_idea
+		mutually_exclusive = { focus = ITA_a_kingdom_to_consolidate }
+		allow_branch = {
+			NOT = { has_country_flag = ITA_chose_kingdom_path }
+		}
+		available = {
+		}
+		icon = GFX_goal_support_communism
+		x = 16
+		y = 0
+		cost = 3
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		ai_will_do = {
+			factor = 40
+			modifier = {
+				factor = 0
+				OR = {
+					has_game_rule = {
+						rule = ITA_ai_behavior
+						option = MONARCHY
+					}
+					has_game_rule = {
+						rule = ITA_ai_behavior
+						option = ABSOLUTE_MONARCHY
+					}
+				}
+			}
+			modifier = {
+				add = 500
+				OR = {
+					has_game_rule = {
+						rule = ITA_ai_behavior
+						option = COMMUNIST_ANARCHISM
+					}
+					has_game_rule = {
+						rule = ITA_ai_behavior
+						option = COMMUNIST_COLLECTIVISM
+					}
+				}
+			}
+		}
+		completion_reward = {
+			set_country_flag = ITA_chose_commune_path
+			clr_country_flag = ITA_chose_kingdom_path
+			add_political_power = 50
+			add_popularity = { ideology = communism popularity = 0.04 }
+			add_ideas = fpw_ITA_commune_ferment
+			set_country_flag = ITA_focus_tree_started
+		}
+	}
+
+	# --- Republican Movement ---
+	focus = {
+		id = ITA_commune_republic_movement
+		mutually_exclusive = { focus = ITA_commune_workers_movement focus = ITA_commune_agrarian_federalist_movement }
+		relative_position_id = ITA_commune_a_new_idea
+		prerequisite = { focus = ITA_commune_a_new_idea }
+		icon = GFX_focus_ITA_the_italian_republic
+		x = 0
+		y = 1
+		cost = 3
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		ai_will_do = { factor = 50 }
+		completion_reward = {
+			add_political_power = 40
+			add_popularity = { ideology = communism popularity = 0.02 }
+			add_stability = 0.02
+		}
+	}
+	focus = {
+		id = ITA_commune_the_republic_opposition
+		relative_position_id = ITA_commune_republic_movement
+		prerequisite = { focus = ITA_commune_republic_movement }
+		icon = GFX_goal_generic_political_pressure
+		x = -1
+		y = 1
+		cost = 3
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		ai_will_do = { factor = 40 }
+		completion_reward = {
+			add_political_power = 35
+			add_stability = -0.02
+			add_war_support = 0.03
+		}
+	}
+	focus = {
+		id = ITA_commune_united_republican_front
+		relative_position_id = ITA_commune_the_republic_opposition
+		prerequisite = { focus = ITA_commune_the_republic_opposition }
+		icon = GFX_goal_generic_national_unity
+		x = 0
+		y = 1
+		cost = 3
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		ai_will_do = { factor = 45 }
+		completion_reward = {
+			add_political_power = 50
+			add_stability = 0.03
+			add_popularity = { ideology = communism popularity = 0.025 }
+		}
+	}
+	focus = {
+		id = ITA_commune_the_legacy_of_mazzini
+		relative_position_id = ITA_commune_republic_movement
+		prerequisite = { focus = ITA_commune_republic_movement }
+		icon = GFX_focus_ITA_garibaldi_legion
+		x = 1
+		y = 1
+		cost = 3
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		ai_will_do = { factor = 40 }
+		completion_reward = {
+			add_political_power = 40
+			add_war_support = 0.04
+			add_manpower = 15000
+		}
+	}
+	focus = {
+		id = ITA_commune_defeat_at_mentana
+		relative_position_id = ITA_commune_the_legacy_of_mazzini
+		prerequisite = { focus = ITA_commune_the_legacy_of_mazzini }
+		icon = GFX_focus_generic_strike_at_democracy1
+		x = 0
+		y = 1
+		cost = 3
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		ai_will_do = { factor = 35 }
+		completion_reward = {
+			add_political_power = 25
+			add_war_support = 0.05
+			add_popularity = { ideology = communism popularity = 0.015 }
+			army_experience = 10
+		}
+	}
+
+	# --- Workers' Movement ---
+	focus = {
+		id = ITA_commune_workers_movement
+		mutually_exclusive = { focus = ITA_commune_republic_movement focus = ITA_commune_agrarian_federalist_movement }
+		relative_position_id = ITA_commune_a_new_idea
+		prerequisite = { focus = ITA_commune_a_new_idea }
+		icon = GFX_focus_ITA_workers_unions
+		x = 5
+		y = 1
+		cost = 3
+		search_filters = { FOCUS_FILTER_INDUSTRY FOCUS_FILTER_POLITICAL }
+		ai_will_do = { factor = 55 }
+		completion_reward = {
+			add_political_power = 35
+			add_popularity = { ideology = communism popularity = 0.025 }
+		}
+	}
+	focus = {
+		id = ITA_commune_the_first_workers_committees
+		relative_position_id = ITA_commune_workers_movement
+		prerequisite = { focus = ITA_commune_workers_movement }
+		icon = GFX_focus_generic_worker_administration
+		x = -1
+		y = 1
+		cost = 4
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		ai_will_do = { factor = 50 }
+		completion_reward = {
+			add_political_power = 30
+			158 = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = { type = industrial_complex level = 1 instant_build = yes }
+			}
+		}
+	}
+	focus = {
+		id = ITA_commune_the_milanese_labour_movement
+		relative_position_id = ITA_commune_the_first_workers_committees
+		prerequisite = { focus = ITA_commune_the_first_workers_committees }
+		icon = GFX_focus_ITA_northern_industry
+		x = 0
+		y = 1
+		cost = 4
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		ai_will_do = { factor = 55 }
+		completion_reward = {
+			159 = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = { type = industrial_complex level = 1 instant_build = yes }
+			}
+		}
+	}
+	focus = {
+		id = ITA_commune_the_first_internationalists
+		relative_position_id = ITA_commune_workers_movement
+		prerequisite = { focus = ITA_commune_workers_movement }
+		icon = GFX_focus_GER_strengthen_the_proletarian_international
+		x = 1
+		y = 1
+		cost = 3
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		ai_will_do = { factor = 45 }
+		completion_reward = {
+			add_political_power = 35
+			add_popularity = { ideology = communism popularity = 0.025 }
+		}
+	}
+	focus = {
+		id = ITA_commune_the_influence_of_bakunin
+		relative_position_id = ITA_commune_the_first_internationalists
+		prerequisite = { focus = ITA_commune_the_first_internationalists }
+		icon = GFX_focus_generic_anarchy
+		x = 0
+		y = 1
+		cost = 3
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		ai_will_do = { factor = 40 }
+		completion_reward = {
+			add_political_power = 35
+			add_war_support = 0.04
+			add_manpower = 10000
+			add_popularity = { ideology = communism popularity = 0.02 }
+		}
+	}
+
+	# --- Pre-CW army + Porta Pia (wide layout: parallel columns, shallow depth) ---
+	# Row1: Arm Sections
+	# Row2: Staff | Militias | Logistics  (all from Arm)
+	# Row3: Army for All Italy —— Breach of Porta Pia (same row)
+	# Row4: Occupy | Roman Garrisons
+	# Row5: Dissolve | Confiscate | Civic Committees
+	# Row6: Rome Capital | National Unity (parallel finales)
+	focus = {
+		id = ITA_commune_arm_the_revolutionary_sections
+		relative_position_id = ITA_commune_a_new_idea
+		prerequisite = { focus = ITA_commune_a_new_idea }
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 10
+		y = 1
+		cost = 5
+		search_filters = { FOCUS_FILTER_MILITARY }
+		ai_will_do = { factor = 80 }
+		completion_reward = {
+			army_experience = 15
+			custom_effect_tooltip = fpw_ITA_disorganised_army_intro_tt
+			add_to_variable = {
+				ITA_army_attack_factor = 0.05
+				tooltip = army_attack_factor_tt
+			}
+			add_to_variable = {
+				ITA_army_defence_factor = 0.05
+				tooltip = army_defence_factor_tt
+			}
+			add_to_variable = {
+				ITA_army_org_factor = 0.03
+				tooltip = army_org_factor_tt
+			}
+		}
+	}
+	focus = {
+		id = ITA_commune_revolutionary_general_staff
+		relative_position_id = ITA_commune_arm_the_revolutionary_sections
+		prerequisite = { focus = ITA_commune_arm_the_revolutionary_sections }
+		icon = GFX_focus_generic_military_mission
+		x = -2
+		y = 1
+		cost = 5
+		search_filters = { FOCUS_FILTER_MILITARY }
+		ai_will_do = { factor = 75 }
+		completion_reward = {
+			custom_effect_tooltip = fpw_ITA_disorganised_army_intro_tt
+			add_to_variable = {
+				ITA_max_planning_factor = 0.05
+				tooltip = max_planning_factor_tt
+			}
+			add_to_variable = {
+				ITA_army_org_factor = 0.05
+				tooltip = army_org_factor_tt
+			}
+			army_experience = 10
+		}
+	}
+	focus = {
+		id = ITA_commune_unify_the_militias
+		relative_position_id = ITA_commune_arm_the_revolutionary_sections
+		prerequisite = { focus = ITA_commune_arm_the_revolutionary_sections }
+		icon = GFX_focus_generic_manpower
+		x = 0
+		y = 1
+		cost = 5
+		search_filters = { FOCUS_FILTER_MILITARY }
+		ai_will_do = { factor = 75 }
+		completion_reward = {
+			custom_effect_tooltip = fpw_ITA_disorganised_army_intro_tt
+			add_to_variable = {
+				ITA_army_conscription_factor = 0.08
+				tooltip = conscription_factor_tt
+			}
+			add_to_variable = {
+				ITA_army_morale_factor = 0.05
+				tooltip = army_morale_factor_tt
+			}
+			add_manpower = 20000
+		}
+	}
+	focus = {
+		id = ITA_commune_section_logistics
+		relative_position_id = ITA_commune_arm_the_revolutionary_sections
+		prerequisite = { focus = ITA_commune_arm_the_revolutionary_sections }
+		icon = GFX_focus_generic_reinforcing_the_supply_network
+		x = 2
+		y = 1
+		cost = 5
+		search_filters = { FOCUS_FILTER_MILITARY }
+		ai_will_do = { factor = 70 }
+		completion_reward = {
+			custom_effect_tooltip = fpw_ITA_disorganised_army_intro_tt
+			add_to_variable = {
+				ITA_army_supply_factor = 0.08
+				tooltip = supply_factor_tt
+			}
+			add_to_variable = {
+				ITA_army_attrition = -0.08
+				tooltip = attrition_tt
+			}
+			add_to_variable = {
+				ITA_army_experience_gain_army_factor = 0.1
+				tooltip = experience_gain_army_factor_tt
+			}
+		}
+	}
+	focus = {
+		id = ITA_commune_an_army_for_all_italy
+		relative_position_id = ITA_commune_arm_the_revolutionary_sections
+		prerequisite = { focus = ITA_commune_revolutionary_general_staff }
+		prerequisite = { focus = ITA_commune_unify_the_militias }
+		prerequisite = { focus = ITA_commune_section_logistics }
+		icon = GFX_goal_generic_army_doctrines
+		x = 0
+		y = 2
+		cost = 8
+		search_filters = { FOCUS_FILTER_MILITARY }
+		ai_will_do = { factor = 90 }
+		completion_reward = {
+			custom_effect_tooltip = ITA_transition_to_army_for_italy_tt
+			hidden_effect = {
+				ITA_transition_to_army_for_italy = yes
+			}
+		}
+	}
+
+	# Porta Pia sits beside Army for All Italy (same row), then fans out wide
+	focus = {
+		id = ITA_commune_breach_of_porta_pia
+		relative_position_id = ITA_commune_an_army_for_all_italy
+		prerequisite = { focus = ITA_commune_an_army_for_all_italy }
+		available = {
+			country_exists = PAP
+			NOT = { owns_state = 2 }
+			NOT = { has_country_flag = ITA_rome_secured }
+			OR = {
+				has_global_flag = fpw_franco_prussian_war_flag
+				has_global_flag = fpw_prussia_won
+				has_global_flag = fpw_france_won
+				date > 1870.7.1
+			}
+		}
+		bypass = {
+			OR = {
+				owns_state = 2
+				has_country_flag = ITA_rome_secured
+				NOT = { country_exists = PAP }
+			}
+		}
+		will_lead_to_war_with = PAP
+		icon = GFX_focus_generic_vatican_state
+		x = 0
+		y = 1
+		cost = 5
+		search_filters = { FOCUS_FILTER_ANNEXATION FOCUS_FILTER_POLITICAL }
+		ai_will_do = { factor = 85 }
+		completion_reward = {
+			add_war_support = 0.05
+			add_political_power = 25
+			ITA_start_porta_pia_operation = yes
+		}
+	}
+	focus = {
+		id = ITA_commune_occupy_the_eternal_city
+		relative_position_id = ITA_commune_breach_of_porta_pia
+		prerequisite = { focus = ITA_commune_breach_of_porta_pia }
+		available = {
+			owns_state = 2
+			OR = {
+				has_country_flag = ITA_rome_secured
+				NOT = { country_exists = PAP }
+			}
+		}
+		bypass = {
+			AND = {
+				owns_state = 2
+				has_country_flag = ITA_rome_secured
+			}
+		}
+		icon = GFX_goal_generic_occupy_states_ongoing_war
+		x = -1
+		y = 1
+		cost = 5
+		search_filters = { FOCUS_FILTER_POLITICAL FOCUS_FILTER_INDUSTRY }
+		ai_will_do = { factor = 90 }
+		completion_reward = {
+			add_stability = 0.03
+			add_political_power = 35
+			2 = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = { type = infrastructure level = 1 instant_build = yes }
+			}
+			every_owned_state = {
+				limit = { is_core_of = PAP }
+				add_compliance = 10
+			}
+		}
+	}
+	focus = {
+		id = ITA_commune_roman_garrisons
+		relative_position_id = ITA_commune_breach_of_porta_pia
+		prerequisite = { focus = ITA_commune_breach_of_porta_pia }
+		available = {
+			owns_state = 2
+			OR = {
+				has_country_flag = ITA_rome_secured
+				NOT = { country_exists = PAP }
+			}
+		}
+		icon = GFX_goal_generic_fortify_city
+		x = 1
+		y = 1
+		cost = 4
+		search_filters = { FOCUS_FILTER_MILITARY }
+		ai_will_do = { factor = 75 }
+		completion_reward = {
+			add_manpower = 8000
+			add_war_support = 0.02
+			2 = {
+				add_building_construction = { type = bunker level = 1 instant_build = yes province = 9904 }
+			}
+			add_equipment_to_stockpile = { type = infantry_equipment amount = 500 producer = ITA }
+		}
+	}
+	focus = {
+		id = ITA_commune_dissolve_temporal_power
+		relative_position_id = ITA_commune_breach_of_porta_pia
+		prerequisite = { focus = ITA_commune_occupy_the_eternal_city }
+		prerequisite = { focus = ITA_commune_roman_garrisons }
+		icon = GFX_focus_generic_self_management
+		x = -2
+		y = 2
+		cost = 5
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		ai_will_do = { factor = 80 }
+		completion_reward = {
+			add_political_power = 40
+			add_stability = -0.02
+			add_war_support = 0.03
+			if = {
+				limit = { NOT = { has_idea = fpw_ITA_secular_commune } }
+				add_ideas = fpw_ITA_secular_commune
+			}
+			2 = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = { type = industrial_complex level = 1 instant_build = yes }
+			}
+		}
+	}
+	focus = {
+		id = ITA_commune_confiscate_church_estates
+		relative_position_id = ITA_commune_breach_of_porta_pia
+		prerequisite = { focus = ITA_commune_occupy_the_eternal_city }
+		prerequisite = { focus = ITA_commune_roman_garrisons }
+		icon = GFX_goal_generic_consumer_goods
+		x = 0
+		y = 2
+		cost = 5
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		ai_will_do = { factor = 75 }
+		completion_reward = {
+			add_political_power = 40
+			add_stability = -0.03
+			2 = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = { type = arms_factory level = 1 instant_build = yes }
+			}
+			117 = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = { type = industrial_complex level = 1 instant_build = yes }
+			}
+		}
+	}
+	focus = {
+		id = ITA_commune_roman_civic_committees
+		relative_position_id = ITA_commune_breach_of_porta_pia
+		prerequisite = { focus = ITA_commune_occupy_the_eternal_city }
+		prerequisite = { focus = ITA_commune_roman_garrisons }
+		icon = GFX_focus_generic_worker_administration
+		x = 2
+		y = 2
+		cost = 4
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		ai_will_do = { factor = 70 }
+		completion_reward = {
+			add_political_power = 30
+			add_stability = 0.03
+			add_popularity = { ideology = communism popularity = 0.02 }
+			2 = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = { type = industrial_complex level = 1 instant_build = yes }
+			}
+		}
+	}
+	focus = {
+		id = ITA_commune_rome_capital_of_the_commune
+		relative_position_id = ITA_commune_breach_of_porta_pia
+		prerequisite = { focus = ITA_commune_dissolve_temporal_power }
+		prerequisite = { focus = ITA_commune_confiscate_church_estates }
+		prerequisite = { focus = ITA_commune_roman_civic_committees }
+		available = {
+			owns_state = 2
+		}
+		bypass = {
+			has_country_flag = ITA_rome_is_capital
+		}
+		icon = GFX_focus_ITA_star
+		x = -1
+		y = 3
+		cost = 7
+		search_filters = { FOCUS_FILTER_POLITICAL FOCUS_FILTER_INDUSTRY }
+		ai_will_do = { factor = 90 }
+		completion_reward = {
+			set_capital = { state = 2 remember_old_capital = no }
+			set_country_flag = ITA_rome_is_capital
+			add_ideas = fpw_ITA_rome_capital
+			add_stability = 0.05
+			add_political_power = 50
+			2 = {
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = { type = industrial_complex level = 1 instant_build = yes }
+				add_building_construction = { type = infrastructure level = 1 instant_build = yes }
+			}
+			2 = { add_building_construction = { type = supply_node level = 1 instant_build = yes province = 9904 } }
+		}
+	}
+	focus = {
+		id = ITA_commune_completion_of_national_unity
+		relative_position_id = ITA_commune_breach_of_porta_pia
+		prerequisite = { focus = ITA_commune_dissolve_temporal_power }
+		prerequisite = { focus = ITA_commune_confiscate_church_estates }
+		prerequisite = { focus = ITA_commune_roman_civic_committees }
+		available = {
+			owns_state = 2
+		}
+		icon = GFX_focus_ITA_star
+		x = 1
+		y = 3
+		cost = 6
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		ai_will_do = { factor = 85 }
+		completion_reward = {
+			if = {
+				limit = { has_idea = fpw_ITA_incomplete_unification }
+				remove_ideas = fpw_ITA_incomplete_unification
+			}
+			if = {
+				limit = { NOT = { has_idea = fpw_ITA_united_italy } }
+				add_ideas = fpw_ITA_united_italy
+			}
+			add_stability = 0.08
+			add_political_power = 75
+			set_temp_variable = { prestige_to_add = 10 }
+			ITA_add_commune_prestige = yes
+			custom_effect_tooltip = ITA_commune_prestige_gain_tt
+		}
+	}
+
+	# --- Agrarian and Federalist Movement ---
+	focus = {
+		id = ITA_commune_agrarian_federalist_movement
+		mutually_exclusive = { focus = ITA_commune_republic_movement focus = ITA_commune_workers_movement }
+		relative_position_id = ITA_commune_a_new_idea
+		prerequisite = { focus = ITA_commune_a_new_idea }
+		icon = GFX_focus_ITA_peasants_rise
+		x = -5
+		y = 1
+		cost = 3
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		ai_will_do = { factor = 50 }
+		completion_reward = {
+			add_political_power = 35
+			add_popularity = { ideology = communism popularity = 0.02 }
+			add_manpower = 15000
+		}
+	}
+	focus = {
+		id = ITA_commune_opposition_to_the_milling_tax
+		relative_position_id = ITA_commune_agrarian_federalist_movement
+		prerequisite = { focus = ITA_commune_agrarian_federalist_movement }
+		icon = GFX_goal_generic_consumer_goods
+		x = -1
+		y = 1
+		cost = 3
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		ai_will_do = { factor = 45 }
+		completion_reward = {
+			add_political_power = 30
+			add_stability = 0.03
+			add_popularity = { ideology = communism popularity = 0.015 }
+		}
+	}
+	focus = {
+		id = ITA_commune_the_agrarian_question
+		relative_position_id = ITA_commune_opposition_to_the_milling_tax
+		prerequisite = { focus = ITA_commune_opposition_to_the_milling_tax }
+		icon = GFX_focus_generic_farmland
+		x = 0
+		y = 1
+		cost = 4
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		ai_will_do = { factor = 50 }
+		completion_reward = {
+			add_manpower = 15000
+			161 = { add_building_construction = { type = infrastructure level = 1 instant_build = yes } }
+		}
+	}
+	focus = {
+		id = ITA_commune_rural_unrest_in_the_south
+		relative_position_id = ITA_commune_agrarian_federalist_movement
+		prerequisite = { focus = ITA_commune_agrarian_federalist_movement }
+		icon = GFX_focus_generic_workers_and_farmers_rise
+		x = 1
+		y = 1
+		cost = 3
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		ai_will_do = { factor = 40 }
+		completion_reward = {
+			add_war_support = 0.04
+			add_stability = -0.02
+			117 = { add_building_construction = { type = infrastructure level = 1 instant_build = yes } }
+		}
+	}
+	focus = {
+		id = ITA_commune_the_republican_congress_of_naples
+		relative_position_id = ITA_commune_rural_unrest_in_the_south
+		prerequisite = { focus = ITA_commune_rural_unrest_in_the_south }
+		icon = GFX_focus_ITA_southern_industry
+		x = 0
+		y = 1
+		cost = 4
+		search_filters = { FOCUS_FILTER_INDUSTRY FOCUS_FILTER_POLITICAL }
+		ai_will_do = { factor = 45 }
+		completion_reward = {
+			add_political_power = 40
+			117 = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = { type = industrial_complex level = 1 instant_build = yes }
+			}
+		}
+	}
+
+	# --- Convergence: Union + League (Echoes gated later by FPC) ---
+	focus = {
+		id = ITA_commune_the_italian_revolutionary_union
+		relative_position_id = ITA_commune_a_new_idea
+		prerequisite = {
+			focus = ITA_commune_united_republican_front
+			focus = ITA_commune_defeat_at_mentana
+			focus = ITA_commune_the_milanese_labour_movement
+			focus = ITA_commune_the_influence_of_bakunin
+			focus = ITA_commune_the_agrarian_question
+			focus = ITA_commune_the_republican_congress_of_naples
+		}
+		icon = GFX_focus_ITA_communist_leadership
+		x = -2
+		y = 4
+		cost = 5
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		ai_will_do = { factor = 70 }
+		completion_reward = {
+			add_political_power = 75
+			add_stability = 0.04
+			add_popularity = { ideology = communism popularity = 0.03 }
+		}
+	}
+	focus = {
+		id = ITA_commune_the_national_revolutionary_network
+		relative_position_id = ITA_commune_the_italian_revolutionary_union
+		prerequisite = { focus = ITA_commune_the_italian_revolutionary_union }
+		icon = GFX_focus_generic_conspiracy
+		x = -1
+		y = 1
+		cost = 4
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		ai_will_do = { factor = 60 }
+		completion_reward = {
+			add_political_power = 35
+			add_stability = 0.02
+		}
+	}
+	focus = {
+		id = ITA_commune_seize_the_arsenals
+		relative_position_id = ITA_commune_the_italian_revolutionary_union
+		prerequisite = { focus = ITA_commune_the_italian_revolutionary_union }
+		icon = GFX_goal_generic_construct_mil_factory
+		x = 1
+		y = 1
+		cost = 5
+		search_filters = { FOCUS_FILTER_MILITARY FOCUS_FILTER_INDUSTRY }
+		ai_will_do = { factor = 70 }
+		completion_reward = {
+			158 = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = { type = arms_factory level = 1 instant_build = yes }
+			}
+			add_equipment_to_stockpile = { type = infantry_equipment amount = 1000 producer = ITA }
+		}
+	}
+	focus = {
+		id = ITA_commune_the_league_of_italian_communes
+		relative_position_id = ITA_commune_a_new_idea
+		prerequisite = {
+			focus = ITA_commune_united_republican_front
+			focus = ITA_commune_defeat_at_mentana
+			focus = ITA_commune_the_milanese_labour_movement
+			focus = ITA_commune_the_influence_of_bakunin
+			focus = ITA_commune_the_agrarian_question
+			focus = ITA_commune_the_republican_congress_of_naples
+		}
+		icon = GFX_focus_AUS_danubian_socialist_communes
+		x = 2
+		y = 4
+		cost = 5
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		ai_will_do = { factor = 70 }
+		completion_reward = {
+			add_political_power = 60
+			add_stability = 0.05
+			add_popularity = { ideology = communism popularity = 0.025 }
+		}
+	}
+	focus = {
+		id = ITA_commune_the_industrial_strikes
+		relative_position_id = ITA_commune_the_league_of_italian_communes
+		prerequisite = { focus = ITA_commune_the_league_of_italian_communes }
+		icon = GFX_focus_generic_workers
+		x = 0
+		y = 1
+		cost = 5
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		ai_will_do = { factor = 70 }
+		completion_reward = {
+			add_political_power = 25
+			add_stability = -0.03
+			159 = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = { type = industrial_complex level = 1 instant_build = yes }
+			}
+		}
+	}
+	focus = {
+		id = ITA_commune_proclaim_the_italian_commune
+		relative_position_id = ITA_commune_a_new_idea
+		prerequisite = { focus = ITA_commune_the_national_revolutionary_network }
+		prerequisite = { focus = ITA_commune_seize_the_arsenals }
+		prerequisite = { focus = ITA_commune_the_industrial_strikes }
+		icon = GFX_focus_prc_proclaim_the_peoples_republic
+		x = 0
+		y = 7
+		cost = 7
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		ai_will_do = { factor = 100 }
+		completion_reward = {
+			add_political_power = 40
+			set_country_flag = ITA_chose_italian_commune
+			add_popularity = { ideology = communism popularity = 0.03 }
+			if = {
+				limit = { NOT = { has_idea = fpw_ITA_commune_ferment } }
+				add_ideas = fpw_ITA_commune_ferment
+			}
+			activate_mission = ITA_communist_consolidation
+			country_event = italy_fpw.68
+			custom_effect_tooltip = ITA_communist_consolidation_tt
+			if = {
+				limit = { owns_state = 2 }
+				set_capital = { state = 2 remember_old_capital = no }
+			}
+		}
+	}
+
+
+	# --- Red Internationale (always available after Proclaim) ---
+	focus = {
+		id = ITA_commune_the_red_internationale
+		relative_position_id = ITA_commune_proclaim_the_italian_commune
+		prerequisite = { focus = ITA_commune_proclaim_the_italian_commune }
+		available = {
+			has_country_flag = ITA_commune_transition_done
+		}
+		icon = GFX_focus_generic_spur_communist_revolutions
+		x = 16
+		y = 2
+		cost = 5
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		ai_will_do = { factor = 85 }
+		completion_reward = {
+			add_political_power = 40
+			add_war_support = 0.04
+			add_popularity = { ideology = communism popularity = 0.02 }
+			add_ideas = fpw_ITA_red_internationale
+			set_rule = { can_send_volunteers = yes }
+			if = {
+				limit = { NOT = { is_in_faction = yes } }
+				create_faction = ITA_red_internationale_faction
+			}
+			every_other_country = {
+				limit = {
+					is_neighbor_of = ROOT
+					is_in_europe = yes
+					NOT = { has_government = communism }
+					NOT = { is_major = yes }
+				}
+				add_popularity = { ideology = communism popularity = 0.03 }
+				add_stability = -0.02
+			}
+			set_temp_variable = { prestige_to_add = 5 }
+			ITA_add_commune_prestige = yes
+			custom_effect_tooltip = ITA_commune_prestige_gain_tt
+		}
+	}
+	focus = {
+		id = ITA_commune_invite_sister_communes
+		relative_position_id = ITA_commune_the_red_internationale
+		prerequisite = { focus = ITA_commune_the_red_internationale }
+		available = {
+			is_faction_leader = yes
+		}
+		icon = GFX_focus_generic_spur_communist_revolutions
+		x = -2
+		y = 1
+		cost = 5
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		ai_will_do = { factor = 65 }
+		completion_reward = {
+			add_political_power = 25
+			custom_effect_tooltip = ITA_commune_invite_decisions_tt
+		}
+	}
+	focus = {
+		id = ITA_commune_support_foreign_revolts
+		relative_position_id = ITA_commune_the_red_internationale
+		prerequisite = { focus = ITA_commune_the_red_internationale }
+		icon = GFX_focus_GER_support_the_proletarian_uprising
+		x = 0
+		y = 1
+		cost = 5
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		ai_will_do = { factor = 55 }
+		completion_reward = {
+			add_political_power = 15
+			add_manpower = -2500
+			add_war_support = 0.02
+			custom_effect_tooltip = ITA_commune_influence_decisions_tt
+		}
+	}
+	focus = {
+		id = ITA_commune_export_the_commune
+		relative_position_id = ITA_commune_the_red_internationale
+		prerequisite = { focus = ITA_commune_the_red_internationale }
+		icon = GFX_goal_generic_propaganda
+		x = 2
+		y = 1
+		cost = 5
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		ai_will_do = { factor = 55 }
+		completion_reward = {
+			add_political_power = 30
+			add_war_support = 0.03
+			every_other_country = {
+				limit = {
+					is_neighbor_of = ROOT
+					NOT = { has_government = communism }
+				}
+				add_popularity = { ideology = communism popularity = 0.03 }
+				add_stability = -0.02
+			}
+		}
+	}
+	focus = {
+		id = ITA_commune_alpine_federations
+		relative_position_id = ITA_commune_invite_sister_communes
+		prerequisite = { focus = ITA_commune_invite_sister_communes }
+		available = {
+			country_exists = SWI
+			SWI = { exists = yes }
+		}
+		bypass = {
+			OR = {
+				NOT = { country_exists = SWI }
+				SWI = { is_subject_of = ROOT }
+			}
+		}
+		icon = GFX_focus_generic_mountain_fortification
+		x = 0
+		y = 1
+		cost = 6
+		search_filters = { FOCUS_FILTER_ANNEXATION FOCUS_FILTER_POLITICAL }
+		ai_will_do = { factor = 55 }
+		completion_reward = {
+			add_political_power = 20
+			add_threat = 2
+			create_wargoal = {
+				type = puppet_wargoal_focus
+				target = SWI
+			}
+		}
+	}
+	focus = {
+		id = ITA_commune_adriatic_liberations
+		relative_position_id = ITA_commune_support_foreign_revolts
+		prerequisite = { focus = ITA_commune_support_foreign_revolts }
+		available = {
+			country_exists = AUS
+			AUS = { exists = yes }
+		}
+		bypass = {
+			OR = {
+				NOT = { country_exists = AUS }
+				AUS = { has_government = communism }
+			}
+		}
+		icon = GFX_focus_generic_adriatic_sea_focus
+		x = 0
+		y = 1
+		cost = 6
+		search_filters = { FOCUS_FILTER_ANNEXATION FOCUS_FILTER_POLITICAL }
+		ai_will_do = { factor = 60 }
+		completion_reward = {
+			add_political_power = 20
+			add_war_support = 0.05
+			add_threat = 3
+			create_wargoal = {
+				type = puppet_wargoal_focus
+				target = AUS
+			}
+		}
+	}
+	focus = {
+		id = ITA_commune_balkan_sections
+		relative_position_id = ITA_commune_export_the_commune
+		prerequisite = { focus = ITA_commune_export_the_commune }
+		available = {
+			OR = {
+				country_exists = SER
+				country_exists = ROM
+				country_exists = GRE
+			}
+		}
+		icon = GFX_goal_generic_military_deal
+		x = 0
+		y = 1
+		cost = 6
+		search_filters = { FOCUS_FILTER_POLITICAL FOCUS_FILTER_ANNEXATION }
+		ai_will_do = { factor = 50 }
+		completion_reward = {
+			add_political_power = 20
+			add_war_support = 0.03
+			every_other_country = {
+				limit = {
+					OR = {
+						tag = SER
+						tag = ROM
+						tag = GRE
+						tag = BUL
+					}
+					exists = yes
+					NOT = { has_government = communism }
+				}
+				add_popularity = { ideology = communism popularity = 0.05 }
+				add_stability = -0.03
+			}
+			if = {
+				limit = {
+					country_exists = SER
+					SER = {
+						NOT = { is_subject_of = ROOT }
+						NOT = { has_war_with = ROOT }
+					}
+				}
+				create_wargoal = {
+					type = puppet_wargoal_focus
+					target = SER
+				}
+			}
+		}
+	}
+	focus = {
+		id = ITA_commune_confront_reactionary_europe
+		relative_position_id = ITA_commune_alpine_federations
+		prerequisite = { focus = ITA_commune_alpine_federations }
+		prerequisite = { focus = ITA_commune_adriatic_liberations }
+		prerequisite = { focus = ITA_commune_balkan_sections }
+		icon = GFX_focus_generic_communism_anti_fascism
+		x = 2
+		y = 1
+		cost = 6
+		search_filters = { FOCUS_FILTER_MILITARY }
+		ai_will_do = { factor = 50 }
+		completion_reward = {
+			add_war_support = 0.06
+			add_threat = 3
+			army_experience = 10
+			every_other_country = {
+				limit = {
+					is_major = yes
+					is_in_europe = yes
+					NOT = { has_government = communism }
+					NOT = { tag = ROOT }
+					NOT = { is_in_faction_with = ROOT }
+				}
+				add_opinion_modifier = { target = ROOT modifier = medium_decrease }
+			}
+		}
+	}
+	focus = {
+		id = ITA_commune_the_red_mediterranean
+		relative_position_id = ITA_commune_confront_reactionary_europe
+		prerequisite = { focus = ITA_commune_confront_reactionary_europe }
+		icon = GFX_focus_generic_mediterranean_sea_focus
+		x = 0
+		y = 1
+		cost = 7
+		search_filters = { FOCUS_FILTER_INDUSTRY FOCUS_FILTER_MILITARY }
+		ai_will_do = { factor = 60 }
+		completion_reward = {
+			162 = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = { type = dockyard level = 1 instant_build = yes }
+			}
+			add_tech_bonus = { name = ITA_commune_naval_bonus bonus = 0.5 uses = 1 category = naval_doctrine }
+			navy_experience = 15
+			set_temp_variable = { prestige_to_add = 10 }
+			ITA_add_commune_prestige = yes
+			custom_effect_tooltip = ITA_commune_prestige_gain_tt
+			every_other_country = {
+				limit = {
+					is_subject_of = ROOT
+					has_government = communism
+				}
+				add_political_power = 15
+				add_stability = 0.02
+			}
+			every_other_country = {
+				limit = {
+					is_in_europe = yes
+					OR = {
+						any_owned_state = { is_coastal = yes }
+						is_major = yes
+					}
+					NOT = { has_government = communism }
+					NOT = { tag = ROOT }
+					NOT = { is_in_faction_with = ROOT }
+				}
+				add_popularity = { ideology = communism popularity = 0.01 }
+			}
+		}
+	}
+
+	# --- Aid to the French Commune (Condor Legion style — hidden unless FPC/FR commune exists) ---
+	focus = {
+		id = ITA_commune_echoes_of_the_paris_commune
+		relative_position_id = ITA_commune_proclaim_the_italian_commune
+		prerequisite = { focus = ITA_commune_proclaim_the_italian_commune }
+		allow_branch = {
+			ITA_french_commune_exists = yes
+		}
+		available = {
+			has_country_flag = ITA_commune_transition_done
+			ITA_french_commune_exists = yes
+		}
+		icon = GFX_focus_generic_communist
+		x = 20
+		y = 2
+		cost = 4
+		search_filters = { FOCUS_FILTER_POLITICAL FOCUS_FILTER_MILITARY }
+		ai_will_do = { factor = 70 }
+		completion_reward = {
+			add_political_power = 25
+			add_war_support = 0.03
+			set_rule = { can_send_volunteers = yes }
+			if = {
+				limit = { country_exists = FPC }
+				add_opinion_modifier = { target = FPC modifier = fpw_ITA_supported_paris_commune }
+				FPC = { add_opinion_modifier = { target = ROOT modifier = fpw_ITA_supported_paris_commune } }
+			}
+			else_if = {
+				limit = {
+					country_exists = FRA
+					FRA = { has_government = communism }
+				}
+				add_opinion_modifier = { target = FRA modifier = fpw_ITA_supported_paris_commune }
+				FRA = { add_opinion_modifier = { target = ROOT modifier = fpw_ITA_supported_paris_commune } }
+			}
+			custom_effect_tooltip = ITA_commune_fpc_volunteer_help_tt
+		}
+	}
+	focus = {
+		id = ITA_commune_arm_the_popular_sections
+		relative_position_id = ITA_commune_echoes_of_the_paris_commune
+		prerequisite = { focus = ITA_commune_echoes_of_the_paris_commune }
+		icon = GFX_goal_generic_small_arms
+		x = -2
+		y = 1
+		cost = 5
+		search_filters = { FOCUS_FILTER_MILITARY }
+		ai_will_do = { factor = 65 }
+		completion_reward = {
+			add_manpower = 10000
+			army_experience = 10
+			add_equipment_to_stockpile = { type = infantry_equipment amount = 1500 producer = ITA }
+			add_ideas = fpw_ITA_legions_for_the_commune
+			set_rule = { can_send_volunteers = yes }
+			custom_effect_tooltip = ITA_commune_fpc_volunteer_help_tt
+		}
+	}
+	focus = {
+		id = ITA_commune_raise_the_red_banner
+		relative_position_id = ITA_commune_echoes_of_the_paris_commune
+		prerequisite = { focus = ITA_commune_echoes_of_the_paris_commune }
+		icon = GFX_goal_support_communism
+		x = 0
+		y = 1
+		cost = 4
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		ai_will_do = { factor = 60 }
+		completion_reward = {
+			add_war_support = 0.04
+			add_popularity = { ideology = communism popularity = 0.015 }
+			if = {
+				limit = { country_exists = FPC }
+				FPC = {
+					add_war_support = 0.05
+					add_political_power = 25
+				}
+			}
+			else_if = {
+				limit = {
+					country_exists = FRA
+					FRA = { has_government = communism }
+				}
+				FRA = {
+					add_war_support = 0.05
+					add_political_power = 25
+				}
+			}
+		}
+	}
+	focus = {
+		id = ITA_commune_garibaldini_for_paris
+		relative_position_id = ITA_commune_echoes_of_the_paris_commune
+		prerequisite = { focus = ITA_commune_echoes_of_the_paris_commune }
+		icon = GFX_focus_generic_workers
+		x = 2
+		y = 1
+		cost = 5
+		search_filters = { FOCUS_FILTER_MILITARY }
+		ai_will_do = { factor = 60 }
+		completion_reward = {
+			add_manpower = -8000
+			army_experience = 15
+			if = {
+				limit = { country_exists = FPC }
+				FPC = {
+					add_manpower = 8000
+					add_equipment_to_stockpile = { type = infantry_equipment amount = 800 producer = ITA }
+				}
+			}
+			else_if = {
+				limit = {
+					country_exists = FRA
+					FRA = { has_government = communism }
+				}
+				FRA = {
+					add_manpower = 8000
+					add_equipment_to_stockpile = { type = infantry_equipment amount = 800 producer = ITA }
+				}
+			}
+			custom_effect_tooltip = ITA_dispatch_brigades_to_paris_tt
+		}
+	}
+	focus = {
+		id = ITA_commune_military_mission_to_paris
+		relative_position_id = ITA_commune_arm_the_popular_sections
+		prerequisite = { focus = ITA_commune_arm_the_popular_sections }
+		prerequisite = { focus = ITA_commune_raise_the_red_banner }
+		icon = GFX_focus_generic_military_mission
+		x = 1
+		y = 1
+		cost = 5
+		search_filters = { FOCUS_FILTER_MILITARY FOCUS_FILTER_RESEARCH }
+		ai_will_do = { factor = 55 }
+		completion_reward = {
+			army_experience = 25
+			add_tech_bonus = { name = ITA_commune_paris_land_doc bonus = 0.5 uses = 1 category = land_doctrine }
+			if = {
+				limit = { country_exists = FPC }
+				FPC = {
+					army_experience = 20
+					add_tech_bonus = { name = ITA_commune_paris_land_doc_fpc bonus = 0.35 uses = 1 category = land_doctrine }
+				}
+			}
+			else_if = {
+				limit = {
+					country_exists = FRA
+					FRA = { has_government = communism }
+				}
+				FRA = {
+					army_experience = 20
+					add_tech_bonus = { name = ITA_commune_paris_land_doc_fra bonus = 0.35 uses = 1 category = land_doctrine }
+				}
+			}
+		}
+	}
+	focus = {
+		id = ITA_commune_lessons_of_the_french_commune
+		relative_position_id = ITA_commune_garibaldini_for_paris
+		prerequisite = { focus = ITA_commune_garibaldini_for_paris }
+		prerequisite = { focus = ITA_commune_military_mission_to_paris }
+		icon = GFX_goal_generic_army_doctrines
+		x = -1
+		y = 1
+		cost = 6
+		search_filters = { FOCUS_FILTER_MILITARY FOCUS_FILTER_RESEARCH }
+		ai_will_do = { factor = 65 }
+		completion_reward = {
+			army_experience = 30
+			add_war_support = 0.04
+			add_tech_bonus = { name = ITA_commune_paris_lessons bonus = 0.75 uses = 1 category = land_doctrine }
+			add_tech_bonus = { name = ITA_commune_paris_inf bonus = 0.5 uses = 1 category = infantry_weapons }
+			set_temp_variable = { prestige_to_add = 5 }
+			ITA_add_commune_prestige = yes
+			custom_effect_tooltip = ITA_commune_prestige_gain_tt
+		}
+	}
+
+	# --- Political pillar ---
+	focus = {
+		id = ITA_commune_smash_the_savoyard_state
+		relative_position_id = ITA_commune_proclaim_the_italian_commune
+		prerequisite = { focus = ITA_commune_proclaim_the_italian_commune }
+		available = {
+			has_country_flag = ITA_commune_transition_done
+		}
+		icon = GFX_focus_generic_strike_at_democracy2
+		x = -6
+		y = 1
+		cost = 5
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		ai_will_do = { factor = 80 }
+		completion_reward = {
+			add_political_power = 50
+			add_stability = 0.04
+			add_popularity = { ideology = neutrality popularity = -0.1 }
+			set_temp_variable = { prestige_to_add = 5 }
+			ITA_add_commune_prestige = yes
+			custom_effect_tooltip = ITA_commune_prestige_gain_tt
+		}
+	}
+	focus = {
+		id = ITA_commune_revolutionary_tribunals
+		relative_position_id = ITA_commune_smash_the_savoyard_state
+		prerequisite = { focus = ITA_commune_smash_the_savoyard_state }
+		icon = GFX_focus_generic_military_dictatorship
+		x = -2
+		y = 1
+		cost = 4
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		ai_will_do = { factor = 55 }
+		completion_reward = {
+			add_political_power = 50
+			add_stability = -0.04
+			add_war_support = 0.05
+			add_popularity = { ideology = communism popularity = 0.025 }
+		}
+	}
+	focus = {
+		id = ITA_commune_exile_the_dynasty
+		relative_position_id = ITA_commune_smash_the_savoyard_state
+		prerequisite = { focus = ITA_commune_smash_the_savoyard_state }
+		icon = GFX_focus_rom_abdicate
+		x = 0
+		y = 1
+		cost = 4
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		ai_will_do = { factor = 60 }
+		completion_reward = {
+			add_political_power = 50
+			add_stability = 0.03
+			add_popularity = { ideology = neutrality popularity = -0.08 }
+			set_temp_variable = { prestige_to_add = 5 }
+			ITA_add_commune_prestige = yes
+			custom_effect_tooltip = ITA_commune_prestige_gain_tt
+		}
+	}
+	focus = {
+		id = ITA_commune_secularize_the_republic
+		relative_position_id = ITA_commune_smash_the_savoyard_state
+		prerequisite = { focus = ITA_commune_smash_the_savoyard_state }
+		icon = GFX_focus_generic_vatican_state
+		x = 2
+		y = 1
+		cost = 5
+		search_filters = { FOCUS_FILTER_POLITICAL FOCUS_FILTER_RESEARCH }
+		ai_will_do = { factor = 55 }
+		completion_reward = {
+			add_political_power = 40
+			add_ideas = fpw_ITA_secular_commune
+			add_tech_bonus = { name = ITA_commune_secular_research_bonus bonus = 0.5 uses = 1 category = industry }
+		}
+	}
+	focus = {
+		id = ITA_commune_break_with_the_vatican
+		relative_position_id = ITA_commune_smash_the_savoyard_state
+		prerequisite = { focus = ITA_commune_revolutionary_tribunals }
+		prerequisite = { focus = ITA_commune_exile_the_dynasty }
+		prerequisite = { focus = ITA_commune_secularize_the_republic }
+		icon = GFX_focus_PAP_anti_italian_policies
+		x = 0
+		y = 2
+		cost = 5
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		ai_will_do = { factor = 70 }
+		completion_reward = {
+			add_political_power = 50
+			add_stability = 0.02
+		}
+	}
+
+	# --- Economic / social pillar ---
+	focus = {
+		id = ITA_commune_rebuild_as_communes
+		relative_position_id = ITA_commune_proclaim_the_italian_commune
+		prerequisite = { focus = ITA_commune_proclaim_the_italian_commune }
+		available = {
+			has_country_flag = ITA_commune_transition_done
+		}
+		icon = GFX_goal_generic_soviet_construction
+		x = 0
+		y = 1
+		cost = 5
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		ai_will_do = { factor = 85 }
+		completion_reward = {
+			add_political_power = 30
+			add_ideas = fpw_ITA_communal_economy
+			159 = { add_building_construction = { type = infrastructure level = 1 instant_build = yes } }
+		}
+	}
+	focus = {
+		id = ITA_commune_expropriate_the_factories
+		relative_position_id = ITA_commune_rebuild_as_communes
+		prerequisite = { focus = ITA_commune_rebuild_as_communes }
+		icon = GFX_goal_generic_construct_civ_factory
+		x = -2
+		y = 1
+		cost = 6
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		ai_will_do = { factor = 80 }
+		completion_reward = {
+			159 = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = { type = industrial_complex level = 1 instant_build = yes }
+			}
+		}
+	}
+	focus = {
+		id = ITA_commune_land_to_the_peasants
+		relative_position_id = ITA_commune_rebuild_as_communes
+		prerequisite = { focus = ITA_commune_rebuild_as_communes }
+		icon = GFX_focus_generic_modernizing_agriculture
+		x = 0
+		y = 1
+		cost = 5
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		ai_will_do = { factor = 75 }
+		completion_reward = {
+			add_manpower = 15000
+			add_stability = 0.03
+			117 = { add_building_construction = { type = infrastructure level = 1 instant_build = yes } }
+		}
+	}
+	focus = {
+		id = ITA_commune_workers_control_of_production
+		relative_position_id = ITA_commune_rebuild_as_communes
+		prerequisite = { focus = ITA_commune_rebuild_as_communes }
+		icon = GFX_focus_generic_self_management
+		x = 2
+		y = 1
+		cost = 6
+		search_filters = { FOCUS_FILTER_INDUSTRY FOCUS_FILTER_RESEARCH }
+		ai_will_do = { factor = 80 }
+		completion_reward = {
+			159 = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = { type = arms_factory level = 1 instant_build = yes }
+			}
+			add_tech_bonus = { name = ITA_commune_workers_industry_bonus bonus = 0.5 uses = 1 category = industry }
+		}
+	}
+	focus = {
+		id = ITA_commune_communal_credit_system
+		relative_position_id = ITA_commune_rebuild_as_communes
+		prerequisite = { focus = ITA_commune_expropriate_the_factories }
+		prerequisite = { focus = ITA_commune_land_to_the_peasants }
+		prerequisite = { focus = ITA_commune_workers_control_of_production }
+		icon = GFX_focus_research
+		x = 0
+		y = 2
+		cost = 8
+		search_filters = { FOCUS_FILTER_RESEARCH FOCUS_FILTER_INDUSTRY }
+		ai_will_do = { factor = 90 }
+		completion_reward = {
+			add_research_slot = 1
+			add_political_power = 40
+			add_tech_bonus = { name = ITA_commune_credit_bonus bonus = 0.5 uses = 1 category = industry }
+		}
+	}
+
+	# --- Military pillar ---
+	focus = {
+		id = ITA_commune_forge_the_red_army
+		relative_position_id = ITA_commune_proclaim_the_italian_commune
+		prerequisite = { focus = ITA_commune_proclaim_the_italian_commune }
+		available = {
+			has_country_flag = ITA_commune_transition_done
+		}
+		icon = GFX_focus_SOV_the_glory_of_the_red_army_communism
+		x = 6
+		y = 1
+		cost = 5
+		search_filters = { FOCUS_FILTER_MILITARY }
+		ai_will_do = { factor = 85 }
+		completion_reward = {
+			add_ideas = fpw_ITA_red_army
+			army_experience = 15
+			add_manpower = 15000
+		}
+	}
+	focus = {
+		id = ITA_commune_form_the_red_guard
+		relative_position_id = ITA_commune_forge_the_red_army
+		prerequisite = { focus = ITA_commune_forge_the_red_army }
+		icon = GFX_goal_generic_allies_build_infantry
+		x = -2
+		y = 1
+		cost = 5
+		search_filters = { FOCUS_FILTER_MILITARY }
+		ai_will_do = { factor = 70 }
+		completion_reward = {
+			add_manpower = 12000
+			add_equipment_to_stockpile = { type = infantry_equipment amount = 1000 producer = ITA }
+		}
+	}
+	focus = {
+		id = ITA_commune_elect_the_officers
+		relative_position_id = ITA_commune_forge_the_red_army
+		prerequisite = { focus = ITA_commune_forge_the_red_army }
+		icon = GFX_focus_generic_military_mission
+		x = 0
+		y = 1
+		cost = 4
+		search_filters = { FOCUS_FILTER_MILITARY }
+		ai_will_do = { factor = 65 }
+		completion_reward = {
+			army_experience = 30
+			add_political_power = 30
+			add_tech_bonus = { name = ITA_commune_land_doc_bonus bonus = 0.5 uses = 1 category = land_doctrine }
+		}
+	}
+	focus = {
+		id = ITA_commune_peoples_war_doctrine
+		relative_position_id = ITA_commune_forge_the_red_army
+		prerequisite = { focus = ITA_commune_forge_the_red_army }
+		icon = GFX_goal_generic_army_doctrines
+		x = 2
+		y = 1
+		cost = 5
+		search_filters = { FOCUS_FILTER_MILITARY FOCUS_FILTER_RESEARCH }
+		ai_will_do = { factor = 70 }
+		completion_reward = {
+			add_tech_bonus = { name = ITA_commune_land_doc2_bonus bonus = 0.5 uses = 1 category = land_doctrine }
+			add_war_support = 0.03
+		}
+	}
+	# Navy pillar (right of Forge the Red Army)
+	focus = {
+		id = ITA_commune_forge_the_red_fleet
+		relative_position_id = ITA_commune_forge_the_red_army
+		prerequisite = { focus = ITA_commune_forge_the_red_army }
+		icon = GFX_goal_generic_navy_doctrines_tactics
+		x = 5
+		y = 1
+		cost = 5
+		search_filters = { FOCUS_FILTER_NAVY_XP }
+		ai_will_do = { factor = 65 }
+		completion_reward = {
+			navy_experience = 25
+			add_tech_bonus = { name = ITA_commune_naval_doc_bonus bonus = 0.5 uses = 1 category = naval_doctrine }
+		}
+	}
+	focus = {
+		id = ITA_commune_communal_dockyards
+		relative_position_id = ITA_commune_forge_the_red_fleet
+		prerequisite = { focus = ITA_commune_forge_the_red_fleet }
+		icon = GFX_goal_generic_construct_naval_dockyard
+		x = -1
+		y = 1
+		cost = 5
+		search_filters = { FOCUS_FILTER_INDUSTRY FOCUS_FILTER_NAVY_XP }
+		ai_will_do = { factor = 60 }
+		completion_reward = {
+			162 = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = { type = dockyard level = 1 instant_build = yes }
+			}
+			158 = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = { type = dockyard level = 1 instant_build = yes }
+			}
+			navy_experience = 10
+		}
+	}
+	focus = {
+		id = ITA_commune_red_squadrons
+		relative_position_id = ITA_commune_forge_the_red_fleet
+		prerequisite = { focus = ITA_commune_forge_the_red_fleet }
+		icon = GFX_goal_generic_navy_cruiser
+		x = 1
+		y = 1
+		cost = 5
+		search_filters = { FOCUS_FILTER_NAVY_XP FOCUS_FILTER_RESEARCH }
+		ai_will_do = { factor = 60 }
+		completion_reward = {
+			add_tech_bonus = { name = ITA_commune_ship_bonus bonus = 0.5 uses = 1 category = dd_tech }
+			add_tech_bonus = { name = ITA_commune_ship_bonus2 bonus = 0.5 uses = 1 category = cl_tech }
+			navy_experience = 15
+		}
+	}
+	focus = {
+		id = ITA_commune_masters_of_the_tyrrhenian
+		relative_position_id = ITA_commune_forge_the_red_fleet
+		prerequisite = { focus = ITA_commune_communal_dockyards }
+		prerequisite = { focus = ITA_commune_red_squadrons }
+		icon = GFX_focus_generic_mediterranean_sea_focus
+		x = 0
+		y = 2
+		cost = 6
+		search_filters = { FOCUS_FILTER_NAVY_XP FOCUS_FILTER_MILITARY }
+		ai_will_do = { factor = 65 }
+		completion_reward = {
+			navy_experience = 20
+			add_war_support = 0.03
+			if = {
+				limit = { has_idea = fpw_ITA_naval_humiliation }
+				swap_ideas = { remove_idea = fpw_ITA_naval_humiliation add_idea = fpw_ITA_naval_reform }
+			}
+			else_if = {
+				limit = { NOT = { has_idea = fpw_ITA_naval_reform } }
+				add_ideas = fpw_ITA_naval_reform
+			}
+			set_temp_variable = { prestige_to_add = 5 }
+			ITA_add_commune_prestige = yes
+			custom_effect_tooltip = ITA_commune_prestige_gain_tt
+		}
+	}
+	focus = {
+		id = ITA_commune_red_artillery
+		relative_position_id = ITA_commune_forge_the_red_army
+		prerequisite = { focus = ITA_commune_forge_the_red_army }
+		icon = GFX_goal_generic_army_artillery2
+		x = -4
+		y = 1
+		cost = 5
+		search_filters = { FOCUS_FILTER_MILITARY FOCUS_FILTER_RESEARCH }
+		ai_will_do = { factor = 65 }
+		completion_reward = {
+			army_experience = 10
+			add_tech_bonus = { name = ITA_commune_arty_bonus bonus = 0.5 uses = 1 category = artillery }
+			add_equipment_to_stockpile = { type = fpw_cannon_artillery_equipment amount = 200 producer = ITA }
+		}
+	}
+	focus = {
+		id = ITA_commune_alpine_red_battalions
+		relative_position_id = ITA_commune_forge_the_red_army
+		prerequisite = { focus = ITA_commune_general_staff_of_the_commune }
+		prerequisite = { focus = ITA_commune_mass_revolutionary_levy }
+		icon = GFX_focus_generic_mountain_fortification
+		x = -1
+		y = 4
+		cost = 5
+		search_filters = { FOCUS_FILTER_MILITARY }
+		ai_will_do = { factor = 60 }
+		completion_reward = {
+			add_manpower = 10000
+			if = {
+				limit = { NOT = { has_idea = fpw_ITA_alpini } }
+				add_ideas = fpw_ITA_alpini
+			}
+			custom_effect_tooltip = fpw_ITA_army_for_italy_intro_tt
+			add_to_variable = {
+				ITA_army_defence_factor = 0.05
+				tooltip = army_defence_factor_tt
+			}
+			158 = { add_building_construction = { type = bunker level = 1 instant_build = yes province = 6780 } }
+		}
+	}
+	focus = {
+		id = ITA_commune_political_commissars
+		relative_position_id = ITA_commune_forge_the_red_army
+		prerequisite = { focus = ITA_commune_general_staff_of_the_commune }
+		prerequisite = { focus = ITA_commune_mass_revolutionary_levy }
+		icon = GFX_focus_generic_soviet_politics
+		x = 1
+		y = 4
+		cost = 4
+		search_filters = { FOCUS_FILTER_POLITICAL FOCUS_FILTER_MILITARY }
+		ai_will_do = { factor = 70 }
+		completion_reward = {
+			add_political_power = 35
+			add_war_support = 0.04
+			add_stability = -0.02
+			custom_effect_tooltip = fpw_ITA_army_for_italy_intro_tt
+			add_to_variable = {
+				ITA_army_morale_factor = 0.05
+				tooltip = army_morale_factor_tt
+			}
+			add_popularity = { ideology = communism popularity = 0.02 }
+		}
+	}
+	focus = {
+		id = ITA_commune_communal_munitions
+		relative_position_id = ITA_commune_forge_the_red_army
+		prerequisite = { focus = ITA_commune_peoples_war_doctrine }
+		icon = GFX_goal_generic_construct_mil_factory
+		x = 2
+		y = 2
+		cost = 5
+		search_filters = { FOCUS_FILTER_INDUSTRY FOCUS_FILTER_MILITARY }
+		ai_will_do = { factor = 70 }
+		completion_reward = {
+			159 = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = { type = arms_factory level = 1 instant_build = yes }
+			}
+			add_equipment_to_stockpile = { type = infantry_equipment amount = 1500 producer = ITA }
+			army_experience = 5
+		}
+	}
+	focus = {
+		id = ITA_commune_fortify_the_communes
+		relative_position_id = ITA_commune_forge_the_red_army
+		prerequisite = { focus = ITA_commune_form_the_red_guard }
+		prerequisite = { focus = ITA_commune_elect_the_officers }
+		prerequisite = { focus = ITA_commune_peoples_war_doctrine }
+		icon = GFX_goal_generic_fortify_city
+		x = 0
+		y = 2
+		cost = 6
+		search_filters = { FOCUS_FILTER_MILITARY }
+		ai_will_do = { factor = 75 }
+		completion_reward = {
+			158 = { add_building_construction = { type = infrastructure level = 1 instant_build = yes } }
+			add_tech_bonus = { name = ITA_commune_eng_bonus bonus = 0.5 uses = 1 category = support_tech }
+		}
+	}
+	focus = {
+		id = ITA_commune_general_staff_of_the_commune
+		relative_position_id = ITA_commune_fortify_the_communes
+		prerequisite = { focus = ITA_commune_fortify_the_communes }
+		icon = GFX_focus_generic_military_mission
+		x = -1
+		y = 1
+		cost = 6
+		search_filters = { FOCUS_FILTER_MILITARY FOCUS_FILTER_RESEARCH }
+		ai_will_do = { factor = 75 }
+		completion_reward = {
+			army_experience = 40
+			add_tech_bonus = { name = ITA_commune_staff_doc bonus = 0.75 uses = 1 category = land_doctrine }
+			if = {
+				limit = { NOT = { has_idea = fpw_ITA_italian_general_staff_idea } }
+				add_ideas = fpw_ITA_italian_general_staff_idea
+			}
+			custom_effect_tooltip = fpw_ITA_army_for_italy_intro_tt
+			add_to_variable = {
+				ITA_max_planning_factor = 0.08
+				tooltip = max_planning_factor_tt
+			}
+		}
+	}
+	focus = {
+		id = ITA_commune_mass_revolutionary_levy
+		relative_position_id = ITA_commune_fortify_the_communes
+		prerequisite = { focus = ITA_commune_fortify_the_communes }
+		icon = GFX_focus_generic_manpower
+		x = 1
+		y = 1
+		cost = 6
+		search_filters = { FOCUS_FILTER_MILITARY }
+		ai_will_do = { factor = 80 }
+		completion_reward = {
+			add_manpower = 40000
+			add_war_support = 0.05
+			custom_effect_tooltip = fpw_ITA_army_for_italy_intro_tt
+			add_to_variable = {
+				ITA_army_conscription_factor = 0.1
+				tooltip = conscription_factor_tt
+			}
+		}
+	}
+
+	# --- The question of authority ---
+	focus = {
+		id = ITA_commune_the_question_of_authority
+		relative_position_id = ITA_commune_proclaim_the_italian_commune
+		prerequisite = { focus = ITA_commune_break_with_the_vatican }
+		prerequisite = { focus = ITA_commune_communal_credit_system }
+		prerequisite = { focus = ITA_commune_fortify_the_communes }
+		icon = GFX_focus_generic_soviet_politics
+		x = 0
+		y = 5
+		cost = 5
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		ai_will_do = { factor = 80 }
+		completion_reward = {
+			add_political_power = 50
+			add_stability = 0.02
+			country_event = italy_fpw.72
+			custom_effect_tooltip = ITA_commune_authority_choice_tt
+		}
+	}
+	focus = {
+		id = ITA_commune_the_anarchist_federation
+		relative_position_id = ITA_commune_the_question_of_authority
+		prerequisite = { focus = ITA_commune_the_question_of_authority }
+		mutually_exclusive = { focus = ITA_commune_the_collectivist_party }
+		bypass = {
+			has_country_flag = ITA_chose_fanelli_for_commune
+		}
+		icon = GFX_focus_spr_anarchism_knows_no_borders
+		x = -3
+		y = 1
+		cost = 5
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		ai_will_do = { factor = 50 }
+		completion_reward = {
+			if = {
+				limit = { NOT = { has_idea = fpw_ITA_anarchist_federation_idea } }
+				add_ideas = fpw_ITA_anarchist_federation_idea
+			}
+			if = {
+				limit = { NOT = { has_country_flag = ITA_chose_fanelli_for_commune } }
+				add_political_power = 50
+				add_stability = 0.04
+			}
+		}
+	}
+	focus = {
+		id = ITA_commune_federate_the_communes
+		relative_position_id = ITA_commune_the_anarchist_federation
+		prerequisite = { focus = ITA_commune_the_anarchist_federation }
+		icon = GFX_focus_CZE_federative_republic
+		x = -2
+		y = 1
+		cost = 5
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		ai_will_do = { factor = 55 }
+		completion_reward = {
+			add_stability = 0.04
+			117 = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = { type = industrial_complex level = 1 instant_build = yes }
+			}
+		}
+	}
+	focus = {
+		id = ITA_commune_abolish_the_central_state
+		relative_position_id = ITA_commune_the_anarchist_federation
+		prerequisite = { focus = ITA_commune_the_anarchist_federation }
+		icon = GFX_focus_generic_anarchy
+		x = 0
+		y = 1
+		cost = 4
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		ai_will_do = { factor = 50 }
+		completion_reward = {
+			add_political_power = -25
+			add_stability = 0.05
+			add_war_support = 0.03
+			add_manpower = 10000
+		}
+	}
+	focus = {
+		id = ITA_commune_free_association_of_producers
+		relative_position_id = ITA_commune_the_anarchist_federation
+		prerequisite = { focus = ITA_commune_the_anarchist_federation }
+		icon = GFX_focus_generic_worker_expansion
+		x = 2
+		y = 1
+		cost = 6
+		search_filters = { FOCUS_FILTER_INDUSTRY FOCUS_FILTER_RESEARCH }
+		ai_will_do = { factor = 60 }
+		completion_reward = {
+			add_tech_bonus = { name = ITA_commune_assoc_industry_bonus bonus = 0.5 uses = 1 category = industry }
+			159 = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = { type = industrial_complex level = 1 instant_build = yes }
+			}
+		}
+	}
+	focus = {
+		id = ITA_commune_propaganda_of_the_deed
+		relative_position_id = ITA_commune_the_anarchist_federation
+		prerequisite = { focus = ITA_commune_federate_the_communes }
+		prerequisite = { focus = ITA_commune_abolish_the_central_state }
+		prerequisite = { focus = ITA_commune_free_association_of_producers }
+		icon = GFX_goal_generic_propaganda
+		x = 0
+		y = 2
+		cost = 8
+		search_filters = { FOCUS_FILTER_RESEARCH FOCUS_FILTER_POLITICAL }
+		ai_will_do = { factor = 70 }
+		completion_reward = {
+			add_tech_bonus = { name = ITA_commune_propaganda_research_bonus bonus = 0.75 uses = 1 category = industry }
+			add_war_support = 0.04
+			add_popularity = { ideology = communism popularity = 0.015 }
+			set_temp_variable = { prestige_to_add = 5 }
+			ITA_add_commune_prestige = yes
+			custom_effect_tooltip = ITA_commune_prestige_gain_tt
+		}
+	}
+	focus = {
+		id = ITA_commune_the_collectivist_party
+		relative_position_id = ITA_commune_the_question_of_authority
+		prerequisite = { focus = ITA_commune_the_question_of_authority }
+		mutually_exclusive = { focus = ITA_commune_the_anarchist_federation }
+		bypass = {
+			has_country_flag = ITA_chose_garibaldi_for_commune
+		}
+		icon = GFX_focus_ROM_reorganize_the_communist_party
+		x = 3
+		y = 1
+		cost = 5
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		ai_will_do = { factor = 50 }
+		completion_reward = {
+			if = {
+				limit = { NOT = { has_idea = fpw_ITA_collectivist_party_idea } }
+				add_ideas = fpw_ITA_collectivist_party_idea
+			}
+			if = {
+				limit = { NOT = { has_country_flag = ITA_chose_garibaldi_for_commune } }
+				add_political_power = 50
+				add_popularity = { ideology = communism popularity = 0.03 }
+			}
+		}
+	}
+	focus = {
+		id = ITA_commune_dictatorship_of_the_proletariat
+		relative_position_id = ITA_commune_the_collectivist_party
+		prerequisite = { focus = ITA_commune_the_collectivist_party }
+		icon = GFX_focus_GER_proletarian_dictatorship
+		x = -2
+		y = 1
+		cost = 5
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		ai_will_do = { factor = 55 }
+		completion_reward = {
+			add_political_power = 60
+			add_stability = -0.03
+			add_war_support = 0.06
+			add_popularity = { ideology = communism popularity = 0.03 }
+		}
+	}
+	focus = {
+		id = ITA_commune_centralize_the_revolution
+		relative_position_id = ITA_commune_the_collectivist_party
+		prerequisite = { focus = ITA_commune_the_collectivist_party }
+		icon = GFX_focus_generic_soviet_politics
+		x = 0
+		y = 1
+		cost = 5
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		ai_will_do = { factor = 60 }
+		completion_reward = {
+			add_political_power = 35
+			158 = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = { type = industrial_complex level = 1 instant_build = yes }
+			}
+		}
+	}
+	focus = {
+		id = ITA_commune_one_revolutionary_banner
+		relative_position_id = ITA_commune_the_collectivist_party
+		prerequisite = { focus = ITA_commune_the_collectivist_party }
+		icon = GFX_goal_support_communism
+		x = 2
+		y = 1
+		cost = 4
+		search_filters = { FOCUS_FILTER_MILITARY FOCUS_FILTER_POLITICAL }
+		ai_will_do = { factor = 55 }
+		completion_reward = {
+			add_war_support = 0.05
+			add_stability = 0.02
+			army_experience = 15
+			add_manpower = 15000
+		}
+	}
+	focus = {
+		id = ITA_commune_planned_communal_economy
+		relative_position_id = ITA_commune_the_collectivist_party
+		prerequisite = { focus = ITA_commune_dictatorship_of_the_proletariat }
+		prerequisite = { focus = ITA_commune_centralize_the_revolution }
+		prerequisite = { focus = ITA_commune_one_revolutionary_banner }
+		icon = GFX_focus_generic_communist_industry
+		x = 0
+		y = 2
+		cost = 8
+		search_filters = { FOCUS_FILTER_RESEARCH FOCUS_FILTER_INDUSTRY }
+		ai_will_do = { factor = 70 }
+		completion_reward = {
+			add_tech_bonus = { name = ITA_commune_plan_research_bonus bonus = 0.75 uses = 1 category = industry }
+			add_political_power = 40
+			set_temp_variable = { prestige_to_add = 5 }
+			ITA_add_commune_prestige = yes
+			custom_effect_tooltip = ITA_commune_prestige_gain_tt
+			162 = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = { type = industrial_complex level = 1 instant_build = yes }
+			}
+		}
+	}
+
 }

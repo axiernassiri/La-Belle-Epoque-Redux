@@ -23,7 +23,19 @@ ITA_historical = {
 		}
 	}
 	abort = {
-		has_completed_focus = ITA_a_new_italy
+		OR = {
+			has_completed_focus = ITA_a_new_italy
+			has_completed_focus = ITA_commune_a_new_idea
+			has_country_flag = ITA_chose_commune_path
+			has_game_rule = {
+				rule = ITA_ai_behavior
+				option = COMMUNIST_ANARCHISM
+			}
+			has_game_rule = {
+				rule = ITA_ai_behavior
+				option = COMMUNIST_COLLECTIVISM
+			}
+		}
 	}
 
 	ai_national_focuses = {
@@ -54,6 +66,7 @@ ITA_historical = {
 		ITA_strengthen_prefectures
 		ITA_tassa_sul_macinato
 		ITA_franco_prussian_war_opportunity
+		ITA_breach_of_porta_pia
 		ITA_end_of_french_protection
 		ITA_completion_of_national_unity
 		ITA_rome_capital_of_the_kingdom

@@ -1,5 +1,6 @@
 prussian_surrender_2 = {
 	clr_global_flag = fpw_franco_prussian_war_flag
+	set_global_flag = fpw_france_won
 	# France
 	every_country = {
 		limit = {

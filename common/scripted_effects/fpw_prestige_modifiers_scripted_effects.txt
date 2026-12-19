@@ -563,5 +563,17 @@ apply_prestige_modifier_effetcs = {
 			multiply_temp_variable = { prestige_to_add = 0.25 }
 			add_to_variable = { THIS.country_base_prestige = prestige_to_add }
 		}
+		if = {
+			limit = {
+				THIS = {
+					has_dynamic_modifier = {
+						modifier = fpw_ITA_the_communist_machine
+					}
+				}
+			}
+			set_temp_variable = { prestige_to_remove = 150 }
+			multiply_temp_variable = { prestige_to_remove = 0.1 }
+			subtract_from_variable = { THIS.country_base_prestige = prestige_to_remove }
+		}
 	}
 }

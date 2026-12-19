@@ -1,0 +1,120 @@
+# Porta Pia / Roman Question — focus-driven only (no free event annex)
+
+ITA_start_porta_pia_operation = {
+	if = {
+		limit = {
+			OR = {
+				has_global_flag = fpw_prussia_won
+				has_global_flag = fpw_franco_prussian_war_flag
+				FRA = { has_dynamic_modifier = { modifier = fpw_FRA_loser_of_1871 } }
+				NOT = { country_exists = FRA }
+			}
+		}
+		# France lost, is busy with Prussia, or gone — PAP stands alone
+		if = {
+			limit = { country_exists = FRA }
+			FRA = {
+				diplomatic_relation = {
+					country = PAP
+					relation = guarantee
+					active = no
+				}
+			}
+		}
+		set_country_flag = ITA_porta_pia_free_war
+		clr_country_flag = ITA_porta_pia_limited_war
+		declare_war_on = {
+			target = PAP
+			type = annex_everything
+		}
+		custom_effect_tooltip = ITA_porta_pia_free_tt
+	}
+	else = {
+		# France still protects the Papacy — limited war, Piedmont at stake
+		set_country_flag = ITA_porta_pia_limited_war
+		clr_country_flag = ITA_porta_pia_free_war
+		clr_country_flag = ITA_porta_pia_war_to_the_end
+		clr_country_flag = ITA_porta_pia_peace_offer_pending
+		FRA = { clr_country_flag = FRA_porta_pia_piedmont_pending }
+		declare_war_on = {
+			target = PAP
+			type = annex_everything
+		}
+		if = {
+			limit = {
+				country_exists = FRA
+				FRA = { NOT = { has_war_with = ROOT } }
+			}
+			FRA = {
+				add_to_war = {
+					targeted_alliance = PAP
+					enemy = ROOT
+					hostility_reason = joined_allies
+				}
+			}
+		}
+		custom_effect_tooltip = ITA_porta_pia_contested_tt
+	}
+}
+
+ITA_finish_porta_pia_italian_victory = {
+	if = {
+		limit = { country_exists = PAP }
+		annex_country = {
+			target = PAP
+			transfer_troops = no
+		}
+	}
+	every_owned_state = {
+		limit = { is_core_of = PAP }
+		add_core_of = ROOT
+	}
+	set_country_flag = ITA_rome_secured
+	clr_country_flag = ITA_porta_pia_limited_war
+	clr_country_flag = ITA_porta_pia_free_war
+	clr_country_flag = ITA_porta_pia_peace_offer_pending
+	clr_country_flag = ITA_porta_pia_war_to_the_end
+	FRA = { clr_country_flag = FRA_porta_pia_piedmont_pending }
+	if = {
+		limit = { has_war_with = FRA }
+		white_peace = FRA
+		set_truce = {
+			target = FRA
+			days = 365
+		}
+	}
+	if = {
+		limit = { has_war_with = PAP }
+		white_peace = PAP
+	}
+	add_stability = 0.05
+	add_political_power = 50
+	add_war_support = 0.05
+	country_event = italy_fpw.29
+}
+
+ITA_finish_porta_pia_french_victory = {
+	158 = {
+		transfer_state_to = FRA
+	}
+	clr_country_flag = ITA_porta_pia_limited_war
+	clr_country_flag = ITA_porta_pia_free_war
+	clr_country_flag = ITA_porta_pia_peace_offer_pending
+	clr_country_flag = ITA_porta_pia_war_to_the_end
+	FRA = { clr_country_flag = FRA_porta_pia_piedmont_pending }
+	if = {
+		limit = { has_war_with = FRA }
+		white_peace = FRA
+		set_truce = {
+			target = FRA
+			days = 365
+		}
+	}
+	if = {
+		limit = {
+			country_exists = PAP
+			has_war_with = PAP
+		}
+		white_peace = PAP
+	}
+}

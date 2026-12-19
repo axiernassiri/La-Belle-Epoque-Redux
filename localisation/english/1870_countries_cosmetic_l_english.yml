@@ -128,6 +128,12 @@
  
  ITA_monarchy:0 "Kingdom of Italy"
  ITA_monarchy_DEF:0 "the Kingdom of Italy"
+ ITA_socialist_republic:0 "Italian Socialist Republic"
+ ITA_socialist_republic_DEF:0 "the Italian Socialist Republic"
+ ITA_socialist_republic_ADJ:0 "Italian"
+ ITA_communism:0 "Italian Socialist Republic"
+ ITA_communism_DEF:0 "the Italian Socialist Republic"
+ ITA_communism_ADJ:0 "Italian"
  ITA_prov_gov:0 "Italian Provisional Government"
  ITA_prov_gov_DEF:0 "the Italian Provisional Government"
  ITA_republic:0 "Italian Republic"

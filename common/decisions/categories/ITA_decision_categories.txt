@@ -64,3 +64,39 @@ ITA_absolute_monarchy = {
 
 	visible_when_empty = yes
 }
+
+ITA_italian_commune = {
+	icon = GFX_decision_category_generic_communism
+	priority = 160
+
+	allowed = {
+		original_tag = ITA
+	}
+
+	visible = {
+		has_country_flag = ITA_chose_italian_commune
+		NOT = { has_country_flag = ITA_commune_transition_done }
+	}
+
+	visible_when_empty = yes
+}
+
+ITA_red_internationale = {
+	icon = GFX_decision_category_generic_communism
+	priority = 155
+
+	allowed = {
+		original_tag = ITA
+	}
+
+	visible = {
+		OR = {
+			has_completed_focus = ITA_commune_invite_sister_communes
+			has_completed_focus = ITA_commune_support_foreign_revolts
+			has_completed_focus = ITA_commune_the_red_internationale
+			has_completed_focus = ITA_commune_echoes_of_the_paris_commune
+		}
+	}
+
+	visible_when_empty = yes
+}

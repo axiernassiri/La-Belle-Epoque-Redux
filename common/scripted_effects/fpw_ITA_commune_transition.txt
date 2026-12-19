@@ -1,0 +1,251 @@
+ITA_ensure_communist_machine = {
+	if = {
+		limit = {
+			NOT = { has_dynamic_modifier = { modifier = fpw_ITA_the_communist_machine } }
+		}
+		add_dynamic_modifier = { modifier = fpw_ITA_the_communist_machine }
+	}
+}
+
+ITA_ban_non_communist_parties = {
+	set_party_name = {
+		ideology = democratic
+		long_name = banned_party_party_loc
+		name = banned_party_party_loc
+	}
+	set_party_name = {
+		ideology = fascism
+		long_name = banned_party_party_loc
+		name = banned_party_party_loc
+	}
+	set_party_name = {
+		ideology = neutrality
+		long_name = banned_party_party_loc
+		name = banned_party_party_loc
+	}
+}
+
+ITA_add_commune_prestige = {
+	add_to_variable = { country_base_prestige = prestige_to_add }
+}
+
+ITA_strip_commune_only_spirits = {
+	if = {
+		limit = { has_idea = fpw_ITA_commune_ferment }
+		remove_ideas = fpw_ITA_commune_ferment
+	}
+	if = {
+		limit = { has_idea = fpw_ITA_italian_commune }
+		remove_ideas = fpw_ITA_italian_commune
+	}
+	if = {
+		limit = { has_idea = fpw_ITA_secular_commune }
+		remove_ideas = fpw_ITA_secular_commune
+	}
+	if = {
+		limit = { has_idea = fpw_ITA_communal_economy }
+		remove_ideas = fpw_ITA_communal_economy
+	}
+	if = {
+		limit = { has_idea = fpw_ITA_red_army }
+		remove_ideas = fpw_ITA_red_army
+	}
+	if = {
+		limit = { has_idea = fpw_ITA_anarchist_federation_idea }
+		remove_ideas = fpw_ITA_anarchist_federation_idea
+	}
+	if = {
+		limit = { has_idea = fpw_ITA_collectivist_party_idea }
+		remove_ideas = fpw_ITA_collectivist_party_idea
+	}
+	if = {
+		limit = { has_idea = fpw_ITA_red_internationale }
+		remove_ideas = fpw_ITA_red_internationale
+	}
+	if = {
+		limit = { has_idea = fpw_ITA_legions_for_the_commune }
+		remove_ideas = fpw_ITA_legions_for_the_commune
+	}
+	if = {
+		limit = { has_dynamic_modifier = { modifier = fpw_ITA_the_communist_machine } }
+		remove_dynamic_modifier = { modifier = fpw_ITA_the_communist_machine }
+	}
+}
+
+ITA_dump_loyalist_disorganised_army = {
+	# Strip any inherited Army for All Italy — reform stays with the Commune
+	if = {
+		limit = { has_dynamic_modifier = { modifier = fpw_ITA_army_for_italy_dyn } }
+		remove_dynamic_modifier = { modifier = fpw_ITA_army_for_italy_dyn }
+	}
+	if = {
+		limit = { has_idea = fpw_ITA_army_for_italy }
+		remove_ideas = fpw_ITA_army_for_italy
+	}
+	clr_country_flag = ITA_has_army_for_italy
+	# Full start-game disorganisation
+	set_variable = { ITA_army_conscription_factor = -0.28 }
+	set_variable = { ITA_dig_in_speed_factor = -0.1 }
+	set_variable = { ITA_army_attack_factor = -0.3 }
+	set_variable = { ITA_army_defence_factor = -0.3 }
+	set_variable = { ITA_army_org_factor = -0.2 }
+	set_variable = { ITA_army_speed_factor = -0.05 }
+	set_variable = { ITA_cavalry_attack_factor = -0.2 }
+	set_variable = { ITA_cavalry_defence_factor = -0.2 }
+	set_variable = { ITA_max_planning_factor = -0.1 }
+	set_variable = { ITA_army_morale_factor = -0.15 }
+	set_variable = { ITA_army_attrition = 0.25 }
+	set_variable = { ITA_army_supply_factor = -0.15 }
+	set_variable = { ITA_army_experience_gain_army_factor = -0.4 }
+	set_variable = { ITA_army_experience_loss_factor = 0.15 }
+	set_variable = { ITA_breakthrough_factor = -0.15 }
+	if = {
+		limit = { NOT = { has_dynamic_modifier = { modifier = fpw_ITA_disorganised_army } } }
+		add_dynamic_modifier = { modifier = fpw_ITA_disorganised_army }
+	}
+}
+
+ITA_sync_commune_civil_war_rebels = {
+	every_other_country = {
+		limit = {
+			original_tag = ITA
+			has_war_with = ROOT
+		}
+		# Shared national burdens (fiscal, naval, etc.) — not the Commune's army reform
+		ITA_sync_shared_national_spirits_from_root = yes
+		ITA_dump_loyalist_disorganised_army = yes
+		# Commune-only spirits must not sit on the Savoyard / liberal side
+		ITA_strip_commune_only_spirits = yes
+		# Loyalist side starts in disarray — easier for the Commune
+		if = {
+			limit = { NOT = { has_idea = fpw_ITA_loyalist_disarray } }
+			add_ideas = fpw_ITA_loyalist_disarray
+		}
+		add_stability = -0.15
+		add_war_support = -0.15
+		# Restore monarchy cosmetic if they somehow inherited the socialist tag
+		if = {
+			limit = {
+				OR = {
+					has_cosmetic_tag = ITA_socialist_republic
+					has_cosmetic_tag = ITA_communism
+				}
+			}
+			set_cosmetic_tag = ITA_monarchy
+		}
+		# Garibaldi stays with the Commune even if the split sent him the other way
+		if = {
+			limit = {
+				any_character = { is_character = ITA_Giuseppe_Garibaldi }
+			}
+			ITA_Giuseppe_Garibaldi = {
+				set_nationality = ROOT
+			}
+		}
+	}
+	if = {
+		limit = {
+			NOT = { any_character = { is_character = ITA_Giuseppe_Garibaldi } }
+		}
+		recruit_character = ITA_Giuseppe_Garibaldi
+	}
+	# Make sure the Commune still holds Army for All Italy after the split
+	if = {
+		limit = { has_country_flag = ITA_has_army_for_italy }
+		if = {
+			limit = { has_dynamic_modifier = { modifier = fpw_ITA_disorganised_army } }
+			remove_dynamic_modifier = { modifier = fpw_ITA_disorganised_army }
+		}
+		if = {
+			limit = {
+				NOT = { has_dynamic_modifier = { modifier = fpw_ITA_army_for_italy_dyn } }
+			}
+			add_dynamic_modifier = { modifier = fpw_ITA_army_for_italy_dyn }
+		}
+	}
+}
+
+ITA_install_central_committee_rule = {
+	retire_country_leader = yes
+	promote_character = {
+		character = ITA_central_committee_of_the_communes
+		ideology = communism_subideology
+	}
+	set_politics = { ruling_party = communism elections_allowed = no }
+	set_cosmetic_tag = ITA_communism
+	ITA_ban_non_communist_parties = yes
+	# Collective rule debuffs
+	set_variable = { ITA_tcm_political_power_factor = -0.2 }
+	set_variable = { ITA_tcm_stability_factor = -0.15 }
+	set_variable = { ITA_tcm_war_support_factor = -0.1 }
+	set_variable = { ITA_tcm_communism_drift = 0.02 }
+	ITA_ensure_communist_machine = yes
+	set_temp_variable = { prestige_to_add = -20 }
+	ITA_add_commune_prestige = yes
+	custom_effect_tooltip = ITA_committee_prestige_loss_tt
+}
+
+ITA_peaceful_commune_transition = {
+	set_country_flag = ITA_commune_transition_done
+	if = {
+		limit = { has_idea = fpw_ITA_commune_ferment }
+		remove_ideas = fpw_ITA_commune_ferment
+	}
+	if = {
+		limit = { NOT = { has_idea = fpw_ITA_italian_commune } }
+		add_ideas = fpw_ITA_italian_commune
+	}
+	if = {
+		limit = { has_idea = fpw_ITA_incomplete_unification }
+		remove_ideas = fpw_ITA_incomplete_unification
+	}
+	ITA_install_central_committee_rule = yes
+	add_stability = 0.02
+	add_political_power = 25
+	country_event = italy_fpw.69
+}
+
+ITA_commune_civil_war_transition = {
+	set_country_flag = ITA_commune_transition_done
+	if = {
+		limit = { has_idea = fpw_ITA_commune_ferment }
+		remove_ideas = fpw_ITA_commune_ferment
+	}
+	if = {
+		limit = { NOT = { has_idea = fpw_ITA_italian_commune } }
+		add_ideas = fpw_ITA_italian_commune
+	}
+	ITA_install_central_committee_rule = yes
+	add_stability = -0.1
+	add_war_support = 0.05
+	if = {
+		limit = {
+			OR = {
+				democratic > neutrality
+				democratic > 0.2
+			}
+		}
+		start_civil_war = {
+			ideology = democratic
+			size = 0.38
+			keep_unit_leaders_trigger = {
+				is_character = ITA_Giuseppe_Garibaldi
+			}
+		}
+	}
+	else = {
+		start_civil_war = {
+			ideology = neutrality
+			size = 0.38
+			keep_unit_leaders_trigger = {
+				is_character = ITA_Giuseppe_Garibaldi
+			}
+		}
+	}
+	if = {
+		limit = { NOT = { has_country_flag = ITA_has_army_for_italy } }
+		ITA_ensure_disorganised_army = yes
+	}
+	ITA_sync_commune_civil_war_rebels = yes
+	country_event = italy_fpw.70
+}

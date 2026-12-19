@@ -97,6 +97,68 @@ characters = {
 			id = -1
 		}
 	}
+	ITA_central_committee_of_the_communes = {
+		name = "Central Committee of the Communes"
+		portraits = {
+			civilian = {
+				large = GFX_portrait_SWI_federal_council
+			}
+		}
+		country_leader = {
+			desc = "ITA_central_committee_of_the_communes_leader_desc"
+			ideology = communism_subideology
+			expire = "1965.1.1.1"
+			id = -1
+		}
+	}
+	ITA_andrea_costa = {
+		name = "Andrea Costa"
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/ITA/Portrait_ITA_andrea_costa.png"
+			}
+		}
+		country_leader = {
+			desc = "ITA_andrea_costa_leader_desc"
+			ideology = communism_subideology
+			expire = "1965.1.1.1"
+			id = -1
+			traits = { }
+		}
+	}
+	ITA_giuseppe_fanelli = {
+		name = "Giuseppe Fanelli"
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/ITA/Portrait_ITA_giuseppe_fanelli.png"
+			}
+		}
+		advisor = {
+			cost = 100
+			slot = political_advisor
+			idea_token = ITA_giuseppe_fanelli_advisor
+			allowed = {
+				original_tag = ITA
+			}
+			available = {
+				has_completed_focus = ITA_commune_a_new_idea
+				NOT = {
+					has_country_leader = {
+						character = ITA_giuseppe_fanelli
+						ruling_only = yes
+					}
+				}
+			}
+			traits = { ITA_fanelli_agitator }
+		}
+		country_leader = {
+			desc = "ITA_giuseppe_fanelli_leader_desc"
+			ideology = social_anarchism
+			expire = "1965.1.1.1"
+			id = -1
+			traits = { ITA_fanelli_commune_leader }
+		}
+	}
 #   :##:    ######:   ###  ### ###    ###
 #    ##     #######   ###  ### .##:  :##.
 #   ####    ##   :##  ###::###  ###  ### 
@@ -112,8 +174,11 @@ characters = {
 	ITA_Giuseppe_Garibaldi = {
 		name = "Giuseppe Garibaldi"
 		portraits = {
+			civilian = {
+				large = "gfx/leaders/ITA/Portrait_ITA_giuseppe_garibaldi.dds"
+			}
 			army = {
-				large = GFX_portrait_ITA_giuseppe_garibaldi
+				large = "gfx/leaders/ITA/Portrait_ITA_giuseppe_garibaldi.dds"
 				small = GFX_idea_ITA_giuseppe_garibaldi
 			}
 		}
@@ -136,6 +201,13 @@ characters = {
 
 			}
 			traits = { army_chief_morale_2 }
+		}
+		country_leader = {
+			desc = "ITA_giuseppe_garibaldi_commune_leader_desc"
+			ideology = communism_subideology
+			expire = "1965.1.1.1"
+			id = -1
+			traits = { ITA_garibaldi_commune_leader }
 		}
 	}
 	ITA_Enrico_Cialdini = {

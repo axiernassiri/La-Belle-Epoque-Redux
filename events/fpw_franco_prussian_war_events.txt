@@ -420,6 +420,10 @@ country_event = { # Battle of Sedan - Capture of Napoleon III
 
 	is_triggered_only = yes
 
+	trigger = {
+		original_tag = FRA
+	}
+
 	option = { # 
 		name = franco_prussian_fpw.16.a
 		complete_national_focus = FRA_disaster_of_sedan
@@ -436,6 +440,10 @@ country_event = { # Capture of Napoleon, News reach paris and the provisional go
 
 	is_triggered_only = yes
 
+	trigger = {
+		original_tag = FRA
+	}
+
 	option = { # National Defense Forms, France still doesnt surrender
 		name = franco_prussian_fpw.17.a
 		complete_national_focus = FRA_government_of_national_defence
@@ -451,6 +459,10 @@ country_event = { # Popular uprising after metz fall, Uprising of October 31, 18
 	fire_only_once = yes
 
 	is_triggered_only = yes
+
+	trigger = {
+		original_tag = FRA
+	}
 
 	option = { # National Defense Forms, France still doesnt surrender
 		name = franco_prussian_fpw.18.a
@@ -511,6 +523,10 @@ country_event = { # moves capital to bordeaux
 
 	is_triggered_only = yes
 
+	trigger = {
+		original_tag = FRA
+	}
+
 	option = { # 
 		name = franco_prussian_fpw.21.a
 		set_capital = {
@@ -535,6 +551,10 @@ country_event = { # surrender?
 	fire_only_once = yes
 
 	is_triggered_only = yes
+
+	trigger = {
+		original_tag = FRA
+	}
 
 	option = { # yes
 		ai_chance = {

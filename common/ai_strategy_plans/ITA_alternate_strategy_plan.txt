@@ -24,6 +24,7 @@ ITA_diplomatic_venetia = {
 		ITA_negotiate_the_roman_question
 		ITA_roman_diplomatic_patience
 		ITA_franco_prussian_war_opportunity
+		ITA_breach_of_porta_pia
 		ITA_end_of_french_protection
 		ITA_completion_of_national_unity
 	}
@@ -214,7 +215,19 @@ ITA_constitutional_monarchy = {
 		}
 	}
 	abort = {
-		has_completed_focus = ITA_assert_royal_prerogative
+		OR = {
+			has_completed_focus = ITA_assert_royal_prerogative
+			has_completed_focus = ITA_commune_a_new_idea
+			has_country_flag = ITA_chose_commune_path
+			has_game_rule = {
+				rule = ITA_ai_behavior
+				option = COMMUNIST_ANARCHISM
+			}
+			has_game_rule = {
+				rule = ITA_ai_behavior
+				option = COMMUNIST_COLLECTIVISM
+			}
+		}
 	}
 
 	ai_national_focuses = {
@@ -233,6 +246,7 @@ ITA_constitutional_monarchy = {
 		ITA_crisis_of_mentana
 		ITA_await_diplomatic_opportunity
 		ITA_franco_prussian_war_opportunity
+		ITA_breach_of_porta_pia
 		ITA_end_of_french_protection
 		ITA_completion_of_national_unity
 		ITA_rome_capital_of_the_kingdom
@@ -260,6 +274,184 @@ ITA_constitutional_monarchy = {
 	}
 }
 
+ITA_communist_anarchism = {
+	name = "Italian Commune - Anarchism plan"
+	desc = ""
+
+	allowed = {
+		original_tag = ITA
+	}
+	enable = {
+		OR = {
+			has_game_rule = {
+				rule = ITA_ai_behavior
+				option = COMMUNIST_ANARCHISM
+			}
+			has_country_flag = ITA_chose_fanelli_for_commune
+		}
+	}
+	abort = {
+		OR = {
+			has_completed_focus = ITA_a_kingdom_to_consolidate
+			has_completed_focus = ITA_a_new_italy
+			has_country_flag = ITA_chose_kingdom_path
+			has_country_flag = ITA_chose_garibaldi_for_commune
+			has_game_rule = {
+				rule = ITA_ai_behavior
+				option = COMMUNIST_COLLECTIVISM
+			}
+		}
+	}
+
+	ai_national_focuses = {
+		ITA_commune_a_new_idea
+		ITA_commune_workers_movement
+		ITA_commune_arm_the_revolutionary_sections
+		ITA_commune_the_first_workers_committees
+		ITA_commune_revolutionary_general_staff
+		ITA_commune_unify_the_militias
+		ITA_commune_section_logistics
+		ITA_commune_an_army_for_all_italy
+		ITA_commune_the_first_internationalists
+		ITA_commune_the_influence_of_bakunin
+		ITA_commune_the_italian_revolutionary_union
+		ITA_commune_the_national_revolutionary_network
+		ITA_commune_seize_the_arsenals
+		ITA_commune_the_league_of_italian_communes
+		ITA_commune_the_industrial_strikes
+		ITA_commune_proclaim_the_italian_commune
+		ITA_commune_the_red_internationale
+		ITA_commune_smash_the_savoyard_state
+		ITA_commune_rebuild_as_communes
+		ITA_commune_forge_the_red_army
+		ITA_commune_expropriate_the_factories
+		ITA_commune_land_to_the_peasants
+		ITA_commune_workers_control_of_production
+		ITA_commune_communal_credit_system
+		ITA_commune_form_the_red_guard
+		ITA_commune_elect_the_officers
+		ITA_commune_peoples_war_doctrine
+		ITA_commune_fortify_the_communes
+		ITA_commune_the_question_of_authority
+		ITA_commune_the_anarchist_federation
+		ITA_commune_federate_the_communes
+		ITA_commune_abolish_the_central_state
+		ITA_commune_free_association_of_producers
+		ITA_commune_propaganda_of_the_deed
+	}
+
+	research = {
+		infantry_weapons = 50.0
+		infantry_tech = 15.0
+		artillery = 25.0
+		support_tech = 6.5
+	}
+
+	ideas = {
+	}
+
+	weight = {
+		factor = 1.0
+	}
+
+	focus_factors = {
+		ITA_a_kingdom_to_consolidate = 0
+		ITA_a_new_italy = 0
+		ITA_assert_royal_prerogative = 0
+		ITA_consolidate_constitutional_monarchy = 0
+		ITA_commune_the_collectivist_party = 0
+	}
+}
+
+ITA_communist_collectivism = {
+	name = "Italian Commune - Collectivism plan"
+	desc = ""
+
+	allowed = {
+		original_tag = ITA
+	}
+	enable = {
+		OR = {
+			has_game_rule = {
+				rule = ITA_ai_behavior
+				option = COMMUNIST_COLLECTIVISM
+			}
+			has_country_flag = ITA_chose_garibaldi_for_commune
+		}
+	}
+	abort = {
+		OR = {
+			has_completed_focus = ITA_a_kingdom_to_consolidate
+			has_completed_focus = ITA_a_new_italy
+			has_country_flag = ITA_chose_kingdom_path
+			has_country_flag = ITA_chose_fanelli_for_commune
+			has_game_rule = {
+				rule = ITA_ai_behavior
+				option = COMMUNIST_ANARCHISM
+			}
+		}
+	}
+
+	ai_national_focuses = {
+		ITA_commune_a_new_idea
+		ITA_commune_workers_movement
+		ITA_commune_arm_the_revolutionary_sections
+		ITA_commune_the_first_workers_committees
+		ITA_commune_revolutionary_general_staff
+		ITA_commune_unify_the_militias
+		ITA_commune_section_logistics
+		ITA_commune_an_army_for_all_italy
+		ITA_commune_the_first_internationalists
+		ITA_commune_the_influence_of_bakunin
+		ITA_commune_the_italian_revolutionary_union
+		ITA_commune_the_national_revolutionary_network
+		ITA_commune_seize_the_arsenals
+		ITA_commune_the_league_of_italian_communes
+		ITA_commune_the_industrial_strikes
+		ITA_commune_proclaim_the_italian_commune
+		ITA_commune_the_red_internationale
+		ITA_commune_smash_the_savoyard_state
+		ITA_commune_rebuild_as_communes
+		ITA_commune_forge_the_red_army
+		ITA_commune_expropriate_the_factories
+		ITA_commune_land_to_the_peasants
+		ITA_commune_workers_control_of_production
+		ITA_commune_communal_credit_system
+		ITA_commune_form_the_red_guard
+		ITA_commune_elect_the_officers
+		ITA_commune_peoples_war_doctrine
+		ITA_commune_fortify_the_communes
+		ITA_commune_the_question_of_authority
+		ITA_commune_the_collectivist_party
+		ITA_commune_dictatorship_of_the_proletariat
+		ITA_commune_centralize_the_revolution
+		ITA_commune_one_revolutionary_banner
+		ITA_commune_planned_communal_economy
+	}
+
+	research = {
+		infantry_weapons = 50.0
+		infantry_tech = 15.0
+		artillery = 25.0
+		support_tech = 6.5
+	}
+
+	ideas = {
+	}
+
+	weight = {
+		factor = 1.0
+	}
+
+	focus_factors = {
+		ITA_a_kingdom_to_consolidate = 0
+		ITA_a_new_italy = 0
+		ITA_assert_royal_prerogative = 0
+		ITA_consolidate_constitutional_monarchy = 0
+		ITA_commune_the_anarchist_federation = 0
+	}
+}
+
 ITA_absolute_savoy = {
 	name = "Italian absolute Savoy plan"
 	desc = ""
@@ -277,7 +469,19 @@ ITA_absolute_savoy = {
 		}
 	}
 	abort = {
-		has_completed_focus = ITA_consolidate_constitutional_monarchy
+		OR = {
+			has_completed_focus = ITA_consolidate_constitutional_monarchy
+			has_completed_focus = ITA_commune_a_new_idea
+			has_country_flag = ITA_chose_commune_path
+			has_game_rule = {
+				rule = ITA_ai_behavior
+				option = COMMUNIST_ANARCHISM
+			}
+			has_game_rule = {
+				rule = ITA_ai_behavior
+				option = COMMUNIST_COLLECTIVISM
+			}
+		}
 	}
 
 	ai_national_focuses = {

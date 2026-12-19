@@ -68,6 +68,45 @@ on_actions = {
 					country_event = italy_fpw.56
 				}
 			}
+			# Porta Pia — Italy holds Rome / PAP collapsed (free or contested)
+			if = {
+				limit = {
+					OR = {
+						has_country_flag = ITA_porta_pia_free_war
+						AND = {
+							has_country_flag = ITA_porta_pia_limited_war
+							NOT = { has_country_flag = ITA_porta_pia_war_to_the_end }
+						}
+					}
+					NOT = { has_country_flag = ITA_porta_pia_peace_offer_pending }
+					OR = {
+						controls_state = 2
+						AND = {
+							country_exists = PAP
+							PAP = { has_capitulated = yes }
+						}
+						NOT = { country_exists = PAP }
+					}
+				}
+				set_country_flag = ITA_porta_pia_peace_offer_pending
+				country_event = italy_fpw.73
+			}
+			# Porta Pia limited war — France holds Piedmont
+			if = {
+				limit = {
+					has_country_flag = ITA_porta_pia_limited_war
+					NOT = { has_country_flag = ITA_porta_pia_war_to_the_end }
+					has_war_with = FRA
+					FRA = {
+						controls_state = 158
+						NOT = { has_country_flag = FRA_porta_pia_piedmont_pending }
+					}
+				}
+				FRA = {
+					set_country_flag = FRA_porta_pia_piedmont_pending
+					country_event = italy_fpw.74
+				}
+			}
 		}
 	}
 }

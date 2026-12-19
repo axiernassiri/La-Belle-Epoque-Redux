@@ -12,6 +12,40 @@
 
 leader_traits = {
 
+	ITA_fanelli_agitator = {
+		random = no
+		sprite = 13
+		communism_drift = 0.05
+		political_power_factor = -0.05
+		ai_will_do = {
+			factor = 50
+		}
+	}
+
+	ITA_fanelli_commune_leader = {
+		random = no
+		stability_factor = 0.05
+		political_power_factor = 0.1
+		communism_drift = 0.03
+		drift_defence_factor = 0.1
+		war_support_factor = 0.03
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	ITA_garibaldi_commune_leader = {
+		random = no
+		war_support_factor = 0.1
+		army_morale_factor = 0.08
+		conscription_factor = 0.05
+		stability_factor = 0.03
+		political_power_factor = 0.05
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
 	fpw_tsar_of_russia = {
 		random = no
 		#political_power_factor = 0.05

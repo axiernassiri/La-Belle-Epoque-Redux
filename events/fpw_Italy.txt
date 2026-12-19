@@ -1197,45 +1197,48 @@ country_event = {
 	}
 }
 
-# Historical annexation of Rome / Papal States (1870)
-# Independent of the focus tree; focuses only recognise the outcome.
+# Breach of Porta Pia — flavour after focus-driven annexation (see ITA_finish_porta_pia_italian_victory)
 country_event = {
 	id = italy_fpw.29
 	title = italy_fpw.29.t
 	desc = italy_fpw.29.d
 	picture = GFX_report_event_generic_city
 
+	is_triggered_only = yes
 	fire_only_once = yes
-
-	trigger = {
-		tag = ITA
-		date > 1870.9.20
-		country_exists = PAP
-		NOT = { owns_state = 2 }
-		OR = {
-			has_global_flag = fpw_franco_prussian_war_flag
-			date > 1870.10.1
-		}
-	}
-
-	mean_time_to_happen = {
-		days = 3
-	}
 
 	option = {
 		name = italy_fpw.29.a
-		annex_country = {
-			target = PAP
-			transfer_troops = no
-		}
-		every_owned_state = {
-			limit = { is_core_of = PAP }
-			add_core_of = ITA
-		}
-		set_country_flag = ITA_rome_secured
-		add_stability = 0.05
-		add_political_power = 50
-		add_war_support = 0.05
+		# Annexation and cores already applied by scripted effect
+	}
+}
+
+# Porta Pia limited war — Italy holds Rome / PAP collapsed
+country_event = {
+	id = italy_fpw.73
+	title = italy_fpw.73.t
+	desc = italy_fpw.73.d
+	picture = GFX_report_event_generic_sign_treaty1
+	is_triggered_only = yes
+	option = {
+		name = italy_fpw.73.a
+		ai_chance = { factor = 100 }
+		ITA_finish_porta_pia_italian_victory = yes
+	}
+}
+
+# Porta Pia limited war — France holds Piedmont
+country_event = {
+	id = italy_fpw.74
+	title = italy_fpw.74.t
+	desc = italy_fpw.74.d
+	picture = GFX_report_event_generic_sign_treaty1
+	is_triggered_only = yes
+	option = {
+		name = italy_fpw.74.a
+		ai_chance = { factor = 100 }
+		ITA = { ITA_finish_porta_pia_french_victory = yes }
+		custom_effect_tooltip = ITA_porta_pia_french_victory_tt
 	}
 }
 
@@ -1850,5 +1853,171 @@ country_event = {
 	option = {
 		name = italy_fpw.67.a
 		custom_effect_tooltip = ITA_monarchist_consolidation_tt
+	}
+}
+
+# Italian Commune proclaimed — consolidation mission begins
+country_event = {
+	id = italy_fpw.68
+	title = italy_fpw.68.t
+	desc = italy_fpw.68.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = {
+		name = italy_fpw.68.a
+		custom_effect_tooltip = ITA_communist_consolidation_tt
+	}
+}
+
+# Peaceful communist consolidation
+country_event = {
+	id = italy_fpw.69
+	title = italy_fpw.69.t
+	desc = italy_fpw.69.d
+	picture = GFX_report_event_generic_military_parade
+	is_triggered_only = yes
+	option = {
+		name = italy_fpw.69.a
+		add_war_support = 0.05
+	}
+}
+
+# Communist civil war
+country_event = {
+	id = italy_fpw.70
+	title = italy_fpw.70.t
+	desc = italy_fpw.70.d
+	picture = GFX_report_event_generic_rally
+	is_triggered_only = yes
+	option = {
+		name = italy_fpw.70.a
+		add_war_support = 0.1
+	}
+}
+
+# Question of Authority — choose Fanelli or Garibaldi
+country_event = {
+	id = italy_fpw.72
+	title = italy_fpw.72.t
+	desc = italy_fpw.72.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+
+	trigger = {
+		original_tag = ITA
+		has_government = communism
+		NOT = { has_country_flag = ITA_chose_fanelli_for_commune }
+		NOT = { has_country_flag = ITA_chose_garibaldi_for_commune }
+	}
+
+	option = {
+		name = italy_fpw.72.a
+		ai_chance = {
+			factor = 50
+			modifier = {
+				factor = 100
+				has_game_rule = {
+					rule = ITA_ai_behavior
+					option = COMMUNIST_ANARCHISM
+				}
+			}
+			modifier = {
+				factor = 0
+				has_game_rule = {
+					rule = ITA_ai_behavior
+					option = COMMUNIST_COLLECTIVISM
+				}
+			}
+		}
+		set_country_flag = ITA_chose_fanelli_for_commune
+		retire_country_leader = yes
+		promote_character = {
+			character = ITA_giuseppe_fanelli
+			ideology = social_anarchism
+		}
+		if = {
+			limit = { NOT = { has_idea = fpw_ITA_anarchist_federation_idea } }
+			add_ideas = fpw_ITA_anarchist_federation_idea
+		}
+		# Committee collective debuffs ease under a named leader
+		set_variable = { ITA_tcm_political_power_factor = -0.05 }
+		set_variable = { ITA_tcm_stability_factor = -0.05 }
+		set_variable = { ITA_tcm_war_support_factor = 0 }
+		add_political_power = 25
+		add_stability = 0.03
+		custom_effect_tooltip = ITA_fanelli_path_tt
+		hidden_effect = {
+			complete_national_focus = ITA_commune_the_anarchist_federation
+		}
+	}
+	option = {
+		name = italy_fpw.72.b
+		ai_chance = {
+			factor = 50
+			modifier = {
+				factor = 100
+				has_game_rule = {
+					rule = ITA_ai_behavior
+					option = COMMUNIST_COLLECTIVISM
+				}
+			}
+			modifier = {
+				factor = 0
+				has_game_rule = {
+					rule = ITA_ai_behavior
+					option = COMMUNIST_ANARCHISM
+				}
+			}
+		}
+		set_country_flag = ITA_chose_garibaldi_for_commune
+		if = {
+			limit = {
+				NOT = { any_character = { is_character = ITA_Giuseppe_Garibaldi } }
+			}
+			every_other_country = {
+				limit = {
+					original_tag = ITA
+					any_character = { is_character = ITA_Giuseppe_Garibaldi }
+				}
+				ITA_Giuseppe_Garibaldi = {
+					set_nationality = ROOT
+				}
+			}
+		}
+		if = {
+			limit = {
+				NOT = { any_character = { is_character = ITA_Giuseppe_Garibaldi } }
+			}
+			recruit_character = ITA_Giuseppe_Garibaldi
+		}
+		retire_country_leader = yes
+		promote_character = {
+			character = ITA_Giuseppe_Garibaldi
+			ideology = communism_subideology
+		}
+		ITA_Giuseppe_Garibaldi = {
+			set_portraits = {
+				civilian = {
+					large = "gfx/leaders/ITA/Portrait_ITA_giuseppe_garibaldi.dds"
+				}
+				army = {
+					large = "gfx/leaders/ITA/Portrait_ITA_giuseppe_garibaldi.dds"
+					small = GFX_idea_ITA_giuseppe_garibaldi
+				}
+			}
+		}
+		if = {
+			limit = { NOT = { has_idea = fpw_ITA_collectivist_party_idea } }
+			add_ideas = fpw_ITA_collectivist_party_idea
+		}
+		set_variable = { ITA_tcm_political_power_factor = -0.05 }
+		set_variable = { ITA_tcm_stability_factor = -0.05 }
+		set_variable = { ITA_tcm_war_support_factor = 0.05 }
+		add_war_support = 0.05
+		add_stability = 0.02
+		custom_effect_tooltip = ITA_garibaldi_path_tt
+		hidden_effect = {
+			complete_national_focus = ITA_commune_the_collectivist_party
+		}
 	}
 }

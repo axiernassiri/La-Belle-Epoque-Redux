@@ -1,0 +1,10 @@
+# Paris / French Commune present (Condor-style branch gate)
+ITA_french_commune_exists = {
+	OR = {
+		country_exists = FPC
+		AND = {
+			country_exists = FRA
+			FRA = { has_government = communism }
+		}
+	}
+}
