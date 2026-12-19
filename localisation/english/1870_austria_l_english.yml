@@ -217,7 +217,7 @@
  AUS_promise_holstein_for_membership: "Promise Holstein for Membership"
  AUS_invite_swisterland: "Invite Switzerland"
  AUS_strong_arm_prussia: "Strong-Arm Prussia"
- AUS_provoke_thurgianian_revolt: "Provoke the Thuringian Revolt"
+ AUS_provoke_thurgianian_revolt: "Provoke the Thüringen Revolt"
  AUS_provoke_rhineland_revolt: "Provoke the Rhenish Revolt"
  AUS_to_unite_germany: "Unite Germany"
  AUS_to_adminster_the_fatherland: "Administer the Fatherland"
@@ -442,7 +442,20 @@
  AUS_landwehr_cavalry_squadrons_idea_desc: "The Landwehr Law gave the reserve its own mounted squadrons: dragoons and mounted rifles raised in every crown land, able to screen our borders and scout ahead of the line while the regular cavalry concentrates for the decisive blow."
  AUS_austrian_trade_union: "Austrian Trade Union"
  AUS_austrian_trade_union_desc: ""
+ AUS_austrian_culture_triumphant: "Austrian Culture Triumphant"
+ AUS_austrian_culture_triumphant_desc: ""
+ AUS_culture_crackdown: "Culture Crackdown"
+ AUS_culture_crackdown_desc: ""
+ AUS_liberalization_of_companies_law_idea: "Liberalization of Companies Law"
+ AUS_liberalization_of_companies_law_idea_desc: ""
+ AUS_landwehr_unpopular: "Landwehr Unpopular"
+ AUS_landwehr_unpopular_desc: ""
 
+
+
+
+
+ 
 #Dynamic state modifiers?
  AUS_anti_ottoman_protests: "Austrian-Backed Agitation"
  AUS_anti_ottoman_protests_desc: "Austrian agents are stirring anti-Ottoman protests in this region."
@@ -847,6 +860,11 @@
  AUS_rebellous_people_of_the_caucasus_summary_tt: "§YWe arm the peoples of the Caucasus.§!\nThey will rise up against Russia as soon as our war starts."
  AUS_slay_the_orthodox_giant_summary_tt: "§RWe go to war with Russia.§!\nOur allies join us, and when we take Moscow, a scripted peace frees Ukraine and the Caucasus."
  AUS_victory_over_russia_summary_tt: "§YRussia has been defeated.§!\nWe gain the §YThe Giant Slain§! national spirit, political power and army experience."
+ AUS_french_neutrality_tt: "§YFrance§! will join the §Rwar§! againt §YItaly§! if we do not complete this focus"
+ AUS_thurgianian_revolt_tt: "This §YFocus§! will cause §YThüringen§! to revolt againt §YPrussia§! when we declare war"  
+ AUS_rhineland_revolt_tt: "This §YFocus§! will cause The §YRhineland§! to revolt againt §YPrussia§! when we declare war"
+   
+   
    
    #Custom effect tt
  hungarian_protests_effect: "Set the §YHungarian§! attitude to §RHostile§! \nEvery §YHungarian§! state stops being a core of §YAustria§! \n Start §RResistance§!: 60.% \n Start §CCompliance§!: 20.% \n"

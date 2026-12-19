@@ -109,11 +109,9 @@ ideas = {
 		AUS_imperial_restoration = {
 			picture = AUS_empire_restored
 			modifier = {
-				resistance_target = -0.15
-				compliance_growth = 0.15
+				resistance_target = -0.10
 				army_core_attack_factor = 0.10
 				army_core_defence_factor = 0.10
-				
             }
 		}
 
@@ -317,6 +315,12 @@ ideas = {
 			modifier = {
 				stability_factor = 0.05
 				production_speed_industrial_complex_factor = 0.05
+            }
+		}
+		AUS_law_on_associations = {
+			picture = GFX
+			modifier = {
+				political_power_factor = 0.15
             }
 		}
 	}
