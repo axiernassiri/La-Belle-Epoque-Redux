@@ -75,7 +75,7 @@ AUS_populations_of_the_empire = {
 			original_tag = AUS
 		}
 		visible = { 
-			has_completed_focus = AUS_the_czech_question
+			has_completed_focus = AUS_the_fundamental_articles
 		}
 		available = {
 			#check_variable = {
