@@ -232,6 +232,7 @@ AUS_populations_of_the_empire = {
 		} 
 		complete_effect = {
 			#AUS_increse_czech_attitude_effect = yes
+			AUS_increse_galician_attitude_effect = yes
 		} 
 		remove_effect = {
 			add_to_variable = {

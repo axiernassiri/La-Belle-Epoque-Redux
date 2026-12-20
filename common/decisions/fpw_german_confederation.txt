@@ -471,8 +471,7 @@ fpw_annex_holstein = {
 			NOT = {
 				has_completed_focus = PRS_annex_holstein
 			}
-			NOT = { date < 1866.6.11 }
-			date < 1866.6.12
+			date < 1867.1.10
 		}
 	}
 	

@@ -142,6 +142,7 @@ ideas = {
 			modifier = {
 				consumer_goods_factor = -0.15
 				production_speed_buildings_factor = 0.20
+				industry_free_repair_factor = 0.5
             }
 		}
 
