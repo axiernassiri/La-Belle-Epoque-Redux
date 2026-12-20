@@ -961,6 +961,7 @@
  AUS_russian_peace_tt: "The war with Russia is over."
  AUS_ten_year_settlement_tt: "Unlocks custom settlement decisions"
  AUS_modernize_mil_tt: "Modify §YOutdated Military§! by:"
+ AUS_replace_outdated_military_tt: "Replaces §YOutdated Military§! with §YModern Army§!"
 
    #trigger tooltips (Germanification)
  AUS_all_illyria_cored_tt: "Every §YIllyrian§! state we own is an §YAustrian core§!."
