@@ -86,6 +86,9 @@ on_actions = {
 				limit = {
 					date > 1866.12.20
 					date < 1866.12.22
+					NOT = {
+						has_war_with = PRS
+					}
 				}
 				country_event = fpw_austria.20
 			}

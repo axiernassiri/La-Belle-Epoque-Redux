@@ -532,7 +532,7 @@ focus_tree = {
 	focus = {
 		id = AUS_great_humiliation
 		icon = GFX_focus_CZE_german_puppet
-		x = 7
+		x = 8
 		y = 0
 		relative_position_id = AUS_austria_in_despair
 		#prerequisite = { focus = AUS_peace_of_vienna }
@@ -1055,9 +1055,9 @@ focus_tree = {
 		id = AUS_balkan_bulwark
 		icon = GFX_focus_generic_total_war
 		x = 1
-		y = 2
+		y = 4
 		relative_position_id = AUS_war_against_the_ottomans
-		prerequisite = { focus = AUS_secure_the_sanjak focus = AUS_south_slav_compromise focus = AUS_adriatic_bulwark}
+		prerequisite = { focus = AUS_south_slav_compromise focus = AUS_adriatic_bulwark}
 		cost = 3
 		search_filters = {FOCUS_FILTER_POLITICAL}
 		available = {
@@ -1213,8 +1213,6 @@ focus_tree = {
 		bypass = {
 		}
 		completion_reward = {
-			unlock_decision_tooltip = AUS_gain_balkans_trust
-			unlock_decision_tooltip = AUS_improve_balkans_relations
 			### tt, adds balkan population of empire and enables desicions to increase trust/attitude
 			remove_idea = AUS_balkans_irrelevant
 			add_ideas = AUS_balkans_neutral

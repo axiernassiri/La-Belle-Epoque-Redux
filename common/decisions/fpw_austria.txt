@@ -232,7 +232,7 @@ AUS_populations_of_the_empire = {
 		} 
 		complete_effect = {
 			#AUS_increse_czech_attitude_effect = yes
-			AUS_increse_galician_attitude_effect = yes
+
 		} 
 		remove_effect = {
 			add_to_variable = {
@@ -272,7 +272,7 @@ AUS_populations_of_the_empire = {
 			
 		} 
 		remove_effect = {
-			AUS_increase_galician_attitude_effect = yes
+			AUS_increse_galician_attitude_effect = yes
 			add_to_variable = {
 				var = AUS_galician_trust
 				value = -5
