@@ -526,9 +526,6 @@ austrian_surrender = {
 			to_state_array = owned_controlled_states
 			}
 		}
-		AUS = {
-			complete_national_focus = AUS_great_humiliation
-		}
 		
 		if = {
 			limit = {
@@ -546,7 +543,7 @@ austrian_surrender = {
 	}	
 	AUS = {
 		dismantle_faction = yes
-		complete_national_focus = AUS_focus_peace_of_vienna
+		complete_national_focus = AUS_peace_of_vienna
 		clr_country_flag = austro_prussian_war
 		add_dynamic_modifier = { 
 			modifier = fpw_AUS_loser_of_the_brotherswar

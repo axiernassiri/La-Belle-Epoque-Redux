@@ -404,23 +404,15 @@ focus_tree = {
 		}
 
 		completion_reward = {
-			add_building_construction = {
-    			type = bunker
-    			level = 5
-    			instant_build = yes
-    			province = 6675
-			}
-			add_building_construction = {
-    			type = bunker
-    			level = 3
-    			instant_build = yes
-    			province = 11598
-			}
-			add_building_construction = {
-    			type = bunker
-    			level = 4
-    			instant_build = yes
-    			province = 656
+			850 = {
+				set_building_level = {
+   		 			type = bunker
+    				level = 3
+    				province = {
+        				limit_to_border = yes
+        				level < 3
+					}	
+    			}
 			}
 		}
 	}
@@ -495,7 +487,7 @@ focus_tree = {
 		}
 
 		completion_reward = {
-			custom_effect_tooltip = fpw_branch_incomplete_tt
+			custom_effect_tooltip = autocompleted_by_event_or_decision_tt
 		}
 	}
 
@@ -532,7 +524,7 @@ focus_tree = {
 		}
 
 		completion_reward = {
-			custom_effect_tooltip = fpw_branch_incomplete_tt
+			custom_effect_tooltip = autocompleted_by_event_or_decision_tt
 		}
 	}
 	
@@ -540,7 +532,7 @@ focus_tree = {
 	focus = {
 		id = AUS_great_humiliation
 		icon = GFX_focus_CZE_german_puppet
-		x = 7
+		x = 8
 		y = 0
 		relative_position_id = AUS_austria_in_despair
 		#prerequisite = { focus = AUS_peace_of_vienna }
@@ -808,9 +800,6 @@ focus_tree = {
 		}
 		completion_reward = {
 			add_ideas = fpw_idea_the_duel_monarchy
-			hidden_effect = {
-				complete_national_focus = AUS_the_european_theatre
-			}
 		}
 	}
 	focus = {
@@ -1066,9 +1055,9 @@ focus_tree = {
 		id = AUS_balkan_bulwark
 		icon = GFX_focus_generic_total_war
 		x = 1
-		y = 2
+		y = 4
 		relative_position_id = AUS_war_against_the_ottomans
-		prerequisite = { focus = AUS_secure_the_sanjak focus = AUS_south_slav_compromise focus = AUS_adriatic_bulwark}
+		prerequisite = { focus = AUS_south_slav_compromise focus = AUS_adriatic_bulwark}
 		cost = 3
 		search_filters = {FOCUS_FILTER_POLITICAL}
 		available = {
@@ -1151,6 +1140,13 @@ focus_tree = {
 					target = BUL
 				}
 			}
+			if = {
+				limit = { country_exists = TUR }
+				create_wargoal = {
+					type = annex_everything
+					target = TUR
+				}
+			}
 		}
 	}
 
@@ -1217,6 +1213,8 @@ focus_tree = {
 		bypass = {
 		}
 		completion_reward = {
+			unlock_decision_tooltip = AUS_gain_balkans_trust
+			unlock_decision_tooltip = AUS_improve_balkans_relations
 			### tt, adds balkan population of empire and enables desicions to increase trust/attitude
 			remove_idea = AUS_balkans_irrelevant
 			add_ideas = AUS_balkans_neutral
@@ -1872,30 +1870,14 @@ focus_tree = {
 	}
 
 
-	focus = {
-		id = AUS_the_czech_question
-		icon = GFX_focus_generic_befriend_czechoslovakia
-		x = 4
-		y = 1
-		relative_position_id = AUS_the_european_theatre
-		prerequisite = { focus = AUS_the_european_theatre }
-		search_filters = {FOCUS_FILTER_INTERNAL_AFFAIRS}
-		cost = 5
-		available = {
-		}
-		completion_reward = {
-			### unlocks the ability to gain trust with the czechs
-			unlock_decision_tooltip = AUS_gain_czech_trust
-		}
-	}
 
 	focus = {
 		id = AUS_the_fundamental_articles
 		icon = GFX_focus_renounce_the_treaty_of_trianon
-		x = 0
+		x = 4
 		y = 1
-		relative_position_id = AUS_the_czech_question
-		prerequisite = { focus = AUS_the_czech_question }
+		relative_position_id = AUS_the_european_theatre
+		prerequisite = { focus = AUS_the_european_theatre }
 		cost = 5
 		search_filters = {FOCUS_FILTER_HISTORICAL}
 		search_filters = {FOCUS_FILTER_INTERNAL_AFFAIRS}
@@ -1903,6 +1885,7 @@ focus_tree = {
 		}
 		completion_reward = {
 			# allows us to increase opinion of the czechs
+			unlock_decision_tooltip = AUS_gain_czech_trust
 			unlock_decision_tooltip = AUS_improve_czech_relations
 		}
 	}
@@ -1997,9 +1980,9 @@ focus_tree = {
 	focus = {
 		id = AUS_develop_galicia
 		icon = GFX_AUS_galician_development
-		x = 2
-		y = -2
-		relative_position_id = AUS_moravian_arms_factories
+		x = 3
+		y = 0
+		relative_position_id = AUS_the_fundamental_articles
 		prerequisite = { focus = AUS_the_european_theatre }
 		search_filters = {FOCUS_FILTER_INDUSTRY}
 		search_filters = {FOCUS_FILTER_INTERNAL_AFFAIRS}
@@ -2449,7 +2432,7 @@ focus_tree = {
 		available = {
 		}
 		completion_reward = {
-			
+			custom_effect_tooltip = AUS_replace_outdated_military_tt
 			add_ideas = AUS_modern_army
 			hidden_effect = {
 				complete_national_focus = AUS_landwehr
@@ -2597,7 +2580,7 @@ focus_tree = {
 
 		available = {
 			AUS_franz_kuhnenfeld = {
-				is_character_slot = high_command
+				is_character_slot = army_chief
 			}
 		}
 		completion_reward = {
@@ -2641,7 +2624,7 @@ focus_tree = {
 		search_filters = {FOCUS_FILTER_HISTORICAL}
 		available = {
 			AUS_archduke_albrecht = {
-				is_character_slot = high_command
+				is_character_slot = army_chief
 			}
 		}
 		completion_reward = {
@@ -2754,7 +2737,7 @@ focus_tree = {
 		search_filters = {FOCUS_FILTER_INDUSTRY}
 		available = {
 			OR = {
-				has_completed_focus = AUS_push_for_reforms
+				has_completed_focus = AUS_military_crackdowns
 				has_completed_focus = AUS_victory_over_prussia
 			}
 			
@@ -3021,6 +3004,15 @@ focus_tree = {
 		available = {
 		}
 		completion_reward = {
+			if = {
+				limit = {
+					has_idea = civillian_economy
+				}
+				swap_ideas = {
+					remove_idea = civillian_economy
+					add_idea = low_economic_mobilisation
+				}
+			}
 			4 = {
 				add_extra_state_shared_building_slots = 2
 				add_building_construction = {
@@ -3365,6 +3357,11 @@ focus_tree = {
 		search_filters = {FOCUS_FILTER_INDUSTRY}
 		relative_position_id = AUS_grunderzeit
 		prerequisite = { focus = AUS_vienna_market }
+		bypass = {
+			HUN = {
+				is_subject_of = AUS
+			}
+		}
 		available = {
 		}
 		completion_reward = {
