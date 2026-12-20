@@ -1575,6 +1575,23 @@ ideas = {
 				army_attack_factor = -0.35
 			}
 		}
+		FRA_debt_to_prs = {
+
+			picture = GER_fan_prussian_militarism
+
+			allowed = {
+				original_tag = FRA
+			}
+
+
+			modifier = {
+				consumer_goods_factor = -0.4
+				industrial_capacity_factory = -0.1
+				industrial_capacity_dockyard = -0.1
+				political_power_factor = -0.2
+				stability_factor = -0.2
+			}
+		}
 
 	
 

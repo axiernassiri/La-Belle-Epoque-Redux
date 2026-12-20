@@ -5612,7 +5612,10 @@ FRA_france_debug_stuff_cat = {
 		icon = GFX_decision_gre_paying_ifc_debt
 	
 		allowed = {
-			tag = FRA
+			OR = {
+				tag = FRA
+				tag = FPC
+			}
 		}
 
 		available = {
@@ -7319,7 +7322,10 @@ FRA_franco_prussian_war_cat = {
 		icon = generic_civil_support
 
 		allowed = {
-			original_tag = FRA
+			OR = {
+				tag = FRA
+				tag = FPC
+			}
 		}
 
 		#Fail trigger
@@ -7351,7 +7357,12 @@ FRA_franco_prussian_war_cat = {
 		#Fail
 		complete_effect = {
 			country_event = franco_prussian_fpw.12
-			country_event = franco_prussian_fpw.7
+			IF = {
+				limit = {
+					tag = FRA
+				}
+				country_event = franco_prussian_fpw.7
+			}
 		}
 	}
 	FRA_denmark_takes_the_chance = {

@@ -49,6 +49,9 @@ on_Actions = {
 				if = {
 					limit = {
 						tag = FRA
+						FRA = {
+							has_completed_focus = FRA_send_supplies_to_polish_independentists
+						}
 						FROM = { tag = SOV }
 					}
 					10 = {
@@ -233,7 +236,7 @@ on_Actions = {
 						PRS = {
 							controls_state = 16
 						}
-						FROM = { tag = FRA }
+						FROM = { OR = { tag = FRA tag = FPC } }
 					}
 					FROM = {
 						country_event = franco_prussian_fpw.22

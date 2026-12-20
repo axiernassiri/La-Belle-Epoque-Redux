@@ -1420,10 +1420,12 @@ focus_tree = {
 			IF = {
 				limit = {
 					FRA = {
-						NOT = {
-							has_completed_focus = FRA_enforce_national_security
-							has_completed_focus = FRA_begin_the_final_strike
-							has_completed_focus = FRA_rally_the_opposition
+						OR = {
+							NOT = {
+								has_completed_focus = FRA_enforce_national_security
+								has_completed_focus = FRA_begin_the_final_strike
+								has_completed_focus = FRA_rally_the_opposition
+							}
 						}
 					}
 				}
@@ -1435,12 +1437,35 @@ focus_tree = {
 				}
 			}
 			custom_effect_tooltip = generic_skip_one_line_tt
-			FRA = { 
-				
-				country_event = { 
-					id = franco_prussian_fpw.10 
-					hours = 6 
-				} 
+			IF = {
+				limit = {
+					country_exists = FRA
+					NOT = {
+						country_exists = FPC
+					}
+				}
+				FRA = { 
+					
+					country_event = { 
+						id = franco_prussian_fpw.10 
+						hours = 6 
+					} 
+				}
+			}
+			IF = {
+				limit = {
+					country_exists = FPC
+					NOT = {
+						country_exists = FRA
+					}
+				}
+				FPC = { 
+					
+					country_event = { 
+						id = franco_prussian_fpw.10 
+						hours = 6 
+					} 
+				}
 			}
 		}
 	}

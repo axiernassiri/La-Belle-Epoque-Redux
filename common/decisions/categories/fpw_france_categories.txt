@@ -103,7 +103,10 @@ FRA_france_debug_stuff_cat = {
 	#picture = GFX_decision_cat_picture_ARG_international_loan_decisions
 	visible_when_empty = yes
 	allowed = {
-		tag = FRA
+		OR = {
+			tag = FRA
+			tag = FPC
+		}
 	}
 	visible = {
 		has_debug = yes

@@ -257,6 +257,32 @@ characters={
 		}
 
 	}
+	FPC_pierre_denis = {
+		name="Pierre Denis"
+		portraits = {
+			civilian = {
+				large="gfx/leaders/FPC/fpc_charles_delescluze.png"
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = fra_denis_token
+			ledger = civilian
+			available = {
+				OR = {
+					has_government = communism
+					has_completed_focus = amnesty_for_the_left
+				}
+				hidden_trigger = {
+					NOT = {
+						has_country_flag = fra_disable_all_french_flag
+					}
+				}
+			}
+			traits = { GER_pragmatic_trade_unionist }      # Unspecified cost defaults to 150.
+		}
+
+	}
 
 	# GENERALS
 
@@ -439,6 +465,24 @@ characters={
 			}
 		}
 
+	}
+	FPC_jean_baptiste_dumay = {
+		name="Jean-Baptiste Dumay"
+		portraits = {
+			civilian = {
+				large="gfx/leaders/FPC/Portrait_FPC_jean_dumay.dds"
+			}
+		}
+		corps_commander = {
+    		skill = 1
+    		attack_skill = 1
+    		defense_skill = 2
+    		planning_skill = 1
+    		logistics_skill = 2
+			traits = {
+				politically_connected militias_officer organizer
+			}
+		}
 	}
 	FPC_jean_baptiste_dumay = {
 		name="Jean-Baptiste Dumay"

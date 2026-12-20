@@ -1779,7 +1779,7 @@ focus_tree = {
 		}
 
 		bypass = {
-			
+			has_country_flag = played_fpw_as_commune_bypass
 		}
 
 
@@ -1818,6 +1818,7 @@ focus_tree = {
 		}
 
 		bypass = {
+			has_country_flag = played_fpw_as_commune_bypass
 			
 		}
 
@@ -1847,6 +1848,7 @@ focus_tree = {
 		}
 
 		bypass = {
+			has_country_flag = played_fpw_as_commune_bypass
 			
 		}
 
@@ -1876,6 +1878,7 @@ focus_tree = {
 		}
 
 		bypass = {
+			has_country_flag = played_fpw_as_commune_bypass
 			
 		}
 
@@ -1903,6 +1906,7 @@ focus_tree = {
 		}
 
 		bypass = {
+			has_country_flag = played_fpw_as_commune_bypass
 			
 		}
 
@@ -1941,6 +1945,7 @@ focus_tree = {
 		}
 
 		bypass = {
+			has_country_flag = played_fpw_as_commune_bypass
 			
 		}
 
@@ -1994,6 +1999,7 @@ focus_tree = {
 		}
 
 		bypass = {
+			has_country_flag = played_fpw_as_commune_bypass
 			
 		}
 
@@ -2028,6 +2034,7 @@ focus_tree = {
 		}
 
 		bypass = {
+			has_country_flag = played_fpw_as_commune_bypass
 			
 		}
 
@@ -2052,6 +2059,7 @@ focus_tree = {
 		}
 
 		bypass = {
+			has_country_flag = played_fpw_as_commune_bypass
 			
 		}
 
@@ -2076,6 +2084,7 @@ focus_tree = {
 		}
 
 		bypass = {
+			has_country_flag = played_fpw_as_commune_bypass
 			
 		}
 

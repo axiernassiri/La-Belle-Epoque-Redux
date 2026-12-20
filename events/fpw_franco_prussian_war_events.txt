@@ -270,6 +270,17 @@ country_event = { # Alsace has been held off, morale boosts
 
 	option = { # 
 		name = franco_prussian_fpw.11.a
+		trigger = {
+			tag = FRA
+		}
+		complete_national_focus = FRA_a_berlin
+		
+	}
+	option = { # 
+		name = franco_prussian_fpw.11.b
+		trigger = {
+			tag = FPC
+		}
 		complete_national_focus = FRA_a_berlin
 		
 	}
@@ -330,7 +341,18 @@ country_event = { # Alsace has been lost, theres nothing we can do
 	is_triggered_only = yes
 
 	option = { # 
+		trigger = {
+			tag = FRA
+		}
 		name = franco_prussian_fpw.12.a
+		complete_national_focus = FRA_beginning_of_setbacks
+		
+	}
+	option = { # 
+		trigger = {
+			tag = FPC
+		}
+		name = franco_prussian_fpw.12.b
 		complete_national_focus = FRA_beginning_of_setbacks
 		
 	}
@@ -557,6 +579,9 @@ country_event = { # surrender?
 	}
 
 	option = { # yes
+		trigger = {
+			tag = FRA
+		}
 		ai_chance = {
 			base = 10
 			modifier = {
@@ -570,11 +595,19 @@ country_event = { # surrender?
 		}
 		
 	}
+	
+	option = { # yes COMMUNE, LEADS TO THE REVANCHIST CONTENT
+		trigger = {
+			tag = FPC
+		}
+		name = franco_prussian_fpw.22.c
+		PRS = {
+			country_event = franco_prussian_fpw.1
+		}
+		
+	}
 	option = { # no!1111
 		name = franco_prussian_fpw.22.b
-		ai_chance = {
-			base = 10
-        }
 		
 	}
 }

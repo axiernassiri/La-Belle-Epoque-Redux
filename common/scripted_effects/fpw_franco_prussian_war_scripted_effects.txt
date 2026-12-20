@@ -190,11 +190,36 @@ france_surrender = {
 }
 
 fpw_treaty_of_frankfurt = {
-	FRA = {
-		add_ideas = fpw_FRA_indemnity_debts_4
-		country_event = {
-			id = french_empire_events.84
-			days = 18
+	IF = {
+		limit = {
+			country_exists = FRA
+			FRA = {
+				NOT = {
+					has_completed_focus = FRA_rally_the_opposition
+				}
+			}
+		}
+		FRA = {
+			add_ideas = FRA_debt_to_prs
+			country_event = {
+				id = french_empire_events.84
+				days = 18
+			}
+		}
+	}
+	IF = {
+		limit = {
+			country_exists = FPC
+			FRA = {
+				has_completed_focus = FRA_rally_the_opposition
+			}
+		}
+		FPC = {
+			add_ideas = FRA_debt_to_prs
+			country_event = {
+				id = french_commune_events.7
+				days = 14
+			}
 		}
 	}
 	if = {
@@ -353,18 +378,57 @@ fpw_treaty_of_frankfurt = {
 	}
 
 	# Germans gave back departments
-	every_state = { 
-		limit = { 
-			OR = {
-				state = 15
-				state = 24
-				state = 27
+	if = {
+		limit = {
+			country_exists = FRA
+			FRA = {
+				NOT = {
+					has_completed_focus = FRA_rally_the_opposition
+				}
 			}
 		}
-		FRA = {
-			transfer_state = PREV	
+		every_state = { 
+			
+			limit = { 
+				
+				
+				OR = {
+					state = 15
+					state = 24
+					state = 27
+				}
+			}
+			FRA = {
+				transfer_state = PREV	
+			}
 		}
 	}
+	if = {
+		limit = {
+			FRA = {
+				#NOT = {
+					has_completed_focus = FRA_rally_the_opposition
+				#}
+			}
+			country_exists = FPC
+		}
+		every_state = { 
+			
+			limit = { 
+				
+				
+				OR = {
+					state = 15
+					state = 24
+					state = 27
+				}
+			}
+			FPC = {
+				transfer_state = PREV	
+			}
+		}
+	}
+	
 
 	if = {
 		limit = {
@@ -373,13 +437,42 @@ fpw_treaty_of_frankfurt = {
 			}
 		}
 		hidden_effect = {
-			every_state = { 
-				limit = { 
-					is_on_continent = africa
-					is_owned_by = FRA
+			IF = {
+				limit = {
+					country_exists = FRA
+					FRA = {
+						NOT = {
+							has_completed_focus = FRA_rally_the_opposition
+						}
+					}
 				}
-				PRS = {
-					transfer_state = PREV
+				every_state = { 
+					limit = { 
+						is_on_continent = africa
+						is_owned_by = FRA
+					}
+					PRS = {
+						transfer_state = PREV
+					}
+				}
+			}
+			IF = {
+				limit = {
+					country_exists = FPC
+					FRA = {
+						#NOT = {
+							has_completed_focus = FRA_rally_the_opposition
+						#}
+					}
+				}
+				every_state = { 
+					limit = { 
+						is_on_continent = africa
+						is_owned_by = FPC
+					}
+					PRS = {
+						transfer_state = PREV
+					}
 				}
 			}
 		}

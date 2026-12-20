@@ -2668,6 +2668,139 @@ country_event = { # elections inside the radical party
 		complete_national_focus = FPC_blanc_secures_power
 	}
 }
+country_event = { # Rise of popular unrest / POST-FPW CONTENT FOR COMMUNE, LEADS TO REVANCHISTS
+	id = french_commune_events.7
+	title = french_commune_events.7.title
+	desc = french_commune_events.7.desc
+	picture = GFX_report_event_tank_factory
+
+	fire_only_once = yes
+
+	is_triggered_only = yes
+
+	option = { # fuck
+		name = french_commune_events.7.a
+		hidden_effect = {
+			country_event = {
+				id = french_commune_events.8
+				days = 14
+			}
+		}
+	}
+}
+country_event = { # Intensification of unrest, martial law declared / POST-FPW CONTENT FOR COMMUNE, LEADS TO REVANCHISTS
+	id = french_commune_events.8
+	title = french_commune_events.8.title
+	desc = french_commune_events.8.desc
+	picture = GFX_report_event_tank_factory
+
+	fire_only_once = yes
+
+	is_triggered_only = yes
+
+	option = { # Crush the Opposition!
+		name = french_commune_events.8.a
+		add_stability = -0.15
+		hidden_effect = {
+			country_event = {
+				id = french_commune_events.9
+				days = 5
+			}
+		}
+	}
+}
+country_event = { # we failed the people / POST-FPW CONTENT FOR COMMUNE, LEADS TO REVANCHISTS
+	id = french_commune_events.9
+	title = french_commune_events.9.title
+	desc = french_commune_events.9.desc
+	picture = GFX_report_event_tank_factory
+
+	fire_only_once = yes
+
+	is_triggered_only = yes
+
+	option = { # Crush the Opposition!
+		name = french_commune_events.9.a
+		add_stability = -0.15
+		hidden_effect = {
+			country_event = {
+				id = french_commune_events.10
+				days = 20
+			}
+		}
+	}
+}
+
+country_event = { # opposition uprising in paris / POST-FPW CONTENT FOR COMMUNE, LEADS TO REVANCHISTS
+	id = french_commune_events.10
+	title = french_commune_events.10.title
+	desc = french_commune_events.10.desc
+	picture = GFX_report_event_tank_factory
+
+	fire_only_once = yes
+
+	is_triggered_only = yes
+
+	option = { # Crush the Opposition!
+		name = french_commune_events.10.a
+		add_stability = -0.15
+		hidden_effect = {
+			country_event = {
+				id = french_commune_events.11
+				days = 4
+			}
+		}
+	}
+}
+country_event = { # Republican-monarchists storms the government, france gets coup d'etat / POST-FPW CONTENT FOR COMMUNE, LEADS TO REVANCHISTS
+	id = french_commune_events.11
+	title = french_commune_events.11.title
+	desc = french_commune_events.11.desc
+	picture = GFX_report_event_tank_factory
+
+	fire_only_once = yes
+
+	is_triggered_only = yes
+
+	option = { # its joever
+		name = french_commune_events.11.a
+		FRA = {
+			annex_country = {
+				target = FPC
+				transfer_troops = yes
+			}
+		}
+		FRA = { change_tag_from = FPC }
+		FRA = {
+			set_country_flag = fra_unlock_revanchist_path
+			set_country_flag = played_fpw_as_commune_bypass
+			set_politics = {
+				ruling_party = democratic
+				elections_allowed = no
+				long_name = FRA_gouvernement_de_la_defense_nationale_long
+				name = FRA_gouvernement_de_la_defense_nationale
+			}
+			retire_country_leader = yes
+			create_country_leader = {
+				name = "Provisional Government"
+				desc = ""
+				picture = "gfx/leaders/fra_trochu.png"
+				expire = "1965.1.1"
+				ideology = conservatism
+				traits = {
+					divided_interests
+				}
+			}
+			set_party_name = {
+				ideology = democratic	
+				long_name = FRA_gouvernement_de_la_defense_nationale_long
+				name = FRA_gouvernement_de_la_defense_nationale
+			}
+			drop_cosmetic_tag = yes
+			set_cosmetic_tag = FRA_french_republic
+		}
+	}
+}
 
 
 
