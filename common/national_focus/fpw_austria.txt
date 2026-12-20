@@ -1213,6 +1213,8 @@ focus_tree = {
 		bypass = {
 		}
 		completion_reward = {
+			unlock_decision_tooltip = AUS_gain_balkans_trust
+			unlock_decision_tooltip = AUS_improve_balkans_relations
 			### tt, adds balkan population of empire and enables desicions to increase trust/attitude
 			remove_idea = AUS_balkans_irrelevant
 			add_ideas = AUS_balkans_neutral

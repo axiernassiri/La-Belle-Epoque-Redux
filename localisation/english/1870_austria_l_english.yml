@@ -496,7 +496,7 @@
  AUS_ukrainian_unrest_desc: "Austrian agents are encouraging Ukrainian nationalists against Russian rule."
 
 #Decisions
-   #Populations of the Empire
+  #Populations of the Empire
  AUS_populations_of_the_empire: "Populations of the Empire"
  AUS_populations_of_the_empire_desc: "The Austrian Empire is home to many different §Yethnic groups§!, most of which are §Rsuspicious of our rule§!. Through §YDecisions§!, we can win the people over to our §Gside§!. Additional §YDecisions§! can be unlocked later in the §Cfocus tree§!. Hover over §YAttitude§! to get more information."
  AUS_gain_hungarian_trust: "Gain Hungarian Trust"
@@ -510,7 +510,7 @@
  AUS_gain_balkans_trust: "Gain Balkan Trust"
  AUS_improve_balkans_relations: "Improve Balkan Attitude"
 
-   #Anti-Ottoman Agitation
+  #Anti-Ottoman Agitation
 
  AUS_anti_ottoman_agitation: "Anti-Ottoman Agitation"
  AUS_anti_ottoman_agitation_desc: "The peoples of the Ottoman Empire are restless. With Austrian support they can be made to rise against the Porte."
@@ -531,13 +531,13 @@
  AUS_fund_aegean_separatists: "Fund Aegean Separatists"
  AUS_greek_war_of_liberation: "The Greek War of Liberation"
 
-   #ten year settlement
+  #ten year settlement
  AUS_ten_year_settlement_dec: "Ten Year Settlement"
  AUS_develop_austria: "Develop Austria"
  AUS_develop_hungary: "Develop Hungary"
 
 
-   #influencing
+  #influencing
  AUS_influencing_balkan: "Influencing the Balkan"
  AUS_influence_greece: "Influence greece"
  AUS_military_cooperation_with_greece: "Military Cooperation with Greece"
@@ -553,7 +553,7 @@
  AUS_subjagate_romania: "Subjugate Romania"
 
 
-   #settling
+  #settling
  AUS_settling_austria: "Settling in the Empire"
  AUS_settling_hungary: "Settling Hungary"
  AUS_settling_illyria: "Settling Illyria"
@@ -561,7 +561,7 @@
  AUS_settling_greece: "Settling Greece"
  AUS_settling_bulgaria: "Settling Bulgaria"
 
-   #administer the fatherland map thing
+  #administer the fatherland map thing
  AUS_to_adminster_the_fatherland_desc: "Prussia is beaten and the German princes look to Vienna. Now the hard part begins: turning a patchwork of kingdoms, duchies and free cities into lands that answer to the Emperor."
  AUS_to_adminster_the_fatherland_summary_tt: "§YWe take up the administration of Germany.§!\nUnlocks the §YAdminister the Fatherland§! decisions: a map of the §Y8§! regions of Germany. Click a region to §Ycore§! the states we own there, §Yannex§! the princes we hold as subjects, §Ytighten control§! over them, or §Yinvest§! in the region."
  AUS_german_administration_cat: "Administer the Fatherland"
@@ -704,7 +704,7 @@
  AUS_GER_invest_swabia_trigger_tt: "We own an §YAustrian core§! state in §YSwabia & Baden§!."
  AUS_GER_invest_swabia_tt: "A random §YAustrian core§! state we own in §YSwabia & Baden§! gets §G+1§! building slot, a §G+1 civilian factory§! and §G+1 infrastructure§!."
 
-   #administer the fatherland demand hannover
+  #administer the fatherland demand hannover
  AUS_GER_demand_hanover: "Demand Hanover's Vassalage"
  AUS_GER_demand_hanover_desc: "The Guelph king in Hanover has always looked to London as much as to Vienna. It is time he chose: rule as the Emperor's vassal, or not at all."
  AUS_GER_demand_hanover_tt: "[HNV.GetNameDef] will be asked to become our §Yvassal§!.\nIf it §Gaccepts§!, it becomes our subject and joins our faction.\nIf it §Rrefuses§!, we get a §Rwar goal§! to make it our vassal by force."
@@ -858,7 +858,7 @@
 
 
 #Custom tt
-   #Populations of the Empire tt
+  #Populations of the Empire tt
  AUS_hungary_loyal_triger_tt: "§YHungarian§! attitude is at least: §GLoyal§!"
  AUS_czech_loyal_triger_tt: "§YBohemian§! attitude is at least: §GLoyal§!"
  AUS_galicia_loyal_triger_tt: "§YGalician§! attitude is at least: §GLoyal§!"
@@ -879,7 +879,7 @@
  AUS_balkans_friendly_triger_tt: "§YBalkans§! attitude is at least: §GFriendly§!"
  AUS_need_5_trust: "At least 5 trust with them."
 
-   #Focus tt
+  #Focus tt
  AUS_toward_a_habsburg_europe_summary_tt: "§YA new Habsburg foreign policy.§!\nUnlocks three paths: rivalry with the §YOttoman Empire§!, containing §YRussia§!, and securing §YItaly§!."
  AUS_rivals_of_the_old_summary_tt: "§YWe turn on the Porte.§!\nWe embargo the §YOttoman Empire§! and relations worsen.\nUnlocks the path to the §YWar of Dissolution§!: Balkan uprisings, allies in Greece, Persia and Arabia, and finally war."
  AUS_gurantee_greece_summary_tt: "§YWe guarantee Greek independence.§!\nIf the Ottomans attack §YGreece§!, we will go to war to defend it. Greece will see us as a friend."
@@ -905,7 +905,7 @@
  AUS_rhineland_revolt_tt: "This §YFocus§! will cause The §YRhineland§! to revolt againt §YPrussia§! when we declare war"
  AUS_imperial_awards_tt: "This §Yfocus§! will unlock an event that triggers at the start of every §Yyear§!, allowing you to exchange §Ypolitical power§! for §Garmy experience§!."
 
-   #Custom effect tt
+  #Custom effect tt
  hungarian_protests_effect: "Set the §YHungarian§! attitude to §RHostile§! \nEvery §YHungarian§! state stops being a core of §YAustria§! \n Start §RResistance§!: 60.% \n Start §CCompliance§!: 20.% \n"
  slavic_revolts_effect: "Set the §YBohemian§! attitude to §RHostile§! \nSet the §YGalician§! attitude to §RHostile§! \nSet the §YIllyrian§! attitude to §RHostile§! \nEvery §YSlavic§! state stops being a core of §YAustria§! \n Start §RResistance§! \n Start §CCompliance§!"
  AUS_increse_hungraian_attitude_effect_tt: "This will §Gincrease§! the §YHungarian§! attitude."
@@ -931,6 +931,8 @@
  AUS_populations_of_emp_illyria_tt: "This focus will allow you to gain §YTrust§! and increase §YAttitude§! with the §YIllyrians§!."
  AUS_gain_czech_trust_tt: "This focus will allow you to gain §YTrust§! with the §YCzechs§!."
  AUS_increase_czech_attitude: "This focus will allow you to increase §YAttitude§! with the §YCzechs§!."
+ AUS_gain_balkan_trust: "This focus will allow you to gain §YTrust§! with the §YBalkans§!."
+ AUS_improve_balkan_relations: "This focus will allow you to increase §YAttitude§! with the §YBalkans§!."
  influencing_greece_d_tt: "This §YDecision§! will influence the Specified Country."
  aus_settling_hungary_tt: "This §YFocus§! will allow us to §YSettle§! in §YHungary§!"
 
@@ -967,15 +969,15 @@
  AUS_modernize_mil_tt: "Modify §YOutdated Military§! by:"
  AUS_replace_outdated_military_tt: "Replaces §YOutdated Military§! with §YModern Army§!"
 
-   #trigger tooltips (Germanification)
+  #trigger tooltips (Germanification)
  AUS_all_illyria_cored_tt: "Every §YIllyrian§! state we own is an §YAustrian core§!."
  AUS_all_hungary_cored_tt: "Every §YHungarian§! state we own is an §YAustrian core§!."
  AUS_all_balkans_cored_tt: "Every §YBalkan§! state (Serbian, Bulgarian, Croatian, Bosnian, Greek, Albanian and Romanian cores) is an §YAustrian core§!."
 
-   #modifier tooltips
+  #modifier tooltips
  aus_ethnicities_question_tt: "This spirit will be removed when the matter of ethnicities is resolved."
 
-   #Italian war capture focus triggers
+  #Italian war capture focus triggers
  AUS_capture_of_genoa_trigger_tt: "Completes automatically when we §Ycontrol Genova§! during the war with [ITA.GetNameDef]."
  AUS_capture_of_naples_trigger_tt: "Completes automatically when we §Ycontrol Napoli§! during the war with [ITA.GetNameDef]."
  AUS_capture_of_sardinia_trigger_tt: "Completes automatically when we §Ycontrol Cagliari§! during the war with [ITA.GetNameDef]."
