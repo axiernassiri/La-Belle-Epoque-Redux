@@ -1,0 +1,118 @@
+# Reorganizing Iberia (french_empire_events.73), scope: FRA
+
+# Ends any war still running with Spain or Portugal, so they can be made subjects
+FRA_iberia_end_wars = {
+	if = {
+		limit = {
+			has_war_with = SPR
+		}
+		white_peace = {
+			tag = SPR
+			message = FRA_iberia_peace_tt
+		}
+	}
+	if = {
+		limit = {
+			has_war_with = POR
+		}
+		white_peace = {
+			tag = POR
+			message = FRA_iberia_peace_tt
+		}
+	}
+}
+
+# Catalonia goes to France
+FRA_iberia_annex_catalonia = {
+	ROOT = {
+		transfer_state = 165
+	}
+}
+
+# Portugal restored in full as a Napoleonic kingdom under France
+FRA_iberia_napoleonic_portugal = {
+	POR = {
+		transfer_state = 112
+		transfer_state = 179
+		transfer_state = 795
+		transfer_state = 181
+		transfer_state = 180
+		set_cosmetic_tag = POR_napoleonic
+	}
+	ROOT = {
+		puppet = POR
+	}
+}
+
+# Option B: Spain (without Catalonia) as a Napoleonic kingdom
+FRA_iberia_napoleonic_spain = {
+	SPR = {
+		transfer_state = 41
+		transfer_state = 171
+		transfer_state = 790
+		transfer_state = 174
+		transfer_state = 791
+		transfer_state = 176
+		transfer_state = 166
+		transfer_state = 794
+		transfer_state = 167
+		transfer_state = 168
+		transfer_state = 793
+		transfer_state = 175
+		transfer_state = 789
+		transfer_state = 173
+		transfer_state = 169
+		transfer_state = 170
+		transfer_state = 788
+		transfer_state = 792
+		transfer_state = 172
+		set_cosmetic_tag = SPR_napoleonic
+	}
+	ROOT = {
+		puppet = SPR
+	}
+}
+
+# Option C: the Spanish crown broken up into Galicia, Navarre, Andalusia and a lesser Spain
+FRA_iberia_break_up_spain = {
+	GLC = {
+		transfer_state = 171
+		set_cosmetic_tag = GLC_napoleonic
+	}
+	NAV = {
+		transfer_state = 172
+		transfer_state = 792
+		set_cosmetic_tag = NAV_napoleonic
+	}
+	169 = { add_core_of = ADU }
+	789 = { add_core_of = ADU }
+	173 = { add_core_of = ADU }
+	ADU = {
+		transfer_state = 169
+		transfer_state = 789
+		transfer_state = 173
+		set_cosmetic_tag = ADU_napoleonic
+	}
+	SPR = {
+		transfer_state = 41
+		transfer_state = 790
+		transfer_state = 174
+		transfer_state = 791
+		transfer_state = 176
+		transfer_state = 166
+		transfer_state = 794
+		transfer_state = 167
+		transfer_state = 168
+		transfer_state = 793
+		transfer_state = 175
+		transfer_state = 170
+		transfer_state = 788
+		set_cosmetic_tag = SPR_napoleonic
+	}
+	ROOT = {
+		puppet = GLC
+		puppet = NAV
+		puppet = ADU
+		puppet = SPR
+	}
+}

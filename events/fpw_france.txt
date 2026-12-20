@@ -1874,19 +1874,28 @@ country_event = { # reorganizing iberia
 
 	option = { # portugal spain as they are
 		name = french_empire_events.73.a
-		
+		ai_chance = { base = 10 }
+		custom_effect_tooltip = french_empire_events.73.a_tt
 	}
-	option = { # dismantle spain but just aragon
+	option = { # napoleonic kingdoms of spain and portugal, catalonia to france
 		name = french_empire_events.73.b
-		
+		ai_chance = { base = 50 }
+		custom_effect_tooltip = french_empire_events.73.b_tt
+		custom_effect_tooltip = generic_skip_one_line_tt
+		FRA_iberia_end_wars = yes
+		FRA_iberia_annex_catalonia = yes
+		FRA_iberia_napoleonic_spain = yes
+		FRA_iberia_napoleonic_portugal = yes
 	}
-	option = { # dismantle spain but just navarra
+	option = { # spain broken up into vassal kingdoms, catalonia to france
 		name = french_empire_events.73.c
-		
-	}
-	option = { # dismantle spain completely
-		name = french_empire_events.73.d
-		
+		ai_chance = { base = 40 }
+		custom_effect_tooltip = french_empire_events.73.c_tt
+		custom_effect_tooltip = generic_skip_one_line_tt
+		FRA_iberia_end_wars = yes
+		FRA_iberia_annex_catalonia = yes
+		FRA_iberia_break_up_spain = yes
+		FRA_iberia_napoleonic_portugal = yes
 	}
 }
 country_event = { # Orleanist King
