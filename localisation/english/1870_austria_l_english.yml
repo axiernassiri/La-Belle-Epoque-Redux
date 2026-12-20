@@ -507,6 +507,10 @@
  AUS_improve_illyrian_relations: "Improve Illyrian Attitude"
  AUS_gain_galician_trust: "Gain Galician Trust"
  AUS_improve_galician_relations: "Improve Galician Attitude"
+ AUS_gain_balkans_trust: "Gain Balkan Trust"
+ AUS_improve_balkans_relations: "Improve Balkan Attitude"
+
+   #Anti-Ottoman Agitation
 
  AUS_anti_ottoman_agitation: "Anti-Ottoman Agitation"
  AUS_anti_ottoman_agitation_desc: "The peoples of the Ottoman Empire are restless. With Austrian support they can be made to rise against the Porte."
