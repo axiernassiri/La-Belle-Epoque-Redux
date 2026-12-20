@@ -627,7 +627,7 @@ country_event = { # Uprising of March 18, 1871
 		FPC = {
 			add_ideas = FRA_commune_historical_month_uprising
 			declare_war_on = {
-				targer = FRA
+				target = FRA
 				type = annex_everything
 			}
 		}
