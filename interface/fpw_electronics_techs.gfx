@@ -1,0 +1,108 @@
+spriteTypes = {
+	# New electronics and fortification techs (1866-1880). Borrowed vanilla art until custom icons exist.
+	# Tab background: Harper's Weekly, 12 August 1865, the Great Eastern laying the Atlantic cable (public domain)
+	spriteType = {
+		name = "GFX_fpw_electronics_techtree_bg"
+		texturefile = "gfx/interface/techtree/fpw_electronics_techtree_bg.dds"
+	}
+	spriteType = {
+		name = "GFX_fpw_cryptography_medium"
+		texturefile = "gfx/interface/technologies/basic_encryption.dds"
+	}
+	spriteType = {
+		name = "GFX_fpw_overhead_lines_medium"
+		texturefile = "gfx/interface/technologies/radio.dds"
+	}
+	spriteType = {
+		name = "GFX_fpw_buried_cables_medium"
+		texturefile = "gfx/interface/technologies/radio.dds"
+	}
+	spriteType = {
+		name = "GFX_fpw_transatlantic_cable_medium"
+		texturefile = "gfx/interface/technologies/radio.dds"
+	}
+	spriteType = {
+		name = "GFX_fpw_telegraph_corps_medium"
+		texturefile = "gfx/interface/technologies/radio.dds"
+	}
+	spriteType = {
+		name = "GFX_fpw_printing_telegraph_medium"
+		texturefile = "gfx/interface/technologies/radio.dds"
+	}
+	spriteType = {
+		name = "GFX_fpw_quadruplex_telegraphy_medium"
+		texturefile = "gfx/interface/technologies/radio.dds"
+	}
+	spriteType = {
+		name = "GFX_fpw_pigeon_post_medium"
+		texturefile = "gfx/interface/technologies/radio_detection.dds"
+	}
+	spriteType = {
+		name = "GFX_fpw_slide_rule_medium"
+		texturefile = "gfx/interface/technologies/computing_machine.dds"
+	}
+	spriteType = {
+		name = "GFX_fpw_field_code_book_medium"
+		texturefile = "gfx/interface/technologies/basic_encryption.dds"
+	}
+	spriteType = {
+		name = "GFX_fpw_wire_tapping_medium"
+		texturefile = "gfx/interface/technologies/basic_decryption.dds"
+	}
+	spriteType = {
+		name = "GFX_fpw_trained_gunlayers_medium"
+		texturefile = "gfx/interface/technologies/basic_fire_control_system.dds"
+	}
+	spriteType = {
+		name = "GFX_fpw_siemens_dynamo_medium"
+		texturefile = "gfx/interface/technologies/concentrated_industry.dds"
+	}
+	spriteType = {
+		name = "GFX_fpw_electroplating_medium"
+		texturefile = "gfx/interface/technologies/dispersed_industry2.dds"
+	}
+	spriteType = {
+		name = "GFX_fpw_gramme_machine_medium"
+		texturefile = "gfx/interface/technologies/concentrated_industry2.dds"
+	}
+	spriteType = {
+		name = "GFX_fpw_jablochkoff_candles_medium"
+		texturefile = "gfx/interface/technologies/improved_construction.dds"
+	}
+	spriteType = {
+		name = "GFX_fpw_brush_arc_system_medium"
+		texturefile = "gfx/interface/technologies/concentrated_industry3.dds"
+	}
+	spriteType = {
+		name = "GFX_fpw_incandescent_lamp_medium"
+		texturefile = "gfx/interface/technologies/dispersed_industry.dds"
+	}
+	spriteType = {
+		name = "GFX_fpw_electric_railway_medium"
+		texturefile = "gfx/interface/technologies/advanced_construction.dds"
+	}
+	spriteType = {
+		name = "GFX_fpw_detached_forts_medium"
+		texturefile = "gfx/interface/technologies/fort_1.dds"
+	}
+	spriteType = {
+		name = "GFX_fpw_field_entrenchments_medium"
+		texturefile = "gfx/interface/technologies/excavation1.dds"
+	}
+	spriteType = {
+		name = "GFX_fpw_armoured_turrets_medium"
+		texturefile = "gfx/interface/technologies/fort_2.dds"
+	}
+	spriteType = {
+		name = "GFX_fpw_concrete_casemates_medium"
+		texturefile = "gfx/interface/technologies/fort.dds"
+	}
+	spriteType = {
+		name = "GFX_fpw_armoured_casemates_medium"
+		texturefile = "gfx/interface/technologies/coastal_fort_2.dds"
+	}
+	spriteType = {
+		name = "GFX_fpw_controlled_mines_medium"
+		texturefile = "gfx/interface/technologies/basic_naval_mines.dds"
+	}
+}

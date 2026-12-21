@@ -1,0 +1,51 @@
+spriteTypes = {
+	# Colonial tab icons (vanilla art, tiered I-IV)
+	spriteType = {
+		name = "GFX_fpw_anti_malaria_one_medium"
+		texturefile = "gfx/interface/technologies/tech_field_hospital.dds"
+	}
+	spriteType = {
+		name = "GFX_fpw_anti_malaria_two_medium"
+		texturefile = "gfx/interface/technologies/tech_field_hospital2.dds"
+	}
+	spriteType = {
+		name = "GFX_fpw_anti_malaria_three_medium"
+		texturefile = "gfx/interface/technologies/tech_field_hospital3.dds"
+	}
+	spriteType = {
+		name = "GFX_fpw_anti_malaria_four_medium"
+		texturefile = "gfx/interface/technologies/tech_field_hospital4.dds"
+	}
+	spriteType = {
+		name = "GFX_fpw_improved_settling_one_medium"
+		texturefile = "gfx/interface/technologies/tech_logistics_company.dds"
+	}
+	spriteType = {
+		name = "GFX_fpw_improved_settling_two_medium"
+		texturefile = "gfx/interface/technologies/tech_logistics_company2.dds"
+	}
+	spriteType = {
+		name = "GFX_fpw_improved_settling_three_medium"
+		texturefile = "gfx/interface/technologies/tech_logistics_company3.dds"
+	}
+	spriteType = {
+		name = "GFX_fpw_improved_settling_four_medium"
+		texturefile = "gfx/interface/technologies/tech_logistics_company4.dds"
+	}
+	spriteType = {
+		name = "GFX_fpw_colonial_effort_one_medium"
+		texturefile = "gfx/interface/technologies/recon.dds"
+	}
+	spriteType = {
+		name = "GFX_fpw_colonial_effort_two_medium"
+		texturefile = "gfx/interface/technologies/recon2.dds"
+	}
+	spriteType = {
+		name = "GFX_fpw_colonial_effort_three_medium"
+		texturefile = "gfx/interface/technologies/recon3.dds"
+	}
+	spriteType = {
+		name = "GFX_fpw_colonial_effort_four_medium"
+		texturefile = "gfx/interface/technologies/recon4.dds"
+	}
+}

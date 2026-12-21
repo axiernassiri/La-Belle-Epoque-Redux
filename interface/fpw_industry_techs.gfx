@@ -1,0 +1,45 @@
+spriteTypes = {
+	# Tab background: Adolph Menzel, The Iron Rolling Mill (1872-75), public domain
+	spriteType = {
+		name = "GFX_fpw_industry_techtree_bg"
+		textureFile = "gfx/interface/techtree/fpw_industry_techtree_bg.dds"
+		alwaystransparent = yes
+	}
+	# New industry techs: borrowed vanilla art until custom icons exist
+	spriteType = {
+		name = "GFX_fpw_precision_grinding_medium"
+		texturefile = "gfx/interface/technologies/advanced_machine_tools.dds"
+	}
+	spriteType = {
+		name = "GFX_fpw_bessemer_converter_medium"
+		texturefile = "gfx/interface/technologies/concentrated_industry.dds"
+	}
+	spriteType = {
+		name = "GFX_fpw_open_hearth_steel_medium"
+		texturefile = "gfx/interface/technologies/concentrated_industry3.dds"
+	}
+	spriteType = {
+		name = "GFX_fpw_bulk_bessemer_medium"
+		texturefile = "gfx/interface/technologies/concentrated_industry4.dds"
+	}
+	spriteType = {
+		name = "GFX_fpw_coke_ovens_medium"
+		texturefile = "gfx/interface/technologies/excavation2.dds"
+	}
+	spriteType = {
+		name = "GFX_fpw_basic_steel_process_medium"
+		texturefile = "gfx/interface/technologies/concentrated_industry5.dds"
+	}
+	spriteType = {
+		name = "GFX_fpw_contract_gangs_medium"
+		texturefile = "gfx/interface/technologies/improved_construction.dds"
+	}
+	spriteType = {
+		name = "GFX_fpw_state_works_medium"
+		texturefile = "gfx/interface/technologies/improved_conversion.dds"
+	}
+	spriteType = {
+		name = "GFX_fpw_reinforced_concrete_medium"
+		texturefile = "gfx/interface/technologies/advanced_conversion.dds"
+	}
+}

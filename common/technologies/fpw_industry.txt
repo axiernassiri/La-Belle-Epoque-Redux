@@ -1,519 +1,480 @@
 technologies = {
 
+	# Industry and construction, 1866-1880. Three rows a year to 1870, two after. Choice techs use XOR.
+
 	basic_machine_tools = {
-	
-		production_factory_max_efficiency_factor = 0.1
 
-		
-		path = {
-			leads_to_tech = improved_machine_tools 
-			research_cost_coeff = 1
-		}
-		
-		path = {
-			leads_to_tech = concentrated_industry 
-			research_cost_coeff = 1
-		}
-
-		path = {
-			leads_to_tech = dispersed_industry
-			research_cost_coeff = 1
-		}
-		
-		research_cost = 1.5
-		start_year = 1866
-		folder = {
-			name = fpw_industry_folder
-			position = { x = 0 y = 0 }
-		}
-		
-		ai_will_do = {
-			factor = 50
-		}
-		
-		categories = {
-			industry
-			cat_production
-		}
-	}
-
-	#Machine tools branch	
-	improved_machine_tools = {
-	
 		production_factory_max_efficiency_factor = 0.1
 
 		path = {
-			leads_to_tech = advanced_machine_tools 
+			leads_to_tech = improved_machine_tools
 			research_cost_coeff = 1
 		}
-
 		path = {
 			leads_to_tech = improved_equipment_conversion
 			research_cost_coeff = 1
 		}
-		
-		research_cost = 1.5
-		start_year = 1868
-		
-		folder = {
-			name = fpw_industry_folder
-			position = { x = 0 y = 4 }
-		}
-		
-		ai_will_do = {
-			factor = 40
-						
-			modifier = {
-				factor = 10
-				date > "1937.1.1"
-			}
-		}
-		
-		categories = {
-			industry
-			cat_production
-		}
-	}
-	
-	advanced_machine_tools = {
-	
-		production_factory_max_efficiency_factor = 0.1
-		
 		path = {
-			leads_to_tech = assembly_line_production 
+			leads_to_tech = concentrated_industry
 			research_cost_coeff = 1
 		}
-		
-		research_cost = 2
-		start_year = 1870
-		
+		path = {
+			leads_to_tech = dispersed_industry
+			research_cost_coeff = 1
+		}
+		path = {
+			leads_to_tech = fpw_bessemer_converter
+			research_cost_coeff = 1
+		}
+
+		research_cost = 1.5
+		start_year = 1866
 		folder = {
 			name = fpw_industry_folder
-			position = { x = 0 y = 6 }
+			position = { x = 7 y = 0 }
 		}
-		
+
 		ai_will_do = {
-			factor = 15
-						
-			modifier = {
-				factor = 10
-				date > "1939.1.1"
-			}
+			factor = 50
 		}
-		
+
 		categories = {
 			industry
 			cat_production
 		}
 	}
-	
-	assembly_line_production = {
-	
+
+	improved_machine_tools = {
+
 		production_factory_max_efficiency_factor = 0.1
-		
-		#path = {
-		#	leads_to_tech = improved_machine_tools 
-		#	research_cost_coeff = 1
-		#}
-		
+
+		path = {
+			leads_to_tech = advanced_machine_tools
+			research_cost_coeff = 1
+		}
+
+		research_cost = 2
+		start_year = 1867
+		folder = {
+			name = fpw_industry_folder
+			position = { x = 0 y = 3 }
+		}
+
+		ai_will_do = {
+			factor = 1
+		}
+
+		categories = {
+			industry
+			cat_production
+		}
+	}
+
+	advanced_machine_tools = {
+
+		production_factory_max_efficiency_factor = 0.1
+
+		path = {
+			leads_to_tech = assembly_line_production
+			research_cost_coeff = 1
+		}
+
+		research_cost = 2
+		start_year = 1869
+		folder = {
+			name = fpw_industry_folder
+			position = { x = 0 y = 9 }
+		}
+
+		ai_will_do = {
+			factor = 1
+		}
+
+		categories = {
+			industry
+			cat_production
+		}
+	}
+
+	assembly_line_production = {
+
+		production_factory_max_efficiency_factor = 0.1
+
 		path = {
 			leads_to_tech = flexible_line
 			research_cost_coeff = 1
 		}
-		
 		path = {
 			leads_to_tech = streamlined_line
 			research_cost_coeff = 1
 		}
-		
-		
+
 		research_cost = 2
 		start_year = 1872
-		
 		folder = {
 			name = fpw_industry_folder
-			position = { x = 0 y = 8 }
+			position = { x = 0 y = 16 }
 		}
-		
+
 		ai_will_do = {
-			factor = 15
-			
-			modifier = {
-				factor = 10
-				date > "1941.1.1"
-			}			
+			factor = 1
 		}
-		
+
 		categories = {
 			industry
 			cat_production
 		}
 	}
-	
+
 	flexible_line = {
 
 		production_factory_max_efficiency_factor = 0.1
 		line_change_production_efficiency_factor = 0.2
-		
-		research_cost = 2.5
-		start_year = 1874
-		
-		XOR = {
-			streamlined_line
+
+		path = {
+			leads_to_tech = fpw_precision_grinding
+			research_cost_coeff = 1
 		}
-		
+
+		XOR = { streamlined_line }
+
+		research_cost = 2
+		start_year = 1874
 		folder = {
 			name = fpw_industry_folder
-			position = { x = -1 y = 10 }
+			position = { x = -1 y = 20 }
 		}
-		
+
 		ai_will_do = {
-			factor = 15
-						
-			modifier = {
-				factor = 10
-				date > "1943.1.1"
-			}
+			factor = 1
 		}
-		
+
 		categories = {
 			industry
 			cat_production
 		}
 	}
-	
+
 	streamlined_line = {
 
 		production_factory_max_efficiency_factor = 0.1
 		production_factory_efficiency_gain_factor = 0.1
-			
-		research_cost = 2.5
-		start_year = 1874
-		
-		XOR = {
-			flexible_line
+
+		path = {
+			leads_to_tech = fpw_precision_grinding
+			research_cost_coeff = 1
 		}
-		
+
+		XOR = { flexible_line }
+
+		research_cost = 2
+		start_year = 1874
 		folder = {
 			name = fpw_industry_folder
-			position = { x = 1 y = 10 }
+			position = { x = 1 y = 20 }
 		}
-		
+
 		ai_will_do = {
-			factor = 15
-			
-			modifier = {
-				factor = 10
-				date > "1943.1.1"
-			}
-			
+			factor = 1
 		}
-		
+
 		categories = {
 			industry
 			cat_production
 		}
 	}
 
-	#Conversion branch - Enabled in DoD
-	improved_equipment_conversion = {
-	
-		equipment_conversion_speed = 0.40
+	fpw_precision_grinding = {
 
-		allow_branch = {
-			has_dlc = "Death or Dishonor"
+		production_factory_max_efficiency_factor = 0.05
+		production_factory_efficiency_gain_factor = 0.05
+
+		research_cost = 2
+		start_year = 1877
+		folder = {
+			name = fpw_industry_folder
+			position = { x = 0 y = 26 }
 		}
+
+		ai_will_do = {
+			factor = 1
+		}
+
+		categories = {
+			industry
+			cat_production
+		}
+	}
+
+	improved_equipment_conversion = {
+
+		equipment_conversion_speed = 0.40
 
 		path = {
 			leads_to_tech = advanced_equipment_conversion
 			research_cost_coeff = 1
 		}
-		
+
+		allow_branch = {
+			has_dlc = "Death or Dishonor"
+		}
+
 		research_cost = 2
-		start_year = 1868
-		
+		start_year = 1867
 		folder = {
 			name = fpw_industry_folder
-			position = { x = 2 y = 4 }
+			position = { x = 3 y = 3 }
 		}
 
 		ai_will_do = {
 			factor = 1
-
-			modifier = {
-				factor = 2
-				date > "1937.1.1"
-			}
-
-			modifier = {
-				factor = 0
-				NOT = { has_government = fascism }
-			}
 		}
-		
+
 		categories = {
 			industry
 			cat_production
 		}
 	}
-	
+
 	advanced_equipment_conversion = {
-		
+
 		equipment_conversion_speed = 0.40
 
 		research_cost = 2
 		start_year = 1870
-		
 		folder = {
 			name = fpw_industry_folder
-			position = { x = 2 y = 6 }
+			position = { x = 3 y = 12 }
 		}
-		
+
 		ai_will_do = {
 			factor = 1
-
-			modifier = {
-				factor = 2
-				date > "1937.1.1"
-			}
-
-			modifier = {
-				factor = 0
-				NOT = { has_government = fascism }
-			}
 		}
-		
+
 		categories = {
 			industry
 			cat_production
 		}
 	}
 
-	###############
 	concentrated_industry = {
 
 		industrial_capacity_factory = 0.15
 		industrial_capacity_dockyard = 0.1
 		global_building_slots_factor = 0.20
-		
+
 		path = {
-			leads_to_tech = concentrated_industry2 
+			leads_to_tech = concentrated_industry2
 			research_cost_coeff = 1
 		}
-		
-		research_cost = 2
-		
-		XOR = {
-			dispersed_industry
+
+		XOR = { dispersed_industry }
+
+		ai_research_weights = {
+			offensive = -1.0
 		}
-		
+
+		research_cost = 2
+		start_year = 1867
 		folder = {
 			name = fpw_industry_folder
-			position = { x = 4 y = 2 }
+			position = { x = 6 y = 3 }
 		}
-		
+
 		ai_will_do = {
 			factor = 25
 
 			modifier = {
-				factor = 2
-				NOT = { tag = PRS }
-			}
-			
-			modifier = {
-				factor = 2
-				tag = USA
-			}
-			
-			modifier = {
-				factor = 2
-				tag = ENG
-			}
-			
-			modifier = {
-				factor = 2
-				tag = JAP
+			factor = 2
+			NOT = { tag = PRS }
 			}
 
 			modifier = {
-				factor = 0
-				has_tech = dispersed_industry
+			factor = 2
+			tag = USA
 			}
-			
+
 			modifier = {
-				factor = 0
-				is_researching_technology = dispersed_industry
+			factor = 2
+			tag = ENG
 			}
-						
+
 			modifier = {
-				factor = 5
-				date > "1937.1.1"
+			factor = 2
+			tag = JAP
+			}
+
+			modifier = {
+			factor = 0
+			has_tech = dispersed_industry
+			}
+
+			modifier = {
+			factor = 0
+			is_researching_technology = dispersed_industry
+			}
+
+			modifier = {
+			factor = 5
+			date > "1937.1.1"
 			}
 		}
-		
+
 		categories = {
 			industry
 			concentrated_industry_category
 		}
-		
-		ai_research_weights = {
-			offensive = -1.0
-		}
 	}
-	
+
 	concentrated_industry2 = {
 
 		industrial_capacity_factory = 0.15
 		industrial_capacity_dockyard = 0.1
 		global_building_slots_factor = 0.20
-		
+
 		path = {
-			leads_to_tech = concentrated_industry3 
+			leads_to_tech = concentrated_industry3
 			research_cost_coeff = 1
 		}
-		
+
+		ai_research_weights = {
+			offensive = -1.0
+		}
+
 		research_cost = 2
 		start_year = 1868
-		
 		folder = {
 			name = fpw_industry_folder
-			position = { x = 4 y = 4 }
+			position = { x = 6 y = 6 }
 		}
-		
+
 		ai_will_do = {
 			factor = 20
-						
+
 			modifier = {
-				factor = 10
-				date > "1937.1.1"
+			factor = 10
+			date > "1937.1.1"
 			}
-			
+
 		}
-		
+
 		categories = {
 			industry
 			concentrated_industry_category
 		}
-		
-		ai_research_weights = {
-			offensive = -1.0
-		}
 	}
-	
+
 	concentrated_industry3 = {
 
 		industrial_capacity_factory = 0.15
 		industrial_capacity_dockyard = 0.1
 		global_building_slots_factor = 0.20
-		
+
 		path = {
-			leads_to_tech = concentrated_industry4 
+			leads_to_tech = concentrated_industry4
 			research_cost_coeff = 1
 		}
-		
+
+		ai_research_weights = {
+			offensive = -1.0
+		}
+
 		research_cost = 2
 		start_year = 1870
-		
 		folder = {
 			name = fpw_industry_folder
-			position = { x = 4 y = 6 }
+			position = { x = 6 y = 12 }
 		}
-		
+
 		ai_will_do = {
 			factor = 15
-			
+
 			modifier = {
-				factor = 10
-				date > "1939.1.1"
-			}			
+			factor = 10
+			date > "1939.1.1"
+			}
 		}
-		
+
 		categories = {
 			industry
 			concentrated_industry_category
 		}
-		
-		ai_research_weights = {
-			offensive = -1.0
-		}
 	}
-	
+
 	concentrated_industry4 = {
 
 		industrial_capacity_factory = 0.15
 		industrial_capacity_dockyard = 0.1
 		global_building_slots_factor = 0.20
-		
+
 		path = {
 			leads_to_tech = concentrated_industry5
 			research_cost_coeff = 1
 		}
-		
+
+		ai_research_weights = {
+			offensive = -1.0
+		}
+
 		research_cost = 2
-		start_year = 1872
-		
+		start_year = 1874
 		folder = {
 			name = fpw_industry_folder
-			position = { x = 4 y = 8 }
+			position = { x = 6 y = 20 }
 		}
-		
+
 		ai_will_do = {
 			factor = 15
-						
+
 			modifier = {
-				factor = 10
-				date > "1941.1.1"
+			factor = 10
+			date > "1941.1.1"
 			}
 		}
-		
+
 		categories = {
 			industry
 			concentrated_industry_category
 		}
-		
-		ai_research_weights = {
-			offensive = -1.0
-		}
 	}
-	
+
 	concentrated_industry5 = {
 
 		industrial_capacity_factory = 0.15
 		industrial_capacity_dockyard = 0.1
 		global_building_slots_factor = 0.20
-		
+
+		ai_research_weights = {
+			offensive = -1.0
+		}
+
 		research_cost = 2
-		start_year = 1874
-		
+		start_year = 1878
 		folder = {
 			name = fpw_industry_folder
-			position = { x = 4 y = 10 }
+			position = { x = 6 y = 28 }
 		}
-		
+
 		ai_will_do = {
 			factor = 4
-			
+
 			modifier = {
-				factor = 5
-				date > "1942.1.9"
+			factor = 5
+			date > "1942.1.9"
 			}
-			
+
 			modifier = {
-				factor = 20
-				date > "1943.1.1"
-			}			
+			factor = 20
+			date > "1943.1.1"
+			}
 		}
-		
+
 		categories = {
 			industry
 			concentrated_industry_category
 		}
-		
-		ai_research_weights = {
-			offensive = -1.0
-		}
 	}
-	
+
 	dispersed_industry = {
 
 		industrial_capacity_factory = 0.1
@@ -522,72 +483,70 @@ technologies = {
 		production_factory_start_efficiency_factor = 0.05
 		industry_air_damage_factor = -0.15
 		global_building_slots_factor = 0.2
-		
+
 		path = {
-			leads_to_tech = dispersed_industry2 
+			leads_to_tech = dispersed_industry2
 			research_cost_coeff = 1
 		}
-		
-		research_cost = 2
-		
-		XOR = {
-			concentrated_industry
+
+		XOR = { concentrated_industry }
+
+		ai_research_weights = {
+			offensive = -1.0
 		}
-		
+
+		research_cost = 2
+		start_year = 1867
 		folder = {
 			name = fpw_industry_folder
-			position = { x = 6 y = 2 }
+			position = { x = 8 y = 3 }
 		}
-		
+
 		ai_will_do = {
 			factor = 25
 
 			modifier = {
-				factor = 2
-				tag = PRS
-			}
-			
-			modifier = {
-				factor = 0.25
-				tag = USA
-			}
-			
-			modifier = {
-				factor = 0.25
-				tag = ENG
-			}
-			
-			modifier = {
-				factor = 0.25
-				tag = JAP
+			factor = 2
+			tag = PRS
 			}
 
 			modifier = {
-				factor = 0
-				has_tech = concentrated_industry
-			}
-			
-			modifier = {
-				factor = 0
-				is_researching_technology = concentrated_industry
+			factor = 0.25
+			tag = USA
 			}
 
 			modifier = {
-				factor = 5
-				date > "1937.1.1"
+			factor = 0.25
+			tag = ENG
+			}
+
+			modifier = {
+			factor = 0.25
+			tag = JAP
+			}
+
+			modifier = {
+			factor = 0
+			has_tech = concentrated_industry
+			}
+
+			modifier = {
+			factor = 0
+			is_researching_technology = concentrated_industry
+			}
+
+			modifier = {
+			factor = 5
+			date > "1937.1.1"
 			}
 		}
-		
+
 		categories = {
 			industry
 			dispersed_industry_category
 		}
-		
-		ai_research_weights = {
-			defensive = -1.0
-		}
 	}
-	
+
 	dispersed_industry2 = {
 
 		industrial_capacity_factory = 0.1
@@ -596,39 +555,38 @@ technologies = {
 		production_factory_start_efficiency_factor = 0.05
 		industry_air_damage_factor = -0.10
 		global_building_slots_factor = 0.2
-		
+
 		path = {
-			leads_to_tech = dispersed_industry3 
+			leads_to_tech = dispersed_industry3
 			research_cost_coeff = 1
 		}
-		
+
+		ai_research_weights = {
+			offensive = -1.0
+		}
+
 		research_cost = 2
 		start_year = 1868
-		
 		folder = {
 			name = fpw_industry_folder
-			position = { x = 6 y = 4 }
+			position = { x = 8 y = 6 }
 		}
-		
+
 		ai_will_do = {
 			factor = 20
-						
+
 			modifier = {
-				factor = 10
-				date > "1937.1.1"
+			factor = 10
+			date > "1937.1.1"
 			}
 		}
-		
+
 		categories = {
 			industry
 			dispersed_industry_category
 		}
-		
-		ai_research_weights = {
-			defensive = -1.0
-		}
 	}
-	
+
 	dispersed_industry3 = {
 
 		industrial_capacity_factory = 0.1
@@ -637,39 +595,38 @@ technologies = {
 		production_factory_start_efficiency_factor = 0.05
 		industry_air_damage_factor = -0.10
 		global_building_slots_factor = 0.2
-		
+
 		path = {
-			leads_to_tech = dispersed_industry4 
+			leads_to_tech = dispersed_industry4
 			research_cost_coeff = 1
 		}
-		
+
+		ai_research_weights = {
+			offensive = -1.0
+		}
+
 		research_cost = 2
 		start_year = 1870
-		
 		folder = {
 			name = fpw_industry_folder
-			position = { x = 6 y = 6 }
+			position = { x = 8 y = 12 }
 		}
-		
+
 		ai_will_do = {
 			factor = 15
-						
+
 			modifier = {
-				factor = 10
-				date > "1939.1.1"
-			}			
+			factor = 10
+			date > "1939.1.1"
+			}
 		}
-		
+
 		categories = {
 			industry
 			dispersed_industry_category
 		}
-		
-		ai_research_weights = {
-			defensive = -1.0
-		}
 	}
-	
+
 	dispersed_industry4 = {
 
 		industrial_capacity_factory = 0.1
@@ -678,39 +635,38 @@ technologies = {
 		production_factory_start_efficiency_factor = 0.05
 		industry_air_damage_factor = -0.10
 		global_building_slots_factor = 0.2
-		
+
 		path = {
-			leads_to_tech = dispersed_industry5 
+			leads_to_tech = dispersed_industry5
 			research_cost_coeff = 1
 		}
-		
+
+		ai_research_weights = {
+			offensive = -1.0
+		}
+
 		research_cost = 2
-		start_year = 1872
-		
+		start_year = 1874
 		folder = {
 			name = fpw_industry_folder
-			position = { x = 6 y = 8 }
+			position = { x = 8 y = 20 }
 		}
-		
+
 		ai_will_do = {
 			factor = 15
-						
+
 			modifier = {
-				factor = 10
-				date > "1941.1.1"
+			factor = 10
+			date > "1941.1.1"
 			}
 		}
-		
+
 		categories = {
 			industry
 			dispersed_industry_category
 		}
-		
-		ai_research_weights = {
-			defensive = -1.0
-		}
 	}
-	
+
 	dispersed_industry5 = {
 
 		industrial_capacity_factory = 0.1
@@ -719,39 +675,172 @@ technologies = {
 		production_factory_start_efficiency_factor = 0.05
 		industry_air_damage_factor = -0.10
 		global_building_slots_factor = 0.2
-		
-		
+
+		ai_research_weights = {
+			offensive = -1.0
+		}
+
 		research_cost = 2
-		start_year = 1874
-		
+		start_year = 1878
 		folder = {
 			name = fpw_industry_folder
-			position = { x = 6 y = 10 }
+			position = { x = 8 y = 28 }
 		}
-		
+
 		ai_will_do = {
 			factor = 15
-			
-			
+
+
 			modifier = {
-				factor = 10
-				date > "1943.1.1"
+			factor = 10
+			date > "1943.1.1"
 			}
 		}
-		
+
 		categories = {
 			industry
 			dispersed_industry_category
 		}
-		
-		ai_research_weights = {
-			defensive = -1.0
+	}
+
+	fpw_bessemer_converter = {
+
+		production_speed_industrial_complex_factor = 0.05
+
+		path = {
+			leads_to_tech = fpw_open_hearth_steel
+			research_cost_coeff = 1
+		}
+		path = {
+			leads_to_tech = fpw_bulk_bessemer
+			research_cost_coeff = 1
+		}
+
+		research_cost = 2
+		start_year = 1867
+		folder = {
+			name = fpw_industry_folder
+			position = { x = 13 y = 3 }
+		}
+
+		ai_will_do = {
+			factor = 1
+		}
+
+		categories = {
+			industry
+			cat_production
 		}
 	}
-	#####################################
-	
+
+	fpw_open_hearth_steel = {
+
+		production_factory_max_efficiency_factor = 0.05
+		production_factory_efficiency_gain_factor = 0.05
+
+		path = {
+			leads_to_tech = fpw_coke_ovens
+			research_cost_coeff = 1
+		}
+
+		XOR = { fpw_bulk_bessemer }
+
+		research_cost = 2
+		start_year = 1868
+		folder = {
+			name = fpw_industry_folder
+			position = { x = 12 y = 6 }
+		}
+
+		ai_will_do = {
+			factor = 1
+		}
+
+		categories = {
+			industry
+			cat_production
+		}
+	}
+
+	fpw_bulk_bessemer = {
+
+		industrial_capacity_factory = 0.05
+
+		path = {
+			leads_to_tech = fpw_coke_ovens
+			research_cost_coeff = 1
+		}
+
+		XOR = { fpw_open_hearth_steel }
+
+		research_cost = 2
+		start_year = 1868
+		folder = {
+			name = fpw_industry_folder
+			position = { x = 14 y = 6 }
+		}
+
+		ai_will_do = {
+			factor = 1
+		}
+
+		categories = {
+			industry
+			cat_production
+		}
+	}
+
+	fpw_coke_ovens = {
+
+		local_resources_factor = 0.05
+
+		path = {
+			leads_to_tech = fpw_basic_steel_process
+			research_cost_coeff = 1
+		}
+
+		research_cost = 2
+		start_year = 1870
+		folder = {
+			name = fpw_industry_folder
+			position = { x = 13 y = 12 }
+		}
+
+		ai_will_do = {
+			factor = 1
+		}
+
+		categories = {
+			industry
+			cat_production
+		}
+	}
+
+	fpw_basic_steel_process = {
+
+		local_resources_factor = 0.10
+
+		research_cost = 2
+		start_year = 1879
+		folder = {
+			name = fpw_industry_folder
+			position = { x = 13 y = 30 }
+		}
+
+		ai_will_do = {
+			factor = 1
+		}
+
+		categories = {
+			industry
+			cat_production
+		}
+	}
+
+	######## Construction ########
+
 	construction1 = {
-		
+
 		production_speed_buildings_factor = 0.10
 		industry_repair_factor = 0.10
 
@@ -763,437 +852,462 @@ technologies = {
 			leads_to_tech = excavation1
 			research_cost_coeff = 1
 		}
-		
-		research_cost = 2
-		categories = {
-			industry
-			construction_tech
-		}
-		
-		folder = {
-			name = fpw_industry_folder
-			position = { x = 0 y = 0 }
-		}
-		
-		ai_will_do = {
-			factor = 50
-			
-			modifier = {
-				factor = 5
-				date > "1937.1.1"
-			}
-		}
-	}
 
-	excavation1 = {
-		
-		local_resources_factor = 0.10
-		
-		path = {
-			research_cost_coeff = 1
-		}
-		
 		research_cost = 2
-		
-		categories = {
-			industry
-			construction_tech
-			excavation_tech
-		}
-		
+		start_year = 1866
 		folder = {
 			name = fpw_industry_folder
 			position = { x = 2 y = 0 }
 		}
-		
+
 		ai_will_do = {
-			factor = 1
-			
-			modifier = {
-				factor = 5.0
-				OR = {
-					oil > 0
-					aluminium > 0
-					rubber > 0
-					tungsten > 0
-					steel > 0
-					wood > 0
-				}
-			}
-			
-			modifier = {
-				factor = 1.5
-				OR = {
-					oil > 8
-					aluminium > 8
-					rubber > 8
-					tungsten > 8
-					steel > 8
-					wood > 8
-				}
-			}
+			factor = 50
+		}
+
+		categories = {
+			industry
+			construction_tech
 		}
 	}
-	
+
 	construction2 = {
 
 		production_speed_buildings_factor = 0.10
 		industry_repair_factor = 0.10
-		
+
 		path = {
-			leads_to_tech = construction3 
-			research_cost_coeff = 1
-		}		
-		path = {
-			leads_to_tech = excavation2 
+			leads_to_tech = construction3
 			research_cost_coeff = 1
 		}
-		
+
 		research_cost = 2
-		start_year = 1868
-		
+		start_year = 1867
+		folder = {
+			name = fpw_industry_folder
+			position = { x = 0 y = 3 }
+		}
+
+		ai_will_do = {
+			factor = 1
+		}
+
 		categories = {
 			industry
 			construction_tech
-		}
-		
-		folder = {
-			name = fpw_industry_folder
-			position = { x = 0 y = 2 }
-		}
-		
-		ai_will_do = {
-			factor = 4
-			
-			modifier = {
-				factor = 10
-				date > "1937.1.1"
-			}			
 		}
 	}
 
-	excavation2 = {
-		
-		local_resources_factor = 0.10
-		
-		path = {
-			research_cost_coeff = 1
-		}
-		
-		research_cost = 2
-		start_year = 1868
-		
-		categories = {
-			industry
-			construction_tech
-			excavation_tech
-		}
-		
-		folder = {
-			name = fpw_industry_folder
-			position = { x = 2 y = 2 }
-		}
-		
-		ai_will_do = {
-			factor = 1
-			
-			modifier = {
-				factor = 5.0
-				OR = {
-					oil > 0
-					aluminium > 0
-					rubber > 0
-					tungsten > 0
-					steel > 0
-					wood > 0
-				}
-			}
-			
-			modifier = {
-				factor = 1.5
-				OR = {
-					oil > 8
-					aluminium > 8
-					rubber > 8
-					tungsten > 8
-					steel > 8
-					wood > 8
-				}
-			}
-		}
-	}	
-	
 	construction3 = {
 
 		production_speed_buildings_factor = 0.10
 		industry_repair_factor = 0.10
-		
-		path = {
-			leads_to_tech = construction4 
-			research_cost_coeff = 1
-		}
-				
-		path = {
-			leads_to_tech = excavation3
-			research_cost_coeff = 1
-		}
-		
-		research_cost = 2
-		start_year = 1870
-		
-		categories = {
-			industry
-			construction_tech
-		}
-		
-		folder = {
-			name = fpw_industry_folder
-			position = { x = 0 y = 4 }
-		}
-		
-		ai_will_do = {
-			factor = 10
-			
-			modifier = {
-				factor = 1.5
-				has_war = yes
-			}
-			
-			modifier = {
-				factor = 0.5
-				has_war = no
-			}
-			
-			modifier = {
-				factor = 3
-				date > "1940.1.1"
-			}
-		}
-	}
 
+		path = {
+			leads_to_tech = fpw_contract_gangs
+			research_cost_coeff = 1
+		}
+		path = {
+			leads_to_tech = fpw_state_works
+			research_cost_coeff = 1
+		}
 
-	excavation3 = {
-		
-		local_resources_factor = 0.10
-		
-		path = {
-			research_cost_coeff = 1
-		}
-		
 		research_cost = 2
-		start_year = 1870
-		
-		categories = {
-			industry
-			construction_tech
-			excavation_tech
-		}
-		
-		folder = {
-			name = fpw_industry_folder
-			position = { x = 2 y = 4 }
-		}
-		
-		ai_will_do = {
-			factor = 1
-			
-			modifier = {
-				factor = 5.0
-				OR = {
-					oil > 0
-					aluminium > 0
-					rubber > 0
-					tungsten > 0
-					steel > 0
-					wood > 0
-				}
-			}
-			
-			modifier = {
-				factor = 1.5
-				OR = {
-					oil > 8
-					aluminium > 8
-					rubber > 8
-					tungsten > 8
-					steel > 8
-					wood > 8
-				}
-			}
-		}
-	}		
-	
-	construction4 = {
-
-		production_speed_buildings_factor = 0.10
-		industry_repair_factor = 0.10
-		
-		path = {
-			leads_to_tech = construction5 
-			research_cost_coeff = 1
-		}
-		path = {
-			leads_to_tech = excavation4
-			research_cost_coeff = 1
-		}
-		
-		research_cost = 2
-		start_year = 1872
-		
-		categories = {
-			industry
-			construction_tech
-		}
-		
+		start_year = 1868
 		folder = {
 			name = fpw_industry_folder
 			position = { x = 0 y = 6 }
 		}
-		
+
 		ai_will_do = {
-			factor = 4
-			
-			modifier = {
-				factor = 10
-				date > "1941.1.1"
-			}
+			factor = 1
+		}
+
+		categories = {
+			industry
+			construction_tech
 		}
 	}
 
-	excavation4 = {
-		
-		local_resources_factor = 0.10
-		
+	fpw_contract_gangs = {
+
+		production_speed_buildings_factor = 0.10
+
 		path = {
+			leads_to_tech = construction4
 			research_cost_coeff = 1
 		}
-		
+
+		XOR = { fpw_state_works }
+
 		research_cost = 2
-		start_year = 1872
-		
+		start_year = 1869
+		folder = {
+			name = fpw_industry_folder
+			position = { x = -1 y = 9 }
+		}
+
+		ai_will_do = {
+			factor = 1
+		}
+
+		categories = {
+			industry
+			construction_tech
+		}
+	}
+
+	fpw_state_works = {
+
+		production_speed_infrastructure_factor = 0.15
+		production_speed_buildings_factor = 0.03
+
+		path = {
+			leads_to_tech = construction4
+			research_cost_coeff = 1
+		}
+
+		XOR = { fpw_contract_gangs }
+
+		research_cost = 2
+		start_year = 1869
+		folder = {
+			name = fpw_industry_folder
+			position = { x = 1 y = 9 }
+		}
+
+		ai_will_do = {
+			factor = 1
+		}
+
+		categories = {
+			industry
+			construction_tech
+		}
+	}
+
+	construction4 = {
+
+		production_speed_buildings_factor = 0.10
+		industry_repair_factor = 0.10
+
+		path = {
+			leads_to_tech = construction5
+			research_cost_coeff = 1
+		}
+
+		research_cost = 2
+		start_year = 1870
+		folder = {
+			name = fpw_industry_folder
+			position = { x = 0 y = 12 }
+		}
+
+		ai_will_do = {
+			factor = 1
+		}
+
+		categories = {
+			industry
+			construction_tech
+		}
+	}
+
+	construction5 = {
+
+		production_speed_buildings_factor = 0.10
+		industry_repair_factor = 0.10
+
+		path = {
+			leads_to_tech = fpw_reinforced_concrete
+			research_cost_coeff = 1
+		}
+
+		research_cost = 2
+		start_year = 1873
+		folder = {
+			name = fpw_industry_folder
+			position = { x = 0 y = 18 }
+		}
+
+		ai_will_do = {
+			factor = 1
+		}
+
+		categories = {
+			industry
+			construction_tech
+		}
+	}
+
+	fpw_reinforced_concrete = {
+
+		production_speed_buildings_factor = 0.10
+		production_speed_bunker_factor = 0.10
+
+		research_cost = 2
+		start_year = 1877
+		folder = {
+			name = fpw_industry_folder
+			position = { x = 0 y = 26 }
+		}
+
+		ai_will_do = {
+			factor = 1
+		}
+
+		categories = {
+			industry
+			construction_tech
+		}
+	}
+
+	excavation1 = {
+
+		local_resources_factor = 0.10
+
+		path = {
+			leads_to_tech = excavation2
+			research_cost_coeff = 1
+		}
+
+		research_cost = 2
+		start_year = 1867
+		folder = {
+			name = fpw_industry_folder
+			position = { x = 4 y = 3 }
+		}
+
+		ai_will_do = {
+			factor = 1
+
+			modifier = {
+			factor = 5.0
+			OR = {
+			oil > 0
+			aluminium > 0
+			rubber > 0
+			tungsten > 0
+			steel > 0
+			wood > 0
+			}
+			}
+
+			modifier = {
+			factor = 1.5
+			OR = {
+			oil > 8
+			aluminium > 8
+			rubber > 8
+			tungsten > 8
+			steel > 8
+			wood > 8
+			}
+			}
+		}
+
 		categories = {
 			industry
 			construction_tech
 			excavation_tech
 		}
-		
+	}
+
+	excavation2 = {
+
+		local_resources_factor = 0.10
+
+		path = {
+			leads_to_tech = excavation3
+			research_cost_coeff = 1
+		}
+
+		research_cost = 2
+		start_year = 1868
 		folder = {
 			name = fpw_industry_folder
-			position = { x = 2 y = 6 }
+			position = { x = 4 y = 6 }
 		}
-		
+
 		ai_will_do = {
 			factor = 1
-			
+
 			modifier = {
-				factor = 5.0
-				OR = {
-					oil > 0
-					aluminium > 0
-					rubber > 0
-					tungsten > 0
-					steel > 0
-					wood > 0
-				}
+			factor = 5.0
+			OR = {
+			oil > 0
+			aluminium > 0
+			rubber > 0
+			tungsten > 0
+			steel > 0
+			wood > 0
 			}
-			
+			}
+
 			modifier = {
-				factor = 1.5
-				OR = {
-					oil > 8
-					aluminium > 8
-					rubber > 8
-					tungsten > 8
-					steel > 8
-					wood > 8
-				}
+			factor = 1.5
+			OR = {
+			oil > 8
+			aluminium > 8
+			rubber > 8
+			tungsten > 8
+			steel > 8
+			wood > 8
+			}
 			}
 		}
-	}			
-	
-	construction5 = {
 
-		production_speed_buildings_factor = 0.10
-		industry_repair_factor = 0.10
-		
+		categories = {
+			industry
+			construction_tech
+			excavation_tech
+		}
+	}
+
+	excavation3 = {
+
+		local_resources_factor = 0.10
+
+		path = {
+			leads_to_tech = excavation4
+			research_cost_coeff = 1
+		}
+
+		research_cost = 2
+		start_year = 1870
+		folder = {
+			name = fpw_industry_folder
+			position = { x = 4 y = 12 }
+		}
+
+		ai_will_do = {
+			factor = 1
+
+			modifier = {
+			factor = 5.0
+			OR = {
+			oil > 0
+			aluminium > 0
+			rubber > 0
+			tungsten > 0
+			steel > 0
+			wood > 0
+			}
+			}
+
+			modifier = {
+			factor = 1.5
+			OR = {
+			oil > 8
+			aluminium > 8
+			rubber > 8
+			tungsten > 8
+			steel > 8
+			wood > 8
+			}
+			}
+		}
+
+		categories = {
+			industry
+			construction_tech
+			excavation_tech
+		}
+	}
+
+	excavation4 = {
+
+		local_resources_factor = 0.10
+
 		path = {
 			leads_to_tech = excavation5
 			research_cost_coeff = 1
 		}
 
-		
 		research_cost = 2
-		start_year = 1874
-		
-		categories = {
-			industry
-			construction_tech
-		}
-		
+		start_year = 1873
 		folder = {
 			name = fpw_industry_folder
-			position = { x = 0 y = 8 }
+			position = { x = 4 y = 18 }
 		}
-		
+
 		ai_will_do = {
-			factor = 4
-			
+			factor = 1
+
 			modifier = {
-				factor = 10
-				date > "1943.1.1"
+			factor = 5.0
+			OR = {
+			oil > 0
+			aluminium > 0
+			rubber > 0
+			tungsten > 0
+			steel > 0
+			wood > 0
+			}
+			}
+
+			modifier = {
+			factor = 1.5
+			OR = {
+			oil > 8
+			aluminium > 8
+			rubber > 8
+			tungsten > 8
+			steel > 8
+			wood > 8
+			}
 			}
 		}
-	}
 
-
-	excavation5 = {
-		
-		local_resources_factor = 0.10
-		
-		path = {
-			research_cost_coeff = 1
-		}
-		
-		research_cost = 2
-		start_year = 1874
-		
 		categories = {
 			industry
 			construction_tech
 			excavation_tech
 		}
-		
+	}
+
+	excavation5 = {
+
+		local_resources_factor = 0.10
+
+		research_cost = 2
+		start_year = 1878
 		folder = {
 			name = fpw_industry_folder
-			position = { x = 2 y = 8 }
+			position = { x = 4 y = 28 }
 		}
-		
+
 		ai_will_do = {
 			factor = 2
-			
+
 			modifier = {
-				factor = 5.0
-				OR = {
-					oil > 0
-					aluminium > 0
-					rubber > 0
-					tungsten > 0
-					steel > 0
-					wood > 0
-				}
+			factor = 5.0
+			OR = {
+			oil > 0
+			aluminium > 0
+			rubber > 0
+			tungsten > 0
+			steel > 0
+			wood > 0
 			}
-			
+			}
+
 			modifier = {
-				factor = 1.5
-				OR = {
-					oil > 8
-					aluminium > 8
-					rubber > 8
-					tungsten > 8
-					steel > 8
-					wood > 8
-				}
+			factor = 1.5
+			OR = {
+			oil > 8
+			aluminium > 8
+			rubber > 8
+			tungsten > 8
+			steel > 8
+			wood > 8
+			}
 			}
 		}
-	}			
+
+		categories = {
+			industry
+			construction_tech
+			excavation_tech
+		}
+	}
 }

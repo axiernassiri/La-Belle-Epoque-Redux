@@ -1,0 +1,18 @@
+buildings = {
+
+	# Field entrenchments: a cheap, low-level land fort. Levels unlock by tech: 1 from fpw_infantry_weapons
+	# (every country starts with it), 2 from fpw_field_entrenchments, 3 from land_fort_tech_2.
+	fpw_entrenchments = {
+		show_on_map = 0
+		base_cost = 300
+		per_level_extra_cost = 100
+		disabled_in_dmz = yes
+		icon_frame = 32
+		land_fort = 1
+		value = 1
+		infrastructure_construction_effect = yes
+		level_cap = {
+			province_max = 3
+		}
+	}
+}

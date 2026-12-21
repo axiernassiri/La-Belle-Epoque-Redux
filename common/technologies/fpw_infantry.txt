@@ -1,306 +1,304 @@
 technologies = {
-	
-	@1860 = 0
-	@1862 = 2
-	@1864 = 4
-	@1866 = 6
-	@1868 = 8
-	@1870 = 10
-	@1872 = 12
-	@1874 = 14
 
-	# Model 1860 Spencer Rifle
+	# Infantry, 1860-1880. This tab is horizontal: y = column on the timeline, x = row.
+
 	fpw_infantry_weapons = {
 
+		path = {
+			leads_to_tech = fpw_infantry_weapons1
+			research_cost_coeff = 1
+		}
+		path = {
+			leads_to_tech = fpw_support_weapons
+			research_cost_coeff = 1
+		}
+		path = {
+			leads_to_tech = fpw_skirmisher_drill
+			research_cost_coeff = 1
+		}
+		path = {
+			leads_to_tech = fpw_rifle_battalions
+			research_cost_coeff = 1
+		}
+
+		enable_building = {
+			building = fpw_entrenchments
+			level = 1
+		}
 		enable_equipments = {
 			fpw_infantry_equipment_0
 		}
 		enable_equipment_modules = {
 			rifle_weapon_cav
 		}
-		
 		enable_subunits = {
 			infantry
 		}
-		
-		path = {
-			leads_to_tech = fpw_infantry_weapons1
-			research_cost_coeff = 1
-		}		
 
 		research_cost = 1.5
 		start_year = 1860
 		folder = {
 			name = fpw_infantry_folder
-			position = { x = 0 y = -1 }
+			position = { x = 4 y = 0 }
 		}
-		
+
+		ai_will_do = {
+			factor = 1
+
+		}
+
 		categories = {
 			infantry_weapons
 		}
-		
-		ai_will_do = {
-			factor = 1
-		}
 	}
-	
-	# Dreyse Needle Gun(1862)
+
 	fpw_infantry_weapons1 = {
 
 		category_light_infantry = {
 			soft_attack = 0.05
 		}
-		
 		cavalry = {
 			soft_attack = 0.05
 		}
-				
+
 		path = {
 			leads_to_tech = fpw_infantry_weapons2
 			research_cost_coeff = 1
-		}		
+		}
 
 		research_cost = 1.5
 		start_year = 1862
-		force_use_small_tech_layout = yes
 		folder = {
 			name = fpw_infantry_folder
-			position = { x = 0 y = @1862 }
+			position = { x = 0 y = 2 }
 		}
-		
+
+		ai_will_do = {
+			factor = 1
+
+		}
+
 		categories = {
 			infantry_weapons
 		}
-		
-		ai_will_do = {
-			factor = 1
-		}
-	}	
-	
-	# Yes yes
+	}
+
 	fpw_infantry_weapons2 = {
 
 		category_light_infantry = {
 			soft_attack = 0.05
 		}
-		
 		cavalry = {
 			soft_attack = 0.05
 		}
-		
+
 		path = {
 			leads_to_tech = fpw_improved_infantry_weapons_2
 			research_cost_coeff = 1
-		}		
+		}
 
 		research_cost = 1.5
 		start_year = 1864
-		force_use_small_tech_layout = yes
 		folder = {
 			name = fpw_infantry_folder
-			position = { x = 0 y = @1864 }
+			position = { x = 0 y = 4 }
 		}
-		
+
+		ai_will_do = {
+			factor = 2
+
+		}
+
 		categories = {
 			infantry_weapons
 		}
-		
-		ai_will_do = {
-			factor = 2
-		}
 	}
 
-	# Yes yes
 	fpw_improved_infantry_weapons_2 = {
 
-		enable_equipments = {
-			fpw_infantry_equipment_1
+		category_light_infantry = {
+			soft_attack = 0.05
 		}
-		
+		training_time_army_factor = -0.05
+
 		path = {
 			leads_to_tech = fpw_improved_infantry_weapons
 			research_cost_coeff = 1
+		}
+
+		enable_equipments = {
+			fpw_infantry_equipment_1
 		}
 
 		research_cost = 2
 		start_year = 1866
 		folder = {
 			name = fpw_infantry_folder
-			position = { x = 0 y = @1866 }
+			position = { x = 0 y = 6 }
 		}
-		
+
+		ai_will_do = {
+			factor = 1
+
+		}
+
 		categories = {
 			infantry_weapons
 		}
-		
-		ai_will_do = {
-			factor = 1
-		}
 	}
-	
-	# Remington Rolling Block Rifle(1867)
+
 	fpw_improved_infantry_weapons = {
 
 		category_light_infantry = {
 			soft_attack = 0.1
 		}
-		
 		cavalry = {
 			soft_attack = 0.1
 		}
-		
+
 		path = {
 			leads_to_tech = fpw_improved_infantry_weapons_3
 			research_cost_coeff = 1
-		}	
+		}
 
 		research_cost = 2
 		start_year = 1868
-		force_use_small_tech_layout = yes
 		folder = {
 			name = fpw_infantry_folder
-			position = { x = 0 y = @1868 }
+			position = { x = 0 y = 12 }
 		}
-		
+
+		ai_will_do = {
+			factor = 3
+
+		}
+
 		categories = {
 			infantry_weapons
 		}
-		
-		ai_will_do = {
-			factor = 3
-		}
 	}
 
-	# Yes Yes
 	fpw_improved_infantry_weapons_3 = {
 
-		enable_equipments = {
-			fpw_infantry_equipment_2
+		category_light_infantry = {
+			soft_attack = 0.05
+			defense = 0.03
 		}
-		
+
 		path = {
 			leads_to_tech = fpw_advanced_infantry_weapons
 			research_cost_coeff = 1
 		}
 
+		enable_equipments = {
+			fpw_infantry_equipment_2
+		}
+
 		research_cost = 2
-		start_year = 1870
+		start_year = 1871
 		folder = {
 			name = fpw_infantry_folder
-			position = { x = 0 y = @1870 }
+			position = { x = 0 y = 20 }
 		}
-		
+
+		ai_will_do = {
+			factor = 1
+
+		}
+
 		categories = {
 			infantry_weapons
 		}
-		
-		ai_will_do = {
-			factor = 1
-		}
 	}
 
-	# Gras Modell 1874(1874 obv)
 	fpw_advanced_infantry_weapons = {
+
+		category_light_infantry = {
+			soft_attack = 0.05
+		}
 
 		enable_equipments = {
 			fpw_infantry_equipment_3
-		}	
-		
-		path = {
-			research_cost_coeff = 1
 		}
 
 		research_cost = 2
-		start_year = 1874
+		start_year = 1878
 		folder = {
 			name = fpw_infantry_folder
-			position = { x = 0 y = @1874 }
+			position = { x = 0 y = 34 }
 		}
-		
+
+		ai_will_do = {
+			factor = 0.8
+
+
+			modifier = {
+			tag = PRS
+			factor = 2.5
+			}
+			modifier = {
+			num_of_military_factories > 150
+			factor = 2.5
+			}
+
+			modifier = {
+			num_of_military_factories < 50
+			factor = 0.5
+			}
+
+		}
+
 		categories = {
 			infantry_weapons
 		}
-		
-		ai_will_do = {
-			factor = 0.8
-			
-			
-			modifier = {
-				tag = PRS
-				factor = 2.5
-			}
-			modifier = {
-				num_of_military_factories > 150
-				factor = 2.5
-			}
-			
-			modifier = {
-				num_of_military_factories < 50
-				factor = 0.5
-			}
-		}
 	}
-	
+
 	fpw_support_weapons = {
 
 		infantry = {
 			defense = 0.05
-			breakthrough = 0.05
 		}
 		cavalry = {
 			defense = 0.02
-			breakthrough = 0.02
-		}		
+		}
 		mountaineers = {
 			defense = 0.03
-			breakthrough = 0.03
 		}
 		marine = {
 			defense = 0.03
-			breakthrough = 0.03
 		}
-		
+
 		path = {
 			leads_to_tech = fpw_support_weapons2
 			research_cost_coeff = 1
 		}
 
 		research_cost = 1.5
-		start_year = 1860
-		force_use_small_tech_layout = yes
+		start_year = 1862
 		folder = {
 			name = fpw_infantry_folder
-			position = { x = 0 y = @1860 }
+			position = { x = 2 y = 2 }
 		}
-		
+
+		ai_will_do = {
+			factor = 1
+
+		}
+
 		categories = {
 			infantry_weapons
 		}
-		
-		ai_will_do = {
-			factor = 1
-		}
 	}
-	
+
 	fpw_support_weapons2 = {
 
+		category_light_infantry = {
+			soft_attack = 0.03
+		}
 		infantry = {
-			defense = 0.05
-			breakthrough = 0.05
-		}
-		cavalry = {
-			defense = 0.02
-			breakthrough = 0.02
-		}		
-		mountaineers = {
 			defense = 0.03
-			breakthrough = 0.03
 		}
-		marine = {
-			defense = 0.03
-			breakthrough = 0.03
-		}
-		
+
 		path = {
 			leads_to_tech = fpw_support_weapons3
 			research_cost_coeff = 1
@@ -308,111 +306,409 @@ technologies = {
 
 		research_cost = 1.5
 		start_year = 1866
-		force_use_small_tech_layout = yes
 		folder = {
 			name = fpw_infantry_folder
-			position = { x = 0 y = @1866 }
+			position = { x = 2 y = 6 }
 		}
-		
-		categories = {
-			infantry_weapons
-		}
-		
+
 		ai_will_do = {
 			factor = 1
 			modifier = {
-				has_war = yes
-				factor = 2
+			has_war = yes
+			factor = 2
 			}
+
+		}
+
+		categories = {
+			infantry_weapons
 		}
 	}
-	
+
 	fpw_support_weapons3 = {
 
 		infantry = {
 			defense = 0.05
-			breakthrough = 0.05
 		}
 		cavalry = {
 			defense = 0.02
-			breakthrough = 0.02
-		}		
+		}
 		mountaineers = {
 			defense = 0.03
-			breakthrough = 0.03
 		}
 		marine = {
 			defense = 0.03
-			breakthrough = 0.03
 		}
-		
+		max_dig_in = 1
+
 		path = {
 			leads_to_tech = fpw_support_weapons4
 			research_cost_coeff = 1
 		}
-		
+
 		research_cost = 1.5
 		start_year = 1868
-		force_use_small_tech_layout = yes
 		folder = {
 			name = fpw_infantry_folder
-			position = { x = 0 y = @1868 }
+			position = { x = 2 y = 12 }
 		}
-		
-		categories = {
-			infantry_weapons
-		}
-		
+
 		ai_will_do = {
 			factor = 1
 			modifier = {
-				has_war = yes
-				factor = 2
+			has_war = yes
+			factor = 2
 			}
+
+		}
+
+		categories = {
+			infantry_weapons
 		}
 	}
-	
+
 	fpw_support_weapons4 = {
 
-		infantry = {
+		category_light_infantry = {
+			soft_attack = 0.05
 			defense = 0.05
-			breakthrough = 0.05
 		}
-		cavalry = {
-			defense = 0.02
-			breakthrough = 0.02
-		}		
-		mountaineers = {
-			defense = 0.03
-			breakthrough = 0.03
-		}
-		marine = {
-			defense = 0.03
-			breakthrough = 0.03
-		}
-		
+
 		research_cost = 1.5
-		start_year = 1870
-		force_use_small_tech_layout = yes
+		start_year = 1876
 		folder = {
 			name = fpw_infantry_folder
-			position = { x = 0 y = @1870 }
+			position = { x = 2 y = 30 }
 		}
-		
-		categories = {
-			infantry_weapons
-		}
-		
+
 		ai_will_do = {
 			factor = 1
 			modifier = {
-				has_war = yes
-				factor = 2
+			has_war = yes
+			factor = 2
 			}
+
+		}
+
+		categories = {
+			infantry_weapons
+		}
+	}
+
+	fpw_skirmisher_drill = {
+
+		army_org_factor = 0.03
+
+		path = {
+			leads_to_tech = fpw_skirmish_order
+			research_cost_coeff = 1
+		}
+		path = {
+			leads_to_tech = fpw_attack_columns
+			research_cost_coeff = 1
+		}
+
+		research_cost = 1.5
+		start_year = 1862
+		folder = {
+			name = fpw_infantry_folder
+			position = { x = 6 y = 2 }
+		}
+
+		ai_will_do = {
+			factor = 1
+		}
+
+		categories = {
+			infantry_weapons
+		}
+	}
+
+	fpw_skirmish_order = {
+
+		category_light_infantry = {
+			defense = 0.05
+		}
+		dig_in_speed_factor = 0.15
+
+		path = {
+			leads_to_tech = fpw_company_columns
+			research_cost_coeff = 1
+		}
+
+		XOR = { fpw_attack_columns }
+
+		research_cost = 1.5
+		start_year = 1867
+		folder = {
+			name = fpw_infantry_folder
+			position = { x = 5 y = 9 }
+		}
+
+		ai_will_do = {
+			factor = 1
+		}
+
+		categories = {
+			infantry_weapons
+		}
+	}
+
+	fpw_attack_columns = {
+
+		category_light_infantry = {
+			breakthrough = 0.1
+		}
+		army_attack_factor = 0.02
+
+		path = {
+			leads_to_tech = fpw_company_columns
+			research_cost_coeff = 1
+		}
+
+		XOR = { fpw_skirmish_order }
+
+		research_cost = 1.5
+		start_year = 1867
+		folder = {
+			name = fpw_infantry_folder
+			position = { x = 7 y = 9 }
+		}
+
+		ai_will_do = {
+			factor = 1
+		}
+
+		categories = {
+			infantry_weapons
+		}
+	}
+
+	fpw_company_columns = {
+
+		category_light_infantry = {
+			soft_attack = 0.03
+		}
+		land_reinforce_rate = 0.02
+
+		path = {
+			leads_to_tech = fpw_spade_drill
+			research_cost_coeff = 1
+		}
+
+		research_cost = 1.5
+		start_year = 1868
+		folder = {
+			name = fpw_infantry_folder
+			position = { x = 6 y = 12 }
+		}
+
+		ai_will_do = {
+			factor = 1
+		}
+
+		categories = {
+			infantry_weapons
+		}
+	}
+
+	fpw_spade_drill = {
+
+		max_dig_in = 1
+		dig_in_speed_factor = 0.15
+
+		path = {
+			leads_to_tech = fpw_fire_discipline
+			research_cost_coeff = 1
+		}
+
+		research_cost = 1.5
+		start_year = 1871
+		folder = {
+			name = fpw_infantry_folder
+			position = { x = 6 y = 20 }
+		}
+
+		ai_will_do = {
+			factor = 1
+		}
+
+		categories = {
+			infantry_weapons
+		}
+	}
+
+	fpw_fire_discipline = {
+
+		category_light_infantry = {
+			soft_attack = 0.05
+		}
+
+		research_cost = 1.5
+		start_year = 1875
+		folder = {
+			name = fpw_infantry_folder
+			position = { x = 6 y = 28 }
+		}
+
+		ai_will_do = {
+			factor = 1
+		}
+
+		categories = {
+			infantry_weapons
+		}
+	}
+
+	fpw_rifle_battalions = {
+
+		category_light_infantry = {
+			soft_attack = 0.03
+		}
+
+		path = {
+			leads_to_tech = fpw_marine_infantry
+			research_cost_coeff = 1
+		}
+
+		research_cost = 1.5
+		start_year = 1862
+		folder = {
+			name = fpw_infantry_folder
+			position = { x = 10 y = 2 }
+		}
+
+		ai_will_do = {
+			factor = 1
+		}
+
+		categories = {
+			infantry_weapons
+		}
+	}
+
+	fpw_marine_infantry = {
+
+		path = {
+			leads_to_tech = fpw_landwehr
+			research_cost_coeff = 1
+		}
+		path = {
+			leads_to_tech = fpw_francs_tireurs
+			research_cost_coeff = 1
+		}
+
+		enable_subunits = {
+			marine
+		}
+
+		research_cost = 1.5
+		start_year = 1867
+		folder = {
+			name = fpw_infantry_folder
+			position = { x = 10 y = 9 }
+		}
+
+		ai_will_do = {
+			factor = 1
+		}
+
+		categories = {
+			infantry_weapons
+		}
+	}
+
+	fpw_landwehr = {
+
+		conscription = 0.01
+
+		path = {
+			leads_to_tech = fpw_alpine_troops
+			research_cost_coeff = 1
+		}
+
+		XOR = { fpw_francs_tireurs }
+
+		enable_subunits = {
+			militia
+		}
+
+		research_cost = 1.5
+		start_year = 1870
+		folder = {
+			name = fpw_infantry_folder
+			position = { x = 9 y = 18 }
+		}
+
+		ai_will_do = {
+			factor = 1
+		}
+
+		categories = {
+			infantry_weapons
+		}
+	}
+
+	fpw_francs_tireurs = {
+
+		attrition = -0.05
+
+		path = {
+			leads_to_tech = fpw_alpine_troops
+			research_cost_coeff = 1
+		}
+
+		XOR = { fpw_landwehr }
+
+		enable_subunits = {
+			irregular_infantry
+		}
+
+		research_cost = 1.5
+		start_year = 1870
+		folder = {
+			name = fpw_infantry_folder
+			position = { x = 11 y = 18 }
+		}
+
+		ai_will_do = {
+			factor = 1
+		}
+
+		categories = {
+			infantry_weapons
+		}
+	}
+
+	fpw_alpine_troops = {
+
+		enable_subunits = {
+			mountaineers
+		}
+
+		research_cost = 1.5
+		start_year = 1872
+		folder = {
+			name = fpw_infantry_folder
+			position = { x = 10 y = 22 }
+		}
+
+		ai_will_do = {
+			factor = 1
+		}
+
+		categories = {
+			infantry_weapons
 		}
 	}
 
 	fpw_supply_wagon = {
+
+		path = {
+			leads_to_tech = fpw_improved_supply_wagon
+			research_cost_coeff = 1
+		}
+
 		enable_equipments = {
 			fpw_supply_wagon_equipment_0
 		}
@@ -421,38 +717,35 @@ technologies = {
 		start_year = 1860
 		folder = {
 			name = fpw_infantry_folder
-			position = { x = 3 y = -1 }
+			position = { x = 0 y = 0 }
 		}
 
-		path = {
-			leads_to_tech = fpw_improved_supply_wagon
-			research_cost_coeff = 1
-		}
-		
-		categories = {
-			lbe_supply_wagon_tech
-		}
-		
 		ai_will_do = {
 			factor = 1
 			modifier = {
-				factor = 2
-				date > "1866.1.1"
+			factor = 2
+			date > "1866.1.1"
 			}
-			
+
 			modifier = {
-				factor = 4
-				date > "1867.1.1"
+			factor = 4
+			date > "1867.1.1"
 			}
-			
+
 			modifier = {
-				factor = 6
-				date > "1868.1.1"
+			factor = 6
+			date > "1868.1.1"
 			}
+
+		}
+
+		categories = {
+			lbe_supply_wagon_tech
 		}
 	}
 
 	fpw_improved_supply_wagon = {
+
 		enable_equipments = {
 			fpw_supply_wagon_equipment_1
 		}
@@ -461,33 +754,40 @@ technologies = {
 		start_year = 1864
 		folder = {
 			name = fpw_infantry_folder
-			position = { x = 3 y = @1864 }
+			position = { x = 0 y = 4 }
 		}
-		
-		categories = {
-			lbe_supply_wagon_tech
-		}
-		
+
 		ai_will_do = {
 			factor = 1
 			modifier = {
-				factor = 1.2
-				date > "1868.1.1"
+			factor = 1.2
+			date > "1868.1.1"
 			}
-			
+
 			modifier = {
-				factor = 1.2
-				date > "1869.1.1"
+			factor = 1.2
+			date > "1869.1.1"
 			}
-			
+
 			modifier = {
-				factor = 1.2
-				date > "1870.1.1"
+			factor = 1.2
+			date > "1870.1.1"
 			}
+
+		}
+
+		categories = {
+			lbe_supply_wagon_tech
 		}
 	}
 
 	fpw_basic_train = {
+
+		path = {
+			leads_to_tech = fpw_wartime_train
+			research_cost_coeff = 1
+		}
+
 		enable_equipments = {
 			train_equipment_1
 		}
@@ -496,43 +796,44 @@ technologies = {
 		start_year = 1860
 		folder = {
 			name = fpw_infantry_folder
-			position = { x = 3 y = -1 }
+			position = { x = 0 y = 0 }
 		}
 
-		path = {
-			leads_to_tech = fpw_wartime_train
-			research_cost_coeff = 1
-		}
-		
-		categories = {
-			train_tech
-		}
-		
 		ai_will_do = {
 			factor = 1
 			modifier = {
-				num_of_factories > 25
-				factor = 100 #might wanna get on that
+			num_of_factories > 25
+			factor = 100 #might wanna get on that
 			}
 			modifier = {
-				factor = 1.2
-				date > "1866.1.1"
+			factor = 1.2
+			date > "1866.1.1"
 			}
-			
+
 			modifier = {
-				factor = 1.2
-				date > "1867.1.1"
+			factor = 1.2
+			date > "1867.1.1"
 			}
-			
+
 			modifier = {
-				factor = 1.2
-				date > "1868.1.1"
+			factor = 1.2
+			date > "1868.1.1"
 			}
+
+		}
+
+		categories = {
+			train_tech
 		}
 	}
 
-
 	fpw_wartime_train = {
+
+		path = {
+			leads_to_tech = fpw_field_railways
+			research_cost_coeff = 1
+		}
+
 		enable_equipments = {
 			train_equipment_2
 		}
@@ -541,36 +842,59 @@ technologies = {
 		start_year = 1866
 		folder = {
 			name = fpw_infantry_folder
-			position = { x = 3 y = @1866 }
+			position = { x = 0 y = 6 }
 		}
-		
+
+		ai_will_do = {
+			factor = 2
+
+			modifier = {
+			has_war = yes
+			factor = 20
+			}
+			modifier = {
+			factor = 1.2
+			date > "1868.1.1"
+			}
+
+			modifier = {
+			factor = 1.2
+			date > "1869.1.1"
+			}
+
+			modifier = {
+			factor = 1.2
+			date > "1870.1.1"
+			}
+
+		}
+
 		categories = {
 			train_tech
 		}
-		
+	}
+
+	fpw_field_railways = {
+
+		supply_consumption_factor = -0.05
+		production_speed_infrastructure_factor = 0.05
+
+		research_cost = 1.5
+		start_year = 1874
+		folder = {
+			name = fpw_infantry_folder
+			position = { x = 0 y = 26 }
+		}
+
 		ai_will_do = {
-			factor = 2
-			
-			modifier = {
-				has_war = yes
-				factor = 20
-			}
-			modifier = {
-				factor = 1.2
-				date > "1868.1.1"
-			}
-			
-			modifier = {
-				factor = 1.2
-				date > "1869.1.1"
-			}
-			
-			modifier = {
-				factor = 1.2
-				date > "1870.1.1"
-			}
+			factor = 1
+		}
+
+		categories = {
+			train_tech
 		}
 	}
+
 	fra_metrailleuse = { # HIDDEN TECH ONLY FOR FRANCE, UNCOCKS MG REGIMENT
 
 		enable_subunits = {
@@ -585,7 +909,7 @@ technologies = {
 		start_year = 1866
 		folder = {
 			name = infantry_folder
-			position = { x = 0 y = @1918 }
+			position = { x = 0 y = 40 }
 		}
 
 		categories = {

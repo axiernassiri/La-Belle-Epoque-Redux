@@ -1,0 +1,39 @@
+spriteTypes = {
+	# Period backgrounds for the research tabs (all public domain, Wikimedia Commons)
+	# Alphonse de Neuville, Combat on a Railway, Army of the Loire 1870-71 (1874)
+	spriteType = {
+		name = "GFX_fpw_infantry_techtree_bg"
+		textureFile = "gfx/interface/techtree/fpw_infantry_techtree_bg.dds"
+		alwaystransparent = yes
+	}
+	# Alphonse de Neuville, In the Trenches (1874), Walters Art Museum
+	spriteType = {
+		name = "GFX_fpw_support_techtree_bg"
+		textureFile = "gfx/interface/techtree/fpw_support_techtree_bg.dds"
+		alwaystransparent = yes
+	}
+	# Aime Morot, the cuirassiers at Reichshoffen, 1870
+	spriteType = {
+		name = "GFX_fpw_cavalry_techtree_bg"
+		textureFile = "gfx/interface/techtree/fpw_cavalry_techtree_bg.dds"
+		alwaystransparent = yes
+	}
+	# Scientific American (1870), Krupp's 50-ton gun
+	spriteType = {
+		name = "GFX_fpw_artillery_techtree_bg"
+		textureFile = "gfx/interface/techtree/fpw_artillery_techtree_bg.dds"
+		alwaystransparent = yes
+	}
+	# The Battle of Lissa, 1866 (c. 1873)
+	spriteType = {
+		name = "GFX_fpw_naval_techtree_bg"
+		textureFile = "gfx/interface/techtree/fpw_naval_techtree_bg.dds"
+		alwaystransparent = yes
+	}
+	# Alphonse de Neuville, The Defence of Rorke's Drift 1879 (1880)
+	spriteType = {
+		name = "GFX_fpw_colonial_techtree_bg"
+		textureFile = "gfx/interface/techtree/fpw_colonial_techtree_bg.dds"
+		alwaystransparent = yes
+	}
+}
