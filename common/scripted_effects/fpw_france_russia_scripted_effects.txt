@@ -73,7 +73,6 @@ FRA_russia_lithuania = {
 			puppet = LIT
 		}
 	}
-	set_country_flag = FRA_lithuania_created
 }
 
 # United Baltic Duchy over Estonia and Latvia
@@ -236,5 +235,146 @@ FRA_russia_muscovy = {
 		ROOT = {
 			puppet = SOV
 		}
+	}
+}
+
+# Finland under French protection, taken from Russia if it was a Russian subject
+FRA_russia_finland = {
+	every_state = {
+		limit = {
+			is_controlled_by_ROOT_or_subject = yes
+			OR = {
+				state = 111
+				state = 926
+				state = 927
+				state = 928
+				state = 930
+				state = 149
+				state = 150
+				state = 929
+				state = 148
+				state = 147
+				state = 146
+				state = 145
+				state = 722
+			}
+		}
+		FIN = {
+			transfer_state = PREV
+		}
+	}
+	if = {
+		limit = {
+			country_exists = FIN
+			NOT = {
+				FIN = {
+					is_subject_of = ROOT
+				}
+			}
+		}
+		ROOT = {
+			puppet = FIN
+		}
+	}
+}
+
+# Georgia under French protection
+FRA_russia_georgia = {
+	every_state = {
+		limit = {
+			is_controlled_by_ROOT_or_subject = yes
+			OR = {
+				state = 231
+				state = 826
+			}
+		}
+		GEO = {
+			transfer_state = PREV
+		}
+	}
+	if = {
+		limit = {
+			country_exists = GEO
+			NOT = {
+				GEO = {
+					is_subject_of = ROOT
+				}
+			}
+		}
+		ROOT = {
+			puppet = GEO
+		}
+	}
+}
+
+# Armenia under French protection, with Azerbaijan
+FRA_russia_armenia = {
+	every_state = {
+		limit = {
+			is_controlled_by_ROOT_or_subject = yes
+			OR = {
+				state = 230
+				state = 229
+			}
+		}
+		ARM = {
+			transfer_state = PREV
+		}
+	}
+	if = {
+		limit = {
+			country_exists = ARM
+			NOT = {
+				ARM = {
+					is_subject_of = ROOT
+				}
+			}
+		}
+		ROOT = {
+			puppet = ARM
+		}
+	}
+}
+
+# Bessarabia: Moldavia, Ukraine or the United Principalities
+FRA_bessarabia_moldavia = {
+	MOL = {
+		transfer_state = 78
+	}
+	if = {
+		limit = {
+			country_exists = MOL
+			NOT = {
+				MOL = {
+					is_subject_of = ROOT
+				}
+			}
+		}
+		ROOT = {
+			puppet = MOL
+		}
+	}
+}
+
+FRA_bessarabia_ukraine = {
+	UKR = {
+		transfer_state = 78
+	}
+	if = {
+		limit = {
+			country_exists = UKR
+			UKR = {
+				is_subject = no
+			}
+		}
+		ROOT = {
+			puppet = UKR
+		}
+	}
+}
+
+FRA_bessarabia_romania = {
+	ROM = {
+		transfer_state = 78
 	}
 }

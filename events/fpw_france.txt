@@ -2683,6 +2683,44 @@ country_event = { # The fate of Belarus
 	}
 }
 
+country_event = { # The question of Bessarabia
+	id = french_empire_events.93
+	title = french_empire_events.93.title
+	desc = french_empire_events.93.desc
+	picture = GFX_report_event_generic_handshake
+
+	fire_only_once = yes
+
+	is_triggered_only = yes
+
+	option = {
+		name = french_empire_events.93.a
+		ai_chance = { base = 40 }
+		custom_effect_tooltip = french_empire_events.93.a_tt
+		hidden_effect = {
+			FRA_bessarabia_moldavia = yes
+		}
+	}
+
+	option = {
+		name = french_empire_events.93.b
+		ai_chance = { base = 30 }
+		custom_effect_tooltip = french_empire_events.93.b_tt
+		hidden_effect = {
+			FRA_bessarabia_ukraine = yes
+		}
+	}
+
+	option = {
+		name = french_empire_events.93.c
+		ai_chance = { base = 30 }
+		custom_effect_tooltip = french_empire_events.93.c_tt
+		hidden_effect = {
+			FRA_bessarabia_romania = yes
+		}
+	}
+}
+
 country_event = { # Approach Britain, Britain joins
 	id = french_empire_events.88
 	title = french_empire_events.88.title
