@@ -658,6 +658,8 @@ focus_tree = {
 			
 		}
 		completion_reward = {
+			custom_effect_tooltip = AUS_appease_hungary_tt
+			custom_effect_tooltip = generic_skip_one_line_tt
 			add_political_power = -10
 			AUS_increse_hungarian_attitude_effect = yes
 		}
@@ -2433,6 +2435,7 @@ focus_tree = {
 		}
 		completion_reward = {
 			custom_effect_tooltip = AUS_replace_outdated_military_tt
+			custom_effect_tooltip = generic_skip_one_line_tt
 			add_ideas = AUS_modern_army
 			hidden_effect = {
 				complete_national_focus = AUS_landwehr

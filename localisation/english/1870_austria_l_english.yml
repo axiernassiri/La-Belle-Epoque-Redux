@@ -1,4 +1,11 @@
 ﻿l_english:
+
+#####  ██████  ██████  ██    ██ ███    ██ ████████ ██████  ██    ██     ███████ ████████ ██    ██ ███████ ███████ 
+##### ██      ██    ██ ██    ██ ████   ██    ██    ██   ██  ██  ██      ██         ██    ██    ██ ██      ██      
+##### ██      ██    ██ ██    ██ ██ ██  ██    ██    ██████    ████       ███████    ██    ██    ██ █████   █████   
+##### ██      ██    ██ ██    ██ ██  ██ ██    ██    ██   ██    ██             ██    ██    ██    ██ ██      ██      
+#####  ██████  ██████   ██████  ██   ████    ██    ██   ██    ██        ███████    ██     ██████  ██      ██      
+                       
 #Cosmetic & Ideology
  autonomy_austrian_personal_union: "Habsburg Personal Union"
 
@@ -6,7 +13,13 @@
  AUS_anti_german_alliance: "Anti-[PRS.GetNameDef] Entente"
  AUS_central_powers: "Central Powers"
  AUS_habsburg_coalition: "Habsburg Coalition"
- 
+
+##### ███████  ██████   ██████ ██    ██ ███████ ███████ ███████ 
+##### ██      ██    ██ ██      ██    ██ ██      ██      ██      
+##### █████   ██    ██ ██      ██    ██ ███████ █████   ███████ 
+##### ██      ██    ██ ██      ██    ██      ██ ██           ██ 
+##### ██       ██████   ██████  ██████  ███████ ███████ ███████ 
+
 #Focuses
    #Austro-Prussian War
  AUS_austria_in_despair: "Austria in Despair"
@@ -386,7 +399,12 @@
  AUS_promote_heavy_industrial_sectors: "Promote Heavy Industrial Sectors"
  AUS_promote_heavy_industrial_sectors_desc: "" 
       
-#Ideas
+##### ██ ██████  ███████  █████  ███████ 
+##### ██ ██   ██ ██      ██   ██ ██      
+##### ██ ██   ██ █████   ███████ ███████ 
+##### ██ ██   ██ ██      ██   ██      ██ 
+##### ██ ██████  ███████ ██   ██ ███████ 
+
  AUS_hungary_germanified: "Germanified Hungary"
  AUS_hungary_loyal: "Loyal Hungary"
  AUS_hungary_friendly: "Friendly Hungary"
@@ -494,6 +512,12 @@
  AUS_armenian_unrest_desc: "Austrian-armed Armenian partisans are making this region very hard to govern."
  AUS_ukrainian_unrest: "Ukrainian Unrest"
  AUS_ukrainian_unrest_desc: "Austrian agents are encouraging Ukrainian nationalists against Russian rule."
+
+##### ██████  ███████  ██████ ██ ███████ ██  ██████  ███    ██ ███████ 
+##### ██   ██ ██      ██      ██ ██      ██ ██    ██ ████   ██ ██      
+##### ██   ██ █████   ██      ██ ███████ ██ ██    ██ ██ ██  ██ ███████ 
+##### ██   ██ ██      ██      ██      ██ ██ ██    ██ ██  ██ ██      ██ 
+##### ██████  ███████  ██████ ██ ███████ ██  ██████  ██   ████ ███████ 
 
 #Decisions
   #Populations of the Empire
@@ -709,6 +733,12 @@
  AUS_GER_demand_hanover_desc: "The Guelph king in Hanover has always looked to London as much as to Vienna. It is time he chose: rule as the Emperor's vassal, or not at all."
  AUS_GER_demand_hanover_tt: "[HNV.GetNameDef] will be asked to become our §Yvassal§!.\nIf it §Gaccepts§!, it becomes our subject and joins our faction.\nIf it §Rrefuses§!, we get a §Rwar goal§! to make it our vassal by force."
 
+#####  ███████ ██    ██ ███████ ███    ██ ████████ ███████ 
+#####  ██      ██    ██ ██      ████   ██    ██    ██      
+#####  █████   ██    ██ █████   ██ ██  ██    ██    ███████ 
+#####  ██       ██  ██  ██      ██  ██ ██    ██         ██ 
+#####  ███████   ████   ███████ ██   ████    ██    ███████ 
+
 #Events
  fpw_austria.1.t: "Austria Asks for Our Support"
  fpw_austria.1.d: "The Austrian Empire is requesting our assistance in what they are calling a possible war with [PRS.GetNameDef]."
@@ -856,6 +886,11 @@
  fpw_austria.47.a: "Approve the grant"
  fpw_austria.47.b: "Hold the ban"
 
+##### ████████  ██████   ██████  ██      ████████ ██ ██████  ███████ 
+#####    ██    ██    ██ ██    ██ ██         ██    ██ ██   ██ ██      
+#####    ██    ██    ██ ██    ██ ██         ██    ██ ██████  ███████ 
+#####    ██    ██    ██ ██    ██ ██         ██    ██ ██           ██ 
+#####    ██     ██████   ██████  ███████    ██    ██ ██      ███████ 
 
 #Custom tt
   #Populations of the Empire tt
@@ -904,6 +939,7 @@
  AUS_thurgianian_revolt_tt: "This §YFocus§! will cause §YThüringen§! to revolt againt §YPrussia§! when we declare war"  
  AUS_rhineland_revolt_tt: "This §YFocus§! will cause The §YRhineland§! to revolt againt §YPrussia§! when we declare war"
  AUS_imperial_awards_tt: "This §Yfocus§! will unlock an event that triggers at the start of every §Yyear§!, allowing you to exchange §Ypolitical power§! for §Garmy experience§!."
+ AUS_appease_hungary_tt: "This §YFocus§! will increase the §YHungarian§! attitude, if the §YHungarian§! attitude is already at §GLoyal§! the focus will give you political power instead."
 
   #Custom effect tt
  hungarian_protests: "Hungarian Protests Active"
