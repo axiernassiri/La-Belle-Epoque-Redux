@@ -170,10 +170,10 @@
 
  # HOL 
 
- lbe_HOL_democratic_party:0 "CON"
+ lbe_HOL_democratic_party:0 "Conservatieren"
  lbe_HOL_democratic_party_long:0 "Conservatieven"
 
- lbe_HOL_fascism_party:0 "LB"
+ lbe_HOL_fascism_party:0 "Liberalen"
  lbe_HOL_fascism_party_long:0 "Liberalen"
 
  lbe_HOL_neutrality_party:0 "ON"
@@ -187,7 +187,7 @@
  lbe_DEN_democratic_party:0 "HØ"
  lbe_DEN_democratic_party_long:0 "Højre"
 
- lbe_DEN_fascism_party:0 "V"
+ lbe_DEN_fascism_party:0 "Venstre"
  lbe_DEN_fascism_party_long:0 "Venstre"
 
  lbe_DEN_neutrality_party:0 "AF"
@@ -209,3 +209,17 @@
 
  lbe_SWI_communism_party:0 "DL"
  lbe_SWI_communism_party_long:0 "Demokratische Linke"
+
+ # ROM
+
+ lbe_ROM_democratic_party:0 "Conservatorii"
+ lbe_ROM_democratic_party_long:0 "Conservatorii"
+
+ lbe_ROM_fascism_party:0 "Liberalii"
+ lbe_ROM_fascism_party_long:0 "Liberalii"
+
+ lbe_ROM_neutrality_party:0 "Cuzistii"
+ lbe_ROM_neutrality_party_long:0 "Cuzistii"
+
+ lbe_ROM_communism_party:0 "Rosii"
+ lbe_ROM_communism_party_long:0 "Liberalii Radicali"
