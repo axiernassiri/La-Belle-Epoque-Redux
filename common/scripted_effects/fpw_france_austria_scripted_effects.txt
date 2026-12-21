@@ -71,9 +71,14 @@ FRA_austria_create_poland = {
 				is_owned_by = ROOT
 				is_owned_by = AUS
 			}
-			is_core_of = POL
-			NOT = {
-				is_core_of = CZE
+			OR = {
+				AND = {
+					is_core_of = POL
+					NOT = {
+						is_core_of = CZE
+					}
+				}
+				state = 80 # Bucovina
 			}
 		}
 		POL = {
@@ -96,15 +101,17 @@ FRA_austria_create_poland = {
 	}
 }
 
-# Venetia, if held by France or Austria, goes to Lombardy-Venetia if it exists, otherwise to a Kingdom of Italy under French protection
+# Veneto and Trentino, if held by France or Austria, go to Lombardy-Venetia if it exists, otherwise to a Kingdom of Italy under French protection
 FRA_austria_venetia = {
-	if = {
+	every_state = {
 		limit = {
-			160 = {
-				OR = {
-					is_owned_by = ROOT
-					is_owned_by = AUS
-				}
+			OR = {
+				state = 160
+				state = 850
+			}
+			OR = {
+				is_owned_by = ROOT
+				is_owned_by = AUS
 			}
 		}
 		if = {
@@ -112,7 +119,7 @@ FRA_austria_venetia = {
 				country_exists = LBV
 			}
 			LBV = {
-				transfer_state = 160
+				transfer_state = PREV
 			}
 		}
 		else_if = {
@@ -123,7 +130,7 @@ FRA_austria_venetia = {
 				}
 			}
 			ITA = {
-				transfer_state = 160
+				transfer_state = PREV
 			}
 		}
 	}
