@@ -3752,7 +3752,7 @@ focus_tree = {
 		prerequisite = { focus = ITA_commune_the_national_revolutionary_network }
 		prerequisite = { focus = ITA_commune_seize_the_arsenals }
 		prerequisite = { focus = ITA_commune_the_industrial_strikes }
-		icon = GFX_focus_prc_proclaim_the_peoples_republic
+		icon = GFX_focus_ITA_proclaim_the_italian_commune
 		x = 0
 		y = 7
 		cost = 7
@@ -4417,7 +4417,7 @@ focus_tree = {
 		available = {
 			has_country_flag = ITA_commune_transition_done
 		}
-		icon = GFX_focus_SOV_the_glory_of_the_red_army_communism
+		icon = GFX_focus_SOV_builder_of_the_red_army
 		x = 6
 		y = 1
 		cost = 5
