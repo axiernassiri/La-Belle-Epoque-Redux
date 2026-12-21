@@ -284,8 +284,62 @@ FRA_foreign_stuff_cat = {
 		available = {
 			has_completed_focus = FRA_restore_the_client_states
 			has_completed_focus = FRA_remake_the_italian_peninsula
-			
-		} 
+			is_subject = no
+			NOT = {
+				has_subject = ITA
+			}
+			custom_trigger_tooltip = {
+				tooltip = GER_reichskommissariat_highlighted_required_states
+				2 = {
+					is_controlled_by_ROOT_or_subject = yes
+				}
+				114 = {
+					is_controlled_by_ROOT_or_subject = yes
+				}
+				115 = {
+					is_controlled_by_ROOT_or_subject = yes
+				}
+				117 = {
+					is_controlled_by_ROOT_or_subject = yes
+				}
+				156 = {
+					is_controlled_by_ROOT_or_subject = yes
+				}
+				157 = {
+					is_controlled_by_ROOT_or_subject = yes
+				}
+				158 = {
+					is_controlled_by_ROOT_or_subject = yes
+				}
+				159 = {
+					is_controlled_by_ROOT_or_subject = yes
+				}
+				161 = {
+					is_controlled_by_ROOT_or_subject = yes
+				}
+				162 = {
+					is_controlled_by_ROOT_or_subject = yes
+				}
+				849 = {
+					is_controlled_by_ROOT_or_subject = yes
+				}
+			}
+		}
+		highlight_states = {
+			highlight_state_targets = {
+				state = 2
+				state = 114
+				state = 115
+				state = 117
+				state = 156
+				state = 157
+				state = 158
+				state = 159
+				state = 161
+				state = 162
+				state = 849
+			}
+		}
 
 		visible = { 
 			has_completed_focus = FRA_restore_the_client_states
@@ -297,6 +351,7 @@ FRA_foreign_stuff_cat = {
 		cost = 25
 		
 		complete_effect = {
+			country_event = french_empire_events.86
 		}
 	}
 	FRA_reorganize_iberia = {

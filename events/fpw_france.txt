@@ -2434,6 +2434,59 @@ country_event = { # POST-FPW / Mokrani Revolt
 	}
 }
 
+country_event = { # The Italian Question
+	id = french_empire_events.86
+	title = french_empire_events.86.title
+	desc = french_empire_events.86.desc
+	picture = GFX_report_event_tank_factory
+
+	fire_only_once = yes
+
+	is_triggered_only = yes
+
+	option = { # leave Italy as it is
+		name = french_empire_events.86.a
+		ai_chance = { base = 10 }
+		custom_effect_tooltip = french_empire_events.86.a_tt
+	}
+
+	option = {
+		name = french_empire_events.86.b
+		ai_chance = { base = 40 }
+		custom_effect_tooltip = french_empire_events.86.b_tt
+		custom_effect_tooltip = generic_skip_one_line_tt
+		hidden_effect = { FRA_italy_mark_states = yes }
+		FRA_italy_end_wars = yes
+		FRA_italy_annex_piedmont = yes
+		FRA_italy_north_and_south = yes
+		hidden_effect = { FRA_italy_clear_marks = yes }
+	}
+
+	option = {
+		name = french_empire_events.86.c
+		ai_chance = { base = 30 }
+		custom_effect_tooltip = french_empire_events.86.c_tt
+		custom_effect_tooltip = generic_skip_one_line_tt
+		hidden_effect = { FRA_italy_mark_states = yes }
+		FRA_italy_end_wars = yes
+		FRA_italy_annex_piedmont = yes
+		FRA_italy_single_kingdom = yes
+		hidden_effect = { FRA_italy_clear_marks = yes }
+	}
+
+	option = {
+		name = french_empire_events.86.d
+		ai_chance = { base = 20 }
+		custom_effect_tooltip = french_empire_events.86.d_tt
+		custom_effect_tooltip = generic_skip_one_line_tt
+		hidden_effect = { FRA_italy_mark_states = yes }
+		FRA_italy_end_wars = yes
+		FRA_italy_annex_piedmont = yes
+		FRA_italy_old_states = yes
+		hidden_effect = { FRA_italy_clear_marks = yes }
+	}
+}
+
 
 
 
