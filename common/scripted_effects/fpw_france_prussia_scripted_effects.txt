@@ -1,0 +1,121 @@
+# Dismantling of Prussia, from the French decision FRA_dismantle_prussia and event french_empire_events.90
+
+FRA_prussia_end_war = {
+	if = {
+		limit = {
+			has_war_with = PRS
+		}
+		white_peace = {
+			tag = PRS
+			message = FRA_prussia_peace_tt
+		}
+	}
+}
+
+# Prussia under French protection, restored on its old lands if it was annexed
+FRA_prussia_vassal = {
+	if = {
+		limit = {
+			NOT = {
+				country_exists = PRS
+			}
+		}
+		every_state = {
+			limit = {
+				is_owned_by = ROOT
+				is_core_of = PRS
+				OR = {
+					state = 64
+					state = 62
+					state = 63
+					state = 68
+					state = 66
+					state = 67
+					state = 762
+					state = 86
+					state = 807
+					state = 85
+					state = 763
+					state = 5
+					state = 188
+					state = 60
+				}
+			}
+			PRS = {
+				transfer_state = PREV
+			}
+		}
+	}
+	if = {
+		limit = {
+			country_exists = PRS
+		}
+		ROOT = {
+			puppet = PRS
+		}
+	}
+}
+
+FRA_prussia_east_prussia = {
+	every_state = {
+		limit = {
+			OR = {
+				state = 763
+				state = 5
+				state = 188
+			}
+			OR = {
+				is_owned_by = ROOT
+				is_owned_by = PRS
+			}
+		}
+		add_core_of = PRE
+		PRE = {
+			transfer_state = PREV
+		}
+	}
+	if = {
+		limit = {
+			country_exists = PRE
+		}
+		PRE = {
+			set_capital = {
+				state = 763
+			}
+			set_cosmetic_tag = PRE_east_prussia
+		}
+		ROOT = {
+			puppet = PRE
+		}
+	}
+}
+
+FRA_prussia_danzig_to_poland = {
+	if = {
+		limit = {
+			85 = {
+				OR = {
+					is_owned_by = ROOT
+					is_owned_by = PRS
+				}
+			}
+		}
+		POL = {
+			transfer_state = 85
+		}
+	}
+	if = {
+		limit = {
+			country_exists = POL
+			POL = {
+				is_subject = no
+			}
+		}
+		POL = {
+			set_cosmetic_tag = POL_napoleonic
+		}
+		ROOT = {
+			puppet = POL
+		}
+	}
+}

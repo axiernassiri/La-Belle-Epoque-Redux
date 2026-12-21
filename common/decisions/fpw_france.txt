@@ -1062,8 +1062,74 @@ FRA_foreign_stuff_cat = {
 
 		available = {
 			has_completed_focus = FRA_restore_the_client_states
-			
-		} 
+			is_subject = no
+			NOT = {
+				has_subject = PRS
+			}
+			custom_trigger_tooltip = {
+				tooltip = GER_reichskommissariat_highlighted_required_states
+				64 = {
+					is_controlled_by_ROOT_or_subject = yes
+				}
+				62 = {
+					is_controlled_by_ROOT_or_subject = yes
+				}
+				63 = {
+					is_controlled_by_ROOT_or_subject = yes
+				}
+				68 = {
+					is_controlled_by_ROOT_or_subject = yes
+				}
+				66 = {
+					is_controlled_by_ROOT_or_subject = yes
+				}
+				67 = {
+					is_controlled_by_ROOT_or_subject = yes
+				}
+				762 = {
+					is_controlled_by_ROOT_or_subject = yes
+				}
+				86 = {
+					is_controlled_by_ROOT_or_subject = yes
+				}
+				807 = {
+					is_controlled_by_ROOT_or_subject = yes
+				}
+				85 = {
+					is_controlled_by_ROOT_or_subject = yes
+				}
+				763 = {
+					is_controlled_by_ROOT_or_subject = yes
+				}
+				5 = {
+					is_controlled_by_ROOT_or_subject = yes
+				}
+				188 = {
+					is_controlled_by_ROOT_or_subject = yes
+				}
+				60 = {
+					is_controlled_by_ROOT_or_subject = yes
+				}
+			}
+		}
+		highlight_states = {
+			highlight_state_targets = {
+				state = 64
+				state = 62
+				state = 63
+				state = 68
+				state = 66
+				state = 67
+				state = 762
+				state = 86
+				state = 807
+				state = 85
+				state = 763
+				state = 5
+				state = 188
+				state = 60
+			}
+		}
 
 		visible = { 
 			has_completed_focus = FRA_restore_the_client_states
@@ -1075,6 +1141,7 @@ FRA_foreign_stuff_cat = {
 		cost = 25
 		
 		complete_effect = {
+			country_event = french_empire_events.90
 		}
 	}
 	FRA_dismantle_the_united_kingdom = {

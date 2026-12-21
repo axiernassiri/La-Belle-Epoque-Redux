@@ -2563,6 +2563,71 @@ country_event = { # Approach Britain, the British answer
 	}
 }
 
+country_event = { # Dismantle Prussia
+	id = french_empire_events.90
+	title = french_empire_events.90.title
+	desc = french_empire_events.90.desc
+	picture = GFX_report_event_tank_factory
+
+	fire_only_once = yes
+
+	is_triggered_only = yes
+
+	option = { # leave Prussia as it is
+		name = french_empire_events.90.a
+		ai_chance = { base = 10 }
+		custom_effect_tooltip = french_empire_events.90.a_tt
+	}
+
+	option = {
+		name = french_empire_events.90.b
+		ai_chance = { base = 30 }
+		custom_effect_tooltip = french_empire_events.90.b_tt
+		custom_effect_tooltip = generic_skip_one_line_tt
+		hidden_effect = {
+			FRA_prussia_end_war = yes
+			FRA_prussia_vassal = yes
+		}
+	}
+
+	option = {
+		name = french_empire_events.90.c
+		ai_chance = { base = 20 }
+		custom_effect_tooltip = french_empire_events.90.c_tt
+		custom_effect_tooltip = generic_skip_one_line_tt
+		hidden_effect = {
+			FRA_prussia_end_war = yes
+			FRA_prussia_vassal = yes
+			FRA_prussia_east_prussia = yes
+		}
+	}
+
+	option = {
+		name = french_empire_events.90.d
+		ai_chance = { base = 25 }
+		custom_effect_tooltip = french_empire_events.90.d_tt
+		custom_effect_tooltip = generic_skip_one_line_tt
+		hidden_effect = {
+			FRA_prussia_end_war = yes
+			FRA_prussia_vassal = yes
+			FRA_prussia_east_prussia = yes
+			FRA_prussia_danzig_to_poland = yes
+		}
+	}
+
+	option = {
+		name = french_empire_events.90.e
+		ai_chance = { base = 15 }
+		custom_effect_tooltip = french_empire_events.90.e_tt
+		custom_effect_tooltip = generic_skip_one_line_tt
+		hidden_effect = {
+			FRA_prussia_end_war = yes
+			FRA_prussia_vassal = yes
+			FRA_prussia_danzig_to_poland = yes
+		}
+	}
+}
+
 country_event = { # Approach Britain, Britain joins
 	id = french_empire_events.88
 	title = french_empire_events.88.title
