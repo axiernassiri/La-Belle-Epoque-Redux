@@ -40,8 +40,8 @@ idea_categories = {
 	research_production = {
 		slot = tank_manufacturer
 		slot = naval_manufacturer
-		slot = aircraft_manufacturer
 		slot = materiel_manufacturer
+		slot = industrial_concern
 		slot = industrial_concern
 		character_slot = theorist
 
@@ -136,42 +136,6 @@ idea_categories = {
 		
 		ledger = hidden
 		slot = naval_command_spirit
-	}
-
-	air_force_academy_spirit = {
-		type = air_spirit
-
-		cost = 50
-		removal_cost = -1
-		
-		politics_tab = no
-		
-		ledger = hidden
-		slot = air_force_academy_spirit
-	}
-
-	air_force_spirit = {
-		type = air_spirit
-
-		cost = 50
-		removal_cost = -1
-		
-		politics_tab = no
-		
-		ledger = hidden
-		slot = air_force_spirit
-	}
-
-	air_force_command_spirit = {
-		type = air_spirit
-		
-		politics_tab = no
-		
-		cost = 50
-		removal_cost = -1
-		
-		ledger = hidden
-		slot = air_force_command_spirit
 	}
 }
 
