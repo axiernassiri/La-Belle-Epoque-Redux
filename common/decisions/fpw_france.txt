@@ -1805,6 +1805,74 @@ FRA_foreign_stuff_cat = {
 			}
 		}
 	}
+	FRA_fate_of_the_caucasus = {
+
+		icon = GFX_decision_gre_paying_ifc_debt
+
+		allowed = {
+			tag = FRA
+		}
+
+		visible = {
+			custom_trigger_tooltip = {
+				tooltip = GER_reichskommissariat_highlighted_required_states
+				237 = {
+					is_controlled_by_ROOT_or_subject = yes
+				}
+				232 = {
+					is_controlled_by_ROOT_or_subject = yes
+				}
+				821 = {
+					is_controlled_by_ROOT_or_subject = yes
+				}
+				828 = {
+					is_controlled_by_ROOT_or_subject = yes
+				}
+				827 = {
+					is_controlled_by_ROOT_or_subject = yes
+				}
+			}
+		}
+
+		available = {
+			is_subject = no
+			custom_trigger_tooltip = {
+				tooltip = GER_reichskommissariat_highlighted_required_states
+				237 = {
+					is_controlled_by_ROOT_or_subject = yes
+				}
+				232 = {
+					is_controlled_by_ROOT_or_subject = yes
+				}
+				821 = {
+					is_controlled_by_ROOT_or_subject = yes
+				}
+				828 = {
+					is_controlled_by_ROOT_or_subject = yes
+				}
+				827 = {
+					is_controlled_by_ROOT_or_subject = yes
+				}
+			}
+		}
+		highlight_states = {
+			highlight_state_targets = {
+				state = 237
+				state = 232
+				state = 821
+				state = 828
+				state = 827
+			}
+		}
+
+		fire_only_once = yes
+
+		cost = 25
+
+		complete_effect = {
+			country_event = french_empire_events.94
+		}
+	}
 	FRA_dismantle_the_russian_empire = {
 
 		icon = GFX_decision_gre_paying_ifc_debt

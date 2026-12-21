@@ -2721,6 +2721,44 @@ country_event = { # The question of Bessarabia
 	}
 }
 
+country_event = { # The fate of the Caucasus
+	id = french_empire_events.94
+	title = french_empire_events.94.title
+	desc = french_empire_events.94.desc
+	picture = GFX_report_event_generic_handshake
+
+	fire_only_once = yes
+
+	is_triggered_only = yes
+
+	option = {
+		name = french_empire_events.94.a
+		ai_chance = { base = 20 }
+		custom_effect_tooltip = french_empire_events.94.a_tt
+		hidden_effect = {
+			FRA_caucasus_muscovy = yes
+		}
+	}
+
+	option = {
+		name = french_empire_events.94.b
+		ai_chance = { base = 40 }
+		custom_effect_tooltip = french_empire_events.94.b_tt
+		hidden_effect = {
+			FRA_caucasus_duchies = yes
+		}
+	}
+
+	option = {
+		name = french_empire_events.94.c
+		ai_chance = { base = 40 }
+		custom_effect_tooltip = french_empire_events.94.c_tt
+		hidden_effect = {
+			FRA_caucasus_federation = yes
+		}
+	}
+}
+
 country_event = { # Approach Britain, Britain joins
 	id = french_empire_events.88
 	title = french_empire_events.88.title

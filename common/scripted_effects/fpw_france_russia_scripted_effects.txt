@@ -378,3 +378,136 @@ FRA_bessarabia_romania = {
 		transfer_state = 78
 	}
 }
+
+# The fate of the Caucasus: back to Muscovy, five duchies, or a Caucasian federation
+FRA_caucasus_muscovy = {
+	if = {
+		limit = {
+			country_exists = SOV
+			SOV = {
+				is_subject_of = ROOT
+			}
+		}
+		every_state = {
+			limit = {
+				is_owned_by = ROOT
+				OR = {
+					state = 237
+					state = 232
+					state = 821
+					state = 828
+					state = 827
+				}
+			}
+			SOV = {
+				transfer_state = PREV
+			}
+		}
+	}
+}
+
+FRA_caucasus_duchies = {
+	if = {
+		limit = {
+			237 = {
+				is_controlled_by_ROOT_or_subject = yes
+			}
+		}
+		KAL = {
+			transfer_state = 237
+			set_cosmetic_tag = KAL_duchy
+		}
+		ROOT = {
+			puppet = KAL
+		}
+	}
+	if = {
+		limit = {
+			232 = {
+				is_controlled_by_ROOT_or_subject = yes
+			}
+		}
+		DAG = {
+			transfer_state = 232
+			set_cosmetic_tag = DAG_duchy
+		}
+		ROOT = {
+			puppet = DAG
+		}
+	}
+	if = {
+		limit = {
+			821 = {
+				is_controlled_by_ROOT_or_subject = yes
+			}
+		}
+		CIN = {
+			transfer_state = 821
+			set_cosmetic_tag = CIN_duchy
+		}
+		ROOT = {
+			puppet = CIN
+		}
+	}
+	if = {
+		limit = {
+			828 = {
+				is_controlled_by_ROOT_or_subject = yes
+			}
+		}
+		NOA = {
+			transfer_state = 828
+			set_cosmetic_tag = NOA_duchy
+		}
+		ROOT = {
+			puppet = NOA
+		}
+	}
+	if = {
+		limit = {
+			827 = {
+				is_controlled_by_ROOT_or_subject = yes
+			}
+		}
+		KBK = {
+			transfer_state = 827
+			set_cosmetic_tag = KBK_duchy
+		}
+		ROOT = {
+			puppet = KBK
+		}
+	}
+}
+
+FRA_caucasus_federation = {
+	every_state = {
+		limit = {
+			is_controlled_by_ROOT_or_subject = yes
+			OR = {
+				state = 237
+				state = 232
+				state = 821
+				state = 828
+				state = 827
+			}
+		}
+		add_core_of = NOA
+		NOA = {
+			transfer_state = PREV
+		}
+	}
+	if = {
+		limit = {
+			country_exists = NOA
+		}
+		NOA = {
+			set_capital = {
+				state = 828
+			}
+			set_cosmetic_tag = NOA_caucasus_federation
+		}
+		ROOT = {
+			puppet = NOA
+		}
+	}
+}
