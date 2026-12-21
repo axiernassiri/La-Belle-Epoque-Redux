@@ -2657,6 +2657,32 @@ country_event = { # The Question of the Polish Kingdom
 	}
 }
 
+country_event = { # The fate of Belarus
+	id = french_empire_events.92
+	title = french_empire_events.92.title
+	desc = french_empire_events.92.desc
+	picture = GFX_report_event_generic_handshake
+
+	fire_only_once = yes
+
+	is_triggered_only = yes
+
+	option = { # an independent Belarus
+		name = french_empire_events.92.a
+		ai_chance = { base = 50 }
+		custom_effect_tooltip = french_empire_events.92.a_tt
+		hidden_effect = {
+			FRA_russia_free_belarus = yes
+		}
+	}
+
+	option = { # Belarus stays with Lithuania
+		name = french_empire_events.92.b
+		ai_chance = { base = 50 }
+		custom_effect_tooltip = french_empire_events.92.b_tt
+	}
+}
+
 country_event = { # Approach Britain, Britain joins
 	id = french_empire_events.88
 	title = french_empire_events.88.title

@@ -5520,6 +5520,10 @@ focus_tree = {
 			unlock_decision_tooltip = FRA_reinstate_the_polish_kingdom
 			unlock_decision_tooltip = FRA_dismantle_prussia
 			unlock_decision_tooltip = FRA_dismantle_the_united_kingdom
+			unlock_decision_tooltip = FRA_congress_poland
+			unlock_decision_tooltip = FRA_grand_duchy_of_lithuania
+			unlock_decision_tooltip = FRA_united_baltic_duchy
+			unlock_decision_tooltip = FRA_ukraine_under_french_protection
 			unlock_decision_tooltip = FRA_dismantle_the_russian_empire
 			
 		}

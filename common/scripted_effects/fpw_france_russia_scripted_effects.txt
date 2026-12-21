@@ -1,0 +1,240 @@
+# Dismantling of the Russian Empire, from the French client state decisions
+
+# Congress Poland goes to the Kingdom of Poland, created if needed
+FRA_russia_congress_poland = {
+	every_state = {
+		limit = {
+			is_controlled_by_ROOT_or_subject = yes
+			OR = {
+				state = 10
+				state = 87
+				state = 90
+				state = 92
+				state = 97
+				state = 98
+			}
+		}
+		POL = {
+			transfer_state = PREV
+		}
+	}
+	if = {
+		limit = {
+			country_exists = POL
+			POL = {
+				is_subject = no
+			}
+		}
+		POL = {
+			set_cosmetic_tag = POL_napoleonic
+		}
+		ROOT = {
+			puppet = POL
+		}
+	}
+}
+
+# Grand Duchy of Lithuania, with Belarus
+FRA_russia_lithuania = {
+	every_state = {
+		limit = {
+			is_controlled_by_ROOT_or_subject = yes
+			OR = {
+				state = 11
+				state = 189
+				state = 814
+				state = 815
+				state = 784
+				state = 95
+				state = 983
+				state = 94
+				state = 204
+				state = 206
+				state = 207
+				state = 241
+				state = 96
+			}
+		}
+		LIT = {
+			transfer_state = PREV
+		}
+	}
+	if = {
+		limit = {
+			country_exists = LIT
+			LIT = {
+				is_subject = no
+			}
+		}
+		LIT = {
+			set_cosmetic_tag = LIT_napoleonic
+		}
+		ROOT = {
+			puppet = LIT
+		}
+	}
+	set_country_flag = FRA_lithuania_created
+}
+
+# United Baltic Duchy over Estonia and Latvia
+FRA_russia_baltic_duchy = {
+	every_state = {
+		limit = {
+			is_controlled_by_ROOT_or_subject = yes
+			OR = {
+				state = 808
+				state = 12
+				state = 190
+				state = 809
+				state = 810
+				state = 811
+				state = 812
+				state = 813
+				state = 13
+				state = 191
+			}
+		}
+		LAT = {
+			transfer_state = PREV
+		}
+	}
+	if = {
+		limit = {
+			country_exists = LAT
+			LAT = {
+				is_subject = no
+			}
+		}
+		LAT = {
+			set_cosmetic_tag = LAT_baltic_duchy
+		}
+		ROOT = {
+			puppet = LAT
+		}
+	}
+}
+
+# Ukraine under French protection
+FRA_russia_ukraine = {
+	every_state = {
+		limit = {
+			is_controlled_by_ROOT_or_subject = yes
+			OR = {
+				state = 202
+				state = 201
+				state = 198
+				state = 199
+				state = 93
+				state = 194
+				state = 193
+				state = 225
+				state = 259
+				state = 221
+				state = 226
+				state = 227
+				state = 228
+				state = 200
+				state = 197
+				state = 192
+				state = 196
+				state = 834
+				state = 203
+			}
+		}
+		UKR = {
+			transfer_state = PREV
+		}
+	}
+	if = {
+		limit = {
+			country_exists = UKR
+			UKR = {
+				is_subject = no
+			}
+		}
+		ROOT = {
+			puppet = UKR
+		}
+	}
+}
+
+# Belarus is separated from Lithuania, both stay under French protection
+FRA_russia_free_belarus = {
+	every_state = {
+		limit = {
+			is_owned_by = LIT
+			OR = {
+				state = 983
+				state = 94
+				state = 204
+				state = 206
+				state = 207
+				state = 241
+				state = 96
+			}
+		}
+		BLR = {
+			transfer_state = PREV
+		}
+	}
+	if = {
+		limit = {
+			country_exists = BLR
+			BLR = {
+				is_subject = no
+			}
+		}
+		ROOT = {
+			puppet = BLR
+		}
+	}
+}
+
+# Duchy of Muscovy over the remaining Russian lands held by France and its subjects
+FRA_russia_muscovy = {
+	every_state = {
+		limit = {
+			is_controlled_by_ROOT_or_subject = yes
+			is_core_of = SOV
+			NOT = {
+				is_core_of = POL
+				is_core_of = LIT
+				is_core_of = BLR
+				is_core_of = LAT
+				is_core_of = EST
+				is_core_of = UKR
+				is_core_of = FIN
+			}
+		}
+		set_state_flag = FRA_russia_reorganize
+	}
+	if = {
+		limit = {
+			has_war_with = SOV
+		}
+		white_peace = {
+			tag = SOV
+			message = FRA_russia_peace_tt
+		}
+	}
+	every_state = {
+		limit = {
+			has_state_flag = FRA_russia_reorganize
+		}
+		SOV = {
+			transfer_state = PREV
+		}
+		clr_state_flag = FRA_russia_reorganize
+	}
+	if = {
+		limit = {
+			country_exists = SOV
+		}
+		SOV = {
+			set_cosmetic_tag = SOV_muscovy
+		}
+		ROOT = {
+			puppet = SOV
+		}
+	}
+}
