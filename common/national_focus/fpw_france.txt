@@ -5227,9 +5227,19 @@ focus_tree = {
 		search_filters = {}
 		completion_reward = {
 			ENG = {
-				country_event = generic.5
+				add_opinion_modifier = {
+					target = FRA
+					modifier = FRA_anglo_french_rapprochement
+				}
 			}
-			
+			custom_effect_tooltip = generic_skip_one_line_tt
+			custom_effect_tooltip = FRA_approach_britain_tt
+			ENG = {
+				country_event = {
+					id = french_empire_events.87
+					days = 1
+				}
+			}
 		}
 	}
 	focus = {

@@ -2487,6 +2487,108 @@ country_event = { # The Italian Question
 	}
 }
 
+country_event = { # Approach Britain, the British answer
+	id = french_empire_events.87
+	title = french_empire_events.87.title
+	desc = french_empire_events.87.desc
+	picture = GFX_report_event_generic_handshake
+
+	is_triggered_only = yes
+
+	option = { # join the French alliance
+		name = french_empire_events.87.a
+		trigger = {
+			has_opinion = {
+				target = FROM
+				value > 49
+			}
+			NOT = {
+				has_war_with = FROM
+			}
+			FROM = {
+				is_faction_leader = yes
+			}
+		}
+		ai_chance = {
+			base = 90
+		}
+		custom_effect_tooltip = french_empire_events.87.a_tt
+		hidden_effect = {
+			if = {
+				limit = {
+					is_faction_leader = yes
+				}
+				dismantle_faction = yes
+			}
+			else_if = {
+				limit = {
+					is_in_faction = yes
+				}
+				leave_faction = yes
+			}
+			FROM = {
+				add_to_faction = ROOT
+			}
+			every_country = {
+				limit = {
+					is_subject_of = ROOT
+					is_in_faction = no
+				}
+				FROM = {
+					add_to_faction = PREV
+				}
+			}
+			FROM = {
+				country_event = {
+					id = french_empire_events.88
+					hours = 6
+				}
+			}
+		}
+	}
+
+	option = { # keep to our own empire
+		name = french_empire_events.87.b
+		ai_chance = {
+			base = 10
+		}
+		hidden_effect = {
+			FROM = {
+				country_event = {
+					id = french_empire_events.89
+					hours = 6
+				}
+			}
+		}
+	}
+}
+
+country_event = { # Approach Britain, Britain joins
+	id = french_empire_events.88
+	title = french_empire_events.88.title
+	desc = french_empire_events.88.desc
+	picture = GFX_report_event_generic_handshake
+
+	is_triggered_only = yes
+
+	option = {
+		name = french_empire_events.88.a
+	}
+}
+
+country_event = { # Approach Britain, Britain refuses
+	id = french_empire_events.89
+	title = french_empire_events.89.title
+	desc = french_empire_events.89.desc
+	picture = GFX_report_event_generic_handshake
+
+	is_triggered_only = yes
+
+	option = {
+		name = french_empire_events.89.a
+	}
+}
+
 
 
 
