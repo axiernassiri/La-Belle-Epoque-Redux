@@ -1,0 +1,126 @@
+# Dismantling of the Austrian Empire, from the French decision FRA_dismantle_austria
+
+FRA_austria_end_war = {
+	if = {
+		limit = {
+			has_war_with = AUS
+		}
+		white_peace = {
+			tag = AUS
+			message = FRA_austria_peace_tt
+		}
+	}
+}
+
+FRA_austria_create_hungary = {
+	every_state = {
+		limit = {
+			is_owned_by = AUS
+			is_core_of = HUN
+		}
+		HUN = {
+			transfer_state = PREV
+		}
+	}
+	if = {
+		limit = {
+			country_exists = HUN
+		}
+		HUN = {
+			set_cosmetic_tag = HUN_napoleonic
+		}
+		ROOT = {
+			puppet = HUN
+		}
+	}
+}
+
+FRA_austria_create_bohemia = {
+	every_state = {
+		limit = {
+			is_owned_by = AUS
+			is_core_of = CZE
+		}
+		CZE = {
+			transfer_state = PREV
+		}
+	}
+	if = {
+		limit = {
+			country_exists = CZE
+		}
+		CZE = {
+			set_cosmetic_tag = CZE_napoleonic
+		}
+		ROOT = {
+			puppet = CZE
+		}
+	}
+}
+
+FRA_austria_create_poland = {
+	every_state = {
+		limit = {
+			is_owned_by = AUS
+			is_core_of = POL
+			NOT = {
+				is_core_of = CZE
+			}
+		}
+		POL = {
+			transfer_state = PREV
+		}
+	}
+	if = {
+		limit = {
+			country_exists = POL
+			POL = {
+				is_subject = no
+			}
+		}
+		POL = {
+			set_cosmetic_tag = POL_napoleonic
+		}
+		ROOT = {
+			puppet = POL
+		}
+	}
+}
+
+# Venetia goes to Lombardy-Venetia if it exists, otherwise to a Kingdom of Italy under French protection
+FRA_austria_venetia = {
+	if = {
+		limit = {
+			160 = {
+				is_owned_by = AUS
+			}
+		}
+		if = {
+			limit = {
+				country_exists = LBV
+			}
+			LBV = {
+				transfer_state = 160
+			}
+		}
+		else_if = {
+			limit = {
+				country_exists = ITA
+				ITA = {
+					is_subject_of = ROOT
+				}
+			}
+			ITA = {
+				transfer_state = 160
+			}
+		}
+	}
+}
+
+FRA_dismantle_austria = {
+	FRA_austria_end_war = yes
+	FRA_austria_create_hungary = yes
+	FRA_austria_create_bohemia = yes
+	FRA_austria_create_poland = yes
+	FRA_austria_venetia = yes
+}
