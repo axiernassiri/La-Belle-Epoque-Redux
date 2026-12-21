@@ -325,5 +325,28 @@ ideas = {
 				democratic_drift = 0.03
 			}
 		}
+		PAP_papal_states_under_threat = {
+			allowed = {
+				original_tag = PAP
+			}
+
+			available = {
+				always = yes
+			}
+			
+			picture = idea_PAP_catholic_traditions
+			removal_cost = -1
+			
+			rule = {
+				can_create_factions = yes
+			}
+			
+			modifier = {
+				stability_factor = -0.15
+				war_support_factor = 0.2
+				political_power_gain = -0.3
+				conscription = 0.01
+			}
+		}
 	}
 }

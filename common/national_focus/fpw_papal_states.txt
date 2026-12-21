@@ -644,7 +644,7 @@
 		id = PAP_revive_the_roman_republic
 		icon = GFX_goal_support_democracy
 		prerequisite = { focus = PAP_demand_constitutional_reform }
-		mutually_exclusive = { focus = PAP_the_workers_republic }
+		mutually_exclusive = { focus = PAP_embrace_radicalism }
 		available = {
 			democratic > 0.5
 		}
@@ -671,15 +671,15 @@
 		}
 	}
 	focus = {
-		id = PAP_the_workers_republic
+		id = PAP_embrace_radicalism
 		icon = GFX_focus_generic_social_democracy
 		prerequisite = { focus = PAP_demand_constitutional_reform }
 		mutually_exclusive = { focus = PAP_revive_the_roman_republic }
 		available = {
-			communism > 0.5
+			fascism > 0.5
 		}
 		bypass = {
-			has_government = communism
+			has_government = fascism
 		}
 		x = 2
 		y = 1
@@ -694,7 +694,7 @@
 
 		completion_reward = {
 			set_politics = {
-				ruling_party = communism
+				ruling_party = fascism
 				elections_allowed = yes
 				election_frequency = 72
 			}
@@ -1887,7 +1887,7 @@
 		icon = GFX_focus_generic_university_1
 		prerequisite = { focus = PAP_extra_tech_slot }
 		available = {
-			num_of_factories > 10
+			num_of_factories > 25
 		}
 		cancel_if_invalid = no
 		continue_if_invalid = yes
@@ -2112,6 +2112,36 @@
 		}
 	}
 	focus = {
+		id = PAP_doctrine_of_support
+		icon = GFX_goal_generic_small_arms
+		prerequisite = { focus = PAP_evolving }
+		available = {
+			
+		}
+		ai_will_do = {
+			base = 10
+		}
+		cancel_if_invalid = no
+		continue_if_invalid = yes
+		x = 1
+		y = 1
+		relative_position_id = PAP_evolving
+		cost = 6
+
+		search_filters = {  } 
+		
+		available_if_capitulated = yes
+
+		completion_reward = {
+			add_tech_bonus = {
+				bonus = 0.5
+				uses = 2
+				category = support_tech
+			}
+			unlock_decision_tooltip = 
+		}
+	}
+	focus = {
 		id = PAP_pontificial_cavalry
 		icon = GFX_goal_generic_cavalry
 		prerequisite = { focus = PAP_evolving }
@@ -2156,6 +2186,305 @@
 				}
 			}
 			custom_effect_tooltip = PAP_pontificial_cavalry_tt
+			unlock_decision_tooltip = PAP_seek_international_volunteers_cavalry
+		}
+	}
+	focus = {
+		id = PAP_cavalry_tactics
+		icon = GFX_focus_generic_army_doctrines_2
+		prerequisite = { focus = PAP_pontificial_cavalry }
+		available = {
+			
+		}
+		ai_will_do = {
+			base = 10
+		}
+		cancel_if_invalid = no
+		continue_if_invalid = yes
+		x = -1
+		y = 1
+		relative_position_id = PAP_pontificial_cavalry
+		cost = 6
+
+		search_filters = { FOCUS_FILTER_RESEARCH } 
+		
+		available_if_capitulated = yes
+
+		completion_reward = {
+			add_tech_bonus = {
+				bonus = 0.5
+				uses = 1
+				ahead_reduction = 1
+				technology = fpw_basic_tactics
+				technology = fpw_advanced_tactics
+			}
+		}
+	}
+	focus = {
+		id = PAP_upgrading_cavalry
+		icon = GFX_goal_unknown
+		prerequisite = { focus = PAP_cavalry_tactics }
+		prerequisite = { focus = PAP_lessons_of_legends }
+		available = {
+			
+		}
+		ai_will_do = {
+			base = 10
+		}
+		cancel_if_invalid = no
+		continue_if_invalid = yes
+		x = 0
+		y = 2
+		relative_position_id = PAP_pontificial_cavalry
+		cost = 6
+
+		search_filters = { } 
+		
+		available_if_capitulated = yes
+
+		completion_reward = {
+			custom_effect_tooltip = PAP_upgrading_cavalry_tt
+		}
+	}
+	focus = {
+		id = PAP_roman_elite_forces
+		icon = GFX_goal_generic_special_forces
+		prerequisite = { focus = PAP_staff_headquarters focus = PAP_army_excercise_program }
+		available = {
+			
+		}
+		ai_will_do = {
+			base = 10
+		}
+		cancel_if_invalid = no
+		continue_if_invalid = yes
+		x = -2
+		y = 1
+		relative_position_id = PAP_staff_headquarters
+		cost = 6
+
+		search_filters = { FOCUS_FILTER_RESEARCH } 
+		
+		available_if_capitulated = yes
+
+		completion_reward = {
+			set_technology = {
+				fpw_rifle_battalions = 1
+			}
+			add_tech_bonus = {
+				bonus = 0.5
+				uses = 1
+				ahead_reduction = 1
+				technology = fpw_marine_infantry
+				technology = fpw_landwehr
+				technology = fpw_francs_tireurs
+			}
+		}
+	}
+	focus = {
+		id = PAP_zouavi_alpini
+		icon = GFX_focus_generic_mountain_troops
+		prerequisite = { focus = PAP_roman_elite_forces }
+		available = {
+			
+		}
+		ai_will_do = {
+			base = 10
+		}
+		cancel_if_invalid = no
+		continue_if_invalid = yes
+		x = 0
+		y = 1
+		relative_position_id = PAP_roman_elite_forces
+		cost = 6
+
+		search_filters = { FOCUS_FILTER_RESEARCH } 
+		
+		available_if_capitulated = yes
+
+		completion_reward = {
+			add_tech_bonus = {
+				bonus = 0.5
+				uses = 1
+				ahead_reduction = 1
+				technology = fpw_alpine_troops
+			}
+		}
+	}
+	focus = {
+		id = PAP_lessons_of_legends
+		icon = GFX_focus_unknown
+		prerequisite = { focus = PAP_pontificial_cavalry }
+		available = {
+			
+		}
+		ai_will_do = {
+			base = 10
+		}
+		cancel_if_invalid = no
+		continue_if_invalid = yes
+		x = 1
+		y = 1
+		relative_position_id = PAP_pontificial_cavalry
+		cost = 6
+
+		search_filters = { FOCUS_FILTER_RESEARCH } 
+		
+		available_if_capitulated = yes
+
+		completion_reward = {
+			add_doctrine_cost_reduction = {
+				cost_reduction = 0.5
+				uses = 2
+				category = land_doctrine
+			}
+			if = {
+				limit = {
+					has_dlc = "No Compromise, No Surrender"
+				}
+				add_daily_mastery = {
+					amount = 0.5
+					days = 365
+					name = PAP_lessons_of_legends
+					# FILTERS:
+					grand_doctrine = new_mobile_warfare
+				}
+			}
+		}
+	}
+	focus = {
+		id = PAP_roman_artillery_batteries
+		icon = GFX_goal_generic_army_artillery2
+		prerequisite = { focus = PAP_evolving }
+		available = {
+			
+		}
+		ai_will_do = {
+			base = 10
+		}
+		cancel_if_invalid = no
+		continue_if_invalid = yes
+		x = 3
+		y = 1
+		relative_position_id = PAP_evolving
+		cost = 6
+
+		search_filters = { FOCUS_FILTER_RESEARCH } 
+		
+		available_if_capitulated = yes
+
+		completion_reward = {
+			division_template = {
+				name = "Batterie Pontificie"
+				is_locked = yes
+				#division_names_group = PAP_ART_01
+				template_counter = 93
+				regiments = {
+					infantry = { x = 0 y = 0 }
+					infantry = { x = 0 y = 1 }
+					infantry = { x = 0 y = 2 }
+					infantry = { x = 1 y = 0 }
+					infantry = { x = 1 y = 1 }
+					cannon_brigade = { x = 2 y = 0 }
+					cannon_brigade = { x = 2 y = 1 }
+				}
+				support = {
+					cannon_artillery = { x = 0 y = 0 }
+				}
+			}
+			custom_effect_tooltip = PAP_artillery_unit_tactics_tt
+		}
+	}
+	focus = {
+		id = PAP_artillery_unit_tactics
+		icon = GFX_goal_generic_army_artillery
+		prerequisite = { focus = PAP_roman_artillery_batteries }
+		available = {
+			
+		}
+		ai_will_do = {
+			base = 10
+		}
+		cancel_if_invalid = no
+		continue_if_invalid = yes
+		x = 1
+		y = 1
+		relative_position_id = PAP_roman_artillery_batteries
+		cost = 6
+
+		search_filters = { FOCUS_FILTER_RESEARCH } 
+		
+		available_if_capitulated = yes
+
+		completion_reward = {
+			if = {
+				limit = {
+					has_dlc = "No Compromise, No Surrender"
+				}
+				add_daily_mastery = {
+					amount = 0.5
+					days = 365
+					name = PAP_artillery_unit_tactics
+					# FILTERS:
+					track = combat_support
+				}
+			}
+			unlock_decision_tooltip = PAP_seek_international_volunteers_artillery #if they don't have dlc, the focus does something still
+		}
+	}
+	focus = {
+		id = PAP_developing_the_guns
+		icon = GFX_goal_unknown
+		prerequisite = { focus = PAP_roman_artillery_batteries }
+		available = {
+			
+		}
+		ai_will_do = {
+			base = 10
+		}
+		cancel_if_invalid = no
+		continue_if_invalid = yes
+		x = 2
+		y = 2
+		relative_position_id = PAP_evolving
+		cost = 6
+
+		search_filters = { FOCUS_FILTER_RESEARCH } 
+		
+		available_if_capitulated = yes
+
+		completion_reward = {
+			add_tech_bonus = {
+				bonus = 0.5
+				uses = 3
+				category = artillery
+			}
+		}
+	}
+	focus = {
+		id = PAP_upgrading_artillery
+		icon = GFX_goal_unknown
+		prerequisite = { focus = PAP_artillery_unit_tactics }
+		prerequisite = { focus = PAP_developing_the_guns }
+		available = {
+			
+		}
+		ai_will_do = {
+			base = 10
+		}
+		cancel_if_invalid = no
+		continue_if_invalid = yes
+		x = 0
+		y = 2
+		relative_position_id = PAP_roman_artillery_batteries
+		cost = 6
+
+		search_filters = { FOCUS_FILTER_RESEARCH } 
+		
+		available_if_capitulated = yes
+
+		completion_reward = {
+			custom_effect_tooltip = PAP_upgrading_artillery_tt
 		}
 	}
 	focus = {
@@ -2467,7 +2796,7 @@
 		available_if_capitulated = yes
 
 		completion_reward = {
-			
+			add_ideas = PAP_papal_states_under_threat
 		}
 	}
 	focus = {

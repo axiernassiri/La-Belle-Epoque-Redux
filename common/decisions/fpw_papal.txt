@@ -320,7 +320,7 @@ PAP_diplomatic_authority_of_the_holy_see_category = {
 	PAP_request_extend_garrison = {
 		priority = 5
 		
-		icon = GFX_decision_generic_prepare_civil_war
+		icon = GFX_decision_generic_protection
 
 		allowed = {
 			original_tag = PAP
@@ -374,9 +374,6 @@ PAP_the_papal_army_category = {
 		}
 
 		available = {
-			NOT = {
-				has_war_with = FRA
-			}
 			has_completed_focus = PAP_maintain_reliance_on_foreign_support
 			has_manpower > 6000
 		}
@@ -413,10 +410,112 @@ PAP_the_papal_army_category = {
 			}
 		}
 	}
-	PAP_reach_out_to_catholic_nations = {
+	PAP_seek_international_volunteers_cavalry = {
 		priority = 99
 		
+		icon = GFX_decision_generic_cavalry
+
+		allowed = {
+			original_tag = PAP
+		}
+
+		visible = {
+			always = yes
+			has_completed_focus = PAP_pontificial_cavalry
+		}
+
+		available = {
+			has_completed_focus = PAP_pontificial_cavalry
+			has_manpower > 6000
+		}
+		
+		ai_will_do = {
+			base = 999
+			modifier = {
+				add = 10
+				has_war = yes
+			}
+		}
+		
+		days_remove = 150
+		fire_only_once = no
+		
+		cost = 50
+
+		complete_effect = {
+			add_manpower = -6000
+			2 = {
+				create_unit = {
+					division = "name = \"Cavalleggeri Pontifici\" division_template = \"Cavalleggeri Pontifici\" start_experience_factor = 0.2" start_manpower_factor = 0 start_equipment_factor = 0.1
+					owner = PAP
+					count = 1
+					allow_spawning_on_enemy_provs = no
+					country_score = {
+						base = 1
+						modifier = {
+							factor = 5
+							tag = PAP
+						}
+					}
+				}
+			}
+		}
+	}
+	PAP_seek_international_volunteers_artillery = {
+		priority = 98
+		
 		icon = GFX_decision_generic_prepare_civil_war
+
+		allowed = {
+			original_tag = PAP
+		}
+
+		visible = {
+			always = yes
+			has_completed_focus = PAP_artillery_unit_tactics
+		}
+
+		available = {
+			has_completed_focus = PAP_artillery_unit_tactics
+			has_manpower > 6300
+		}
+		
+		ai_will_do = {
+			base = 999
+			modifier = {
+				add = 10
+				has_war = yes
+			}
+		}
+		
+		days_remove = 150
+		fire_only_once = no
+		
+		cost = 50
+
+		complete_effect = {
+			add_manpower = -6300
+			2 = {
+				create_unit = {
+					division = "name = \"Artiglieria Pontificia\" division_template = \"Batterie Pontificie\" start_experience_factor = 0.2" start_manpower_factor = 0 start_equipment_factor = 0.1
+					owner = PAP
+					count = 1
+					allow_spawning_on_enemy_provs = no
+					country_score = {
+						base = 1
+						modifier = {
+							factor = 5
+							tag = PAP
+						}
+					}
+				}
+			}
+		}
+	}
+	PAP_reach_out_to_catholic_nations = {
+		priority = 95
+		
+		icon = GFX_decision_generic_political_address
 
 		allowed = {
 			original_tag = PAP
