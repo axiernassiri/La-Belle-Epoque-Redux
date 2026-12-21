@@ -1515,6 +1515,110 @@ ideas = {
 				conscription_factor = -0.05
 			}
 		}
+		FRA_throne_and_altar = {
+
+			picture = FRA_political_violence
+
+			allowed = {
+				original_tag = FRA
+			}
+
+			modifier = {
+				stability_factor = 0.08
+				political_power_gain = 0.05
+				consumer_goods_factor = -0.03
+				neutrality_drift = 0.02
+			}
+		}
+		FRA_throne_and_altar_2 = {
+
+			picture = FRA_political_violence
+
+			allowed = {
+				original_tag = FRA
+			}
+
+			modifier = {
+				stability_factor = 0.1
+				political_power_gain = 0.08
+				consumer_goods_factor = -0.03
+				neutrality_drift = 0.03
+				drift_defence_factor = 0.1
+			}
+		}
+		FRA_organic_laws = {
+
+			picture = FRA_political_violence
+
+			allowed = {
+				original_tag = FRA
+			}
+
+			modifier = {
+				political_power_gain = 0.05
+				drift_defence_factor = 0.15
+				stability_factor = 0.05
+			}
+		}
+		FRA_legitimist_professional_army = {
+
+			picture = FRA_political_violence
+
+			allowed = {
+				original_tag = FRA
+			}
+
+			modifier = {
+				army_org_factor = 0.05
+				training_time_factor = -0.05
+				conscription_factor = -0.05
+			}
+		}
+		FRA_algerian_pacification = {
+
+			picture = FRA_political_violence
+
+			allowed = {
+				original_tag = FRA
+			}
+
+			modifier = {
+				war_support_factor = 0.05
+				required_garrison_factor = -0.1
+				resistance_target = -0.05
+			}
+		}
+		FRA_pacte_national = {
+
+			picture = FRA_political_violence
+
+			allowed = {
+				original_tag = FRA
+			}
+
+			modifier = {
+				political_power_gain = 0.08
+				stability_factor = 0.05
+				democratic_drift = 0.01
+			}
+		}
+		FRA_royalists_still_opposed = {
+
+			picture = FRA_political_violence
+
+			allowed = {
+				original_tag = FRA
+			}
+
+			modifier = {
+				party_popularity_stability_factor = -0.05
+				political_power_gain = -0.1
+				stability_factor = -0.05
+				fascism_drift = 0.01
+				democratic_drift = 0.01
+				drift_defence_factor = -0.1
+			}
+		}
 		
 		FRA_patriotic_fervour = { # GUERRE DE 1870
 

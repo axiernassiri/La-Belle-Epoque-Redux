@@ -1762,6 +1762,42 @@ country_event = { # question of the emperor
 
 	option = { # the red prince
 		name = french_empire_events.71.a
+		ai_chance = {
+			base = 10
+			modifier = {
+				factor = 0
+				has_game_rule = {
+					rule = FRA_ai_behavior
+					option = LEGITIMIST
+				}
+			}
+			modifier = {
+				factor = 0
+				has_game_rule = {
+					rule = FRA_ai_behavior
+					option = ORLEANIST
+				}
+			}
+			modifier = {
+				factor = 20
+				has_game_rule = {
+					rule = FRA_ai_behavior
+					option = BONAPARTIST
+				}
+			}
+			modifier = {
+				factor = 0
+				has_country_flag = FRA_AI_LEGITIMIST
+			}
+			modifier = {
+				factor = 0
+				has_country_flag = FRA_AI_ORLEANIST
+			}
+			modifier = {
+				factor = 20
+				has_country_flag = FRA_AI_BONAPARTIST
+			}
+		}
 		add_political_power = 150
 		add_stability = 0.05
 		add_country_leader_role = {
@@ -1776,6 +1812,42 @@ country_event = { # question of the emperor
 	}
 	option = { # the legitimists
 		name = french_empire_events.71.b
+		ai_chance = {
+			base = 10
+			modifier = {
+				factor = 20
+				has_game_rule = {
+					rule = FRA_ai_behavior
+					option = LEGITIMIST
+				}
+			}
+			modifier = {
+				factor = 0
+				has_game_rule = {
+					rule = FRA_ai_behavior
+					option = ORLEANIST
+				}
+			}
+			modifier = {
+				factor = 0
+				has_game_rule = {
+					rule = FRA_ai_behavior
+					option = BONAPARTIST
+				}
+			}
+			modifier = {
+				factor = 20
+				has_country_flag = FRA_AI_LEGITIMIST
+			}
+			modifier = {
+				factor = 0
+				has_country_flag = FRA_AI_ORLEANIST
+			}
+			modifier = {
+				factor = 0
+				has_country_flag = FRA_AI_BONAPARTIST
+			}
+		}
 		add_political_power = 50
 		add_stability = -0.05
 
@@ -1796,13 +1868,57 @@ country_event = { # question of the emperor
 			}
 			set_cosmetic_tag = fra_kingdom_of_france
 		add_ideas = FRA_bonapartists_and_republicans_unite_against_us
+		hidden_effect = {
+			news_event = {
+				id = lbe_france_news.22
+				days = 1
+			}
+		}
 	}
 	option = { # the orleanists
 		name = french_empire_events.71.c
+		ai_chance = {
+			base = 10
+			modifier = {
+				factor = 0
+				has_game_rule = {
+					rule = FRA_ai_behavior
+					option = LEGITIMIST
+				}
+			}
+			modifier = {
+				factor = 20
+				has_game_rule = {
+					rule = FRA_ai_behavior
+					option = ORLEANIST
+				}
+			}
+			modifier = {
+				factor = 0
+				has_game_rule = {
+					rule = FRA_ai_behavior
+					option = BONAPARTIST
+				}
+			}
+			modifier = {
+				factor = 0
+				has_country_flag = FRA_AI_LEGITIMIST
+			}
+			modifier = {
+				factor = 20
+				has_country_flag = FRA_AI_ORLEANIST
+			}
+			modifier = {
+				factor = 0
+				has_country_flag = FRA_AI_BONAPARTIST
+			}
+		}
 		add_political_power = 75
 		add_stability = -0.15
 		retire_ideology_leader = neutrality
 		country_event = french_empire_events.74
+		drop_cosmetic_tag = yes
+		set_cosmetic_tag = fra_kingdom_of_france_2
 		#create_country_leader = {
 		#	name = "Louis-Philippe II"
 		#	desc = ""
@@ -1901,6 +2017,9 @@ country_event = { # Orleanist King
 
 	option = { # Louis Phillppe
 		name = french_empire_events.74.a
+		ai_chance = {
+			base = 70
+		}
 		create_country_leader = {
 			name = "Louis-Philippe II"
 			desc = ""
@@ -1910,20 +2029,37 @@ country_event = { # Orleanist King
 			traits = {
 			}
 		}
-		
+		drop_cosmetic_tag = yes
+		set_cosmetic_tag = fra_kingdom_of_france_2
+		hidden_effect = {
+			news_event = {
+				id = lbe_france_news.23
+				days = 1
+			}
+		}
 	}
 	option = { # Robert
 		name = french_empire_events.74.b
+		ai_chance = {
+			base = 30
+		}
 		create_country_leader = {
 			name = "Robert I"
 			desc = ""
-			picture = "gfx/leaders/FRA/fra_philippe_orleans.png"
+			picture = "gfx/leaders/FRA/fra_robert_chartres.png"
 			expire = "1965.1.1"
 			ideology = orleanist
 			traits = {
 			}
 		}
-		
+		drop_cosmetic_tag = yes
+		set_cosmetic_tag = fra_kingdom_of_france_2
+		hidden_effect = {
+			news_event = {
+				id = lbe_france_news.23
+				days = 1
+			}
+		}
 	}
 }
 country_event = { # White flag Question
@@ -2011,9 +2147,7 @@ country_event = { # widespread unrest in france
 		
 		name = french_empire_events.76.c
 		trigger = {
-			NOT = {
-				has_country_flag = fra_defeated_by_a_major_power
-			}
+			has_country_flag = fra_defeated_by_a_major_power
 		}
 		add_political_power = -100
 		add_stability = -0.15
@@ -2042,7 +2176,8 @@ country_event = { # orleanists forces us to accept the tricolor!
 		name = french_empire_events.77.a
 		add_political_power = -50
 		add_stability = 0.2
-		
+		drop_cosmetic_tag = yes
+		set_cosmetic_tag = fra_kingdom_of_france_2
 	}
 	option = { # fuck off
 		name = french_empire_events.77.b
@@ -2422,6 +2557,46 @@ country_event = { # POST-FPW / Mokrani Revolt
 
 	option = { # keep the white flag as it is
 		name = french_empire_events.85.a
+	}
+}
+
+country_event = { # Orleanist fusion with the legitimists
+	id = french_empire_events.86
+	title = french_empire_events.86.title
+	desc = french_empire_events.86.desc
+	picture = GFX_report_event_tank_factory
+
+	fire_only_once = yes
+
+	is_triggered_only = yes
+
+	option = { # offer the fusion
+		name = french_empire_events.86.a
+		ai_chance = {
+			base = 60
+		}
+		random_list = {
+			35 = {
+				set_country_flag = FRA_fusion_accepted
+				add_stability = 0.05
+				add_political_power = 25
+				custom_effect_tooltip = FRA_fusion_accepted_tt
+			}
+			65 = {
+				set_country_flag = FRA_fusion_refused
+				add_stability = -0.05
+				add_political_power = -25
+				custom_effect_tooltip = FRA_fusion_refused_tt
+			}
+		}
+	}
+	option = { # keep the Orleanist settlement
+		name = french_empire_events.86.b
+		ai_chance = {
+			base = 40
+		}
+		add_political_power = 40
+		set_country_flag = FRA_fusion_refused
 	}
 }
 

@@ -5840,14 +5840,22 @@ focus_tree = {
 		}
 
 
-		icon = GFX_goal_generic_political_pressure
+		icon = GFX_focus_generic_monarchy_1
 		x = -4
 		y = 1
 		cost = 5
 
-		search_filters = {}
+		search_filters = { FOCUS_FILTER_POLITICAL }
 		completion_reward = {
+			add_political_power = 40
 			add_ideas = FRA_orleanist_order_policy
+			if = {
+				limit = {
+					NOT = { has_cosmetic_tag = fra_kingdom_of_france_2 }
+				}
+				drop_cosmetic_tag = yes
+				set_cosmetic_tag = fra_kingdom_of_france_2
+			}
 		}
 	}
 	focus = {
@@ -5873,13 +5881,20 @@ focus_tree = {
 		}
 
 
-		icon = GFX_goal_generic_political_pressure
+		icon = GFX_focus_generic_monarchy_2
 		x = -8
 		y = 1
 		cost = 5
 
-		search_filters = {}
+		search_filters = { FOCUS_FILTER_POLITICAL }
 		completion_reward = {
+			add_political_power = 50
+			set_party_name = {
+				ideology = neutrality
+				long_name = FRA_legitimist_party_long
+				name = FRA_legitimist_party
+			}
+			add_ideas = FRA_throne_and_altar
 			hidden_effect = {
 				country_event = {
 					id = french_empire_events.75
@@ -5911,13 +5926,20 @@ focus_tree = {
 		}
 
 
-		icon = GFX_goal_generic_political_pressure
+		icon = GFX_focus_generic_constitutional_monarchy
 		x = -1
 		y = 1
 		cost = 8
 
-		search_filters = {}
+		search_filters = { FOCUS_FILTER_POLITICAL }
 		completion_reward = {
+			add_political_power = 50
+			add_stability = 0.05
+			add_popularity = {
+				ideology = democratic
+				popularity = 0.04
+			}
+			add_ideas = FRA_pacte_national
 		}
 	}
 	focus = {
@@ -5943,13 +5965,14 @@ focus_tree = {
 		}
 
 
-		icon = GFX_goal_generic_political_pressure
+		icon = GFX_focus_generic_no_icon
 		x = 1
 		y = 1
 		cost = 5
 
-		search_filters = {}
+		search_filters = { FOCUS_FILTER_POLITICAL }
 		completion_reward = {
+			country_event = french_empire_events.86
 		}
 	}
 	focus = {
@@ -5975,13 +5998,31 @@ focus_tree = {
 		}
 
 
-		icon = GFX_goal_generic_political_pressure
+		icon = GFX_focus_generic_no_icon
 		x = 0
 		y = 1
 		cost = 8
 
-		search_filters = {}
+		search_filters = { FOCUS_FILTER_POLITICAL }
 		completion_reward = {
+			add_political_power = 40
+			add_stability = 0.05
+			if = {
+				limit = { has_country_flag = FRA_fusion_accepted }
+				add_stability = 0.05
+				add_popularity = {
+					ideology = neutrality
+					popularity = 0.05
+				}
+			}
+			if = {
+				limit = { has_idea = FRA_bonapartists_and_republicans_unite_against_us }
+				remove_ideas = FRA_bonapartists_and_republicans_unite_against_us
+			}
+			if = {
+				limit = { has_idea = FRA_royalists_still_opposed }
+				remove_ideas = FRA_royalists_still_opposed
+			}
 		}
 	}
 	focus = {
@@ -6001,13 +6042,27 @@ focus_tree = {
 		}
 
 
-		icon = GFX_goal_generic_political_pressure
+		icon = GFX_focus_generic_no_icon
 		x = 0
 		y = 1
 		cost = 8
 
-		search_filters = {}
+		search_filters = { FOCUS_FILTER_POLITICAL }
 		completion_reward = {
+			add_political_power = 25
+			if = {
+				limit = {
+					country_exists = BRA
+					BRA = { owns_state = 500 }
+				}
+				add_state_claim = 500
+				BRA = {
+					add_opinion_modifier = {
+						target = FRA
+						modifier = FRA_claimed_brazilian_throne
+					}
+				}
+			}
 		}
 	}
 	focus = {
@@ -6033,13 +6088,20 @@ focus_tree = {
 		}
 
 
-		icon = GFX_goal_generic_political_pressure
+		icon = GFX_focus_generic_constitutional_monarchy
 		x = 1
 		y = 1
 		cost = 8
 
-		search_filters = {}
+		search_filters = { FOCUS_FILTER_POLITICAL }
 		completion_reward = {
+			add_political_power = 75
+			add_stability = 0.05
+			add_war_support = 0.05
+			add_popularity = {
+				ideology = neutrality
+				popularity = 0.05
+			}
 		}
 	}
 	focus = {
@@ -6059,13 +6121,23 @@ focus_tree = {
 		}
 
 
-		icon = GFX_goal_generic_political_pressure
+		icon = GFX_focus_generic_no_icon
 		x = -1
 		y = 1
 		cost = 5
 
-		search_filters = {}
+		search_filters = { FOCUS_FILTER_POLITICAL }
 		completion_reward = {
+			add_political_power = 40
+			add_stability = -0.05
+			add_popularity = {
+				ideology = neutrality
+				popularity = 0.05
+			}
+			add_popularity = {
+				ideology = democratic
+				popularity = -0.03
+			}
 		}
 	}
 	focus = {
@@ -6085,13 +6157,16 @@ focus_tree = {
 		}
 
 
-		icon = GFX_goal_generic_political_pressure
+		icon = GFX_focus_generic_no_icon
 		x = 1
 		y = 1
 		cost = 8
 
-		search_filters = {}
+		search_filters = { FOCUS_FILTER_POLITICAL }
 		completion_reward = {
+			add_political_power = 50
+			add_stability = 0.05
+			add_ideas = FRA_organic_laws
 		}
 	}
 	focus = {
@@ -6111,13 +6186,22 @@ focus_tree = {
 		}
 
 
-		icon = GFX_goal_generic_political_pressure
+		icon = GFX_focus_generic_no_icon
 		x = -2
 		y = 1
 		cost = 8
 
-		search_filters = {}
+		search_filters = { FOCUS_FILTER_POLITICAL }
 		completion_reward = {
+			add_stability = 0.05
+			add_political_power = 25
+			if = {
+				limit = { has_idea = FRA_bonapartists_and_republicans_unite_against_us }
+				swap_ideas = {
+					remove_idea = FRA_bonapartists_and_republicans_unite_against_us
+					add_idea = FRA_royalists_still_opposed
+				}
+			}
 		}
 	}
 	focus = {
@@ -6137,13 +6221,24 @@ focus_tree = {
 		}
 
 
-		icon = GFX_goal_generic_political_pressure
+		icon = GFX_focus_generic_education
 		x = 0
 		y = 1
 		cost = 8
 
-		search_filters = {}
+		search_filters = { FOCUS_FILTER_POLITICAL }
 		completion_reward = {
+			add_political_power = 40
+			if = {
+				limit = { has_idea = FRA_throne_and_altar }
+				swap_ideas = {
+					remove_idea = FRA_throne_and_altar
+					add_idea = FRA_throne_and_altar_2
+				}
+			}
+			else = {
+				add_ideas = FRA_throne_and_altar_2
+			}
 		}
 	}
 	focus = {
@@ -6164,18 +6259,25 @@ focus_tree = {
 		}
 
 
-		icon = GFX_goal_generic_political_pressure
+		icon = GFX_focus_generic_manpower
 		x = -1
 		y = 1
 		cost = 8
 
-		search_filters = {}
+		search_filters = { FOCUS_FILTER_POLITICAL }
 		completion_reward = {
+			army_experience = 25
+			add_political_power = 25
+			add_timed_idea = {
+				idea = FRA_legitimist_professional_army
+				days = 180
+			}
 		}
 	}
 	focus = {
 		id = FRA_develop_algeria
 		prerequisite = { focus = FRA_the_professional_army }
+		mutually_exclusive = { focus = FRA_struggle_against_the_muslim_world }
 		relative_position_id = FRA_the_professional_army
 
 		available = {
@@ -6190,18 +6292,51 @@ focus_tree = {
 		}
 
 
-		icon = GFX_goal_generic_political_pressure
+		icon = GFX_focus_generic_colonial_police
 		x = -2
 		y = 1
 		cost = 8
 
-		search_filters = {}
+		search_filters = { FOCUS_FILTER_POLITICAL }
 		completion_reward = {
+			add_stability = 0.03
+			add_political_power = 25
+			if = {
+				limit = { owns_state = 459 }
+				459 = {
+					add_building_construction = {
+						type = infrastructure
+						level = 1
+						instant_build = yes
+					}
+				}
+			}
+			if = {
+				limit = { owns_state = 460 }
+				460 = {
+					add_building_construction = {
+						type = infrastructure
+						level = 1
+						instant_build = yes
+					}
+				}
+			}
+			if = {
+				limit = { owns_state = 513 }
+				513 = {
+					add_building_construction = {
+						type = infrastructure
+						level = 1
+						instant_build = yes
+					}
+				}
+			}
 		}
 	}
 	focus = {
 		id = FRA_struggle_against_the_muslim_world
 		prerequisite = { focus = FRA_the_professional_army }
+		mutually_exclusive = { focus = FRA_develop_algeria }
 		relative_position_id = FRA_the_professional_army
 
 		available = {
@@ -6216,13 +6351,16 @@ focus_tree = {
 		}
 
 
-		icon = GFX_goal_generic_political_pressure
+		icon = GFX_focus_generic_no_icon
 		x = 0
 		y = 1
 		cost = 8
 
-		search_filters = {}
+		search_filters = { FOCUS_FILTER_POLITICAL }
 		completion_reward = {
+			add_war_support = 0.05
+			add_stability = -0.05
+			add_ideas = FRA_algerian_pacification
 		}
 	}
 	focus = {

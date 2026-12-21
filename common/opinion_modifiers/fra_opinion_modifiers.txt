@@ -13,7 +13,11 @@ opinion_modifiers = {
 	SPR_liberal_and_carlist_enemies = { # opinion modifiers for both spains, Liberal and carlist towards eachother
 		value = -75
 		trade = yes
-	}	
+	}
+
+	FRA_claimed_brazilian_throne = {
+		value = -50
+	}
 }	
 
 

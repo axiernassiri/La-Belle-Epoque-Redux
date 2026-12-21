@@ -118,6 +118,21 @@ FRA_kingdom = {
 	color_ui = rgb { 0 38 143 }
 }
 
+fra_kingdom_of_france = {
+	color = rgb { 0 38 143 }
+	color_ui = rgb { 0 38 143 }
+}
+
+fra_kingdom_of_france_2 = {
+	color = rgb { 0 38 143 }
+	color_ui = rgb { 0 38 143 }
+}
+
+fra_kingdom_of_france_cross_of_burgundy = {
+	color = rgb { 0 38 143 }
+	color_ui = rgb { 0 38 143 }
+}
+
 SPR_kingdom = {
 	color = rgb { 242 205 94 }
 	color_ui = rgb { 255 255 122 }

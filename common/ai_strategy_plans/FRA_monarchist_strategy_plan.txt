@@ -1,0 +1,105 @@
+FRA_legitimist_plan = {
+	name = "French legitimist restoration"
+	desc = ""
+
+	allowed = {
+		original_tag = FRA
+	}
+	enable = {
+		OR = {
+			has_game_rule = {
+				rule = FRA_ai_behavior
+				option = LEGITIMIST
+			}
+			has_country_flag = FRA_AI_LEGITIMIST
+		}
+	}
+	abort = {
+		OR = {
+			has_completed_focus = FRA_aggresive_order_policy
+			has_completed_focus = FRA_for_the_extinction_of_pauperism
+			has_completed_focus = FRA_rally_the_opposition
+		}
+	}
+
+	ai_national_focuses = {
+		FRA_the_liberal_empire
+		FRA_rally_of_the_blue_bonapartistes
+		FRA_clashes_in_the_street
+		FRA_fighting_back_the_strikers
+		FRA_demands_to_napoleon_iii
+		FRA_secure_popular_support
+		FRA_cooperate_with_the_military
+		FRA_pour_l_empereur
+		FRA_remilitarization_policy
+		FRA_legacy_of_the_liberal_reforms
+		FRA_enforce_national_security
+		FRA_for_our_natural_borders
+		FRA_past_glories
+		FRA_for_our_forefathers
+		FRA_establish_the_new_christian_kingdom
+		FRA_disavow_the_counterrevolutionaries
+		FRA_in_the_favor_of_the_organic_laws
+		FRA_encourage_the_creation_of_the_charitable_economy_society
+		FRA_freedom_of_education
+		FRA_the_professional_army
+		FRA_develop_algeria
+		FRA_the_lightning_strike
+	}
+
+	weight = {
+		factor = 1.0
+	}
+}
+
+FRA_orleanist_plan = {
+	name = "French Orleanist restoration"
+	desc = ""
+
+	allowed = {
+		original_tag = FRA
+	}
+	enable = {
+		OR = {
+			has_game_rule = {
+				rule = FRA_ai_behavior
+				option = ORLEANIST
+			}
+			has_country_flag = FRA_AI_ORLEANIST
+		}
+	}
+	abort = {
+		OR = {
+			has_completed_focus = FRA_establish_the_new_christian_kingdom
+			has_completed_focus = FRA_for_the_extinction_of_pauperism
+			has_completed_focus = FRA_rally_the_opposition
+		}
+	}
+
+	ai_national_focuses = {
+		FRA_the_liberal_empire
+		FRA_rally_of_the_blue_bonapartistes
+		FRA_clashes_in_the_street
+		FRA_fighting_back_the_strikers
+		FRA_demands_to_napoleon_iii
+		FRA_secure_popular_support
+		FRA_cooperate_with_the_military
+		FRA_pour_l_empereur
+		FRA_remilitarization_policy
+		FRA_legacy_of_the_liberal_reforms
+		FRA_enforce_national_security
+		FRA_for_our_natural_borders
+		FRA_past_glories
+		FRA_for_our_forefathers
+		FRA_aggresive_order_policy
+		FRA_pacte_nationale
+		FRA_approach_the_legitimists
+		FRA_reinforce_the_national_unity
+		FRA_strengthen_the_orleanist_france
+		FRA_the_lightning_strike
+	}
+
+	weight = {
+		factor = 1.0
+	}
+}
