@@ -26,7 +26,7 @@ focus_tree = {
 		}
 
 
-		icon = GFX_
+		icon = GFX_SOV_collectivist_propaganda_ccp_2d_sov_compatibility
 		x = 25
 		y = 0
 		cost = 1
@@ -54,7 +54,7 @@ focus_tree = {
 		}
 
 
-		icon = GFX_
+		icon = GFX_focus_GER_the_peoples_victory
 		x = -1
 		y = 1
 		cost = 3
@@ -83,7 +83,7 @@ focus_tree = {
 		}
 
 
-		icon = GFX_
+		icon = GFX_focus_ETH_callout_to_the_world
 		x = -1
 		y = 1
 		cost = 4
@@ -176,7 +176,7 @@ focus_tree = {
 		}
 
 
-		icon = GFX_
+		icon = GFX_focus_AUS_danubian_socialist_communes
 		x = 1
 		y = 1
 		cost = 5
@@ -252,7 +252,7 @@ focus_tree = {
 		}
 
 
-		icon = GFX_
+		icon = GFX_focus_generic_election
 		x = -1
 		y = 1
 		cost = 10
@@ -313,7 +313,7 @@ focus_tree = {
 		}
 
 
-		icon = GFX_
+		icon = GFX_focus_BRA_state_atheism
 		x = 3
 		y = 1
 		cost = 8
@@ -399,7 +399,7 @@ focus_tree = {
 		}
 
 
-		icon = GFX_
+		icon = GFX_focus_GER_liberate_exploited_colonial_workers
 		x = -1
 		y = 1
 		cost = 8
@@ -462,7 +462,7 @@ focus_tree = {
 		}
 
 
-		icon = GFX_
+		icon = GFX_focus_SWE_socialist_reforms
 		x = 1
 		y = 1
 		cost = 8
@@ -486,7 +486,7 @@ focus_tree = {
 		}
 
 
-		icon = GFX_
+		icon = GFX_focus_ARG_women_in_industry
 		x = 1
 		y = 1
 		cost = 8
@@ -548,7 +548,7 @@ focus_tree = {
 		}
 
 
-		icon = GFX_
+		icon = GFX_focus_generic_world_peace
 		x = -1
 		y = 1
 		cost = 8
@@ -584,7 +584,7 @@ focus_tree = {
 		}
 
 
-		icon = GFX_
+		icon = GFX_SOV_pc_of_mechanical_engineering_ccp_2d_sov_compatibility
 		x = 1
 		y = 1
 		cost = 8
@@ -674,7 +674,7 @@ focus_tree = {
 		}
 
 
-		icon = GFX_
+		icon = GFX_focus_generic_workers_and_farmers_rise
 		x = 3
 		y = 1
 		cost = 8
@@ -703,7 +703,7 @@ focus_tree = {
 		}
 
 
-		icon = GFX_
+		icon = GFX_focus_RAJ_give_me_blood_and_i_will_grant_you_freedom
 		x = 1
 		y = 1
 		cost = 8
@@ -732,7 +732,7 @@ focus_tree = {
 		}
 
 
-		icon = GFX_
+		icon = GFX_focus_AST_liberty_loans
 		x = -1
 		y = 1
 		cost = 8
@@ -792,7 +792,7 @@ focus_tree = {
 		}
 
 
-		icon = GFX_
+		icon = GFX_SOV_reverse_the_collectivization_process_ccp_2d_sov_compatibility
 		x = -3
 		y = 1
 		cost = 8
@@ -815,7 +815,7 @@ focus_tree = {
 		}
 
 
-		icon = GFX_
+		icon = GFX_focus_generic_military_industry
 		x = 1
 		y = 1
 		cost = 8
@@ -1260,7 +1260,7 @@ focus_tree = {
 		}
 
 
-		icon = GFX_
+		icon = GFX_focus_GER_strengthen_the_proletarian_international
 		x = 1
 		y = 1
 		cost = 8
@@ -1312,7 +1312,7 @@ focus_tree = {
 		}
 
 
-		icon = GFX_
+		icon = GFX_SOV_foreign_experts_ccp_2d_sov_compatibility_
 		x = 0
 		y = 1
 		cost = 8
@@ -1339,7 +1339,7 @@ focus_tree = {
 		}
 
 
-		icon = GFX_
+		icon = GFX_focus_focus_fra_revolution_utmost
 		x = -1
 		y = 1
 		cost = 8
@@ -1362,7 +1362,7 @@ focus_tree = {
 		}
 
 
-		icon = GFX_
+		icon = GFX_focus_generic_workers
 		x = 0
 		y = 1
 		cost = 8
@@ -1410,7 +1410,7 @@ focus_tree = {
 		}
 
 
-		icon = GFX_
+		icon = GFX_focus_NORDIC_com_selector_army
 		x = 1
 		y = 1
 		cost = 8
@@ -1598,7 +1598,7 @@ focus_tree = {
 		}
 
 
-		icon = GFX_
+		icon = GFX_focus_PRC_revolutionary_war_of_the_masses
 		x = -1
 		y = 1
 		cost = 8
@@ -1703,7 +1703,7 @@ focus_tree = {
 		}
 
 
-		icon = GFX_
+		icon = GFX_focus_generic_total_war
 		x = -1
 		y = 1
 		cost = 8
@@ -1744,7 +1744,7 @@ focus_tree = {
 		}
 
 
-		icon = GFX_
+		icon = GFX_focus_generic_advanced_military_studies
 		x = -3
 		y = 1
 		cost = 8
@@ -1831,7 +1831,7 @@ focus_tree = {
 		}
 
 
-		icon = GFX_
+		icon = GFX_focus_AFG_defender_of_central_asia
 		x = 1
 		y = 1
 		cost = 8
@@ -2001,7 +2001,7 @@ focus_tree = {
 		}
 
 
-		icon = GFX_
+		icon = GFX_SOV_socialist_realism_ccp_2d_sov_compatibility
 		x = -1
 		y = 1
 		cost = 8
@@ -2036,7 +2036,7 @@ focus_tree = {
 		}
 
 
-		icon = GFX_
+		icon = GFX_focus_AFG_integrate_tajik_and_uzbek_republics
 		x = 1
 		y = 1
 		cost = 8
@@ -2465,7 +2465,7 @@ focus_tree = {
 		}
 
 
-		icon = GFX_
+		icon = GFX_focus_AFG_revive_the_1923_constitution
 		x = 1
 		y = 1
 		cost = 8
@@ -2496,7 +2496,7 @@ focus_tree = {
 		}
 
 
-		icon = GFX_
+		icon = GFX_focus_PER_national_bank
 		x = -1
 		y = 1
 		cost = 8
@@ -2522,7 +2522,7 @@ focus_tree = {
 		}
 
 
-		icon = GFX_
+		icon = GFX_focus_AUS_womens_education_initiative
 		x = 0
 		y = 1
 		cost = 8
@@ -2661,7 +2661,7 @@ focus_tree = {
 		}
 
 
-		icon = GFX_
+		icon = GFX_focus_ARG_defense_and_democracy
 		x = -1
 		y = 1
 		cost = 8
@@ -2689,7 +2689,7 @@ focus_tree = {
 		}
 
 
-		icon = GFX_
+		icon = GFX_focus_usa_reestablish_the_gold_standard
 		x = 1
 		y = 1
 		cost = 8
@@ -2774,7 +2774,7 @@ focus_tree = {
 		}
 
 
-		icon = GFX_
+		icon = GFX_focus_SWE_refuge_for_revolutionaries
 		x = -1
 		y = 1
 		cost = 8
@@ -2966,7 +2966,7 @@ focus_tree = {
 		}
 
 
-		icon = GFX_
+		icon = GFX_focus_generic_workers
 		x = 0
 		y = 1
 		cost = 8
