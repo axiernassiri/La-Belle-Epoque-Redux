@@ -494,7 +494,7 @@ FRA_foreign_stuff_cat = {
 			country_event = french_empire_events.73
 		}
 	}
-	FRA_liberate_czechoslovakia = {
+	FRA_create_kingdom_of_hungary = {
 
 		icon = GFX_decision_gre_paying_ifc_debt
 	
@@ -504,8 +504,75 @@ FRA_foreign_stuff_cat = {
 
 		available = {
 			has_completed_focus = FRA_restore_the_client_states
-			
-		} 
+			is_subject = no
+			custom_trigger_tooltip = {
+				tooltip = GER_reichskommissariat_highlighted_required_states
+				43 = {
+					is_controlled_by_ROOT_or_subject = yes
+				}
+				45 = {
+					is_controlled_by_ROOT_or_subject = yes
+				}
+				70 = {
+					is_controlled_by_ROOT_or_subject = yes
+				}
+				71 = {
+					is_controlled_by_ROOT_or_subject = yes
+				}
+				73 = {
+					is_controlled_by_ROOT_or_subject = yes
+				}
+				76 = {
+					is_controlled_by_ROOT_or_subject = yes
+				}
+				82 = {
+					is_controlled_by_ROOT_or_subject = yes
+				}
+				83 = {
+					is_controlled_by_ROOT_or_subject = yes
+				}
+				84 = {
+					is_controlled_by_ROOT_or_subject = yes
+				}
+				109 = {
+					is_controlled_by_ROOT_or_subject = yes
+				}
+				154 = {
+					is_controlled_by_ROOT_or_subject = yes
+				}
+				155 = {
+					is_controlled_by_ROOT_or_subject = yes
+				}
+				664 = {
+					is_controlled_by_ROOT_or_subject = yes
+				}
+				764 = {
+					is_controlled_by_ROOT_or_subject = yes
+				}
+				982 = {
+					is_controlled_by_ROOT_or_subject = yes
+				}
+			}
+		}
+		highlight_states = {
+			highlight_state_targets = {
+				state = 43
+				state = 45
+				state = 70
+				state = 71
+				state = 73
+				state = 76
+				state = 82
+				state = 83
+				state = 84
+				state = 109
+				state = 154
+				state = 155
+				state = 664
+				state = 764
+				state = 982
+			}
+		}
 
 		visible = { 
 			has_completed_focus = FRA_restore_the_client_states
@@ -517,6 +584,74 @@ FRA_foreign_stuff_cat = {
 		cost = 25
 		
 		complete_effect = {
+			custom_effect_tooltip = FRA_create_kingdom_of_hungary_tt
+			hidden_effect = {
+				FRA_austria_small_hungary = yes
+			}
+		}
+	}
+	FRA_liberate_czechoslovakia = {
+
+		icon = GFX_decision_gre_paying_ifc_debt
+	
+		allowed = {
+			tag = FRA
+		}
+
+		available = {
+			has_completed_focus = FRA_restore_the_client_states
+			is_subject = no
+			custom_trigger_tooltip = {
+				tooltip = GER_reichskommissariat_highlighted_required_states
+				9 = {
+					is_controlled_by_ROOT_or_subject = yes
+				}
+				69 = {
+					is_controlled_by_ROOT_or_subject = yes
+				}
+				72 = {
+					is_controlled_by_ROOT_or_subject = yes
+				}
+				74 = {
+					is_controlled_by_ROOT_or_subject = yes
+				}
+				75 = {
+					is_controlled_by_ROOT_or_subject = yes
+				}
+				978 = {
+					is_controlled_by_ROOT_or_subject = yes
+				}
+				979 = {
+					is_controlled_by_ROOT_or_subject = yes
+				}
+			}
+		}
+		highlight_states = {
+			highlight_state_targets = {
+				state = 9
+				state = 69
+				state = 72
+				state = 74
+				state = 75
+				state = 978
+				state = 979
+			}
+		}
+
+		visible = { 
+			has_completed_focus = FRA_restore_the_client_states
+			
+		}
+
+		fire_only_once = yes
+
+		cost = 25
+		
+		complete_effect = {
+			custom_effect_tooltip = FRA_liberate_czechoslovakia_tt
+			hidden_effect = {
+				FRA_austria_small_bohemia = yes
+			}
 		}
 	}
 	FRA_dismantle_austria = {
@@ -530,118 +665,287 @@ FRA_foreign_stuff_cat = {
 		available = {
 			has_completed_focus = FRA_restore_the_client_states
 			is_subject = no
-			NOT = {
-				has_subject = HUN
-			}
-			NOT = {
-				has_subject = CZE
-			}
 			custom_trigger_tooltip = {
 				tooltip = FRA_owns_austrian_lands_tt
 				4 = {
-					is_owned_by = ROOT
+					OWNER = {
+						OR = {
+							tag = ROOT
+							is_subject_of = ROOT
+						}
+					}
 				}
 				9 = {
-					is_owned_by = ROOT
+					OWNER = {
+						OR = {
+							tag = ROOT
+							is_subject_of = ROOT
+						}
+					}
 				}
 				39 = {
-					is_owned_by = ROOT
+					OWNER = {
+						OR = {
+							tag = ROOT
+							is_subject_of = ROOT
+						}
+					}
 				}
 				43 = {
-					is_owned_by = ROOT
+					OWNER = {
+						OR = {
+							tag = ROOT
+							is_subject_of = ROOT
+						}
+					}
 				}
 				45 = {
-					is_owned_by = ROOT
+					OWNER = {
+						OR = {
+							tag = ROOT
+							is_subject_of = ROOT
+						}
+					}
 				}
 				69 = {
-					is_owned_by = ROOT
+					OWNER = {
+						OR = {
+							tag = ROOT
+							is_subject_of = ROOT
+						}
+					}
 				}
 				70 = {
-					is_owned_by = ROOT
+					OWNER = {
+						OR = {
+							tag = ROOT
+							is_subject_of = ROOT
+						}
+					}
 				}
 				71 = {
-					is_owned_by = ROOT
+					OWNER = {
+						OR = {
+							tag = ROOT
+							is_subject_of = ROOT
+						}
+					}
 				}
 				72 = {
-					is_owned_by = ROOT
+					OWNER = {
+						OR = {
+							tag = ROOT
+							is_subject_of = ROOT
+						}
+					}
 				}
 				73 = {
-					is_owned_by = ROOT
+					OWNER = {
+						OR = {
+							tag = ROOT
+							is_subject_of = ROOT
+						}
+					}
 				}
 				74 = {
-					is_owned_by = ROOT
+					OWNER = {
+						OR = {
+							tag = ROOT
+							is_subject_of = ROOT
+						}
+					}
 				}
 				75 = {
-					is_owned_by = ROOT
+					OWNER = {
+						OR = {
+							tag = ROOT
+							is_subject_of = ROOT
+						}
+					}
 				}
 				76 = {
-					is_owned_by = ROOT
+					OWNER = {
+						OR = {
+							tag = ROOT
+							is_subject_of = ROOT
+						}
+					}
 				}
 				80 = {
-					is_owned_by = ROOT
+					OWNER = {
+						OR = {
+							tag = ROOT
+							is_subject_of = ROOT
+						}
+					}
 				}
 				82 = {
-					is_owned_by = ROOT
+					OWNER = {
+						OR = {
+							tag = ROOT
+							is_subject_of = ROOT
+						}
+					}
 				}
 				83 = {
-					is_owned_by = ROOT
+					OWNER = {
+						OR = {
+							tag = ROOT
+							is_subject_of = ROOT
+						}
+					}
 				}
 				84 = {
-					is_owned_by = ROOT
+					OWNER = {
+						OR = {
+							tag = ROOT
+							is_subject_of = ROOT
+						}
+					}
 				}
 				88 = {
-					is_owned_by = ROOT
+					OWNER = {
+						OR = {
+							tag = ROOT
+							is_subject_of = ROOT
+						}
+					}
 				}
 				89 = {
-					is_owned_by = ROOT
+					OWNER = {
+						OR = {
+							tag = ROOT
+							is_subject_of = ROOT
+						}
+					}
 				}
 				91 = {
-					is_owned_by = ROOT
+					OWNER = {
+						OR = {
+							tag = ROOT
+							is_subject_of = ROOT
+						}
+					}
 				}
 				102 = {
-					is_owned_by = ROOT
+					OWNER = {
+						OR = {
+							tag = ROOT
+							is_subject_of = ROOT
+						}
+					}
 				}
 				103 = {
-					is_owned_by = ROOT
+					OWNER = {
+						OR = {
+							tag = ROOT
+							is_subject_of = ROOT
+						}
+					}
 				}
 				109 = {
-					is_owned_by = ROOT
+					OWNER = {
+						OR = {
+							tag = ROOT
+							is_subject_of = ROOT
+						}
+					}
 				}
 				152 = {
-					is_owned_by = ROOT
+					OWNER = {
+						OR = {
+							tag = ROOT
+							is_subject_of = ROOT
+						}
+					}
 				}
 				153 = {
-					is_owned_by = ROOT
+					OWNER = {
+						OR = {
+							tag = ROOT
+							is_subject_of = ROOT
+						}
+					}
 				}
 				154 = {
-					is_owned_by = ROOT
+					OWNER = {
+						OR = {
+							tag = ROOT
+							is_subject_of = ROOT
+						}
+					}
 				}
 				155 = {
-					is_owned_by = ROOT
+					OWNER = {
+						OR = {
+							tag = ROOT
+							is_subject_of = ROOT
+						}
+					}
 				}
 				163 = {
-					is_owned_by = ROOT
+					OWNER = {
+						OR = {
+							tag = ROOT
+							is_subject_of = ROOT
+						}
+					}
 				}
 				664 = {
-					is_owned_by = ROOT
+					OWNER = {
+						OR = {
+							tag = ROOT
+							is_subject_of = ROOT
+						}
+					}
 				}
 				764 = {
-					is_owned_by = ROOT
+					OWNER = {
+						OR = {
+							tag = ROOT
+							is_subject_of = ROOT
+						}
+					}
 				}
 				848 = {
-					is_owned_by = ROOT
+					OWNER = {
+						OR = {
+							tag = ROOT
+							is_subject_of = ROOT
+						}
+					}
 				}
 				853 = {
-					is_owned_by = ROOT
+					OWNER = {
+						OR = {
+							tag = ROOT
+							is_subject_of = ROOT
+						}
+					}
 				}
 				978 = {
-					is_owned_by = ROOT
+					OWNER = {
+						OR = {
+							tag = ROOT
+							is_subject_of = ROOT
+						}
+					}
 				}
 				979 = {
-					is_owned_by = ROOT
+					OWNER = {
+						OR = {
+							tag = ROOT
+							is_subject_of = ROOT
+						}
+					}
 				}
 				982 = {
-					is_owned_by = ROOT
+					OWNER = {
+						OR = {
+							tag = ROOT
+							is_subject_of = ROOT
+						}
+					}
 				}
 			}
 		}
@@ -710,8 +1014,27 @@ FRA_foreign_stuff_cat = {
 
 		available = {
 			has_completed_focus = FRA_restore_the_client_states
-			
-		} 
+			is_subject = no
+			custom_trigger_tooltip = {
+				tooltip = GER_reichskommissariat_highlighted_required_states
+				88 = {
+					is_controlled_by_ROOT_or_subject = yes
+				}
+				89 = {
+					is_controlled_by_ROOT_or_subject = yes
+				}
+				91 = {
+					is_controlled_by_ROOT_or_subject = yes
+				}
+			}
+		}
+		highlight_states = {
+			highlight_state_targets = {
+				state = 88
+				state = 89
+				state = 91
+			}
+		}
 
 		visible = { 
 			has_completed_focus = FRA_restore_the_client_states
@@ -723,6 +1046,10 @@ FRA_foreign_stuff_cat = {
 		cost = 25
 		
 		complete_effect = {
+			custom_effect_tooltip = FRA_reinstate_the_polish_kingdom_tt
+			hidden_effect = {
+				FRA_austria_small_poland = yes
+			}
 		}
 	}
 	FRA_dismantle_prussia = {

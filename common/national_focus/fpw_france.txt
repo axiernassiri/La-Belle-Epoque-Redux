@@ -5505,6 +5505,7 @@ focus_tree = {
 		search_filters = {}
 		completion_reward = {
 			unlock_decision_tooltip = FRA_reorganize_iberia
+			unlock_decision_tooltip = FRA_create_kingdom_of_hungary
 			unlock_decision_tooltip = FRA_liberate_czechoslovakia
 			unlock_decision_tooltip = FRA_reinstate_the_polish_kingdom
 			unlock_decision_tooltip = FRA_dismantle_prussia
