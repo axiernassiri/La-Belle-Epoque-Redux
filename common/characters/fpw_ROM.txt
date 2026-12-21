@@ -14,5 +14,17 @@ characters={
 			expire = "1965.1.1.1"
 			id = -1
 		}
+		country_leader = {
+			ideology = conservatism
+			desc = ROM_ALEXANDRU_DESC
+			expire = "1965.1.1.1"
+			id = -1
+		}
+		country_leader = {
+			ideology = liberalism
+			desc = ROM_ALEXANDRU_DESC
+			expire = "1965.1.1.1"
+			id = -1
+		}
 	}
 }
