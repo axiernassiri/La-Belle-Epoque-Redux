@@ -36,6 +36,10 @@ spriteTypes = {
 		name = "GFX_focus_generic_learn_bruderkrieg"
 		texturefile = "gfx/interface/goals/focus_generic_learn_bruderkrieg.dds"
 	}
+	spriteType = {
+		name = "GFX_focus_ITA_proclaim_the_italian_commune"
+		texturefile = "gfx/interface/goals/ITA/ITA_proclaim_the_italian_commune.png"
+	}
 }
 # SPAIN #
 spriteTypes = {
