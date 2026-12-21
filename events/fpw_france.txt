@@ -2628,6 +2628,35 @@ country_event = { # Dismantle Prussia
 	}
 }
 
+country_event = { # The Question of the Polish Kingdom
+	id = french_empire_events.91
+	title = french_empire_events.91.title
+	desc = french_empire_events.91.desc
+	picture = GFX_report_event_generic_handshake
+
+	fire_only_once = yes
+
+	is_triggered_only = yes
+
+	option = { # to Poland
+		name = french_empire_events.91.a
+		ai_chance = { base = 60 }
+		custom_effect_tooltip = french_empire_events.91.a_tt
+		hidden_effect = {
+			FRA_polish_question_to_poland = yes
+		}
+	}
+
+	option = { # to Prussia
+		name = french_empire_events.91.b
+		ai_chance = { base = 40 }
+		custom_effect_tooltip = french_empire_events.91.b_tt
+		hidden_effect = {
+			FRA_polish_question_to_prussia = yes
+		}
+	}
+}
+
 country_event = { # Approach Britain, Britain joins
 	id = french_empire_events.88
 	title = french_empire_events.88.title

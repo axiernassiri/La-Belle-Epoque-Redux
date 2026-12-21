@@ -119,3 +119,48 @@ FRA_prussia_danzig_to_poland = {
 		}
 	}
 }
+
+# Question of the Polish Kingdom: West Prussia and Posen go to Poland or to Prussia
+FRA_polish_question_to_poland = {
+	every_state = {
+		limit = {
+			OR = {
+				state = 807
+				state = 86
+			}
+			is_controlled_by_ROOT_or_subject = yes
+		}
+		POL = {
+			transfer_state = PREV
+		}
+	}
+	if = {
+		limit = {
+			country_exists = POL
+			POL = {
+				is_subject = no
+			}
+		}
+		POL = {
+			set_cosmetic_tag = POL_napoleonic
+		}
+		ROOT = {
+			puppet = POL
+		}
+	}
+}
+
+FRA_polish_question_to_prussia = {
+	every_state = {
+		limit = {
+			OR = {
+				state = 807
+				state = 86
+			}
+			is_controlled_by_ROOT_or_subject = yes
+		}
+		PRS = {
+			transfer_state = PREV
+		}
+	}
+}
