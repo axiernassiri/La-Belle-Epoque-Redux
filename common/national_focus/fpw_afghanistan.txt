@@ -1906,14 +1906,14 @@
 			ENG = {
 				country_event = fpw_afghan.40
 			}
-			hidden_effect = {
-				play_song = "sultan_qalbam"
-				set_global_flag = super_visible
-				set_global_flag = fpw_aaw
+			#hidden_effect = {
+				#play_song = "sultan_qalbam"
+				#set_global_flag = super_visible
+				#set_global_flag = fpw_aaw
 				# visible = {
 				# 	has_global_flag = super_visible
 				# }
-			}
+			#}
 			
 			
 		}
