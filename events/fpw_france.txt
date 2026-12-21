@@ -2759,6 +2759,73 @@ country_event = { # The fate of the Caucasus
 	}
 }
 
+country_event = { # The question of Crimea
+	id = french_empire_events.95
+	title = french_empire_events.95.title
+	desc = french_empire_events.95.desc
+	picture = GFX_report_event_generic_handshake
+
+	fire_only_once = yes
+
+	is_triggered_only = yes
+
+	option = {
+		name = french_empire_events.95.a
+		ai_chance = { base = 40 }
+		custom_effect_tooltip = french_empire_events.95.a_tt
+		hidden_effect = {
+			FRA_crimea_hetmanate = yes
+		}
+	}
+
+	option = {
+		name = french_empire_events.95.b
+		ai_chance = { base = 20 }
+		custom_effect_tooltip = french_empire_events.95.b_tt
+		hidden_effect = {
+			FRA_crimea_russia = yes
+		}
+	}
+
+	option = {
+		name = french_empire_events.95.c
+		ai_chance = { base = 40 }
+		custom_effect_tooltip = french_empire_events.95.c_tt
+		hidden_effect = {
+			FRA_crimea_ukraine = yes
+		}
+	}
+}
+
+country_event = { # The question of the Volga Germans
+	id = french_empire_events.96
+	title = french_empire_events.96.title
+	desc = french_empire_events.96.desc
+	picture = GFX_report_event_generic_handshake
+
+	fire_only_once = yes
+
+	is_triggered_only = yes
+
+	option = {
+		name = french_empire_events.96.a
+		ai_chance = { base = 60 }
+		custom_effect_tooltip = french_empire_events.96.a_tt
+		hidden_effect = {
+			FRA_volga_duchy = yes
+		}
+	}
+
+	option = {
+		name = french_empire_events.96.b
+		ai_chance = { base = 40 }
+		custom_effect_tooltip = french_empire_events.96.b_tt
+		hidden_effect = {
+			FRA_volga_russia = yes
+		}
+	}
+}
+
 country_event = { # Approach Britain, Britain joins
 	id = french_empire_events.88
 	title = french_empire_events.88.title

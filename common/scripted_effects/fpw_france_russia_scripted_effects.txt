@@ -511,3 +511,94 @@ FRA_caucasus_federation = {
 		}
 	}
 }
+
+# Crimea: a Hetmanate of Crimea, back to Russia, or to Ukraine
+FRA_crimea_hetmanate = {
+	CRI = {
+		transfer_state = 137
+		set_cosmetic_tag = CRI_hetmanate
+	}
+	ROOT = {
+		puppet = CRI
+	}
+}
+
+FRA_crimea_russia = {
+	if = {
+		limit = {
+			country_exists = SOV
+			137 = {
+				is_controlled_by_ROOT_or_subject = yes
+				NOT = {
+					is_owned_by = SOV
+				}
+			}
+		}
+		SOV = {
+			transfer_state = 137
+		}
+	}
+}
+
+FRA_crimea_ukraine = {
+	UKR = {
+		transfer_state = 137
+	}
+	if = {
+		limit = {
+			country_exists = UKR
+			UKR = {
+				is_subject = no
+			}
+		}
+		ROOT = {
+			puppet = UKR
+		}
+	}
+}
+
+# Volga Germans: a Volga German Duchy or back to Russia
+FRA_volga_duchy = {
+	VGE = {
+		transfer_state = 829
+		set_cosmetic_tag = VGE_duchy
+	}
+	ROOT = {
+		puppet = VGE
+	}
+}
+
+FRA_volga_russia = {
+	if = {
+		limit = {
+			country_exists = SOV
+			829 = {
+				is_controlled_by_ROOT_or_subject = yes
+				NOT = {
+					is_owned_by = SOV
+				}
+			}
+		}
+		SOV = {
+			transfer_state = 829
+		}
+	}
+}
+
+# The Confederation of the Caucasus takes in the rest of the northern Caucasus
+FRA_caucasus_enlarge = {
+	every_state = {
+		limit = {
+			is_controlled_by_ROOT_or_subject = yes
+			OR = {
+				state = 233
+				state = 234
+				state = 235
+			}
+		}
+		add_core_of = NOA
+		NOA = {
+			transfer_state = PREV
+		}
+	}
+}
