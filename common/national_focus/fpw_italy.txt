@@ -22,9 +22,6 @@ focus_tree = {
 	focus = {
 		id = ITA_a_kingdom_to_consolidate
 		mutually_exclusive = { focus = ITA_commune_a_new_idea }
-		allow_branch = {
-			NOT = { has_country_flag = ITA_chose_commune_path }
-		}
 		available = {
 		}
 		bypass = {
@@ -670,9 +667,6 @@ focus_tree = {
 	focus = {
 		id = ITA_reform_the_royal_army
 		icon = GFX_goal_generic_allies_build_infantry
-		allow_branch = {
-			NOT = { has_country_flag = ITA_chose_commune_path }
-		}
 		x = 6
 		y = 0
 		cost = 5
@@ -1051,9 +1045,6 @@ focus_tree = {
 	focus = {
 		id = ITA_lessons_of_lissa
 		icon = GFX_goal_generic_navy_doctrines_tactics
-		allow_branch = {
-			NOT = { has_country_flag = ITA_chose_commune_path }
-		}
 		x = 1
 		y = 0
 		cost = 5
@@ -2999,9 +2990,6 @@ focus_tree = {
 	focus = {
 		id = ITA_commune_a_new_idea
 		mutually_exclusive = { focus = ITA_a_kingdom_to_consolidate }
-		allow_branch = {
-			NOT = { has_country_flag = ITA_chose_kingdom_path }
-		}
 		available = {
 		}
 		icon = GFX_goal_support_communism
