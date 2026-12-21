@@ -1,0 +1,51 @@
+spriteTypes = {
+	# New infantry techs: borrowed vanilla art until custom icons exist
+	spriteType = {
+		name = "GFX_fpw_skirmisher_drill_medium"
+		texturefile = "gfx/interface/technologies/recon.dds"
+	}
+	spriteType = {
+		name = "GFX_fpw_skirmish_order_medium"
+		texturefile = "gfx/interface/technologies/infiltration_in_depth.dds"
+	}
+	spriteType = {
+		name = "GFX_fpw_attack_columns_medium"
+		texturefile = "gfx/interface/technologies/night_assault_tactics.dds"
+	}
+	spriteType = {
+		name = "GFX_fpw_company_columns_medium"
+		texturefile = "gfx/interface/technologies/grand_battle_plan.dds"
+	}
+	spriteType = {
+		name = "GFX_fpw_spade_drill_medium"
+		texturefile = "gfx/interface/technologies/engineers2.dds"
+	}
+	spriteType = {
+		name = "GFX_fpw_fire_discipline_medium"
+		texturefile = "gfx/interface/technologies/trench_warfare.dds"
+	}
+	spriteType = {
+		name = "GFX_fpw_rifle_battalions_medium"
+		texturefile = "gfx/interface/technologies/rangers_jaegers_training_medium.dds"
+	}
+	spriteType = {
+		name = "GFX_fpw_marine_infantry_medium"
+		texturefile = "gfx/interface/technologies/marines.dds"
+	}
+	spriteType = {
+		name = "GFX_fpw_landwehr_medium"
+		texturefile = "gfx/interface/technologies/tech_military_police.dds"
+	}
+	spriteType = {
+		name = "GFX_fpw_francs_tireurs_medium"
+		texturefile = "gfx/interface/technologies/rangers_recon_terrain_training_medium.dds"
+	}
+	spriteType = {
+		name = "GFX_fpw_alpine_troops_medium"
+		texturefile = "gfx/interface/technologies/mountain.dds"
+	}
+	spriteType = {
+		name = "GFX_fpw_field_railways_medium"
+		texturefile = "gfx/interface/technologies/tech_logistics_company.dds"
+	}
+}
