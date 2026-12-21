@@ -906,6 +906,8 @@
  AUS_imperial_awards_tt: "This §Yfocus§! will unlock an event that triggers at the start of every §Yyear§!, allowing you to exchange §Ypolitical power§! for §Garmy experience§!."
 
   #Custom effect tt
+ hungarian_protests: "Hungarian Protests Active"
+ slavic_revolts: "Slavic Revolts Active"
  hungarian_protests_effect: "Set the §YHungarian§! attitude to §RHostile§! \nEvery §YHungarian§! state stops being a core of §YAustria§! \n Start §RResistance§!: 60.% \n Start §CCompliance§!: 20.% \n"
  slavic_revolts_effect: "Set the §YBohemian§! attitude to §RHostile§! \nSet the §YGalician§! attitude to §RHostile§! \nSet the §YIllyrian§! attitude to §RHostile§! \nEvery §YSlavic§! state stops being a core of §YAustria§! \n Start §RResistance§! \n Start §CCompliance§!"
  AUS_increse_hungraian_attitude_effect_tt: "This will §Gincrease§! the §YHungarian§! attitude."

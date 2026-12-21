@@ -447,7 +447,7 @@ focus_tree = {
 		}
 
 		completion_reward = {
-			unlock_military_industrial_organization_tooltip = AUS_whitehead_organization
+			unlock_military_industrial_organization_tooltip = mio:AUS_whitehead_organization
 			add_ideas = {
 				fpw_idea_austria_superior_navy
 			}
@@ -1905,7 +1905,7 @@ focus_tree = {
 			owns_state = 978
 		}
 		completion_reward = {
-			unlock_military_industrial_organization_tooltip = AUS_skoda_organization
+			unlock_military_industrial_organization_tooltip = mio:AUS_skoda_organization
 			# civ factories in bohemian states
 			9 = {
 				add_extra_state_shared_building_slots = 2
@@ -2237,7 +2237,7 @@ focus_tree = {
 		available = {
 		}
 		completion_reward = {
-			unlock_military_industrial_organization_tooltip = AUS_georg_roth_organization
+			unlock_military_industrial_organization_tooltip = mio:AUS_georg_roth_organization
 			### this guy is an advisor make him locked behind this
 			custom_effect_tooltip = available_political_advisor
 			show_ideas_tooltip = josef_werndl
@@ -2720,7 +2720,7 @@ focus_tree = {
 		available = {
 		}
 		completion_reward = {
-			unlock_military_industrial_organization_tooltip = AUS_lohner_organization
+			unlock_military_industrial_organization_tooltip = mio:AUS_lohner_organization
 		}
 	}
 
@@ -3071,7 +3071,7 @@ focus_tree = {
 		}
 
 		completion_reward = {
-			unlock_military_industrial_organization_tooltip = AUS_mezohegyes_organization
+			unlock_military_industrial_organization_tooltip = mio:AUS_mezohegyes_organization
 			add_tech_bonus = {
     			bonus = 0.25
     			uses = 5
