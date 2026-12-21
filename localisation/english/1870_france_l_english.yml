@@ -1,4 +1,12 @@
 ﻿l_english:
+
+#####  ██████  ██████  ██    ██ ███    ██ ████████ ██████  ██    ██     ███████ ████████ ██    ██ ███████ ███████ 
+##### ██      ██    ██ ██    ██ ████   ██    ██    ██   ██  ██  ██      ██         ██    ██    ██ ██      ██      
+##### ██      ██    ██ ██    ██ ██ ██  ██    ██    ██████    ████       ███████    ██    ██    ██ █████   █████   
+##### ██      ██    ██ ██    ██ ██  ██ ██    ██    ██   ██    ██             ██    ██    ██    ██ ██      ██      
+#####  ██████  ██████   ██████  ██   ████    ██    ██   ██    ██        ███████    ██     ██████  ██      ██      
+                                                                                                            
+                                                                                          
 # Bookmarks
 
 # Factions
@@ -11,26 +19,33 @@ FRA_european_coalition: "European Coalition"
 # Country loc
 FPC_french_federation: "French Federation"
 FPC_french_federation_DEF: "The Communard Federation of France"
+
 FRA_french_republic: "French Republic"
 FRA_french_republic_DEF: "The Third French Republic"
+
 FPC_third_french_republic: "French Republic"
 FPC_third_french_republic_DEF: "The Third French Republic"
+
 FPC_jacobin_france: "French Republic"
 FPC_jacobin_france_DEF: "The Third French Republic"
+
 FPC_hugos_socialist_empire: "French Empire"
 FPC_hugos_socialist_empire_DEF: "The Third French Empire"
+
 FPC_union_of_socialist_european_republics: "Union of European Socialist Republics"
 FPC_union_of_socialist_european_republics_DEF: "The Union of European Socialist Republics"
+
 fra_kingdom_of_france: "Kingdom of France"
 fra_kingdom_of_france_DEF: "The Kingdom of France"
+
 fra_kingdom_of_france_2: "Kingdom of France"
 fra_kingdom_of_france_2_DEF: "The Kingdom of France"
+
 fra_kingdom_of_france_cross_of_burgundy: "Kingdom of France"
 fra_kingdom_of_france_cross_of_burgundy_DEF: "The Kingdom of France"
 
 FRA_RHI_confederation_of_the_rhine: "Confederation of the Rhine"
 FRA_RHI_confederation_of_the_rhine_DEF: "The Confederated States of the Rhine"
-
 
 # Parties
 FRA_communism_party_long: "Association Internationale des Travailleurs\n\n§8International Workingmen's Association§!\n\n§LW.I.P§!\n\n"
@@ -46,7 +61,6 @@ FRA_legitimist_party_long: "Maison de Bourbon\n\n§8House of Bourbon§!\n\n§LW.
 FRA_gouvernement_de_la_defense_nationale: "Gouvernement de la Défense Nationale"
 FRA_gouvernement_de_la_defense_nationale_long: "Gouvernement de la Défense Nationale\n\n§8Government of National Defense§!\n\n§LW.I.P§!\n\n"
 
-
 FPC_communism_party: "Communes Françaises"
 FPC_communism_party_long: "Communes Françaises\n\n§8French Communes§!\n\n§LW.I.P§!\n\n"
 FPC_fascism_party: "§R-- BANNED PARTY --§!"
@@ -60,9 +74,15 @@ FPC_comite_de_salut_public: "Comité de Salut Public"
 FPC_comite_de_salut_public_long: "Comité de Salut Public\n\n§8Committee of Public Safety§!\n\n§LW.I.P§!\n\n"
 FPC_parti_radical: "Parti Radical"
 FPC_parti_radical_long: "Parti Radical\n\n§8Radical Party§!\n\n§LW.I.P§!\n\n"
-###
-### Ideas
-###
+
+
+##### ██ ██████  ███████  █████  ███████ 
+##### ██ ██   ██ ██      ██   ██ ██      
+##### ██ ██   ██ █████   ███████ ███████ 
+##### ██ ██   ██ ██      ██   ██      ██ 
+##### ██ ██████  ███████ ██   ██ ███████ 
+                                   
+                                   
 FRA_constitutional_reform_of_1862: "Constitutional Reform of 1862"
 FRA_constitutional_reform_of_1862_desc: "Since 1860, the legislature has gained greater freedom to debate government policy while constitutional reforms have begun to loosen the Emperor's absolute control. Though the Bonapartist system remains intact, these concessions have strengthened parliamentary institutions and opened the door to further liberalization."
 FRA_constitutional_reform_of_1866: "Constitutional Reform of 1866"
@@ -79,11 +99,6 @@ FRA_french_economy_modifier: "Économie de la France"
 FRA_french_economy_modifier_desc: "Financial instability and rising unemployment threaten industrial output, while the costs of ambitious public works and foreign interventions strain the state’s finances. The liberalisation of trade has opened new opportunities, but many domestic producers fear competition from abroad."
 FRA_french_army_modifier: "Armée Impériale Française"
 FRA_french_army_modifier_desc: "The Austro-Prussian War has exposed the many shortcomings of our military body. The recruitment system leaves us with insufficient reserves, while an inefficient logistics system and outdated command structure hamper our field operations. Emperor Napoleon's attempts at reform face fierce public opposition, leaving the army ill-prepared for a major European war."
-FRA_arsenal_de_brest: "Arsenal de Brest"
-FRA_schneider_creusot: "Schneider-Creusot"
-FRA_credit_lyonnais: "Crédit Lyonnais"
-FRA_credit_foncier: "Crédit foncier de France"
-FRA_societe_generale: "Société Générale"
 FRA_franco_austrian_treaty: "Franco-Austrian Trade Treaty"
 FRA_latin_monetary_union_modifier: "Latin Monetary Union"
 FRA_modernization_fundings_of_railways: "Investing into the Railways"
@@ -95,15 +110,23 @@ FRA_threat_of_revolution: "Spectre of Revolution"
 FRA_victoire_finale: "Victoire Finale"
 FRA_victoire_finale_prs: "Endsieg"
 FRA_presence_of_french_guerrillas: "Presence of Francs-tireurs"
-
-
-
-
-
-
-
-
-
+FRA_rebuilding_french_logistics: "Reorganizing Supply Chains"
+# Bonapartist/Historical Expansion
+FRA_patriotic_fervour: "Patriotic Fervour"
+FRA_iberian_campaign: "Campagne d'Espagne"
+FRA_italian_campaign: "Campagne d'Italie"
+FRA_austrian_campaign: "Campagne d'Autriche"
+FRA_british_campaign: "Campagne d'Angleterre"
+FRA_legacy_of_the_grande_armee: "Legacy of the Grande Armée"
+FRA_russian_campaign: "Campagne de Russie"
+FRA_warsaw_uprising: "Guerre de Pologne"
+FRA_orleanist_order_policy: "Orleanist Expansionism"
+# Industrial Concern
+FRA_arsenal_de_brest: "Arsenal de Brest"
+FRA_schneider_creusot: "Schneider-Creusot"
+FRA_credit_lyonnais: "Crédit Lyonnais"
+FRA_credit_foncier: "Crédit foncier de France"
+FRA_societe_generale: "Société Générale"
 
 
 # Commune
@@ -113,9 +136,17 @@ FRA_parisian_bronze_strike_3: "The Parisian Strike Deepens"
 FRA_formation_of_the_communards: "Birth of the Commune"
 FRA_intense_political_divisio_6: "Shattered Political Order"
 FRA_communards_strike_first: "Communards Strike First!"
-###
-### Focuses
-###
+FRA_the_communard_uprising: "Communard Uprising"
+FRA_oppositions_last_roar: "The Opposition's Final Hour"
+
+
+##### ███████  ██████   ██████ ██    ██ ███████ ███████ ███████ 
+##### ██      ██    ██ ██      ██    ██ ██      ██      ██      
+##### █████   ██    ██ ██      ██    ██ ███████ █████   ███████ 
+##### ██      ██    ██ ██      ██    ██      ██ ██           ██ 
+##### ██       ██████   ██████  ██████  ███████ ███████ ███████ 
+                                                          
+                                                          
 # Army
 FRA_our_great_friend_sastres_our_army_supplier: "Our Great Friend Sastres"
 FRA_our_great_friend_sastres_our_army_supplier_desc: "A reliable logistics system is the cornerstone of any modern army. Our great friend and industrialist, §OHector de Sastres§!, will ensure our forces lack for nothing."
@@ -318,7 +349,7 @@ FRA_revival_of_the_continental_system_desc: " "
 FRA_la_grande_armee: "La Grande Armée"
 FRA_la_grande_armee_desc: " "
 FRA_aggresive_order_policy: "Aggressive Order Policy"
-FRA_aggresive_order_policy_desc: "The Orleanist monarchy will not survive on nostalgia alone. Order in the streets, a loyal administration and the tricolour over the kingdom are the first conditions of the new reign."
+FRA_aggresive_order_policy_desc: ""
 FRA_to_revive_a_glory: "Revive Our Former Glory"
 FRA_to_revive_a_glory_desc: ""
 FRA_regain_iberian_friendship: "Restore Friendship with Iberia"
@@ -351,55 +382,19 @@ FRA_send_supplies_to_polish_independentists: "Send Supplies to Polish Independen
 FRA_send_supplies_to_polish_independentists_desc: ""
 # LEGITIMISTS / ORLEANISTS
 FRA_establish_the_new_christian_kingdom: "Establish the New Christian Kingdom"
-FRA_establish_the_new_christian_kingdom_desc: "Henri V is king, and the old monarchy must be given a Christian foundation. The white flag, the Church and the loyalty of the provinces will decide whether the restoration lasts."
 FRA_pacte_nationale: "Pacte National"
-FRA_pacte_nationale_desc: "The Orleanist crown rests on a constitutional pact: a Chamber that can govern, a king who reigns, and a settlement the notables of 1830 can still recognise."
 FRA_approach_the_legitimists: "Approaching the Legitimists?"
-FRA_approach_the_legitimists_desc: "The two royal houses have spent a generation divided. A fusion would unite the monarchists, but the legitimists have never accepted the tricolour or the heirs of 1830."
 FRA_reinforce_the_national_unity: "Reinforce the National Unity"
-FRA_reinforce_the_national_unity_desc: "Bonapartists and republicans still treat the restoration as an interlude. The new monarchy must bind the royalists together and take the unity of the country back from its opponents."
 FRA_claim_the_brazilian_throne: "Claim the Brazilian Throne"
-FRA_claim_the_brazilian_throne_desc: "Robert I belongs to the house of Orleans, and the Brazilian Empire is ruled by a prince of the same blood. A formal claim will not put a French king in Rio, but it will remind Europe that the dynasty looks overseas."
 FRA_strengthen_the_orleanist_france: "Strengthen the Orleanist France"
-FRA_strengthen_the_orleanist_france_desc: "The constitutional monarchy has a king, a charter and a flag. What it still needs is a government strong enough to face Prussia and the unfinished business of the Rhine."
 FRA_disavow_the_counterrevolutionaries: "Disavow the Counterrevolutionaries"
-FRA_disavow_the_counterrevolutionaries_desc: "Henri V will not bargain with the men of 1830 or with the republicans. Disowning every compromise costs friends, but it tells the legitimists that the king has not changed."
 FRA_in_the_favor_of_the_organic_laws: "In the Favor of the Organic Laws"
-FRA_in_the_favor_of_the_organic_laws_desc: "The old organic laws bound the Church, the communes and the crown together. Restoring their spirit gives the kingdom a legal order older than the Empire."
 FRA_encourage_the_creation_of_the_charitable_economy_society: "Encourage the Creation of the Charitable Economy Society"
-FRA_encourage_the_creation_of_the_charitable_economy_society_desc: "Catholic charity cannot replace the treasury, but societies of alms and patronage can calm the towns and show that the restored monarchy has not forgotten the poor."
 FRA_freedom_of_education: "Freedom of Education"
-FRA_freedom_of_education_desc: "The Church asks again for the right to teach. Confessional schools will not give France a new research institute, but they will bind the clergy to the throne."
 FRA_the_professional_army: "For a Professional Army"
-FRA_the_professional_army_desc: "A restored king needs an army that obeys the crown before it obeys the street. Professional cadres cost recruits, but they give the monarchy a force it can trust."
 FRA_develop_algeria: "Develop Algerian Integration"
-FRA_develop_algeria_desc: "Algeria can be tied to the kingdom by roads, ports and civil administration. Integration is slower than repression, and it asks the colony to become part of France."
 FRA_struggle_against_the_muslim_world: "Struggle Against the Muslim World"
-FRA_struggle_against_the_muslim_world_desc: "The legitimist court prefers the sword to assimilation. A harder hand in Algeria will raise war spirit and tighten the garrisons, at the price of order at home."
 FRA_the_lightning_strike: "The Lightning Strike!"
-FRA_bonapartists_and_republicans_unite_against_us: "Bonapartists and Republicans United Against Us"
-FRA_bonapartists_and_republicans_unite_against_us_desc: "The fall of the Empire has not reconciled its enemies to the restored monarchy. Bonapartists and republicans now share a single purpose: to bring the new dynasty down."
-FRA_the_french_unite_against_the_pretender: "France United Against the Pretender"
-FRA_the_french_unite_against_the_pretender_desc: "A Spanish pretender sits on the throne, and French ministers and marshals have refused to serve him. The country is united chiefly by its distrust of the new king."
-FRA_orleanist_order_policy: "Orleanist Order Policy"
-FRA_orleanist_order_policy_desc: "The Orleanist government has chosen order over popularity. The administration is firmer, the garrisons more effective, and the monarchy less loved for it."
-FRA_throne_and_altar: "Throne and Altar"
-FRA_throne_and_altar_desc: "The restored Bourbon monarchy has bound itself again to the Church. The alliance steadies the provinces and the clergy, even if it narrows the kingdom's politics."
-FRA_throne_and_altar_2: "Throne and Altar"
-FRA_throne_and_altar_2_desc: "Confessional schools and a loyal clergy have deepened the union of throne and altar. The kingdom is more orderly, and more clearly a Catholic monarchy."
-FRA_organic_laws: "Organic Laws"
-FRA_organic_laws_desc: "The restored organic laws give the crown, the Church and the local authorities a shared legal frame. Government is slower, but less exposed to sudden shifts of opinion."
-FRA_legitimist_professional_army: "Royal Professional Army"
-FRA_legitimist_professional_army_desc: "The army is being rebuilt around professional cadres loyal to the king. It is steadier in the field, and less able to call the whole nation to arms."
-FRA_algerian_pacification: "Algerian Pacification"
-FRA_algerian_pacification_desc: "The crown has chosen pacification over integration in Algeria. Garrisons are cheaper to maintain and resistance is harder to organise, but the colony remains a war rather than a province."
-FRA_pacte_national: "Pacte National"
-FRA_pacte_national_desc: "The Orleanist charter has given the monarchy a constitutional bargain. Ministers can govern with the Chamber, and the crown no longer depends on emergency alone."
-FRA_royalists_still_opposed: "Royalists Still Opposed"
-FRA_royalists_still_opposed_desc: "Charity and patience have split the alliance of Bonapartists and republicans, but they have not ended it. The restoration is safer than it was, and still not accepted."
-FRA_fusion_accepted_tt: "The legitimist notables accept the fusion."
-FRA_fusion_refused_tt: "The legitimists refuse the fusion."
-FRA_claimed_brazilian_throne: "Claimed the Brazilian Throne"
 
 # CARLIST PATH
 FRA_everything_is_fine: "Everything is Fine..."
@@ -629,28 +624,124 @@ FPC_propagandize_in_oppresive_countries: "Propagandize in Oppresive Countries"
 FPC_une_derniere_fois_pour_noutre_revolution: "Une Dernière Fois, Pour Noutre Revolution"
 
 
-#Events
+##### ██████  ███████  ██████ ██ ███████ ██  ██████  ███    ██ ███████ 
+##### ██   ██ ██      ██      ██ ██      ██ ██    ██ ████   ██ ██      
+##### ██   ██ █████   ██      ██ ███████ ██ ██    ██ ██ ██  ██ ███████ 
+##### ██   ██ ██      ██      ██      ██ ██ ██    ██ ██  ██ ██      ██ 
+##### ██████  ███████  ██████ ██ ███████ ██  ██████  ██   ████ ███████ 
+                                                                 
+                                                                 
+# Paris Modernization
+FRA_modernization_of_paris_cat: "Modernization of Paris"
+# Second Stage
+FRA_second_phase_networks_of_new_boulevards: "Finish the Boulevard Network"
+FRA_redevelop_the_ile_de_la_cite: "Redevelop the Île de la Cité"
+FRA_construction_of_new_boulevards_on_the_left_bank: "Open Boulevards on the Left Bank"
+FRA_construction_of_new_boulevards_on_the_right_bank: "Open Boulevards on the Right Bank"
+FRA_construction_of_the_railway_station_gare_du_nord_and_gare_de_l_est: "Modernize the Railway Links"
+FRA_rebuilding_the_gare_du_lyon: "Restore the Gare de Lyon"
+FRA_expansion_of_public_green_spaces: "Extend the Public Gardens"
+FRA_utilize_bonds_from_the_paris_works_fund: "Issue Paris Works Bonds"
+FRA_raise_investments_from_the_pereire_investment_bank: "Secure Pereire Investments"
+FRA_taking_out_loans: "Take Out Loans"
+# Third Stage
+FRA_third_phase_new_extensions_of_boulevards: "Second Boulevard Plan"
+FRA_renovation_of_the_jardins_des_champs_elysees: "Remodel the Champs-Élysées Gardens"
+FRA_finish_the_place_du_chateau_d_eau: "Finish the Place du Château-d'Eau"
+FRA_extension_of_the_boulevard_haussmann: "Extend Boulevard Haussmann"
+FRA_building_the_boulevard_saint_germain: "Open Boulevard Saint-Germain"
+# Rally the Opposition
+FRA_preparatives_for_the_revolution_cat: "Fires of Revolution"
+fra_french_revolution: "The §RFrench Revolution§! has begun"
+FRA_bonapartists_strike_first: "Bonapartists Discover The Plot"
+FRA_bonapartists_influence_a_state: "Bonapartists are §RInfluencing§! a State!"
+FRA_dismiss_the_revolution: "Dismiss Rumours of Revolution"
+FRA_assure_the_emperor: "Reassure the Emperor"
+FRA_show_our_support_to_the_empire: "Prove our Loyalty to the Empire"
+FRA_seize_equipment_supplies: "Raid Equipment Stores"
+FRA_influence_brittany: "Spread the Revolution to Brittany"
+FRA_influence_loire: "Rouse Workers in Nantes"
+FRA_influence_poitou: "Agitate Workers in Poitou"
+FRA_influence_bordeaux: "Strike in Bordeaux"
+FRA_influence_bayonne: "Revolt in Bayonne"
+FRA_influence_normandy: "Organize Workers in Normandy"
+FRA_influence_centre: "Overwhelm the Centre"
+FRA_influence_centre_sud: "March Through the South"
+FRA_influence_limousin: "Organize Workers in Limousin"
+FRA_influence_toulouse: "Rally Workers in Toulouse"
+FRA_influence_nord_pas_de_calais: "Shut Down Calais"
+FRA_influence_picardy: "Rally Workers in Picardy"
+FRA_influence_paris: "The §RRed Banner§! Soars Over Paris!"
+FRA_influence_cambrai: "Infiltrate Cambrai"
+FRA_influence_bourgogne: "Agigate Workers in Dijon"
+FRA_influence_auvergne: "Mobilize Workers in Auvergne"
+FRA_influence_languedoc: "Foster Tensions in Laguedoc"
+FRA_influence_champagne: "Stir Trouble in Champagne"
+FRA_influence_troyes: "Infiltrate Troyes"
+FRA_influence_rhone: "Win the Proletariat of Lyon"
+FRA_influence_saint_dizier: "Rouse Workers in Saint-Dizier"
+FRA_influence_burgundy: "Activate Burgundian Cells"
+FRA_influence_franche_comte: "Secure Franche-Comte"
+FRA_influence_alpes: "Hide in the Alps"
+FRA_influence_marseille: "Marseille Embraces the §RRed Banner§! !"
+FRA_influence_nancy_alsace_lorraine: "Paralyze Alsace-Lorraine"
+FRA_influence_savoy: "Spread the Revolution to Savoy"
+FRA_influence_var: "Sway Over Var"
+# Bonapartistes/Historical
+FRA_reorganize_iberia: "Reorganize Iberia"
+FRA_liberate_czechoslovakia: "Restore Czech Sovereignty"
+FRA_reinstate_the_polish_kingdom: "Liberate the Polish State"
+FRA_dismantle_prussia: "Bring Prussia to Its Knees"
+FRA_dismantle_the_united_kingdom: "Break Up the United Kingdom"
+FRA_dismantle_the_russian_empire: "Humble the Russian Bear"
+FRA_question_of_italy_states: "The Italian Question"
+FRA_funds_to_balkan_nationalists: "Support Balkan Nationalists"
+FRA_funds_to_russophobic_independentists: "Encourage Russian Separatists"
+FRA_funds_to_irish_independentists: "Fund Irish Republicans"
+# Military Reform
+FRA_frossard_plan_cat: "Frossard's Plan"
+FRA_second_frossard_fortification_program: "Second Fortification Plan"
+# Foreign Policy
+FRA_foreign_stuff_cat: "Foreign Policy"
+FRA_expedition_to_korea: "Expedition to Korea"
+FRA_invite_greece_to_the_latin_monetary_union: "Invite Greece to the Latin Monetary Union"
+FRA_invite_spain_to_the_latin_monetary_union: "Invite Spain to the Latin Monetary Union"
+FRA_invite_romania_to_the_latin_monetary_union: "Invite Romania to the Latin Monetary Union"
+FRA_invite_austria_to_the_latin_monetary_union: "Invite Austria to the Latin Monetary Union"
+FRA_accept_serbia_to_the_latin_monetary_union: "Invite Serbia to the Latin Monetary Union"
+FRA_accept_papal_states_to_the_latin_monetary_union: "Invite the Papal States to the Latin Monetary Union"
+FRA_invite_colombia_to_the_latin_monetary_union: "Invite Columbia to the Latin Monetary Union"
+FRA_invite_venezuela_to_the_latin_monetary_union: "Invite Venezuela to the Latin Monetary Union"
+
+
+#####  ███████ ██    ██ ███████ ███    ██ ████████ ███████ 
+#####  ██      ██    ██ ██      ████   ██    ██    ██      
+#####  █████   ██    ██ █████   ██ ██  ██    ██    ███████ 
+#####  ██       ██  ██  ██      ██  ██ ██    ██         ██ 
+#####  ███████   ████   ███████ ██   ████    ██    ███████ 
+                                                    
+                                                    
 french_empire_events.1.title: "Battle of Bagdad"
-french_empire_events.1.desc: "News has crossed the Atlantic from the Rio Grande. Republican troops, joined by American volunteers and deserters from across the river, have stormed the port of Bagdad in Tamaulipas and sacked it. The Mexican adventure grows more expensive with every dispatch, and less popular in the Chamber."
-french_empire_events.1.a: "Mexico is becoming a bottomless pit."
+french_empire_events.1.desc: "In the early days of January, the Mexican port of Bagdad, at the mouth of the Rio Grande, was seized in a night raid by a band of adventurers and deserters who had crossed over from Texas under the Republican banner. The small Imperial garrison was overwhelmed and the town was thoroughly looted before order could be restored.\n\nAlthough the raiders were soon driven out, the affair has caused a stir in Paris. The men came from American soil, some still wearing the blue uniform of the United States Army, and Washington's denials convince no one at the Quai d'Orsay. More and more voices in the Chamber are asking whether the Mexican adventure is worth the risk of a war with the Union, now free of its own civil war."
+french_empire_events.1.a: "How long can we hold Mexico ?"
 french_empire_events.2.title: "Explosion in the Factory of Mr. Aubin!"
-french_empire_events.2.desc: "An explosion has torn through the works of Monsieur Aubin, killing several workers and injuring many more. The newspapers of the opposition ask how many more must die in badly kept factories before the government takes an interest in the men who work in them."
-french_empire_events.2.a: "Send condolences, and an inspector."
+french_empire_events.2.desc: "Near Rouen, in the industrial district still under construction, tragedy has struck. A steam boiler exploded, leaving eight dead and six wounded, children among them. The district — no, the whole city — is in mourning.\n\nMr. Aubin, a wealthy industrialist, blames bad luck or a blunder by his workers. Yet some witnesses speak of unsafe installations. The owner wants to hush the matter up, but it is growing..."
+french_empire_events.2.a: "What a tragedy..."
 french_empire_events.3.title: "Withdrawal of French Troops from Mexico"
-french_empire_events.3.desc: "Under pressure from Washington and from a Chamber tired of paying for a foreign throne, the Emperor has announced that the French army will leave Mexico. Maximilian will have to hold his empire with his own soldiers, if he can find any."
-french_empire_events.3.a: "It is time to bring our men home."
+french_empire_events.3.desc: "Benito Juárez's resistance shows no sign of weakening, and Maximilian of Habsburg can no longer be supported. We must abandon the Second Mexican Empire. This war has become too costly and too unpopular. Moreover, it threatens to set us against the United States, which supports the Republican government.\n\nNapoléon III must announce the withdrawal of French troops from Mexico. The withdrawal will be gradual, but the outcome is certain: we must, unfortunately, leave Maximilian to his fate."
+french_empire_events.3.a: "Let Maximilian fend for himself."
 french_empire_events.4.title: "Reconnaissance of the Mekong Valley"
 french_empire_events.4.desc: "Commander Ernest Doudart de Lagrée and Lieutenant Francis Garnier have set out from Saigon to follow the Mekong upstream, hoping to find a river road into the heart of China. The journey will be long and the rapids cruel, but a French route to Yunnan would be worth more than all of Cochinchina."
 french_empire_events.4.a: "May the river carry them to China."
 french_empire_events.5.title: "Centenary of Lorraine's Annexation to France"
-french_empire_events.5.desc: "A hundred years ago, on the death of King Stanislas, the duchy of Lorraine passed to the crown of France. Nancy is decked in flags for the centenary, the Empress has sent her greetings, and the speeches remind every listener that the eastern frontier is as French as Paris."
-french_empire_events.5.a: "Vive la Lorraine, vive la France!"
+french_empire_events.5.desc: "One hundred years ago, in 1766, the death of Stanislas Leszczynski brought Lorraine into the fold of our beautiful country. The former King of Poland and last Duke of Lorraine had ruled over the duchy for life, on the condition that it would pass to France upon his death. In Nancy, his capital, he left behind a magnificent square, which today bears his name.\n\nWe are therefore inaugurating the centenary celebrations. Empress Eugénie has come in person to take part in the festivities. On the programme: a military parade, exhibitions of artists celebrating Lorraine's culture, and lively evening balls."
+french_empire_events.5.a: "We will be ready to defend it at all costs."
 french_empire_events.6.title: "France-Japan Universal Exposition Incident"
 french_empire_events.6.desc: "At the Universal Exposition the shogun's delegation, led by the young Tokugawa Akitake, has found the Satsuma domain exhibiting beside it under its own flag, as the Kingdom of Satsuma and the Ryukyu Islands. The Japanese have protested to our officials, and the incident has made the papers."
 french_empire_events.6.a: "Smooth it over with a banquet."
 french_empire_events.7.title: "Massacre of Nine Missionaries in Korea"
-french_empire_events.7.desc: "Word has reached Peking and then Paris: nine French missionaries, among them Bishop Berneux, have been executed in Korea on the orders of the regent, together with thousands of Korean Catholics. Rear Admiral Roze in China asks for permission to demand satisfaction."
-french_empire_events.7.a: "France will not let this go unanswered."
+french_empire_events.7.desc: "The Joseon Kingdom of Korea has just massacred nine Catholic missionaries, who were on a peaceful mission. Ten thousand faithful Koreans have also been slaughtered. This is an act of barbarism."
+french_empire_events.7.a: "Prepare the fleet"
 french_empire_events.8.title: "Premiere of La Vie Parisienne"
 french_empire_events.8.desc: "Jacques Offenbach's new opéra bouffe, La Vie parisienne, has opened at the Théâtre du Palais-Royal to a house in tears of laughter. Paris laughs at itself, at its tourists, its rich foreigners and its boulevards, and every waltz from it is already being whistled in the streets."
 french_empire_events.8.a: "Paris has never been gayer."
@@ -671,8 +762,8 @@ french_empire_events.13.title: "Niel's Reform Proposals"
 french_empire_events.13.desc: "Marshal Niel has presented his plan to the Council: a larger reserve, and a Garde Mobile in which every young man who escapes the draft would still learn to handle a rifle. The deputies fear the cost and the peasants fear the barracks, but Sadowa has shown what a nation in arms can do."
 french_empire_events.13.a: "The army must be ready for Prussia."
 french_empire_events.14.title: "Situation of the Second Empire"
-french_empire_events.14.desc: "Fifteen years after the coup of December, the Second Empire stands at its height and its limit. Paris has been rebuilt, the railways reach every department and the Emperor's armies have fought in the Crimea, in Italy and in Mexico. But Mexico is lost, Prussia has won at Sadowa, and at home the republicans and liberals grow louder every year."
-french_empire_events.14.a: "The Empire must change to survive."
+french_empire_events.14.desc: "Louis-Napoléon Bonaparte, nephew of the great Emperor Napoléon I, was elected President in 1848. Through his coup d'État, he restored the Empire on 2 December 1852 under the name of Napoléon III. The first years were those of order, as he crushed the opposition and stripped the Legislative Body of its power\n\nYet Napoléon invested heavily in the railways. The banks financed the country. Baron Haussmann tore down old Paris to build a modern and beautiful capital. France restored its prestige in Italy and in Crimea, and Napoléon succeeded in bringing Nice and Savoy into the Empire\n\nSince the 1863 elections, the opposition has made itself heard again, and Paris has begun to turn against the regime. Mexico is far too costly, and Prussia has begun to cast the shadow of its eagle over the nation. A new era is beginning: the Liberal Empire"
+french_empire_events.14.a: "Long live the Liberal Empire !"
 french_empire_events.15.title: "Wise Progress of our Institutions"
 french_empire_events.15.desc: "In a letter to the Minister of State the Emperor has announced the crowning of the edifice: the deputies may question the ministers, the press will be freed from the warnings of the prefects and public meetings will be allowed. The Empire has decided to become liberal before it is forced to."
 french_empire_events.15.a: "A wise step on a long road."
@@ -758,7 +849,7 @@ french_empire_events.40.a: "Pierre Bonaparte will be tried like any other man."
 french_empire_events.40.b: "Keep the troops in their barracks and let the funeral pass."
 french_empire_events.40.c: "Line the boulevards with troops."
 french_empire_events.41.title: "General Strike!"
-french_empire_events.41.desc: "The funeral of Victor Noir has become a demonstration, and the demonstration has become a general strike. The workshops of Paris are silent, and in the faubourgs the red flag has appeared beside the tricolour."
+french_empire_events.41.desc: "The opposition to the Liberal Empire is beginning to make itself heard, and its anger is growing. The bronze workers of Paris have decided to go on strike. Their demand for better wages has triggered a lock-out: the employers are closing their workshops in order to break the workers' solidarity.\n\nFrom London, the First International is sending money to fund the movement, and seizing the opportunity to spread the socialist ideas of Marx and Engels. The right to strike, once granted by the Emperor, is beginning to turn against him."
 french_empire_events.41.a: "Paris holds its breath."
 french_empire_events.42.title: "Call of the Internationale"
 french_empire_events.42.desc: "The French revolutionaries have appealed to the workers of every nation: the International calls on its members to come to France and defend the revolution with their rifles. Thousands are already crossing the frontiers."
@@ -874,7 +965,7 @@ french_empire_events.73.d: "Break up the Spanish crown entirely."
 french_empire_events.74.title: "Which Orleanist King Though?"
 french_empire_events.74.a: "Louis-Philippe II!"
 french_empire_events.74.b: "Robert I!"
-french_empire_events.74.desc: "The Orleanists must now choose their king. The Count of Paris, grandson of Louis-Philippe, would reign as Louis-Philippe II. His brother, the Duke of Chartres, a soldier who fought for the Union in America, would take the name Robert I."
+french_empire_events.74.desc: "The Orleanists must now choose their king. The Count of Paris, grandson of Louis-Philippe, would reign as Louis-Philippe II. His uncle, the Duke of Chartres, a soldier who fought for the Union in America, would take the name Robert I."
 french_empire_events.75.title: "Matter of the White Flag"
 french_empire_events.75.a: "The white flag stays."
 french_empire_events.75.b: "Accept the tricolour."
@@ -910,10 +1001,6 @@ french_empire_events.83.desc: "The Carlists at court have raised another questio
 french_empire_events.84.title: "Bloody Week"
 french_empire_events.84.desc: "For a week the army of Versailles has fought its way through Paris, street by street and barricade by barricade. The Commune is crushed. Thousands of Communards have been shot against the walls of Père Lachaise and in the barracks yards, and thousands more are on their way to the prison hulks."
 french_empire_events.84.a: "Order reigns in Paris."
-french_empire_events.86.title: "The Question of Fusion"
-french_empire_events.86.desc: "The Orleanist court has sounded the legitimists. A fusion would make one royal party of the two houses, but Chambord's friends still ask for the white flag and refuse to treat the heirs of 1830 as equals. The offer can be made. It may also be thrown back."
-french_empire_events.86.a: "Offer the fusion."
-french_empire_events.86.b: "Keep the Orleanist settlement."
 french_empire_events.85.title: "Mokrani Revolt"
 french_empire_events.85.desc: "In Kabylia the Bachagha Mokrani has declared holy war on France, and the tribes of eastern Algeria have risen with him. With the army in France still recovering from the war, the colony is in flames."
 french_empire_events.85.a: "Send reinforcements to Algeria."
@@ -939,11 +1026,11 @@ lbe_france_news.6.desc: "Revolution has broken out in France. The red flag flies
 lbe_france_news.6.a: "Long live the revolution!"
 lbe_france_news.6.b: "Will this spread to us?"
 lbe_france_news.7.title: "End of the French Revolution"
-lbe_france_news.7.desc: "The civil war in France is over, and the revolution has won. The old government has fallen, and the French Federation, a free union of self-governing communes, has taken its place."
-lbe_france_news.7.a: "A triumph for the workers of the world!"
-lbe_france_news.7.b: "A red France. Europe will not be the same."
-lbe_france_news.7.c: "France is lost."
-lbe_france_news.7.d: "The French Federation is born!"
+lbe_france_news.7.desc: "The Imperial government has fallen. Napoléon III has been forced to abdicate and flee the country. Having taken Paris, the Communards were able to spread the revolution across the whole of France. The red flag now flies over the Tuileries Palace. The French Federation has been proclaimed, uniting the French territories under a single banner.\n\nThe red shadow now looms over the monarchies of Europe..."
+lbe_france_news.7.a: "Tis the final conflict!"
+lbe_france_news.7.b: "We must not let the Reds spread..."
+lbe_france_news.7.c: "It is over."
+lbe_france_news.7.d: "Liberty or death!"
 lbe_france_news.8.title: "Franco-Prussian Alliance!"
 lbe_france_news.8.desc: "In a reversal no one predicted, France and Prussia have signed a treaty of alliance in Paris. The two powers that were expected to fight for the Rhine will instead divide Europe's future between them."
 lbe_france_news.8.b: "As long as Germany can be unified..."
@@ -1007,21 +1094,13 @@ lbe_france_news.21.b: "Let the Danes keep the Prussians busy."
 lbe_france_news.21.c: "Avenge 1864!"
 lbe_france_news.21.d: "Denmark too?"
 lbe_france_news.21.desc: "Denmark has declared war on Prussia. Six years after the loss of Schleswig and Holstein, Danish troops are marching south to win them back, while the Prussian army is busy in France."
-lbe_france_news.22.title: "Henri V Restored in France"
-lbe_france_news.22.desc: "The Count of Chambord has been proclaimed King of France as Henri V. The elder Bourbons have returned after the fall of the Empire, and the white flag is again a question for the whole of Europe."
-lbe_france_news.22.a: "The old kings are back."
-lbe_france_news.22.b: "Vive le roi!"
-lbe_france_news.23.title: "An Orleanist King in France"
-lbe_france_news.23.desc: "The house of Orleans has taken the French throne. The new king promises a constitutional monarchy under the tricolour, while Bonapartists and republicans already speak of the restoration as a usurpation."
-lbe_france_news.23.a: "A king, and a charter."
-lbe_france_news.23.b: "The July Monarchy returns."
 
 french_commune_events.1.title: "Declaration to the French People"
 french_commune_events.1.desc: "The Commune has published its Declaration to the French People: every commune of France shall govern itself, the state shall be a free federation of free communes, and Paris asks for no more than any village is owed. The old centralised France of kings and emperors is finished."
 french_commune_events.1.a: "Vive la Commune!"
 french_commune_events.2.title: "Aftermath of the Revolution"
-french_commune_events.2.desc: "The revolution has won, and inherited a ruined country. The factories are idle, the treasury is empty, the countryside distrusts the cities, and the bankers have fled with what they could carry. Victory will be decided now by bread, not by barricades."
-french_commune_events.2.a: "Rebuild, together."
+french_commune_events.2.desc: "The revolution has been won, yes, but at what cost? The damage is colossal. The fields, the factories and the buildings have borne the ravages of war.\n\nOur dead will be honoured. The workers left without work will have bread on their tables and a decent roof over their heads. The banks will be seized, and the imperialists and the bourgeois will pay for what they have done. Together, we will rebuild the country.\n\nThe revolution will honour you!"
+french_commune_events.2.a: "Ça ira!"
 french_commune_events.3.title: "The Factions of the Federation"
 french_commune_events.3.desc: "The Federation must elect its first council. The Proudhonists want a France of free associations without a state. The Internationale speaks for the organised workers. The Jacobins want the Committee of Public Safety of 1793. The Blanquists want a revolutionary dictatorship, and the Republican Socialists want a democratic republic with social laws."
 french_commune_events.3.a: "Let the people choose."
@@ -1096,108 +1175,13 @@ franco_prussian_fpw.25.desc: "The National Assembly, elected after the armistice
 franco_prussian_fpw.25.a: "Thiers takes charge."
 
 
-###
-### Decisions
-###
-# Paris Modernization
-FRA_modernization_of_paris_cat: "Modernization of Paris"
-# Second Stage
-FRA_second_phase_networks_of_new_boulevards: "Finish the Boulevard Network"
-FRA_redevelop_the_ile_de_la_cite: "Redevelop the Île de la Cité"
-FRA_construction_of_new_boulevards_on_the_left_bank: "Open Boulevards on the Left Bank"
-FRA_construction_of_new_boulevards_on_the_right_bank: "Open Boulevards on the Right Bank"
-FRA_construction_of_the_railway_station_gare_du_nord_and_gare_de_l_est: "Modernize the Railway Links"
-FRA_rebuilding_the_gare_du_lyon: "Restore the Gare de Lyon"
-FRA_expansion_of_public_green_spaces: "Extend the Public Gardens"
-FRA_utilize_bonds_from_the_paris_works_fund: "Issue Paris Works Bonds"
-FRA_raise_investments_from_the_pereire_investment_bank: "Secure Pereire Investments"
-FRA_taking_out_loans: "Take Out Loans"
-# Third Stage
-FRA_third_phase_new_extensions_of_boulevards: "Second Boulevard Plan"
-FRA_renovation_of_the_jardins_des_champs_elysees: "Remodel the Champs-Élysées Gardens"
-FRA_finish_the_place_du_chateau_d_eau: "Finish the Place du Château-d'Eau"
-FRA_extension_of_the_boulevard_haussmann: "Extend Boulevard Haussmann"
-FRA_building_the_boulevard_saint_germain: "Open Boulevard Saint-Germain"
-# Rally the Opposition
-FRA_preparatives_for_the_revolution_cat: "Fires of Revolution"
-fra_french_revolution: "The §RFrench Revolution§! has begun"
-FRA_bonapartists_strike_first: "Bonapartists Discover The Plot"
-FRA_bonapartists_influence_a_state: "Bonapartists are §RInfluencing§! a State!"
-FRA_dismiss_the_revolution: "Dismiss Rumours of Revolution"
-FRA_assure_the_emperor: "Reassure the Emperor"
-FRA_show_our_support_to_the_empire: "Prove our Loyalty to the Empire"
-FRA_seize_equipment_supplies: "Raid Equipment Stores"
-FRA_influence_brittany: "Spread the Revolution to Brittany"
-FRA_influence_loire: "Rouse Workers in Nantes"
-FRA_influence_poitou: "Agitate Workers in Poitou"
-FRA_influence_bordeaux: "Strike in Bordeaux"
-FRA_influence_bayonne: "Revolt in Bayonne"
-FRA_influence_normandy: "Organize Workers in Normandy"
-FRA_influence_centre: "Overwhelm the Centre"
-FRA_influence_centre_sud: "March Through the South"
-FRA_influence_limousin: "Organize Workers in Limousin"
-FRA_influence_toulouse: "Rally Workers in Toulouse"
-FRA_influence_nord_pas_de_calais: "Shut Down Calais"
-FRA_influence_picardy: "Rally Workers in Picardy"
-FRA_influence_paris: "The §RRed Banner§! Soars Over Paris!"
-FRA_influence_cambrai: "Infiltrate Cambrai"
-FRA_influence_bourgogne: "Agigate Workers in Dijon"
-FRA_influence_auvergne: "Mobilize Workers in Auvergne"
-FRA_influence_languedoc: "Foster Tensions in Laguedoc"
-FRA_influence_champagne: "Stir Trouble in Champagne"
-FRA_influence_troyes: "Infiltrate Troyes"
-FRA_influence_rhone: "Win the Proletariat of Lyon"
-FRA_influence_saint_dizier: "Rouse Workers in Saint-Dizier"
-FRA_influence_burgundy: "Activate Burgundian Cells"
-FRA_influence_franche_comte: "Secure Franche-Comte"
-FRA_influence_alpes: "Hide in the Alps"
-FRA_influence_marseille: "Marseille Embraces the §RRed Banner§! !"
-FRA_influence_nancy_alsace_lorraine: "Paralyze Alsace-Lorraine"
-FRA_influence_savoy: "Spread the Revolution to Savoy"
-FRA_influence_var: "Sway Over Var"
-# Foreign Policy
-FRA_foreign_stuff_cat: "Foreign Policy"
-FRA_expedition_to_korea: "Expedition to Korea"
-FRA_invite_greece_to_the_latin_monetary_union: "Invite Greece to the Latin Monetary Union"
-FRA_invite_spain_to_the_latin_monetary_union: "Invite Spain to the Latin Monetary Union"
-FRA_invite_romania_to_the_latin_monetary_union: "Invite Romania to the Latin Monetary Union"
-FRA_invite_austria_to_the_latin_monetary_union: "Invite Austria to the Latin Monetary Union"
-FRA_accept_serbia_to_the_latin_monetary_union: "Invite Serbia to the Latin Monetary Union"
-FRA_accept_papal_states_to_the_latin_monetary_union: "Invite the Papal States to the Latin Monetary Union"
-FRA_invite_colombia_to_the_latin_monetary_union: "Invite Columbia to the Latin Monetary Union"
-FRA_invite_venezuela_to_the_latin_monetary_union: "Invite Venezuela to the Latin Monetary Union"
-
-# Leader Traits
-lber_fra_napoleons_social_reforms: "Friend of the Proletariat"
-lber_fra_napoleons_social_reforms_2: "Friend of the Proletariat"
-lber_fra_napoleons_social_reforms_3: "Friend of the Proletariat"
-lber_fra_napoleons_social_reforms_4: "Father of the Workers"
-lber_fra_the_reformist_emperor: "Reformist Emperor"
-lber_fra_the_reformist_emperor_2: "Reformist Emperor"
-lber_fra_the_reformist_emperor_3: "Reformist Emperor"
-lber_fra_the_reformist_emperor_4: "Enlightened Emperor"
-lber_fra_the_red_virgin: "The Red Virgin"
-lber_fra_the_red_virgin_2: "The Red Virgin"
-lber_fra_the_bloodthirsty_she_wolf: "The Bloodthirsty She-Wolf"
-lber_fra_the_russian_proudhon: "The Russian Proudhon"
-lber_fra_the_russian_proudhon_2: "The Russian Proudhon"
-lber_fra_the_son_of_anarchism: "Son of Proudhonist Anarchism"
-# Advisors
-lber_red_prince: "The Red Prince"
-lber_foreign_minister: "Foreign Minister"
-lber_reactionary_figurehead: "Reactionary Figurehead"
-lber_public_works_enthusiast: "Public Works Wizard"
-lber_democrat_charismatic_orator: "Conservative Chauvinist"
-lber_scientific_wonder: "Scientific Wonder"
-
-# Misc
-banned_party_party_loc: "§R-- BANNED PARTY --§!"
-historical_choice_tt: "§OThis is the Historical Choice.§!"
-at_war_no_tt: "§RIf we Enter at War, this National Spirit will be lost.§!"
-middle_thingy_tt: "-----------------------------------------------------------------"
-autocompleted_by_event_or_decision_tt: "§GThis focus will be autocompleted through a certain event or decision!§!"
-
-# tt
+##### ████████  ██████   ██████  ██      ████████ ██ ██████  ███████ 
+#####    ██    ██    ██ ██    ██ ██         ██    ██ ██   ██ ██      
+#####    ██    ██    ██ ██    ██ ██         ██    ██ ██████  ███████ 
+#####    ██    ██    ██ ██    ██ ██         ██    ██ ██           ██ 
+#####    ██     ██████   ██████  ███████    ██    ██ ██      ███████ 
+                                                               
+                                                               
 fra_fpw_began: "The Franco-Prussian War has begun"
 
 fra_modify_economy_tt: "Modify §YÉconomie de la France§! by:"
@@ -1218,10 +1202,13 @@ FRA_modify_lmu_tt: "Modify §YLatin Monetary Union§! by:"
 fra_franco_austrian_treaty_if_accept_tt: "If [AUS.GetFlag]§YAustria§! accepts the §YTreaty§!, we will gain the following effect:"
 fra_latin_monetary_union_decisions_tt: "Completing this focus will unlock decisions to extend the §YLatin Monetary Union§!."
 
-
 FRA_modify_army_tt: "Modify §YArmée Impériale Française§! by:"
 niel_is_war_minister: "§2Adolphe Niel§! leads the War Ministry"
+frossard_is_war_minister: "§RCharles Frossard§! leads the War Ministry"
 fra_reorg_idea_over_tt: "When the §YReorganizing the Army§! National Spirit runs out, we will receive the following effects:"
+FRA_the_vauban_battery: "Vauban Battery"
+FRA_the_napoleon_battery: "Napoleon Battery"
+fra_metrailleuse: "Mitrailleuse Gun"
 
 fra_legislative_elections_happend: "[FRA.GetFlag]§YFrance§! held the §Y1869 Legislative Election§!" 
 fra_defeated_by_a_major_power: "[FRA.GetFlag]§YFrance§! has §Rlost§! a major conflict!"
@@ -1256,13 +1243,74 @@ FRA_bop_the_opposition_start_their_next_move_mission_2_tt: "§RThe Revolution ca
 fra_supply_polish_kingdom_tt: "When we enter at war with the [SOV.GetFlag]§YRussian Empire§!, a §YUprising§! will begin in §YWarsaw§! led by the [POL.GetFlag]§YPolish Independentists§! aligned with us, they will gain the following effects:"
 FRA_european_threat: "European Threat"
 FRA_reestablished_the_continental_system: "Reestablished the Continental System"
+FRA_french_communards: "Paris Communards" # Insurrection of the Communes
 
 FPC_restore_order_in_the_state: "Restore Order in [From.GetName]"
 FPC_europe_required_states: ""
 
+#####  ██████ ██   ██  █████  ██████   █████   ██████ ████████ ███████ ██████  
+##### ██      ██   ██ ██   ██ ██   ██ ██   ██ ██         ██    ██      ██   ██ 
+##### ██      ███████ ███████ ██████  ███████ ██         ██    █████   ██████  
+##### ██      ██   ██ ██   ██ ██   ██ ██   ██ ██         ██    ██      ██   ██ 
+#####  ██████ ██   ██ ██   ██ ██   ██ ██   ██  ██████    ██    ███████ ██   ██ 
+                                                                         
+                                                        
+# Leader Traits
+lber_fra_napoleons_social_reforms: "Friend of the Proletariat"
+lber_fra_napoleons_social_reforms_2: "Friend of the Proletariat"
+lber_fra_napoleons_social_reforms_3: "Friend of the Proletariat"
+lber_fra_napoleons_social_reforms_4: "Father of the Workers"
+lber_fra_the_reformist_emperor: "Reformist Emperor"
+lber_fra_the_reformist_emperor_2: "Reformist Emperor"
+lber_fra_the_reformist_emperor_3: "Reformist Emperor"
+lber_fra_the_reformist_emperor_4: "Enlightened Emperor"
+lber_fra_the_red_virgin: "The Red Virgin"
+lber_fra_the_red_virgin_2: "The Red Virgin"
+lber_fra_the_bloodthirsty_she_wolf: "The Bloodthirsty She-Wolf"
+lber_fra_the_russian_proudhon: "The Russian Proudhon"
+lber_fra_the_russian_proudhon_2: "The Russian Proudhon"
+lber_fra_the_son_of_anarchism: "Son of Proudhonist Anarchism"
+# Advisors
+lber_red_prince: "The Red Prince"
+lber_foreign_minister: "Foreign Minister"
+lber_reactionary_figurehead: "Reactionary Figurehead"
+lber_public_works_enthusiast: "Public Works Wizard"
+lber_democrat_charismatic_orator: "Conservative Chauvinist"
+lber_scientific_wonder: "Scientific Wonder"
 
+##### ███    ███ ██ ███████  ██████ 
+##### ████  ████ ██ ██      ██      
+##### ██ ████ ██ ██ ███████ ██      
+##### ██  ██  ██ ██      ██ ██      
+##### ██      ██ ██ ███████  ██████ 
+                              
+                              
+banned_party_party_loc: "§R-- BANNED PARTY --§!"
+historical_choice_tt: "§OThis is the Historical Choice.§!"
+at_war_no_tt: "§RIf we Enter at War, this National Spirit will be lost.§!"
+middle_thingy_tt: "-----------------------------------------------------------------"
+autocompleted_by_event_or_decision_tt: "§GThis focus will be autocompleted through a certain event or decision!§!"
 
-# TECH STUFF LOC
+# BOP
+FRA_bop_blue_bonapartistes_strike: "Le §RRouge§! et le §2Bleu§!"
+FRA_socialists_side: "The §RRed Opposition§!"
+FRA_bonapartistes_side: "The §2Blue Bonapartistes§!"
+FRA_bop_the_opposition_start_their_next_move_mission: "The §ROpposition§! Makes its Move"
+
+FRA_balance_range: "Equilibrium"
+FRA_socialists_side_low_control_range: "Weak §RSocialist§! Leaning"
+FRA_socialists_side_medium_control_range: "Growing §RSocialist§! Leaning"
+FRA_socialists_side_high_control_range: "Strong §RSocialist§! Leaning"
+FRA_socialists_side_total_control_range: "Total §RSocialist§! Control"
+FRA_bonapartistes_side_low_control_range: "Weak §2Bonapartist§! Leaning"
+FRA_bonapartistes_side_medium_control_range: "Growing §2Bonapartist§! Leaning"
+FRA_bonapartistes_side_high_control_range: "Strong §2Bonapartist§! Leaning"
+FRA_bonapartistes_side_total_control_range: "Total §2Bonapartist§! Control"
+
+FRA_form_the_napoleon_paramilitary_unit: "Organise a Napoleonic Paramilitary"
+FRA_help_from_the_police: "Enlist the Gendarmes"
+FRA_seek_cooperation_from_liberals: "Work with the Liberals"
+
 
 # MIOS
 FRA_gastinne_renette_organization: "Gastinne Renette"
