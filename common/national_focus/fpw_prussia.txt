@@ -155,6 +155,10 @@ focus_tree = {
 			# Idea is for the fact to make the war easier
 			# thanks snakkze for documenting how it worked cause i completly forgot it -snakkze
 			transfer_state = 58
+			hidden_effect = {
+				set_global_flag = super_visible
+				set_global_flag = fpw_apw
+			}
 		}
 	}
 
@@ -1525,6 +1529,10 @@ focus_tree = {
 				}
 			}
 			# We need a krupp for victory idea about their artillery or howitzers seprerate focus
+			hidden_effect = {
+				set_global_flag = super_visible
+				set_global_flag = fpw_fpw
+			}
 		}
 	}
 
