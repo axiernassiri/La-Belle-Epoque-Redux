@@ -7,7 +7,6 @@ recruit_character = ITA_vittorio_emanuele_ii
 recruit_character = ITA_comitato_di_liberazione_nazionale
 recruit_character = ITA_giuseppe_mazzini
 recruit_character = ITA_central_committee_of_the_communes
-recruit_character = ITA_andrea_costa
 recruit_character = ITA_giuseppe_fanelli
 recruit_character = ITA_giovanni_lanza
 recruit_character = ITA_marco_minghetti

@@ -143,12 +143,7 @@ ITA_sync_commune_civil_war_rebels = {
 			}
 		}
 	}
-	if = {
-		limit = {
-			NOT = { any_character = { is_character = ITA_Giuseppe_Garibaldi } }
-		}
-		recruit_character = ITA_Giuseppe_Garibaldi
-	}
+	ITA_recall_garibaldi_to_commune = yes
 	# Make sure the Commune still holds Army for All Italy after the split
 	if = {
 		limit = { has_country_flag = ITA_has_army_for_italy }
@@ -161,6 +156,50 @@ ITA_sync_commune_civil_war_rebels = {
 				NOT = { has_dynamic_modifier = { modifier = fpw_ITA_army_for_italy_dyn } }
 			}
 			add_dynamic_modifier = { modifier = fpw_ITA_army_for_italy_dyn }
+		}
+	}
+}
+
+ITA_recall_garibaldi_to_commune = {
+	every_other_country = {
+		limit = {
+			any_character = { is_character = ITA_Giuseppe_Garibaldi }
+		}
+		ITA_Giuseppe_Garibaldi = {
+			set_nationality = ROOT
+		}
+	}
+	if = {
+		limit = {
+			NOT = { any_character = { is_character = ITA_Giuseppe_Garibaldi } }
+		}
+		ITA_Giuseppe_Garibaldi = {
+			set_nationality = ROOT
+		}
+	}
+}
+
+ITA_promote_garibaldi_as_commune_leader = {
+	ITA_recall_garibaldi_to_commune = yes
+	if = {
+		limit = {
+			any_character = { is_character = ITA_Giuseppe_Garibaldi }
+		}
+		ITA_Giuseppe_Garibaldi = {
+			set_portraits = {
+				civilian = {
+					large = GFX_portrait_ITA_giuseppe_garibaldi
+				}
+				army = {
+					large = GFX_portrait_ITA_giuseppe_garibaldi
+					small = GFX_idea_ITA_giuseppe_garibaldi
+				}
+			}
+		}
+		retire_country_leader = yes
+		promote_character = {
+			character = ITA_Giuseppe_Garibaldi
+			ideology = communism_subideology
 		}
 	}
 }

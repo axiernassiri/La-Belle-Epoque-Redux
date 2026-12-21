@@ -1970,42 +1970,7 @@ country_event = {
 			}
 		}
 		set_country_flag = ITA_chose_garibaldi_for_commune
-		if = {
-			limit = {
-				NOT = { any_character = { is_character = ITA_Giuseppe_Garibaldi } }
-			}
-			every_other_country = {
-				limit = {
-					original_tag = ITA
-					any_character = { is_character = ITA_Giuseppe_Garibaldi }
-				}
-				ITA_Giuseppe_Garibaldi = {
-					set_nationality = ROOT
-				}
-			}
-		}
-		if = {
-			limit = {
-				NOT = { any_character = { is_character = ITA_Giuseppe_Garibaldi } }
-			}
-			recruit_character = ITA_Giuseppe_Garibaldi
-		}
-		retire_country_leader = yes
-		promote_character = {
-			character = ITA_Giuseppe_Garibaldi
-			ideology = communism_subideology
-		}
-		ITA_Giuseppe_Garibaldi = {
-			set_portraits = {
-				civilian = {
-					large = "gfx/leaders/ITA/Portrait_ITA_giuseppe_garibaldi.dds"
-				}
-				army = {
-					large = "gfx/leaders/ITA/Portrait_ITA_giuseppe_garibaldi.dds"
-					small = GFX_idea_ITA_giuseppe_garibaldi
-				}
-			}
-		}
+		ITA_promote_garibaldi_as_commune_leader = yes
 		if = {
 			limit = { NOT = { has_idea = fpw_ITA_collectivist_party_idea } }
 			add_ideas = fpw_ITA_collectivist_party_idea

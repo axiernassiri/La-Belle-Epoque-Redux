@@ -111,21 +111,6 @@ characters = {
 			id = -1
 		}
 	}
-	ITA_andrea_costa = {
-		name = "Andrea Costa"
-		portraits = {
-			civilian = {
-				large = "gfx/leaders/ITA/Portrait_ITA_andrea_costa.png"
-			}
-		}
-		country_leader = {
-			desc = "ITA_andrea_costa_leader_desc"
-			ideology = communism_subideology
-			expire = "1965.1.1.1"
-			id = -1
-			traits = { }
-		}
-	}
 	ITA_giuseppe_fanelli = {
 		name = "Giuseppe Fanelli"
 		portraits = {
@@ -175,10 +160,10 @@ characters = {
 		name = "Giuseppe Garibaldi"
 		portraits = {
 			civilian = {
-				large = "gfx/leaders/ITA/Portrait_ITA_giuseppe_garibaldi.dds"
+				large = GFX_portrait_ITA_giuseppe_garibaldi
 			}
 			army = {
-				large = "gfx/leaders/ITA/Portrait_ITA_giuseppe_garibaldi.dds"
+				large = GFX_portrait_ITA_giuseppe_garibaldi
 				small = GFX_idea_ITA_giuseppe_garibaldi
 			}
 		}
