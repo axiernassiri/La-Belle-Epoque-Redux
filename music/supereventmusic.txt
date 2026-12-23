@@ -17,4 +17,10 @@ music = {
 	chance = {
 		factor = 0
 	}
-} 
+}
+music = {
+	song = "russia_collapse"
+	chance = {
+		factor = 0
+	}
+}

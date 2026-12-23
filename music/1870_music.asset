@@ -40,6 +40,10 @@ music = {
 }
 ### EVENT ###
 music = {
+	name = "russia_collapse"
+	file = "russia_collapse.ogg"
+}
+music = {
 	name = "the_manchester_rambler"
 	file = "the_manchester_rambler.ogg"
 }
