@@ -149,6 +149,33 @@ RUC_raise_army_free_army = {
 	}
 }
 
+# Army of the Outer Manchuria garrison: 7 divisions from the large army, plus 5 more (scope: the country)
+RUC_raise_army_outer_manchuria_garrison = {
+	RUC_raise_army_large = yes
+	capital_scope = {
+		create_unit = {
+			division = "division_template = \"Revolutionary Infantry\" start_experience_factor = 0.4 start_equipment_factor = 1"
+			owner = PREV
+		}
+		create_unit = {
+			division = "division_template = \"Revolutionary Infantry\" start_experience_factor = 0.4 start_equipment_factor = 1"
+			owner = PREV
+		}
+		create_unit = {
+			division = "division_template = \"Revolutionary Infantry\" start_experience_factor = 0.4 start_equipment_factor = 1"
+			owner = PREV
+		}
+		create_unit = {
+			division = "division_template = \"Cossack Cavalry\" start_experience_factor = 0.4 start_equipment_factor = 1"
+			owner = PREV
+		}
+		create_unit = {
+			division = "division_template = \"Cossack Cavalry\" start_experience_factor = 0.4 start_equipment_factor = 1"
+			owner = PREV
+		}
+	}
+}
+
 # Day 20 : the Republic of Russia
 RUC_create_republic = {
 	every_state = {
@@ -583,7 +610,7 @@ RUC_fall_of_the_republic = {
 	}
 	if = {
 		limit = { country_exists = GOM }
-		GOM = { RUC_raise_army_small = yes }
+		GOM = { RUC_raise_army_outer_manchuria_garrison = yes }
 	}
 	if = {
 		limit = { country_exists = CPM }
@@ -592,10 +619,6 @@ RUC_fall_of_the_republic = {
 	if = {
 		limit = { country_exists = RFE }
 		RFE = { RUC_raise_army_small = yes }
-	}
-	if = {
-		limit = { country_exists = RFE }
-		RFE = { add_ideas = RFE_american_volunteers }
 	}
 
 	# Wars : the protectorate against the Outer Manchuria garrison,
@@ -624,5 +647,83 @@ RUC_fall_of_the_republic = {
 			}
 		}
 	}
+
+	# American volunteers for the Far Eastern Republic:
+	# sent at once by an AI United States, a human player chooses through an event
+	if = {
+		limit = {
+			country_exists = RFE
+			country_exists = USA
+		}
+		if = {
+			limit = { USA = { is_ai = yes } }
+			RUC_send_american_volunteers = yes
+		}
+		else = {
+			USA = { country_event = { id = russia_collapse.10 days = 1 } }
+		}
+	}
 	set_global_flag = RUC_republic_fallen
+}
+
+# 10 divisions of American volunteers join the Far Eastern Republic
+RUC_send_american_volunteers = {
+	if = {
+		limit = { country_exists = RFE }
+		set_global_flag = RUC_usa_volunteers_sent
+		RFE = {
+			division_template = {
+				name = "American Volunteers"
+				regiments = {
+					infantry = { x = 0 y = 0 }
+					infantry = { x = 0 y = 1 }
+					infantry = { x = 1 y = 0 }
+					infantry = { x = 1 y = 1 }
+				}
+			}
+			capital_scope = {
+				create_unit = {
+					division = "division_template = \"American Volunteers\" start_experience_factor = 0.3 start_equipment_factor = 1"
+					owner = PREV
+				}
+				create_unit = {
+					division = "division_template = \"American Volunteers\" start_experience_factor = 0.3 start_equipment_factor = 1"
+					owner = PREV
+				}
+				create_unit = {
+					division = "division_template = \"American Volunteers\" start_experience_factor = 0.3 start_equipment_factor = 1"
+					owner = PREV
+				}
+				create_unit = {
+					division = "division_template = \"American Volunteers\" start_experience_factor = 0.3 start_equipment_factor = 1"
+					owner = PREV
+				}
+				create_unit = {
+					division = "division_template = \"American Volunteers\" start_experience_factor = 0.3 start_equipment_factor = 1"
+					owner = PREV
+				}
+				create_unit = {
+					division = "division_template = \"American Volunteers\" start_experience_factor = 0.3 start_equipment_factor = 1"
+					owner = PREV
+				}
+				create_unit = {
+					division = "division_template = \"American Volunteers\" start_experience_factor = 0.3 start_equipment_factor = 1"
+					owner = PREV
+				}
+				create_unit = {
+					division = "division_template = \"American Volunteers\" start_experience_factor = 0.3 start_equipment_factor = 1"
+					owner = PREV
+				}
+				create_unit = {
+					division = "division_template = \"American Volunteers\" start_experience_factor = 0.3 start_equipment_factor = 1"
+					owner = PREV
+				}
+				create_unit = {
+					division = "division_template = \"American Volunteers\" start_experience_factor = 0.3 start_equipment_factor = 1"
+					owner = PREV
+				}
+			}
+			add_ideas = RFE_american_volunteers
+		}
+	}
 }

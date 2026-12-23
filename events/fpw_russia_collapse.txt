@@ -178,3 +178,30 @@ news_event = {
 	}
 }
 
+# The United States are asked to send volunteers to the Far Eastern Republic
+# (only fired for a human United States; an AI sends them automatically)
+country_event = {
+	id = russia_collapse.10
+	title = russia_collapse.10.t
+	desc = russia_collapse.10.d
+	picture = GFX_report_event_generic_rally2
+
+	is_triggered_only = yes
+	fire_only_once = yes
+
+	trigger = {
+		country_exists = RFE
+	}
+
+	option = { # Send the volunteers
+		name = russia_collapse.10.a
+		custom_effect_tooltip = russia_collapse.10.a_tt
+		hidden_effect = {
+			RUC_send_american_volunteers = yes
+		}
+	}
+
+	option = { # Stay out of it
+		name = russia_collapse.10.b
+	}
+}
