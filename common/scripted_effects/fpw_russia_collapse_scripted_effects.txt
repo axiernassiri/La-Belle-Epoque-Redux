@@ -304,6 +304,7 @@ RUC_karelia_to_finland = {
 				OR = {
 					is_owned_by = RUR
 					is_owned_by = SOV
+					is_owned_by = FRA
 				}
 				OR = {
 					state = 213
@@ -326,6 +327,7 @@ RUC_central_asia = {
 			OR = {
 				is_owned_by = RUR
 				is_owned_by = SOV
+				is_owned_by = FRA
 			}
 			OR = {
 				state = 584
@@ -344,6 +346,7 @@ RUC_central_asia = {
 			OR = {
 				is_owned_by = RUR
 				is_owned_by = SOV
+				is_owned_by = FRA
 			}
 			OR = {
 				state = 405
@@ -360,6 +363,7 @@ RUC_central_asia = {
 			OR = {
 				is_owned_by = RUR
 				is_owned_by = SOV
+				is_owned_by = FRA
 			}
 			OR = {
 				state = 401
@@ -572,6 +576,7 @@ RUC_fall_of_the_republic = {
 			OR = {
 				is_owned_by = RUR
 				is_owned_by = SOV
+				is_owned_by = FRA
 			}
 			OR = {
 				state = 516
