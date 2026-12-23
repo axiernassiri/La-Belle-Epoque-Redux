@@ -176,11 +176,14 @@ RUC_raise_army_outer_manchuria_garrison = {
 	}
 }
 
-# Day 20 : the Republic of Russia
+# Day 20 : the Republic of Russia, on every listed Russian land held by Muscovy or by France
 RUC_create_republic = {
 	every_state = {
 		limit = {
-			is_owned_by = SOV
+			OR = {
+				is_owned_by = SOV
+				is_owned_by = FRA
+			}
 			OR = {
 				state = 40
 				state = 213
@@ -205,6 +208,8 @@ RUC_create_republic = {
 				state = 403
 				state = 404
 				state = 405
+				state = 463
+				state = 986
 				state = 406
 				state = 407
 				state = 408
