@@ -1,0 +1,155 @@
+# Leaders of the countries born from the collapse of Russia
+# (after the French decision to dismantle the Russian Empire)
+
+characters = {
+	RUR_konstantin_kavelin = {
+		name = RUR_konstantin_kavelin
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/Europe/Portrait_Europe_Generic_1.dds"
+			}
+		}
+		country_leader = {
+			ideology = liberalism
+			traits = { }
+			expire = "1956.01.01.01"
+			id = -1
+		}
+	}
+
+	KZN_pyotr_tkachev = {
+		name = KZN_pyotr_tkachev
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/SOV/Portrait_SOV_pyotr_tkachev.dds"
+			}
+		}
+		country_leader = {
+			ideology = vanguardism
+			traits = { }
+			expire = "1956.01.01.01"
+			id = -1
+		}
+	}
+
+	RFA_mikhail_bakunin = {
+		name = RFA_mikhail_bakunin
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/RFA/Portrait_RFA_mikhail_bakunin.png"
+			}
+		}
+		country_leader = {
+			ideology = social_anarchism
+			traits = { }
+			expire = "1956.01.01.01"
+			id = -1
+		}
+	}
+
+	TSB_nicholas_nikolaevich = {
+		name = TSB_nicholas_nikolaevich
+		portraits = {
+			civilian = {
+				large = GFX_portrait_SOV_nicholas_nikolaevich
+			}
+		}
+		country_leader = {
+			ideology = aboslute_monarchy
+			traits = { }
+			expire = "1956.01.01.01"
+			id = -1
+		}
+	}
+
+	SBR_nikolai_yadrintsev = {
+		name = SBR_nikolai_yadrintsev
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/Europe/Portrait_Europe_Generic_3.dds"
+			}
+		}
+		country_leader = {
+			ideology = socialism
+			traits = { }
+			expire = "1956.01.01.01"
+			id = -1
+		}
+	}
+
+	GOM_ivan_furuhjelm = {
+		name = GOM_ivan_furuhjelm
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/Europe/Portrait_Europe_Generic_land_1.dds"
+			}
+		}
+		country_leader = {
+			ideology = monarchism
+			traits = { }
+			expire = "1956.01.01.01"
+			id = -1
+		}
+	}
+
+	GFE_pyotr_kazakevich = {
+		name = GFE_pyotr_kazakevich
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/Europe/Portrait_Europe_Generic_navy_1.dds"
+			}
+		}
+		country_leader = {
+			ideology = monarchism
+			traits = { }
+			expire = "1956.01.01.01"
+			id = -1
+		}
+	}
+
+	CPM_yishan = {
+		name = CPM_yishan
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/Asia/Portrait_Asia_Generic_1.dds"
+			}
+		}
+		country_leader = {
+			ideology = despotism
+			traits = { }
+			expire = "1956.01.01.01"
+			id = -1
+		}
+	}
+
+	RFE_nikolai_muravyov_amursky = {
+		name = RFE_nikolai_muravyov_amursky
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/Europe/Portrait_Europe_Generic_land_3.dds"
+			}
+		}
+		country_leader = {
+			ideology = market_liberalism
+			traits = { }
+			expire = "1956.01.01.01"
+			id = -1
+		}
+	}
+
+	TKR_sadyk_kenesaryuly = {
+		name = TKR_sadyk_kenesaryuly
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/Asia/Portrait_Asia_Generic_2.dds"
+			}
+		}
+		country_leader = {
+			ideology = autocratic_republic
+			traits = { }
+			expire = "1956.01.01.01"
+			id = -1
+		}
+	}
+
+}

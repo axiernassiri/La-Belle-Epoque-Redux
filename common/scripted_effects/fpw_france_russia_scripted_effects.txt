@@ -1,0 +1,610 @@
+# Dismantling of the Russian Empire, from the French client state decisions
+
+# Congress Poland goes to the Kingdom of Poland, created if needed
+FRA_russia_congress_poland = {
+	every_state = {
+		limit = {
+			is_controlled_by_ROOT_or_subject = yes
+			OR = {
+				state = 10
+				state = 87
+				state = 90
+				state = 92
+				state = 97
+				state = 98
+			}
+		}
+		POL = {
+			transfer_state = PREV
+		}
+	}
+	if = {
+		limit = {
+			country_exists = POL
+			POL = {
+				is_subject = no
+			}
+		}
+		POL = {
+			set_cosmetic_tag = POL_napoleonic
+		}
+		ROOT = {
+			puppet = POL
+		}
+	}
+}
+
+# Grand Duchy of Lithuania, with Belarus
+FRA_russia_lithuania = {
+	every_state = {
+		limit = {
+			is_controlled_by_ROOT_or_subject = yes
+			OR = {
+				state = 11
+				state = 189
+				state = 814
+				state = 815
+				state = 784
+				state = 95
+				state = 983
+				state = 94
+				state = 204
+				state = 206
+				state = 207
+				state = 241
+				state = 96
+			}
+		}
+		LIT = {
+			transfer_state = PREV
+		}
+	}
+	if = {
+		limit = {
+			country_exists = LIT
+			LIT = {
+				is_subject = no
+			}
+		}
+		LIT = {
+			set_cosmetic_tag = LIT_napoleonic
+		}
+		ROOT = {
+			puppet = LIT
+		}
+	}
+}
+
+# United Baltic Duchy over Estonia and Latvia
+FRA_russia_baltic_duchy = {
+	every_state = {
+		limit = {
+			is_controlled_by_ROOT_or_subject = yes
+			OR = {
+				state = 808
+				state = 12
+				state = 190
+				state = 809
+				state = 810
+				state = 811
+				state = 812
+				state = 813
+				state = 13
+				state = 191
+			}
+		}
+		LAT = {
+			transfer_state = PREV
+		}
+	}
+	if = {
+		limit = {
+			country_exists = LAT
+			LAT = {
+				is_subject = no
+			}
+		}
+		LAT = {
+			set_cosmetic_tag = LAT_baltic_duchy
+		}
+		ROOT = {
+			puppet = LAT
+		}
+	}
+}
+
+# Ukraine under French protection
+FRA_russia_ukraine = {
+	every_state = {
+		limit = {
+			is_controlled_by_ROOT_or_subject = yes
+			OR = {
+				state = 202
+				state = 201
+				state = 198
+				state = 199
+				state = 93
+				state = 194
+				state = 193
+				state = 225
+				state = 259
+				state = 221
+				state = 226
+				state = 227
+				state = 228
+				state = 200
+				state = 197
+				state = 192
+				state = 196
+				state = 834
+				state = 203
+			}
+		}
+		UKR = {
+			transfer_state = PREV
+		}
+	}
+	if = {
+		limit = {
+			country_exists = UKR
+			UKR = {
+				is_subject = no
+			}
+		}
+		ROOT = {
+			puppet = UKR
+		}
+	}
+}
+
+# Belarus is separated from Lithuania, both stay under French protection
+FRA_russia_free_belarus = {
+	every_state = {
+		limit = {
+			is_owned_by = LIT
+			OR = {
+				state = 983
+				state = 94
+				state = 204
+				state = 206
+				state = 207
+				state = 241
+				state = 96
+			}
+		}
+		BLR = {
+			transfer_state = PREV
+		}
+	}
+	if = {
+		limit = {
+			country_exists = BLR
+			BLR = {
+				is_subject = no
+			}
+		}
+		ROOT = {
+			puppet = BLR
+		}
+	}
+}
+
+# Duchy of Muscovy over the remaining Russian lands held by France and its subjects
+FRA_russia_muscovy = {
+	every_state = {
+		limit = {
+			is_controlled_by_ROOT_or_subject = yes
+			# Lands already given to a client state (Volga Germans, Moldavia,
+			# Crimea, the Caucasus...) stay with it
+			OR = {
+				is_owned_by = ROOT
+				is_owned_by = SOV
+			}
+			is_core_of = SOV
+			NOT = {
+				is_core_of = POL
+				is_core_of = LIT
+				is_core_of = BLR
+				is_core_of = LAT
+				is_core_of = EST
+				is_core_of = UKR
+				is_core_of = FIN
+			}
+		}
+		set_state_flag = FRA_russia_reorganize
+	}
+	if = {
+		limit = {
+			has_war_with = SOV
+		}
+		white_peace = {
+			tag = SOV
+			message = FRA_russia_peace_tt
+		}
+	}
+	every_state = {
+		limit = {
+			has_state_flag = FRA_russia_reorganize
+		}
+		SOV = {
+			transfer_state = PREV
+		}
+		clr_state_flag = FRA_russia_reorganize
+	}
+	if = {
+		limit = {
+			country_exists = SOV
+		}
+		SOV = {
+			set_cosmetic_tag = SOV_muscovy
+		}
+		ROOT = {
+			puppet = SOV
+		}
+	}
+}
+
+# Finland under French protection, taken from Russia if it was a Russian subject
+FRA_russia_finland = {
+	every_state = {
+		limit = {
+			is_controlled_by_ROOT_or_subject = yes
+			OR = {
+				state = 111
+				state = 926
+				state = 927
+				state = 928
+				state = 930
+				state = 149
+				state = 150
+				state = 929
+				state = 148
+				state = 147
+				state = 146
+				state = 145
+				state = 722
+			}
+		}
+		FIN = {
+			transfer_state = PREV
+		}
+	}
+	if = {
+		limit = {
+			country_exists = FIN
+			NOT = {
+				FIN = {
+					is_subject_of = ROOT
+				}
+			}
+		}
+		ROOT = {
+			puppet = FIN
+		}
+	}
+}
+
+# Georgia under French protection
+FRA_russia_georgia = {
+	every_state = {
+		limit = {
+			is_controlled_by_ROOT_or_subject = yes
+			OR = {
+				state = 231
+				state = 826
+			}
+		}
+		GEO = {
+			transfer_state = PREV
+		}
+	}
+	if = {
+		limit = {
+			country_exists = GEO
+			NOT = {
+				GEO = {
+					is_subject_of = ROOT
+				}
+			}
+		}
+		ROOT = {
+			puppet = GEO
+		}
+	}
+}
+
+# Armenia under French protection, with Azerbaijan
+FRA_russia_armenia = {
+	every_state = {
+		limit = {
+			is_controlled_by_ROOT_or_subject = yes
+			OR = {
+				state = 230
+				state = 229
+			}
+		}
+		ARM = {
+			transfer_state = PREV
+		}
+	}
+	if = {
+		limit = {
+			country_exists = ARM
+			NOT = {
+				ARM = {
+					is_subject_of = ROOT
+				}
+			}
+		}
+		ROOT = {
+			puppet = ARM
+		}
+	}
+}
+
+# Bessarabia: Moldavia, Ukraine or the United Principalities
+FRA_bessarabia_moldavia = {
+	MOL = {
+		transfer_state = 78
+	}
+	if = {
+		limit = {
+			country_exists = MOL
+			NOT = {
+				MOL = {
+					is_subject_of = ROOT
+				}
+			}
+		}
+		ROOT = {
+			puppet = MOL
+		}
+	}
+}
+
+FRA_bessarabia_ukraine = {
+	UKR = {
+		transfer_state = 78
+	}
+	if = {
+		limit = {
+			country_exists = UKR
+			UKR = {
+				is_subject = no
+			}
+		}
+		ROOT = {
+			puppet = UKR
+		}
+	}
+}
+
+FRA_bessarabia_romania = {
+	ROM = {
+		transfer_state = 78
+	}
+}
+
+# The fate of the Caucasus: back to Muscovy, five duchies, or a Caucasian federation
+FRA_caucasus_muscovy = {
+	if = {
+		limit = {
+			country_exists = SOV
+			SOV = {
+				is_subject_of = ROOT
+			}
+		}
+		every_state = {
+			limit = {
+				is_owned_by = ROOT
+				OR = {
+					state = 237
+					state = 232
+					state = 821
+					state = 828
+					state = 827
+				}
+			}
+			SOV = {
+				transfer_state = PREV
+			}
+		}
+	}
+}
+
+FRA_caucasus_duchies = {
+	if = {
+		limit = {
+			237 = {
+				is_controlled_by_ROOT_or_subject = yes
+			}
+		}
+		KAL = {
+			transfer_state = 237
+			set_cosmetic_tag = KAL_duchy
+		}
+		ROOT = {
+			puppet = KAL
+		}
+	}
+	if = {
+		limit = {
+			232 = {
+				is_controlled_by_ROOT_or_subject = yes
+			}
+		}
+		DAG = {
+			transfer_state = 232
+			set_cosmetic_tag = DAG_duchy
+		}
+		ROOT = {
+			puppet = DAG
+		}
+	}
+	if = {
+		limit = {
+			821 = {
+				is_controlled_by_ROOT_or_subject = yes
+			}
+		}
+		CIN = {
+			transfer_state = 821
+			set_cosmetic_tag = CIN_duchy
+		}
+		ROOT = {
+			puppet = CIN
+		}
+	}
+	if = {
+		limit = {
+			828 = {
+				is_controlled_by_ROOT_or_subject = yes
+			}
+		}
+		NOA = {
+			transfer_state = 828
+			set_cosmetic_tag = NOA_duchy
+		}
+		ROOT = {
+			puppet = NOA
+		}
+	}
+	if = {
+		limit = {
+			827 = {
+				is_controlled_by_ROOT_or_subject = yes
+			}
+		}
+		KBK = {
+			transfer_state = 827
+			set_cosmetic_tag = KBK_duchy
+		}
+		ROOT = {
+			puppet = KBK
+		}
+	}
+}
+
+FRA_caucasus_federation = {
+	every_state = {
+		limit = {
+			is_controlled_by_ROOT_or_subject = yes
+			OR = {
+				state = 237
+				state = 232
+				state = 821
+				state = 828
+				state = 827
+			}
+		}
+		add_core_of = NOA
+		NOA = {
+			transfer_state = PREV
+		}
+	}
+	if = {
+		limit = {
+			country_exists = NOA
+		}
+		NOA = {
+			set_capital = {
+				state = 828
+			}
+			set_cosmetic_tag = NOA_caucasus_federation
+		}
+		ROOT = {
+			puppet = NOA
+		}
+	}
+}
+
+# Crimea: a Hetmanate of Crimea, back to Russia, or to Ukraine
+FRA_crimea_hetmanate = {
+	CRI = {
+		transfer_state = 137
+		set_cosmetic_tag = CRI_hetmanate
+	}
+	ROOT = {
+		puppet = CRI
+	}
+}
+
+FRA_crimea_russia = {
+	if = {
+		limit = {
+			country_exists = SOV
+			137 = {
+				is_controlled_by_ROOT_or_subject = yes
+				NOT = {
+					is_owned_by = SOV
+				}
+			}
+		}
+		SOV = {
+			transfer_state = 137
+		}
+	}
+}
+
+FRA_crimea_ukraine = {
+	UKR = {
+		transfer_state = 137
+	}
+	if = {
+		limit = {
+			country_exists = UKR
+			UKR = {
+				is_subject = no
+			}
+		}
+		ROOT = {
+			puppet = UKR
+		}
+	}
+}
+
+# Volga Germans: a Volga German Duchy or back to Russia
+FRA_volga_duchy = {
+	VGE = {
+		transfer_state = 829
+		set_cosmetic_tag = VGE_duchy
+	}
+	ROOT = {
+		puppet = VGE
+	}
+}
+
+FRA_volga_russia = {
+	if = {
+		limit = {
+			country_exists = SOV
+			829 = {
+				is_controlled_by_ROOT_or_subject = yes
+				NOT = {
+					is_owned_by = SOV
+				}
+			}
+		}
+		SOV = {
+			transfer_state = 829
+		}
+	}
+}
+
+# The Confederation of the Caucasus takes in the rest of the northern Caucasus
+FRA_caucasus_enlarge = {
+	every_state = {
+		limit = {
+			is_controlled_by_ROOT_or_subject = yes
+			OR = {
+				state = 233
+				state = 234
+				state = 235
+			}
+		}
+		add_core_of = NOA
+		NOA = {
+			transfer_state = PREV
+		}
+	}
+}

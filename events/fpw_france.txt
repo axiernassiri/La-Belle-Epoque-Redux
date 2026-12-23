@@ -1990,19 +1990,28 @@ country_event = { # reorganizing iberia
 
 	option = { # portugal spain as they are
 		name = french_empire_events.73.a
-		
+		ai_chance = { base = 10 }
+		custom_effect_tooltip = french_empire_events.73.a_tt
 	}
-	option = { # dismantle spain but just aragon
+	option = { # napoleonic kingdoms of spain and portugal, catalonia to france
 		name = french_empire_events.73.b
-		
+		ai_chance = { base = 50 }
+		custom_effect_tooltip = french_empire_events.73.b_tt
+		custom_effect_tooltip = generic_skip_one_line_tt
+		FRA_iberia_end_wars = yes
+		FRA_iberia_annex_catalonia = yes
+		FRA_iberia_napoleonic_spain = yes
+		FRA_iberia_napoleonic_portugal = yes
 	}
-	option = { # dismantle spain but just navarra
+	option = { # spain broken up into vassal kingdoms, catalonia to france
 		name = french_empire_events.73.c
-		
-	}
-	option = { # dismantle spain completely
-		name = french_empire_events.73.d
-		
+		ai_chance = { base = 40 }
+		custom_effect_tooltip = french_empire_events.73.c_tt
+		custom_effect_tooltip = generic_skip_one_line_tt
+		FRA_iberia_end_wars = yes
+		FRA_iberia_annex_catalonia = yes
+		FRA_iberia_break_up_spain = yes
+		FRA_iberia_napoleonic_portugal = yes
 	}
 }
 country_event = { # Orleanist King
@@ -2560,7 +2569,7 @@ country_event = { # POST-FPW / Mokrani Revolt
 	}
 }
 
-country_event = { # Orleanist fusion with the legitimists
+country_event = { # The Italian Question
 	id = french_empire_events.86
 	title = french_empire_events.86.title
 	desc = french_empire_events.86.desc
@@ -2570,33 +2579,411 @@ country_event = { # Orleanist fusion with the legitimists
 
 	is_triggered_only = yes
 
-	option = { # offer the fusion
+	option = { # leave Italy as it is
 		name = french_empire_events.86.a
-		ai_chance = {
-			base = 60
-		}
-		random_list = {
-			35 = {
-				set_country_flag = FRA_fusion_accepted
-				add_stability = 0.05
-				add_political_power = 25
-				custom_effect_tooltip = FRA_fusion_accepted_tt
+		ai_chance = { base = 10 }
+		custom_effect_tooltip = french_empire_events.86.a_tt
+	}
+
+	option = {
+		name = french_empire_events.86.b
+		ai_chance = { base = 40 }
+		custom_effect_tooltip = french_empire_events.86.b_tt
+		custom_effect_tooltip = generic_skip_one_line_tt
+		hidden_effect = { FRA_italy_mark_states = yes }
+		FRA_italy_end_wars = yes
+		FRA_italy_annex_piedmont = yes
+		FRA_italy_north_and_south = yes
+		hidden_effect = { FRA_italy_clear_marks = yes }
+	}
+
+	option = {
+		name = french_empire_events.86.c
+		ai_chance = { base = 30 }
+		custom_effect_tooltip = french_empire_events.86.c_tt
+		custom_effect_tooltip = generic_skip_one_line_tt
+		hidden_effect = { FRA_italy_mark_states = yes }
+		FRA_italy_end_wars = yes
+		FRA_italy_annex_piedmont = yes
+		FRA_italy_single_kingdom = yes
+		hidden_effect = { FRA_italy_clear_marks = yes }
+	}
+
+	option = {
+		name = french_empire_events.86.d
+		ai_chance = { base = 20 }
+		custom_effect_tooltip = french_empire_events.86.d_tt
+		custom_effect_tooltip = generic_skip_one_line_tt
+		hidden_effect = { FRA_italy_mark_states = yes }
+		FRA_italy_end_wars = yes
+		FRA_italy_annex_piedmont = yes
+		FRA_italy_old_states = yes
+		hidden_effect = { FRA_italy_clear_marks = yes }
+	}
+}
+
+country_event = { # Approach Britain, the British answer
+	id = french_empire_events.87
+	title = french_empire_events.87.title
+	desc = french_empire_events.87.desc
+	picture = GFX_report_event_generic_handshake
+
+	is_triggered_only = yes
+
+	option = { # join the French alliance
+		name = french_empire_events.87.a
+		trigger = {
+			has_opinion = {
+				target = FROM
+				value > 49
 			}
-			65 = {
-				set_country_flag = FRA_fusion_refused
-				add_stability = -0.05
-				add_political_power = -25
-				custom_effect_tooltip = FRA_fusion_refused_tt
+			NOT = {
+				has_war_with = FROM
+			}
+			FROM = {
+				is_faction_leader = yes
+			}
+		}
+		ai_chance = {
+			base = 90
+		}
+		custom_effect_tooltip = french_empire_events.87.a_tt
+		hidden_effect = {
+			if = {
+				limit = {
+					is_faction_leader = yes
+				}
+				dismantle_faction = yes
+			}
+			else_if = {
+				limit = {
+					is_in_faction = yes
+				}
+				leave_faction = yes
+			}
+			FROM = {
+				add_to_faction = ROOT
+			}
+			every_country = {
+				limit = {
+					is_subject_of = ROOT
+					is_in_faction = no
+				}
+				FROM = {
+					add_to_faction = PREV
+				}
+			}
+			FROM = {
+				country_event = {
+					id = french_empire_events.88
+					hours = 6
+				}
 			}
 		}
 	}
-	option = { # keep the Orleanist settlement
-		name = french_empire_events.86.b
+
+	option = { # keep to our own empire
+		name = french_empire_events.87.b
 		ai_chance = {
-			base = 40
+			base = 10
 		}
-		add_political_power = 40
-		set_country_flag = FRA_fusion_refused
+		hidden_effect = {
+			FROM = {
+				country_event = {
+					id = french_empire_events.89
+					hours = 6
+				}
+			}
+		}
+	}
+}
+
+country_event = { # Dismantle Prussia
+	id = french_empire_events.90
+	title = french_empire_events.90.title
+	desc = french_empire_events.90.desc
+	picture = GFX_report_event_tank_factory
+
+	fire_only_once = yes
+
+	is_triggered_only = yes
+
+	option = { # leave Prussia as it is
+		name = french_empire_events.90.a
+		ai_chance = { base = 10 }
+		custom_effect_tooltip = french_empire_events.90.a_tt
+	}
+
+	option = {
+		name = french_empire_events.90.b
+		ai_chance = { base = 30 }
+		custom_effect_tooltip = french_empire_events.90.b_tt
+		custom_effect_tooltip = generic_skip_one_line_tt
+		hidden_effect = {
+			FRA_prussia_end_war = yes
+			FRA_prussia_vassal = yes
+		}
+	}
+
+	option = {
+		name = french_empire_events.90.c
+		ai_chance = { base = 20 }
+		custom_effect_tooltip = french_empire_events.90.c_tt
+		custom_effect_tooltip = generic_skip_one_line_tt
+		hidden_effect = {
+			FRA_prussia_end_war = yes
+			FRA_prussia_vassal = yes
+			FRA_prussia_east_prussia = yes
+		}
+	}
+
+	option = {
+		name = french_empire_events.90.d
+		ai_chance = { base = 25 }
+		custom_effect_tooltip = french_empire_events.90.d_tt
+		custom_effect_tooltip = generic_skip_one_line_tt
+		hidden_effect = {
+			FRA_prussia_end_war = yes
+			FRA_prussia_vassal = yes
+			FRA_prussia_east_prussia = yes
+			FRA_prussia_danzig_to_poland = yes
+		}
+	}
+
+	option = {
+		name = french_empire_events.90.e
+		ai_chance = { base = 15 }
+		custom_effect_tooltip = french_empire_events.90.e_tt
+		custom_effect_tooltip = generic_skip_one_line_tt
+		hidden_effect = {
+			FRA_prussia_end_war = yes
+			FRA_prussia_vassal = yes
+			FRA_prussia_danzig_to_poland = yes
+		}
+	}
+}
+
+country_event = { # The Question of the Polish Kingdom
+	id = french_empire_events.91
+	title = french_empire_events.91.title
+	desc = french_empire_events.91.desc
+	picture = GFX_report_event_generic_handshake
+
+	fire_only_once = yes
+
+	is_triggered_only = yes
+
+	option = { # to Poland
+		name = french_empire_events.91.a
+		ai_chance = { base = 60 }
+		custom_effect_tooltip = french_empire_events.91.a_tt
+		hidden_effect = {
+			FRA_polish_question_to_poland = yes
+		}
+	}
+
+	option = { # to Prussia
+		name = french_empire_events.91.b
+		ai_chance = { base = 40 }
+		custom_effect_tooltip = french_empire_events.91.b_tt
+		hidden_effect = {
+			FRA_polish_question_to_prussia = yes
+		}
+	}
+}
+
+country_event = { # The fate of Belarus
+	id = french_empire_events.92
+	title = french_empire_events.92.title
+	desc = french_empire_events.92.desc
+	picture = GFX_report_event_generic_handshake
+
+	fire_only_once = yes
+
+	is_triggered_only = yes
+
+	option = { # an independent Belarus
+		name = french_empire_events.92.a
+		ai_chance = { base = 50 }
+		custom_effect_tooltip = french_empire_events.92.a_tt
+		hidden_effect = {
+			FRA_russia_free_belarus = yes
+		}
+	}
+
+	option = { # Belarus stays with Lithuania
+		name = french_empire_events.92.b
+		ai_chance = { base = 50 }
+		custom_effect_tooltip = french_empire_events.92.b_tt
+	}
+}
+
+country_event = { # The question of Bessarabia
+	id = french_empire_events.93
+	title = french_empire_events.93.title
+	desc = french_empire_events.93.desc
+	picture = GFX_report_event_generic_handshake
+
+	fire_only_once = yes
+
+	is_triggered_only = yes
+
+	option = {
+		name = french_empire_events.93.a
+		ai_chance = { base = 40 }
+		custom_effect_tooltip = french_empire_events.93.a_tt
+		hidden_effect = {
+			FRA_bessarabia_moldavia = yes
+		}
+	}
+
+	option = {
+		name = french_empire_events.93.b
+		ai_chance = { base = 30 }
+		custom_effect_tooltip = french_empire_events.93.b_tt
+		hidden_effect = {
+			FRA_bessarabia_ukraine = yes
+		}
+	}
+
+	option = {
+		name = french_empire_events.93.c
+		ai_chance = { base = 30 }
+		custom_effect_tooltip = french_empire_events.93.c_tt
+		hidden_effect = {
+			FRA_bessarabia_romania = yes
+		}
+	}
+}
+
+country_event = { # The fate of the Caucasus
+	id = french_empire_events.94
+	title = french_empire_events.94.title
+	desc = french_empire_events.94.desc
+	picture = GFX_report_event_generic_handshake
+
+	fire_only_once = yes
+
+	is_triggered_only = yes
+
+	option = {
+		name = french_empire_events.94.a
+		ai_chance = { base = 20 }
+		custom_effect_tooltip = french_empire_events.94.a_tt
+		hidden_effect = {
+			FRA_caucasus_muscovy = yes
+		}
+	}
+
+	option = {
+		name = french_empire_events.94.b
+		ai_chance = { base = 40 }
+		custom_effect_tooltip = french_empire_events.94.b_tt
+		hidden_effect = {
+			FRA_caucasus_duchies = yes
+		}
+	}
+
+	option = {
+		name = french_empire_events.94.c
+		ai_chance = { base = 40 }
+		custom_effect_tooltip = french_empire_events.94.c_tt
+		hidden_effect = {
+			FRA_caucasus_federation = yes
+		}
+	}
+}
+
+country_event = { # The question of Crimea
+	id = french_empire_events.95
+	title = french_empire_events.95.title
+	desc = french_empire_events.95.desc
+	picture = GFX_report_event_generic_handshake
+
+	fire_only_once = yes
+
+	is_triggered_only = yes
+
+	option = {
+		name = french_empire_events.95.a
+		ai_chance = { base = 40 }
+		custom_effect_tooltip = french_empire_events.95.a_tt
+		hidden_effect = {
+			FRA_crimea_hetmanate = yes
+		}
+	}
+
+	option = {
+		name = french_empire_events.95.b
+		ai_chance = { base = 20 }
+		custom_effect_tooltip = french_empire_events.95.b_tt
+		hidden_effect = {
+			FRA_crimea_russia = yes
+		}
+	}
+
+	option = {
+		name = french_empire_events.95.c
+		ai_chance = { base = 40 }
+		custom_effect_tooltip = french_empire_events.95.c_tt
+		hidden_effect = {
+			FRA_crimea_ukraine = yes
+		}
+	}
+}
+
+country_event = { # The question of the Volga Germans
+	id = french_empire_events.96
+	title = french_empire_events.96.title
+	desc = french_empire_events.96.desc
+	picture = GFX_report_event_generic_handshake
+
+	fire_only_once = yes
+
+	is_triggered_only = yes
+
+	option = {
+		name = french_empire_events.96.a
+		ai_chance = { base = 60 }
+		custom_effect_tooltip = french_empire_events.96.a_tt
+		hidden_effect = {
+			FRA_volga_duchy = yes
+		}
+	}
+
+	option = {
+		name = french_empire_events.96.b
+		ai_chance = { base = 40 }
+		custom_effect_tooltip = french_empire_events.96.b_tt
+		hidden_effect = {
+			FRA_volga_russia = yes
+		}
+	}
+}
+
+country_event = { # Approach Britain, Britain joins
+	id = french_empire_events.88
+	title = french_empire_events.88.title
+	desc = french_empire_events.88.desc
+	picture = GFX_report_event_generic_handshake
+
+	is_triggered_only = yes
+
+	option = {
+		name = french_empire_events.88.a
+	}
+}
+
+country_event = { # Approach Britain, Britain refuses
+	id = french_empire_events.89
+	title = french_empire_events.89.title
+	desc = french_empire_events.89.desc
+	picture = GFX_report_event_generic_handshake
+
+	is_triggered_only = yes
+
+	option = {
+		name = french_empire_events.89.a
 	}
 }
 
@@ -2977,32 +3364,42 @@ country_event = { # Republican-monarchists storms the government, france gets co
 	}
 }
 
+country_event = { # Orleanist fusion with the legitimists
+	id = french_empire_events.97
+	title = french_empire_events.97.title
+	desc = french_empire_events.97.desc
+	picture = GFX_report_event_tank_factory
 
+	fire_only_once = yes
 
+	is_triggered_only = yes
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+	option = { # offer the fusion
+		name = french_empire_events.97.a
+		ai_chance = {
+			base = 60
+		}
+		random_list = {
+			35 = {
+				set_country_flag = FRA_fusion_accepted
+				add_stability = 0.05
+				add_political_power = 25
+				custom_effect_tooltip = FRA_fusion_accepted_tt
+			}
+			65 = {
+				set_country_flag = FRA_fusion_refused
+				add_stability = -0.05
+				add_political_power = -25
+				custom_effect_tooltip = FRA_fusion_refused_tt
+			}
+		}
+	}
+	option = { # keep the Orleanist settlement
+		name = french_empire_events.97.b
+		ai_chance = {
+			base = 40
+		}
+		add_political_power = 40
+		set_country_flag = FRA_fusion_refused
+	}
+}

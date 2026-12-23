@@ -1,0 +1,228 @@
+#############################################
+####### COLLAPSE OF RUSSIA              #######
+#############################################
+# Scheduled by the French decision FRA_dismantle_the_russian_empire,
+# counted from the creation of the Duchy of Muscovy (day 0).
+# The hidden events carry the effects, the news events tell the world.
+
+add_namespace = russia_collapse
+add_namespace = russia_collapse_news
+
+# Day 20 : the Republic of Russia
+country_event = {
+	id = russia_collapse.1
+	hidden = yes
+
+	is_triggered_only = yes
+	fire_only_once = yes
+
+	trigger = {
+		has_global_flag = RUC_muscovy_created
+		country_exists = SOV
+	}
+
+	immediate = {
+		RUC_create_republic = yes
+		news_event = { id = russia_collapse_news.1 hours = 6 }
+	}
+}
+
+# Day 22 : Finland annexes Karelia
+country_event = {
+	id = russia_collapse.2
+	hidden = yes
+
+	is_triggered_only = yes
+	fire_only_once = yes
+
+	trigger = {
+		has_global_flag = RUC_republic_proclaimed
+		country_exists = RUR
+	}
+
+	immediate = {
+		RUC_karelia_to_finland = yes
+		news_event = { id = russia_collapse_news.2 hours = 6 }
+	}
+}
+
+# Day 25 : independence of Central Asia
+country_event = {
+	id = russia_collapse.3
+	hidden = yes
+
+	is_triggered_only = yes
+	fire_only_once = yes
+
+	trigger = {
+		has_global_flag = RUC_republic_proclaimed
+		country_exists = RUR
+	}
+
+	immediate = {
+		RUC_central_asia = yes
+		news_event = { id = russia_collapse_news.3 hours = 6 }
+	}
+}
+
+# Day 40 : the anarchist revolution
+country_event = {
+	id = russia_collapse.4
+	hidden = yes
+
+	is_triggered_only = yes
+	fire_only_once = yes
+
+	trigger = {
+		has_global_flag = RUC_republic_proclaimed
+		country_exists = RUR
+	}
+
+	immediate = {
+		RUC_anarchist_revolution = yes
+		news_event = { id = russia_collapse_news.4 hours = 6 }
+	}
+}
+
+# Day 45 : fall of the Republic
+country_event = {
+	id = russia_collapse.5
+	hidden = yes
+
+	is_triggered_only = yes
+	fire_only_once = yes
+
+	trigger = {
+		has_global_flag = RUC_republic_proclaimed
+		country_exists = RUR
+	}
+
+	immediate = {
+		RUC_fall_of_the_republic = yes
+		news_event = { id = russia_collapse_news.5 hours = 6 }
+	}
+}
+
+news_event = {
+	id = russia_collapse_news.1
+	title = russia_collapse_news.1.t
+	desc = russia_collapse_news.1.d
+	picture = GFX_news_event_generic_sign_treaty1
+	major = yes
+
+	is_triggered_only = yes
+	fire_only_once = yes
+
+	option = {
+		name = russia_collapse_news.1.a
+	}
+}
+
+news_event = {
+	id = russia_collapse_news.2
+	title = russia_collapse_news.2.t
+	desc = russia_collapse_news.2.d
+	picture = GFX_news_event_generic_sign_treaty2
+	major = yes
+
+	is_triggered_only = yes
+	fire_only_once = yes
+
+	option = {
+		name = russia_collapse_news.2.a
+	}
+}
+
+news_event = {
+	id = russia_collapse_news.3
+	title = russia_collapse_news.3.t
+	desc = russia_collapse_news.3.d
+	picture = GFX_news_event_generic_sign_treaty3
+	major = yes
+
+	is_triggered_only = yes
+	fire_only_once = yes
+
+	option = {
+		name = russia_collapse_news.3.a
+	}
+}
+
+news_event = {
+	id = russia_collapse_news.4
+	title = russia_collapse_news.4.t
+	desc = russia_collapse_news.4.d
+	picture = GFX_news_event_german_soldiers
+	major = yes
+
+	is_triggered_only = yes
+	fire_only_once = yes
+
+	option = {
+		name = russia_collapse_news.4.a
+	}
+}
+
+news_event = {
+	id = russia_collapse_news.5
+	title = russia_collapse_news.5.t
+	desc = russia_collapse_news.5.d
+	picture = GFX_news_event_generic_funeral
+	major = yes
+
+	is_triggered_only = yes
+	fire_only_once = yes
+
+	# Music of the final collapse (music/russia_collapse.ogg, about 1 minute)
+	immediate = {
+		hidden_effect = { play_song = "russia_collapse" }
+	}
+
+	option = {
+		name = russia_collapse_news.5.a
+	}
+}
+
+# The United States are asked to send volunteers to the Far Eastern Republic
+# (only fired for a human United States; an AI sends them automatically)
+country_event = {
+	id = russia_collapse.10
+	title = russia_collapse.10.t
+	desc = russia_collapse.10.d
+	picture = GFX_report_event_generic_rally2
+
+	is_triggered_only = yes
+	fire_only_once = yes
+
+	trigger = {
+		country_exists = RFE
+	}
+
+	option = { # Send the volunteers
+		name = russia_collapse.10.a
+		custom_effect_tooltip = russia_collapse.10.a_tt
+		hidden_effect = {
+			RUC_send_american_volunteers = yes
+		}
+	}
+
+	option = { # Stay out of it
+		name = russia_collapse.10.b
+	}
+}
+
+# The American volunteers land in the Far East
+news_event = {
+	id = russia_collapse_news.6
+	title = russia_collapse_news.6.t
+	desc = russia_collapse_news.6.d
+	picture = GFX_news_event_german_soldiers
+	major = yes
+
+	is_triggered_only = yes
+	fire_only_once = yes
+
+	option = {
+		name = russia_collapse_news.6.a
+	}
+}
