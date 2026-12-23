@@ -677,6 +677,8 @@ RUC_fall_of_the_republic = {
 }
 
 # 10 divisions of American volunteers join the Far Eastern Republic
+# 10 divisions of American volunteers join the Far Eastern Republic,
+# in a state it holds (Kamchatka first), and the world is told
 RUC_send_american_volunteers = {
 	if = {
 		limit = { country_exists = RFE }
@@ -691,49 +693,51 @@ RUC_send_american_volunteers = {
 					infantry = { x = 1 y = 1 }
 				}
 			}
-			capital_scope = {
+			random_owned_controlled_state = {
+				prioritize = { 637 }
 				create_unit = {
-					division = "division_template = \"American Volunteers\" start_experience_factor = 0.3 start_equipment_factor = 1"
+					division = "name = \"1st American Volunteer Division\" division_template = \"American Volunteers\" start_experience_factor = 0.3 start_equipment_factor = 1"
 					owner = PREV
 				}
 				create_unit = {
-					division = "division_template = \"American Volunteers\" start_experience_factor = 0.3 start_equipment_factor = 1"
+					division = "name = \"2nd American Volunteer Division\" division_template = \"American Volunteers\" start_experience_factor = 0.3 start_equipment_factor = 1"
 					owner = PREV
 				}
 				create_unit = {
-					division = "division_template = \"American Volunteers\" start_experience_factor = 0.3 start_equipment_factor = 1"
+					division = "name = \"3rd American Volunteer Division\" division_template = \"American Volunteers\" start_experience_factor = 0.3 start_equipment_factor = 1"
 					owner = PREV
 				}
 				create_unit = {
-					division = "division_template = \"American Volunteers\" start_experience_factor = 0.3 start_equipment_factor = 1"
+					division = "name = \"4th American Volunteer Division\" division_template = \"American Volunteers\" start_experience_factor = 0.3 start_equipment_factor = 1"
 					owner = PREV
 				}
 				create_unit = {
-					division = "division_template = \"American Volunteers\" start_experience_factor = 0.3 start_equipment_factor = 1"
+					division = "name = \"5th American Volunteer Division\" division_template = \"American Volunteers\" start_experience_factor = 0.3 start_equipment_factor = 1"
 					owner = PREV
 				}
 				create_unit = {
-					division = "division_template = \"American Volunteers\" start_experience_factor = 0.3 start_equipment_factor = 1"
+					division = "name = \"6th American Volunteer Division\" division_template = \"American Volunteers\" start_experience_factor = 0.3 start_equipment_factor = 1"
 					owner = PREV
 				}
 				create_unit = {
-					division = "division_template = \"American Volunteers\" start_experience_factor = 0.3 start_equipment_factor = 1"
+					division = "name = \"7th American Volunteer Division\" division_template = \"American Volunteers\" start_experience_factor = 0.3 start_equipment_factor = 1"
 					owner = PREV
 				}
 				create_unit = {
-					division = "division_template = \"American Volunteers\" start_experience_factor = 0.3 start_equipment_factor = 1"
+					division = "name = \"8th American Volunteer Division\" division_template = \"American Volunteers\" start_experience_factor = 0.3 start_equipment_factor = 1"
 					owner = PREV
 				}
 				create_unit = {
-					division = "division_template = \"American Volunteers\" start_experience_factor = 0.3 start_equipment_factor = 1"
+					division = "name = \"9th American Volunteer Division\" division_template = \"American Volunteers\" start_experience_factor = 0.3 start_equipment_factor = 1"
 					owner = PREV
 				}
 				create_unit = {
-					division = "division_template = \"American Volunteers\" start_experience_factor = 0.3 start_equipment_factor = 1"
+					division = "name = \"10th American Volunteer Division\" division_template = \"American Volunteers\" start_experience_factor = 0.3 start_equipment_factor = 1"
 					owner = PREV
 				}
 			}
 			add_ideas = RFE_american_volunteers
 		}
+		news_event = { id = russia_collapse_news.6 hours = 6 }
 	}
 }

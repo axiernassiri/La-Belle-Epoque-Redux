@@ -205,3 +205,19 @@ country_event = {
 		name = russia_collapse.10.b
 	}
 }
+
+# The American volunteers land in the Far East
+news_event = {
+	id = russia_collapse_news.6
+	title = russia_collapse_news.6.t
+	desc = russia_collapse_news.6.d
+	picture = GFX_news_event_german_soldiers
+	major = yes
+
+	is_triggered_only = yes
+	fire_only_once = yes
+
+	option = {
+		name = russia_collapse_news.6.a
+	}
+}
