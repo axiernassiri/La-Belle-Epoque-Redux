@@ -2031,8 +2031,16 @@ FRA_foreign_stuff_cat = {
 		
 		complete_effect = {
 			custom_effect_tooltip = FRA_dismantle_the_russian_empire_tt
+			custom_effect_tooltip = FRA_russia_collapse_tt
 			hidden_effect = {
 				FRA_russia_muscovy = yes
+				# Collapse of Russia, counted from the creation of Muscovy
+				set_global_flag = RUC_muscovy_created
+				country_event = { id = russia_collapse.1 days = 20 }
+				country_event = { id = russia_collapse.2 days = 22 }
+				country_event = { id = russia_collapse.3 days = 25 }
+				country_event = { id = russia_collapse.4 days = 40 }
+				country_event = { id = russia_collapse.5 days = 45 }
 			}
 		}
 	}
