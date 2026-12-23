@@ -8,7 +8,8 @@
 #  Day 40 : the Russian Free Army rises against the Republic
 #  Day 45 : fall of the Republic, independence of Siberia, the imperial garrisons,
 #           the Chinese protectorate of Outer Manchuria and the Far Eastern Republic;
-#           the United States take Alaska; the Arctic north becomes unclaimed land
+#           the Arctic north becomes unclaimed land
+#  Alaska : if Russia still holds it when Muscovy is created, it goes straight to the United States
 
 # Small army for a newly born country, in its capital (scope: the country)
 RUC_raise_army_small = {
@@ -69,6 +70,85 @@ RUC_raise_army_large = {
 	}
 }
 
+# Day 0 : if Russia still holds Alaska, the United States take it at once
+RUC_alaska_to_usa = {
+	if = {
+		limit = { country_exists = USA }
+		every_state = {
+			limit = {
+				is_owned_by = SOV
+				OR = {
+					state = 463
+					state = 986
+				}
+			}
+			USA = {
+				transfer_state = PREV
+			}
+		}
+	}
+}
+
+# Army of the Russian Free Army, strong enough to defeat the Republic (scope: the country)
+RUC_raise_army_free_army = {
+	# 7 divisions from the large army, plus 13 more: 20 divisions in all
+	RUC_raise_army_large = yes
+	capital_scope = {
+		create_unit = {
+			division = "division_template = \"Revolutionary Infantry\" start_experience_factor = 0.4 start_equipment_factor = 1"
+			owner = PREV
+		}
+		create_unit = {
+			division = "division_template = \"Revolutionary Infantry\" start_experience_factor = 0.4 start_equipment_factor = 1"
+			owner = PREV
+		}
+		create_unit = {
+			division = "division_template = \"Revolutionary Infantry\" start_experience_factor = 0.4 start_equipment_factor = 1"
+			owner = PREV
+		}
+		create_unit = {
+			division = "division_template = \"Revolutionary Infantry\" start_experience_factor = 0.4 start_equipment_factor = 1"
+			owner = PREV
+		}
+		create_unit = {
+			division = "division_template = \"Revolutionary Infantry\" start_experience_factor = 0.4 start_equipment_factor = 1"
+			owner = PREV
+		}
+		create_unit = {
+			division = "division_template = \"Revolutionary Infantry\" start_experience_factor = 0.4 start_equipment_factor = 1"
+			owner = PREV
+		}
+		create_unit = {
+			division = "division_template = \"Revolutionary Infantry\" start_experience_factor = 0.4 start_equipment_factor = 1"
+			owner = PREV
+		}
+		create_unit = {
+			division = "division_template = \"Revolutionary Infantry\" start_experience_factor = 0.4 start_equipment_factor = 1"
+			owner = PREV
+		}
+		create_unit = {
+			division = "division_template = \"Revolutionary Infantry\" start_experience_factor = 0.4 start_equipment_factor = 1"
+			owner = PREV
+		}
+		create_unit = {
+			division = "division_template = \"Cossack Cavalry\" start_experience_factor = 0.4 start_equipment_factor = 1"
+			owner = PREV
+		}
+		create_unit = {
+			division = "division_template = \"Cossack Cavalry\" start_experience_factor = 0.4 start_equipment_factor = 1"
+			owner = PREV
+		}
+		create_unit = {
+			division = "division_template = \"Cossack Cavalry\" start_experience_factor = 0.4 start_equipment_factor = 1"
+			owner = PREV
+		}
+		create_unit = {
+			division = "division_template = \"Cossack Cavalry\" start_experience_factor = 0.4 start_equipment_factor = 1"
+			owner = PREV
+		}
+	}
+}
+
 # Day 20 : the Republic of Russia
 RUC_create_republic = {
 	every_state = {
@@ -102,7 +182,6 @@ RUC_create_republic = {
 				state = 407
 				state = 408
 				state = 409
-				state = 463
 				state = 516
 				state = 555
 				state = 560
@@ -164,7 +243,6 @@ RUC_create_republic = {
 				state = 880
 				state = 881
 				state = 882
-				state = 986
 				state = 1268
 			}
 		}
@@ -299,7 +377,7 @@ RUC_anarchist_revolution = {
 	}
 	if = {
 		limit = { country_exists = RFA }
-		RFA = { RUC_raise_army_large = yes }
+		RFA = { RUC_raise_army_free_army = yes }
 		if = {
 			limit = { country_exists = RUR }
 			RFA = {
@@ -451,26 +529,6 @@ RUC_fall_of_the_republic = {
 				}
 			}
 			GOM = {
-				transfer_state = PREV
-			}
-		}
-	}
-
-	# Alaska goes to the United States
-	if = {
-		limit = { country_exists = USA }
-		every_state = {
-			limit = {
-				OR = {
-					is_owned_by = RUR
-					is_owned_by = SOV
-				}
-				OR = {
-					state = 463
-					state = 986
-				}
-			}
-			USA = {
 				transfer_state = PREV
 			}
 		}

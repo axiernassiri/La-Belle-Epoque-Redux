@@ -2036,6 +2036,7 @@ FRA_foreign_stuff_cat = {
 				FRA_russia_muscovy = yes
 				# Collapse of Russia, counted from the creation of Muscovy
 				set_global_flag = RUC_muscovy_created
+				RUC_alaska_to_usa = yes
 				country_event = { id = russia_collapse.1 days = 20 }
 				country_event = { id = russia_collapse.2 days = 22 }
 				country_event = { id = russia_collapse.3 days = 25 }
