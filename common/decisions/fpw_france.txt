@@ -7572,7 +7572,7 @@ FRA_bop_blue_bonapartistes_category = {
 
 		days_re_enable = 21
 
-		cost = 50
+		cost = 25
 		
 		complete_effect = {
 			add_stability = -0.02
@@ -7609,7 +7609,7 @@ FRA_bop_blue_bonapartistes_category = {
 		fire_only_once = no
 		days_re_enable = 30
 
-		cost = 75
+		cost = 50
 		
 		complete_effect = {
 			
@@ -7650,7 +7650,7 @@ FRA_bop_blue_bonapartistes_category = {
 
 		fire_only_once = yes
 
-		cost = 100
+		cost = 75
 		
 		complete_effect = {
 			add_popularity = {
