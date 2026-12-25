@@ -1986,3 +1986,56 @@ country_event = {
 		}
 	}
 }
+
+# Hunger and unrest if the macinato is left unanswered
+country_event = {
+	id = italy_fpw.80
+	title = italy_fpw.80.t
+	desc = italy_fpw.80.d
+	picture = GFX_report_event_generic_rally
+	is_triggered_only = yes
+	trigger = {
+		original_tag = ITA
+		has_country_flag = ITA_macinato_active
+		NOT = { has_country_flag = ITA_macinato_unrest_mitigated }
+		NOT = { has_completed_focus = ITA_mitigate_fiscal_unrest }
+	}
+	option = {
+		name = italy_fpw.80.a
+		ai_chance = { factor = 60 }
+		add_timed_idea = { idea = fpw_ITA_countryside_wheat_relief days = 180 }
+		add_political_power = -25
+	}
+	option = {
+		name = italy_fpw.80.b
+		ai_chance = { factor = 40 }
+		add_timed_idea = { idea = fpw_ITA_macinato_unrest days = 180 }
+		add_stability = -0.05
+	}
+}
+
+# Kingdom schools begin to lift illiteracy
+country_event = {
+	id = italy_fpw.81
+	title = italy_fpw.81.t
+	desc = italy_fpw.81.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	trigger = {
+		original_tag = ITA
+		has_completed_focus = ITA_school_for_the_kingdom
+	}
+	option = {
+		name = italy_fpw.81.a
+		if = {
+			limit = { has_idea = fpw_ITA_an_alphabetic_country }
+			remove_ideas = fpw_ITA_an_alphabetic_country
+		}
+		if = {
+			limit = { has_idea = fpw_ITA_kingdom_school_drive }
+			remove_ideas = fpw_ITA_kingdom_school_drive
+		}
+		add_research_slot = 1
+		add_stability = 0.03
+	}
+}
