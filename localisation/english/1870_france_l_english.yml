@@ -138,6 +138,8 @@ FRA_intense_political_divisio_6: "Shattered Political Order"
 FRA_communards_strike_first: "Communards Strike First!"
 FRA_the_communard_uprising: "Communard Uprising"
 FRA_oppositions_last_roar: "The Opposition's Final Hour"
+FPC_communard_sabotage: "Communard Sabotage"
+FPC_the_cost_of_victory: "The Price of Victory"
 
 
 ##### ███████  ██████   ██████ ██    ██ ███████ ███████ ███████ 
@@ -650,6 +652,14 @@ FRA_renovation_of_the_jardins_des_champs_elysees: "Remodel the Champs-Élysées 
 FRA_finish_the_place_du_chateau_d_eau: "Finish the Place du Château-d'Eau"
 FRA_extension_of_the_boulevard_haussmann: "Extend Boulevard Haussmann"
 FRA_building_the_boulevard_saint_germain: "Open Boulevard Saint-Germain"
+# Commune
+FPC_economic_recovery_cat: "Building French Communism"
+FPC_confiscate_the_property_of_all_emigrants_and_rebels: "Confiscate the Property of Rebels"
+FPC_increase_taxes: "Tax the Rich"
+FPC_invest_in_reconstruction_plans: "Invest in Reconstruction"
+FPC_centralisation_of_credits_and_banks: "Centralisation of Credit"
+
+FPC_restoring_the_order_cat: "Securing the Commune" # Junker fix this
 # Rally the Opposition
 FRA_preparatives_for_the_revolution_cat: "Fires of Revolution"
 fra_french_revolution: "The §RFrench Revolution§! has begun"
@@ -1310,7 +1320,6 @@ FRA_bonapartistes_side_total_control_range: "Total §2Bonapartist§! Control"
 FRA_form_the_napoleon_paramilitary_unit: "Organise a Napoleonic Paramilitary"
 FRA_help_from_the_police: "Enlist the Gendarmes"
 FRA_seek_cooperation_from_liberals: "Work with the Liberals"
-
 
 # MIOS
 FRA_gastinne_renette_organization: "Gastinne Renette"
