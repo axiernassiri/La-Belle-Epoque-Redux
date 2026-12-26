@@ -90,15 +90,6 @@ update_operation_ai = {
 			add_to_temp_array = { operation_types = token:operation_infiltrate_armed_forces_army }
 			add_to_temp_array = { operation_types_scores = score }
 			
-			# air infiltration
-			set_temp_variable = { score = 50 }
-			add_to_temp_variable = { t = num_deployed_planes }
-			divide_temp_variable = { t = 10 }
-			add_to_temp_variable = { score = t }
-			clamp_temp_variable = { var = score max = 180 }
-			add_to_temp_array = { operation_types = token:operation_infiltrate_armed_forces_airforce }
-			add_to_temp_array = { operation_types_scores = score }
-			
 			# navy infiltration
 			var:generic_operation_target = {
 				if = {

@@ -65,18 +65,6 @@ operation_rescue_operative = { ### 0 1/35
 
 	phases = { #infiltration
 		infiltration_border = { base = 25 }
-		infiltration_submarine = { base = 25 }
-		infiltration_paradrop = { 
-			base = 25 
-			modifier = {
-				ROOT = { 
-					has_equipment = {
-						transport_plane_equipment < 1
-					}
-				}
-				factor = 0
-			}
-		}
 		infiltration_diplomatic = {
 			base = 25
 			modifier = {
@@ -100,20 +88,8 @@ operation_rescue_operative = { ### 0 1/35
 		free_operative_smuggle_in_escape_gear = { base = 33 }
 	}
 	phases = { #exfiltration
-		exfiltration_air_pickup = { 
-			base = 15 
-			modifier = {
-				ROOT = { 
-					has_equipment = {
-						transport_plane_equipment < 1
-					}
-				}
-				factor = 0
-			}
-		}
 		exfiltration_border = { base = 30 }
 		exfiltration_go_to_ground = { base = 30 }
-		exfiltration_submarine_pickup = { base = 25 }
 	}
 }
 
@@ -208,18 +184,6 @@ operation_infiltrate_civilian = { ### 1 1/35
 
 	phases = { #infiltration
 		infiltration_border = { base = 25 }
-		infiltration_submarine = { base = 25 }
-		infiltration_paradrop = { 
-			base = 25 
-			modifier = {
-				ROOT = { 
-					has_equipment = {
-						transport_plane_equipment < 1
-					}
-				}
-				factor = 0
-			}
-		}
 		infiltration_diplomatic = {
 			base = 25
 			modifier = {
@@ -243,20 +207,8 @@ operation_infiltrate_civilian = { ### 1 1/35
 		}
 	}
 	phases = { #exfiltration
-		exfiltration_air_pickup = { 
-			base = 15 
-			modifier = {
-				ROOT = { 
-					has_equipment = {
-						transport_plane_equipment < 1
-					}
-				}
-				factor = 0
-			}
-		}
 		exfiltration_border = { base = 30 }
 		exfiltration_go_to_ground = { base = 30 }
-		exfiltration_submarine_pickup = { base = 25 }
 	}
 }
 
@@ -385,9 +337,8 @@ operation_fake_intel = { ### 2 1/40
 	
 	#since this operation is taking place in friendly territory, no infiltration/exfiltration is necessary
 	phases = { #
-		fake_intel_decoy_tanks = { base = 33 }
-		fake_intel_radio_deception = { base = 33 }
-		fake_intel_deliberate_leaks = { base = 33 }
+		fake_intel_decoy_tanks = { base = 50 }
+		fake_intel_deliberate_leaks = { base = 50 }
 	}
 	phases = { #fake intel
 		fake_intel_press_releases = { base = 50 }
@@ -416,7 +367,6 @@ operation_capture_cipher = { ### 3 1/55
 			target = FROM
 			value > 25
 		}
-		has_tech = mechanical_computing
 		has_done_agency_upgrade = upgrade_form_department
 		NOT = {
 			ROOT = { is_fully_decrypted = FROM }
@@ -494,18 +444,6 @@ operation_capture_cipher = { ### 3 1/55
 
 	phases = { #infiltration
 		infiltration_border = { base = 25 }
-		infiltration_submarine = { base = 25 }
-		infiltration_paradrop = { 
-			base = 25 
-			modifier = {
-				ROOT = { 
-					has_equipment = {
-						transport_plane_equipment < 1
-					}
-				}
-				factor = 0
-			}
-		}
 		infiltration_diplomatic = {
 			base = 25
 			modifier = {
@@ -532,20 +470,8 @@ operation_capture_cipher = { ### 3 1/55
 	}
 
 	phases = { #exfiltration
-		exfiltration_air_pickup = { 
-			base = 15 
-			modifier = {
-				ROOT = { 
-					has_equipment = {
-						transport_plane_equipment < 1
-					}
-				}
-				factor = 0
-			}
-		}
 		exfiltration_border = { base = 30 }
 		exfiltration_go_to_ground = { base = 30 }
-		exfiltration_submarine_pickup = { base = 25 }
 	}
 }
 
@@ -639,18 +565,6 @@ operation_infiltrate_armed_forces_army = { ### 4 1/55
 	}
 	phases = { #infiltration
 		infiltration_border = { base = 25 }
-		infiltration_submarine = { base = 25 }
-		infiltration_paradrop = { 
-			base = 25 
-			modifier = {
-				ROOT = { 
-					has_equipment = {
-						transport_plane_equipment < 1
-					}
-				}
-				factor = 0
-			}
-		}
 		infiltration_diplomatic = {
 			base = 25
 			modifier = {
@@ -681,20 +595,8 @@ operation_infiltrate_armed_forces_army = { ### 4 1/55
 		}
 	}
 	phases = { #exfiltration
-		exfiltration_air_pickup = { 
-			base = 15 
-			modifier = {
-				ROOT = { 
-					has_equipment = {
-						transport_plane_equipment < 1
-					}
-				}
-				factor = 0
-			}
-		}
 		exfiltration_border = { base = 30 }
 		exfiltration_go_to_ground = { base = 30 }
-		exfiltration_submarine_pickup = { base = 25 }
 	}
 }
 
@@ -797,18 +699,6 @@ operation_infiltrate_armed_forces_navy = { ### 5 1/55
 	}
 	phases = { #infiltration
 		infiltration_border = { base = 25 }
-		infiltration_submarine = { base = 25 }
-		infiltration_paradrop = { 
-			base = 25 
-			modifier = {
-				ROOT = { 
-					has_equipment = {
-						transport_plane_equipment < 1
-					}
-				}
-				factor = 0
-			}
-		}
 		infiltration_diplomatic = {
 			base = 25
 			modifier = {
@@ -839,20 +729,8 @@ operation_infiltrate_armed_forces_navy = { ### 5 1/55
 		}
 	}
 	phases = { #exfiltration
-		exfiltration_air_pickup = { 
-			base = 15 
-			modifier = {
-				ROOT = { 
-					has_equipment = {
-						transport_plane_equipment < 1
-					}
-				}
-				factor = 0
-			}
-		}
 		exfiltration_border = { base = 30 }
 		exfiltration_go_to_ground = { base = 30 }
-		exfiltration_submarine_pickup = { base = 25 }
 	}
 }
 
@@ -867,7 +745,12 @@ operation_infiltrate_armed_forces_airforce = { ### 6 1/55
 	network_strength = 50
 	operatives = 2
 
+	allowed = {
+		always = no
+	}
+
 	visible = {
+		always = no
 		network_national_coverage = {
 			target = FROM
 			value > 0
@@ -948,18 +831,6 @@ operation_infiltrate_armed_forces_airforce = { ### 6 1/55
 
 	phases = { #infiltration
 		infiltration_border = { base = 25 }
-		infiltration_submarine = { base = 25 }
-		infiltration_paradrop = { 
-			base = 25 
-			modifier = {
-				ROOT = { 
-					has_equipment = {
-						transport_plane_equipment < 1
-					}
-				}
-				factor = 0
-			}
-		}
 		infiltration_diplomatic = {
 			base = 25
 			modifier = {
@@ -990,20 +861,8 @@ operation_infiltrate_armed_forces_airforce = { ### 6 1/55
 		}
 	}
 	phases = { #exfiltration
-		exfiltration_air_pickup = { 
-			base = 15 
-			modifier = {
-				ROOT = { 
-					has_equipment = {
-						transport_plane_equipment < 1
-					}
-				}
-				factor = 0
-			}
-		}
 		exfiltration_border = { base = 30 }
 		exfiltration_go_to_ground = { base = 30 }
-		exfiltration_submarine_pickup = { base = 25 }
 	}
 }
 
@@ -1241,18 +1100,6 @@ operation_coup_government = { ### 7 1/70
 
 	phases = { #infiltration
 		infiltration_border = { base = 25 }
-		infiltration_submarine = { base = 25 }
-		infiltration_paradrop = { 
-			base = 25 
-			modifier = {
-				ROOT = { 
-					has_equipment = {
-						transport_plane_equipment < 1
-					}
-				}
-				factor = 0
-			}
-		}
 		infiltration_diplomatic = {
 			base = 25
 			modifier = {
@@ -1404,10 +1251,6 @@ operation_boost_resistance = { ### 8 2/40
 	
 	phases = { #infiltration
 		infiltration_border = { base = 50 }
-		infiltration_submarine = { base = 25 }
-		infiltration_paradrop = { 
-			base = 25 
-		}
 	}
 	phases = { #resistance support
 		resistance_support_arms_depots = { base = 25 }
@@ -1416,12 +1259,8 @@ operation_boost_resistance = { ### 8 2/40
 		resistance_support_coordinate_groups = { base = 25 }
 	}
 	phases = { #exfiltration
-		exfiltration_air_pickup = { 
-			base = 15 
-		}
 		exfiltration_border = { base = 30 }
 		exfiltration_go_to_ground = { base = 30 }
-		exfiltration_submarine_pickup = { base = 25 }
 	}
 }
 
@@ -1568,39 +1407,14 @@ operation_make_resistance_contacts = { ### 9 2/40
 	
 	phases = { #infiltration
 		infiltration_border = { base = 25 }
-		infiltration_submarine = { base = 25 }
-		infiltration_paradrop = { 
-			base = 25 
-			modifier = {
-				ROOT = { 
-					has_equipment = {
-						transport_plane_equipment < 1
-					}
-				}
-				factor = 0
-			}
-		}
 	}
 	phases = { #resistance contacts
-		resistance_contacts_radio_circuits = { base = 33 }
-		resistance_support_pidgeons = { base = 33 }
-		resistance_contacts_briefings = { base = 33 }
+		resistance_support_pidgeons = { base = 50 }
+		resistance_contacts_briefings = { base = 50 }
 	}
 	phases = { #exfiltration
-		exfiltration_air_pickup = { 
-			base = 15 
-			modifier = {
-				ROOT = { 
-					has_equipment = {
-						transport_plane_equipment < 1
-					}
-				}
-				factor = 0
-			}
-		}
 		exfiltration_border = { base = 30 }
 		exfiltration_go_to_ground = { base = 30 }
-		exfiltration_submarine_pickup = { base = 25 }
 	}
 }
 
@@ -1675,18 +1489,6 @@ operation_collaboration_government = { ### 10 2/55
 
 	phases = { #infiltration
 		infiltration_border = { base = 25 }
-		infiltration_submarine = { base = 25 }
-		infiltration_paradrop = { 
-			base = 25 
-			modifier = {
-				ROOT = { 
-					has_equipment = {
-						transport_plane_equipment < 1
-					}
-				}
-				factor = 0
-			}
-		}
 		infiltration_diplomatic = {
 			base = 25
 			modifier = {
@@ -1704,20 +1506,8 @@ operation_collaboration_government = { ### 10 2/55
 		collaboration_government_contact_military_officers = { base = 33 }
 	}
 	phases = { #exfiltration
-		exfiltration_air_pickup = { 
-			base = 15 
-			modifier = {
-				ROOT = { 
-					has_equipment = {
-						transport_plane_equipment < 1
-					}
-				}
-				factor = 0
-			}
-		}
 		exfiltration_border = { base = 30 }
 		exfiltration_go_to_ground = { base = 30 }
-		exfiltration_submarine_pickup = { base = 25 }
 	}
 }
 
@@ -1732,7 +1522,12 @@ operation_coordinated_strike = { ### 11 2/70
 	network_strength = 70
 	operatives = 2
 
+	allowed = {
+		always = no
+	}
+
 	visible = {
+		always = no
 		network_strength = {
 			target = FROM
 			value > 35
@@ -1784,18 +1579,6 @@ operation_coordinated_strike = { ### 11 2/70
 
 	phases = { #infiltration
 		infiltration_border = { base = 25 }
-		infiltration_submarine = { base = 25 }
-		infiltration_paradrop = { 
-			base = 25 
-			modifier = {
-				ROOT = { 
-					has_equipment = {
-						transport_plane_equipment < 1
-					}
-				}
-				factor = 0
-			}
-		}
 		infiltration_diplomatic = {
 			base = 25
 			modifier = {
@@ -1873,8 +1656,8 @@ operation_steal_tech_civilian = { ### 12 3/35
 	outcome_execute = {
 		ROOT = {
 			steal_random_tech_bonus = {
-				folder = electronics_folder
-				folder = industry_folder
+				folder = fpw_electronics_folder
+				folder = fpw_industry_folder
 				bonus = 3.0
 				name = operation_steal_tech_civilian
 				target = FROM
@@ -1893,8 +1676,8 @@ operation_steal_tech_civilian = { ### 12 3/35
 			33 = {
 				ROOT = {
 					steal_random_tech_bonus = {
-						folder = electronics_folder
-						folder = industry_folder
+						folder = fpw_electronics_folder
+						folder = fpw_industry_folder
 
 						bonus = 3.0
 						ahead_reduction = 2
@@ -1909,8 +1692,8 @@ operation_steal_tech_civilian = { ### 12 3/35
 			67 = {
 				ROOT = {
 					steal_random_tech_bonus = {
-						folder = electronics_folder
-						folder = industry_folder
+						folder = fpw_electronics_folder
+						folder = fpw_industry_folder
 
 						bonus = 3.0
 						ahead_reduction = 1
@@ -1928,8 +1711,8 @@ operation_steal_tech_civilian = { ### 12 3/35
 	outcome_potential = {
 		ROOT = {
 			steal_random_tech_bonus = {
-				folder = electronics_folder
-				folder = industry_folder
+				folder = fpw_electronics_folder
+				folder = fpw_industry_folder
 				bonus = 3.0
 				dynamic = yes
 				instant = yes
@@ -1943,18 +1726,6 @@ operation_steal_tech_civilian = { ### 12 3/35
 
 	phases = { #infiltration
 		infiltration_border = { base = 25 }
-		infiltration_submarine = { base = 25 }
-		infiltration_paradrop = { 
-			base = 25 
-			modifier = {
-				ROOT = { 
-					has_equipment = {
-						transport_plane_equipment < 1
-					}
-				}
-				factor = 0
-			}
-		}
 		infiltration_diplomatic = {
 			base = 25
 			modifier = {
@@ -1978,20 +1749,8 @@ operation_steal_tech_civilian = { ### 12 3/35
 		steal_blueprints_middle_manager = { base = 20 }
 	}
 	phases = { #exfiltration
-		exfiltration_air_pickup = { 
-			base = 15 
-			modifier = {
-				ROOT = { 
-					has_equipment = {
-						transport_plane_equipment < 1
-					}
-				}
-				factor = 0
-			}
-		}
 		exfiltration_border = { base = 30 }
 		exfiltration_go_to_ground = { base = 30 }
-		exfiltration_submarine_pickup = { base = 25 }
 	}
 }
 
@@ -2078,18 +1837,6 @@ operation_targeted_sabotage_industry = { ### 13 3/35
 
 	phases = { #infiltration
 		infiltration_border = { base = 25 }
-		infiltration_submarine = { base = 25 }
-		infiltration_paradrop = { 
-			base = 25 
-			modifier = {
-				ROOT = { 
-					has_equipment = {
-						transport_plane_equipment < 1
-					}
-				}
-				factor = 0
-			}
-		}
 		infiltration_diplomatic = {
 			base = 25
 			modifier = {
@@ -2112,20 +1859,8 @@ operation_targeted_sabotage_industry = { ### 13 3/35
 		targeted_sabotage_organize_more_meetings = { base = 10 }
 	}
 	phases = { #exfiltration
-		exfiltration_air_pickup = { 
-			base = 15 
-			modifier = {
-				ROOT = { 
-					has_equipment = {
-						transport_plane_equipment < 1
-					}
-				}
-				factor = 0
-			}
-		}
 		exfiltration_border = { base = 30 }
 		exfiltration_go_to_ground = { base = 30 }
-		exfiltration_submarine_pickup = { base = 25 }
 	}
 }
 
@@ -2207,18 +1942,6 @@ operation_targeted_sabotage_infrastructure = { ### 14 3/35
 	}
 	phases = { #infiltration
 		infiltration_border = { base = 25 }
-		infiltration_submarine = { base = 25 }
-		infiltration_paradrop = { 
-			base = 25 
-			modifier = {
-				ROOT = { 
-					has_equipment = {
-						transport_plane_equipment < 1
-					}
-				}
-				factor = 0
-			}
-		}
 		infiltration_diplomatic = {
 			base = 25
 			modifier = {
@@ -2243,20 +1966,8 @@ operation_targeted_sabotage_infrastructure = { ### 14 3/35
 		targeted_sabotage_immobilize_rolling_stock = { base = 25 }
 	}
 	phases = { #exfiltration
-		exfiltration_air_pickup = { 
-			base = 15 
-			modifier = {
-				ROOT = { 
-					has_equipment = {
-						transport_plane_equipment < 1
-					}
-				}
-				factor = 0
-			}
-		}
 		exfiltration_border = { base = 30 }
 		exfiltration_go_to_ground = { base = 30 }
-		exfiltration_submarine_pickup = { base = 25 }
 	}
 }
 
@@ -2339,18 +2050,6 @@ operation_targeted_sabotage_resources = { ### 15 3/35
 	}
 	phases = { #infiltration
 		infiltration_border = { base = 25 }
-		infiltration_submarine = { base = 25 }
-		infiltration_paradrop = { 
-			base = 25 
-			modifier = {
-				ROOT = { 
-					has_equipment = {
-						transport_plane_equipment < 1
-					}
-				}
-				factor = 0
-			}
-		}
 		infiltration_diplomatic = {
 			base = 25
 			modifier = {
@@ -2373,20 +2072,8 @@ operation_targeted_sabotage_resources = { ### 15 3/35
 		targeted_sabotage_destroy_mining_equipment = { base = 50 }
 	}
 	phases = { #exfiltration
-		exfiltration_air_pickup = { 
-			base = 15 
-			modifier = {
-				ROOT = { 
-					has_equipment = {
-						transport_plane_equipment < 1
-					}
-				}
-				factor = 0
-			}
-		}
 		exfiltration_border = { base = 30 }
 		exfiltration_go_to_ground = { base = 30 }
-		exfiltration_submarine_pickup = { base = 25 }
 	}
 }
 
@@ -2437,10 +2124,10 @@ operation_steal_tech_army = { ### 16 3/55
 			}
 			ROOT = {
 				steal_random_tech_bonus = {
-					folder = armour_folder
-					folder = artillery_folder
-					folder = infantry_folder
-					folder = support_folder
+					folder = fpw_cavalry_folder
+					folder = fpw_artillery_folder
+					folder = fpw_infantry_folder
+					folder = fpw_support_folder
 					bonus = 3.0
 					dynamic = yes
 					instant = yes
@@ -2457,10 +2144,10 @@ operation_steal_tech_army = { ### 16 3/55
 		else = {
 			ROOT = {
 				steal_random_tech_bonus = {
-					folder = nsb_armour_folder
-					folder = artillery_folder
-					folder = infantry_folder
-					folder = support_folder
+					folder = fpw_cavalry_folder
+					folder = fpw_artillery_folder
+					folder = fpw_infantry_folder
+					folder = fpw_support_folder
 					bonus = 3.0
 					dynamic = yes
 					instant = yes
@@ -2486,10 +2173,10 @@ operation_steal_tech_army = { ### 16 3/55
 					}
 					ROOT = {
 						steal_random_tech_bonus = {
-							folder = armour_folder
-							folder = artillery_folder
-							folder = infantry_folder
-							folder = support_folder
+							folder = fpw_cavalry_folder
+							folder = fpw_artillery_folder
+							folder = fpw_infantry_folder
+							folder = fpw_support_folder
 
 							bonus = 3.0
 							ahead_reduction = 2
@@ -2504,10 +2191,10 @@ operation_steal_tech_army = { ### 16 3/55
 				else = {
 					ROOT = {
 						steal_random_tech_bonus = {
-							folder = nsb_armour_folder
-							folder = artillery_folder
-							folder = infantry_folder
-							folder = support_folder
+							folder = fpw_cavalry_folder
+							folder = fpw_artillery_folder
+							folder = fpw_infantry_folder
+							folder = fpw_support_folder
 
 							bonus = 3.0
 							ahead_reduction = 2
@@ -2527,10 +2214,10 @@ operation_steal_tech_army = { ### 16 3/55
 					}
 					ROOT = {
 						steal_random_tech_bonus = {
-							folder = armour_folder
-							folder = artillery_folder
-							folder = infantry_folder
-							folder = support_folder
+							folder = fpw_cavalry_folder
+							folder = fpw_artillery_folder
+							folder = fpw_infantry_folder
+							folder = fpw_support_folder
 	
 							bonus = 3.0
 							dynamic = yes
@@ -2545,10 +2232,10 @@ operation_steal_tech_army = { ### 16 3/55
 				else = {
 					ROOT = {
 						steal_random_tech_bonus = {
-							folder = nsb_armour_folder
-							folder = artillery_folder
-							folder = infantry_folder
-							folder = support_folder
+							folder = fpw_cavalry_folder
+							folder = fpw_artillery_folder
+							folder = fpw_infantry_folder
+							folder = fpw_support_folder
 	
 							bonus = 3.0
 							dynamic = yes
@@ -2569,10 +2256,10 @@ operation_steal_tech_army = { ### 16 3/55
 			limit = { NOT = { has_dlc = "No Step Back" } }
 			ROOT = {
 				steal_random_tech_bonus = {
-					folder = armour_folder
-					folder = artillery_folder
-					folder = infantry_folder
-					folder = support_folder
+					folder = fpw_cavalry_folder
+					folder = fpw_artillery_folder
+					folder = fpw_infantry_folder
+					folder = fpw_support_folder
 					bonus = 3.0
 					dynamic = yes
 					instant = yes
@@ -2585,10 +2272,10 @@ operation_steal_tech_army = { ### 16 3/55
 		else = {
 			ROOT = {
 				steal_random_tech_bonus = {
-					folder = nsb_armour_folder
-					folder = artillery_folder
-					folder = infantry_folder
-					folder = support_folder
+					folder = fpw_cavalry_folder
+					folder = fpw_artillery_folder
+					folder = fpw_infantry_folder
+					folder = fpw_support_folder
 					bonus = 3.0
 					dynamic = yes
 					instant = yes
@@ -2604,18 +2291,6 @@ operation_steal_tech_army = { ### 16 3/55
 
 	phases = { #infiltration
 		infiltration_border = { base = 25 }
-		infiltration_submarine = { base = 25 }
-		infiltration_paradrop = { 
-			base = 25 
-			modifier = {
-				ROOT = { 
-					has_equipment = {
-						transport_plane_equipment < 1
-					}
-				}
-				factor = 0
-			}
-		}
 		infiltration_diplomatic = {
 			base = 25
 			modifier = {
@@ -2638,20 +2313,8 @@ operation_steal_tech_army = { ### 16 3/55
 		steal_blueprints_seduction = { base = 50 }
 	}
 	phases = { #exfiltration
-		exfiltration_air_pickup = { 
-			base = 15 
-			modifier = {
-				ROOT = { 
-					has_equipment = {
-						transport_plane_equipment < 1
-					}
-				}
-				factor = 0
-			}
-		}
 		exfiltration_border = { base = 30 }
 		exfiltration_go_to_ground = { base = 30 }
-		exfiltration_submarine_pickup = { base = 25 }
 	}
 }
 
@@ -2699,7 +2362,7 @@ operation_steal_tech_navy = { ### 17 3/55
   			limit = { has_dlc = "Man the Guns"} 
   			ROOT = {
 				steal_random_tech_bonus = {
-					folder = mtgnavalfolder
+					folder = fpw_naval_folder
 
 					bonus = 3.0
 					dynamic = yes
@@ -2717,7 +2380,7 @@ operation_steal_tech_navy = { ### 17 3/55
   		else = {
 	  		ROOT = {
 				steal_random_tech_bonus = {
-					folder = naval_folder
+					folder = fpw_naval_folder
 
 					bonus = 3.0
 					dynamic = yes
@@ -2743,7 +2406,7 @@ operation_steal_tech_navy = { ### 17 3/55
 
   					ROOT = {
 						steal_random_tech_bonus = {
-							folder = mtgnavalfolder
+							folder = fpw_naval_folder
 
 							bonus = 3.0
 							ahead_reduction = 2
@@ -2758,7 +2421,7 @@ operation_steal_tech_navy = { ### 17 3/55
   				else = {
 					ROOT = {
 						steal_random_tech_bonus = {
-							folder = naval_folder
+							folder = fpw_naval_folder
 
 							bonus = 3.0
 							ahead_reduction = 2
@@ -2777,7 +2440,7 @@ operation_steal_tech_navy = { ### 17 3/55
 
 					ROOT = {
 						steal_random_tech_bonus = {
-							folder = mtgnavalfolder
+							folder = fpw_naval_folder
 
 							bonus = 3.0
 							ahead_reduction = 1
@@ -2792,7 +2455,7 @@ operation_steal_tech_navy = { ### 17 3/55
 				else = {
 					ROOT = {
 						steal_random_tech_bonus = {
-							folder = naval_folder
+							folder = fpw_naval_folder
 
 							bonus = 3.0
 							ahead_reduction = 1
@@ -2810,8 +2473,8 @@ operation_steal_tech_navy = { ### 17 3/55
 	outcome_potential = {
 		ROOT = {
 			steal_random_tech_bonus = {
-				folder = naval_folder
-				folder = mtgnavalfolder
+				folder = fpw_naval_folder
+				folder = fpw_naval_folder
 
 				bonus = 3.0
 				dynamic = yes
@@ -2825,18 +2488,6 @@ operation_steal_tech_navy = { ### 17 3/55
 	}
 	phases = { #infiltration
 		infiltration_border = { base = 25 }
-		infiltration_submarine = { base = 25 }
-		infiltration_paradrop = { 
-			base = 25 
-			modifier = {
-				ROOT = { 
-					has_equipment = {
-						transport_plane_equipment < 1
-					}
-				}
-				factor = 0
-			}
-		}
 		infiltration_diplomatic = {
 			base = 25
 			modifier = {
@@ -2860,19 +2511,7 @@ operation_steal_tech_navy = { ### 17 3/55
 		steal_blueprints_infiltrate_naval_design_office = { base = 20 }
 	}
 	phases = { #exfiltration
-		exfiltration_air_pickup = { 
-			base = 15 
-			modifier = {
-				ROOT = { 
-					has_equipment = {
-						transport_plane_equipment < 1
-					}
-				}
-				factor = 0
-			}
-		}
 		exfiltration_border = { base = 30 }
 		exfiltration_go_to_ground = { base = 30 }
-		exfiltration_submarine_pickup = { base = 25 }
 	}
 }

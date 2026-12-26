@@ -1020,13 +1020,6 @@ gain_random_agency_upgrade = { #Gives a random agency upgrade or grants a free a
 					}
 				}
 				1 = {
-					upgrade_intelligence_agency = upgrade_airforce_department
-					modifier = {
-						factor = 0
-						has_done_agency_upgrade = upgrade_airforce_department
-					}
-				}
-				1 = {
 					upgrade_intelligence_agency = upgrade_passive_defense
 					modifier = {
 						factor = 0
@@ -1045,13 +1038,6 @@ gain_random_agency_upgrade = { #Gives a random agency upgrade or grants a free a
 					modifier = {
 						factor = 0
 						has_done_agency_upgrade = upgrade_blueprint_stealing
-					}
-				}
-				1 = {
-					upgrade_intelligence_agency = upgrade_portable_radios
-					modifier = {
-						factor = 0
-						has_done_agency_upgrade = upgrade_portable_radios
 					}
 				}
 				1 = {
@@ -1128,34 +1114,12 @@ gain_random_agency_upgrade = { #Gives a random agency upgrade or grants a free a
 					}
 				}
 				1 = {
-					upgrade_intelligence_agency = upgrade_decryption_boost_2
-					modifier = {
-						factor = 0
-						OR = {
-							has_done_agency_upgrade = upgrade_decryption_boost_2
-							NOT = { has_done_agency_upgrade = upgrade_form_department }
-							NOT = { has_done_agency_upgrade = upgrade_decryption_boost }
-						}
-					}
-				}
-				1 = {
 					upgrade_intelligence_agency = upgrade_crypto_strength
 					modifier = {
 						factor = 0
 						OR = {
 							has_done_agency_upgrade = upgrade_crypto_strength
 							NOT = { has_done_agency_upgrade = upgrade_form_department }
-						}
-					}
-				}
-				1 = {
-					upgrade_intelligence_agency = upgrade_crypto_strength_2
-					modifier = {
-						factor = 0
-						OR = {
-							has_done_agency_upgrade = upgrade_crypto_strength_2
-							NOT = { has_done_agency_upgrade = upgrade_form_department }
-							NOT = { has_done_agency_upgrade = upgrade_crypto_strength }
 						}
 					}
 				}

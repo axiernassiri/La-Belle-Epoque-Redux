@@ -8,7 +8,7 @@ raid_trotskys_villa = { ### 1/50
 	priority = 11
 
 	allowed = {
-		original_tag = SOV
+		always = no
 	}
 	available = { 
 		network_strength = {
@@ -74,7 +74,6 @@ raid_trotskys_villa = { ### 1/50
 	# Each phase for an operation may have a single actual phase assigned to it, which is determined here
 	phases = { #infiltration 
 		infiltration_border = { base = 60 }
-		infiltration_submarine = { base = 20 }
 		infiltration_diplomatic = {
 			base = 20
 			modifier = {
@@ -91,18 +90,6 @@ raid_trotskys_villa = { ### 1/50
 	phases = { 
 		exfiltration_border = { base = 40 }
 		exfiltration_go_to_ground = { base = 30 }
-		exfiltration_submarine_pickup = { base = 20 }
-		exfiltration_air_pickup = { 
-			base = 10
-			modifier = {
-				ROOT = { 
-					has_equipment = {
-						transport_plane_equipment < 1
-					}
-				}
-				factor = 0 #less likely if we have no transports
-			}
-		}
 	}
 }
 
@@ -116,7 +103,7 @@ murder_trotsky = { ### 1/50
 	priority = 10
 
 	allowed = {
-		original_tag = SOV
+		always = no
 	}
 	available = {
 
@@ -183,18 +170,6 @@ murder_trotsky = { ### 1/50
 	phases = { 
 		exfiltration_border = { base = 40 }
 		exfiltration_go_to_ground = { base = 30 }
-		exfiltration_submarine_pickup = { base = 20 }
-		exfiltration_air_pickup = { 
-			base = 10
-			modifier = {
-				ROOT = { 
-					has_equipment = {
-						transport_plane_equipment < 1
-					}
-				}
-				factor = 0 #less likely if we have no transports
-			}
-		}
 	}
 }
 
@@ -208,7 +183,7 @@ nuclear_espionage = { ### 1/50
 	priority = 15
 
 	allowed = {
-		original_tag = SOV
+		always = no
 	}
 	available = {
 		FROM = {
@@ -254,7 +229,6 @@ nuclear_espionage = { ### 1/50
 	# Each phase for an operation may have a single actual phase assigned to it, which is determined here
 	phases = { #infiltration
 		infiltration_border = { base = 60 }
-		infiltration_submarine = { base = 20 }
 		infiltration_diplomatic = {
 			base = 20
 			modifier = {
@@ -273,7 +247,6 @@ nuclear_espionage = { ### 1/50
 	phases = { #exfiltration
 		exfiltration_border = { base = 30 }
 		exfiltration_go_to_ground = { base = 30 }
-		exfiltration_submarine_pickup = { base = 25 }
 	}
 }
 

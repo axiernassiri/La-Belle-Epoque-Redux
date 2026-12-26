@@ -135,14 +135,8 @@ FRA_instigate_workers_revolution_britain = { ### 1/25
 	# This is where all the separate phases are defined
 	# Each phase for an operation may have a single actual phase assigned to it, which is determined here
 	phases = { #infiltration 
-		infiltration_submarine = { base = 33 } 
-		infiltration_paradrop = { 
-			base = 33 
-			modifier = {
-				ROOT = { has_equipment = { transport_plane_equipment < 1 } }
-				factor = 0.1
-			}
-		} 
+ 
+ 
 		infiltration_diplomatic = { base = 33 } 
 	}
 	phases = { 
@@ -261,14 +255,8 @@ FRA_instigate_workers_revolution_italy = { ### 1/25
 	# This is where all the separate phases are defined
 	# Each phase for an operation may have a single actual phase assigned to it, which is determined here
 	phases = { #infiltration 
-		infiltration_submarine = { base = 33 } 
-		infiltration_paradrop = { 
-			base = 33 
-			modifier = {
-				ROOT = { has_equipment = { transport_plane_equipment < 1 } }
-				factor = 0.1
-			}
-		} 
+ 
+ 
 		infiltration_diplomatic = { base = 33 } 
 	}
 	phases = { 
@@ -386,14 +374,8 @@ FRA_instigate_workers_revolution_spain = { ### 1/25
 	# This is where all the separate phases are defined
 	# Each phase for an operation may have a single actual phase assigned to it, which is determined here
 	phases = { #infiltration 
-		infiltration_submarine = { base = 33 } 
-		infiltration_paradrop = { 
-			base = 33 
-			modifier = {
-				ROOT = { has_equipment = { transport_plane_equipment < 1 } }
-				factor = 0.1
-			}
-		} 
+ 
+ 
 		infiltration_diplomatic = { base = 33 } 
 	}
 	phases = { 
@@ -510,14 +492,8 @@ FRA_instigate_workers_revolution_germany = { ### 1/25
 	# This is where all the separate phases are defined
 	# Each phase for an operation may have a single actual phase assigned to it, which is determined here
 	phases = { #infiltration 
-		infiltration_submarine = { base = 33 } 
-		infiltration_paradrop = { 
-			base = 33 
-			modifier = {
-				ROOT = { has_equipment = { transport_plane_equipment < 1 } }
-				factor = 0.1
-			}
-		} 
+ 
+ 
 		infiltration_diplomatic = { base = 33 } 
 	}
 	phases = { 
@@ -638,14 +614,8 @@ FRA_coup_in_north_africa = { ### 1/50
 	# This is where all the separate phases are defined
 	# Each phase for an operation may have a single actual phase assigned to it, which is determined here
 	phases = { #infiltration 
-		infiltration_submarine = { base = 33 } 
-		infiltration_paradrop = { 
-			base = 33 
-			modifier = {
-				ROOT = { has_equipment = { transport_plane_equipment < 1 } }
-				factor = 0.1
-			}
-		} 
+ 
+ 
 		infiltration_border = { base = 33 }
 	}
 	phases = { 
@@ -750,14 +720,8 @@ FRA_coup_in_syria = { ### 1/50
 	# This is where all the separate phases are defined
 	# Each phase for an operation may have a single actual phase assigned to it, which is determined here
 	phases = { #infiltration 
-		infiltration_submarine = { base = 33 } 
-		infiltration_paradrop = { 
-			base = 33 
-			modifier = {
-				ROOT = { has_equipment = { transport_plane_equipment < 1 } }
-				factor = 0.1
-			}
-		} 
+ 
+ 
 		infiltration_border = { base = 33 }
 	}
 	phases = { 
@@ -864,14 +828,8 @@ FRA_coup_in_indochina = { ### 1/50
 	# This is where all the separate phases are defined
 	# Each phase for an operation may have a single actual phase assigned to it, which is determined here
 	phases = { #infiltration 
-		infiltration_submarine = { base = 33 } 
-		infiltration_paradrop = { 
-			base = 33 
-			modifier = {
-				ROOT = { has_equipment = { transport_plane_equipment < 1 } }
-				factor = 0.1
-			}
-		} 
+ 
+ 
 		infiltration_border = { base = 33 }
 	}
 	phases = { 
@@ -981,14 +939,8 @@ FRA_coup_in_central_africa = { ### 1/50
 	# This is where all the separate phases are defined
 	# Each phase for an operation may have a single actual phase assigned to it, which is determined here
 	phases = { #infiltration 
-		infiltration_submarine = { base = 33 } 
-		infiltration_paradrop = { 
-			base = 33 
-			modifier = {
-				ROOT = { has_equipment = { transport_plane_equipment < 1 } }
-				factor = 0.1
-			}
-		} 
+ 
+ 
 		infiltration_border = { base = 33 }
 	}
 	phases = { 
@@ -1117,14 +1069,8 @@ FRA_coup_in_west_africa = { ### 1/50
 	# This is where all the separate phases are defined
 	# Each phase for an operation may have a single actual phase assigned to it, which is determined here
 	phases = { #infiltration 
-		infiltration_submarine = { base = 33 } 
-		infiltration_paradrop = { 
-			base = 33 
-			modifier = {
-				ROOT = { has_equipment = { transport_plane_equipment < 1 } }
-				factor = 0.1
-			}
-		} 
+ 
+ 
 		infiltration_border = { base = 33 }
 	}
 	phases = { 
@@ -1192,14 +1138,8 @@ FRA_coup_in_madagascar = { ### 1/50
 	# This is where all the separate phases are defined
 	# Each phase for an operation may have a single actual phase assigned to it, which is determined here
 	phases = { #infiltration 
-		infiltration_submarine = { base = 33 } 
-		infiltration_paradrop = { 
-			base = 33 
-			modifier = {
-				ROOT = { has_equipment = { transport_plane_equipment < 1 } }
-				factor = 0.1
-			}
-		} 
+ 
+ 
 		infiltration_border = { base = 33 }
 	}
 	phases = { 
