@@ -115,7 +115,8 @@ characters = {
 		name = "Giuseppe Fanelli"
 		portraits = {
 			civilian = {
-				large = "gfx/leaders/ITA/Portrait_ITA_giuseppe_fanelli.png"
+				large = GFX_portrait_ITA_giuseppe_fanelli
+				small = GFX_idea_ITA_giuseppe_fanelli
 			}
 		}
 		advisor = {

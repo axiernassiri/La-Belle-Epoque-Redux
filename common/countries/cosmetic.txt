@@ -1316,3 +1316,8 @@ south_german_confederation = {
 	color = rgb { 233  231  246 }
 	color_ui = rgb { 233  231  246 }
 }
+
+HOL_napoleonic = {
+	color = rgb { 203 138 74 }
+	color_ui = rgb { 255 179 96 }
+}

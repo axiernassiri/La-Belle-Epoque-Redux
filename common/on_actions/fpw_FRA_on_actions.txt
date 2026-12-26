@@ -244,4 +244,35 @@ on_Actions = {
 				}
 			}
 		}
+
+		on_weekly_HOL = {
+		effect = {
+			if = {
+				limit = {
+					is_subject = yes
+					OVERLORD = {
+						original_tag = FRA
+						has_country_leader = {
+							character = FRA_napoleon_jerome_bonaparte
+							ruling_only = yes
+						}
+					}
+					NOT = { has_cosmetic_tag = HOL_napoleonic }
+				}
+				set_cosmetic_tag = HOL_napoleonic
+			}
+			else_if = {
+				limit = {
+					has_cosmetic_tag = HOL_napoleonic
+					NOT = {
+						AND = {
+							is_subject = yes
+							OVERLORD = { original_tag = FRA }
+						}
+					}
+				}
+				drop_cosmetic_tag = yes
+			}
+		}
+	}
 	}

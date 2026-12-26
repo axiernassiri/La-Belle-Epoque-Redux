@@ -123,8 +123,8 @@
  lbe_POR_neutrality_party:0 "PL"
  lbe_POR_neutrality_party_long:0 "Partido Legitimista"
 
- lbe_POR_communism_party:0 ""
- lbe_POR_communism_party_long:0 ""
+ lbe_POR_communism_party:0 "PSP"
+ lbe_POR_communism_party_long:0 "Partido Socialista Português" #Or socialist party of Portugal
 
  # SWE
 
@@ -137,8 +137,8 @@
  lbe_SWE_neutrality_party:0 "BT"
  lbe_SWE_neutrality_party_long:0 "House of Bernadotte"
 
- lbe_SWE_communism_party:0 """
- lbe_SWE_communism_party_long:0 ""
+ lbe_SWE_communism_party:0 "LP"
+ lbe_SWE_communism_party_long:0 "Lantmannapartiet"
 
  # GRE
 
@@ -165,8 +165,8 @@
  lbe_BEL_neutrality_party:0 "SCG"
  lbe_BEL_neutrality_party_long:0 "House of Saxe-Coburg and Gotha"
 
- lbe_BEL_communism_party:0 ""
- lbe_BEL_communism_party_long:0 ""
+ lbe_BEL_communism_party:0 "AIT"
+ lbe_BEL_communism_party_long:0 "Belgian Section of AIT"
 
  # HOL 
 
@@ -179,8 +179,8 @@
  lbe_HOL_neutrality_party:0 "ON"
  lbe_HOL_neutrality_party_long:0 "House of Orange-Nassau"
 
- lbe_HOL_communism_party:0 ""
- lbe_HOL_communism_party_long:0 ""
+ lbe_HOL_communism_party:0 "ANTB"
+ lbe_HOL_communism_party_long:0 "Algemeene Nederlandsche Typografenbond"
 
  # DEN
 
@@ -193,8 +193,8 @@
  lbe_DEN_neutrality_party:0 "AF"
  lbe_DEN_neutrality_party_long:0 "Augustforeningen"
 
- lbe_DEN_communism_party:0 ""
- lbe_DEN_communism_party_long:0 ""
+ lbe_DEN_communism_party:0 "BV" #Not really communism, but the closest thing to it in Denmark at the time
+ lbe_DEN_communism_party_long:0 "Bondevennerne"
 
  # SWI
 

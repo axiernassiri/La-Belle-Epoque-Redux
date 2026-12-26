@@ -39,4 +39,8 @@ spriteTypes = {
 		name = "GFX_idea_ITA_agostino_roreto"
 		texturefile = "gfx/interface/ideas/ITA/idea_ITA_agostino_roreto.dds"
 	}
+	spriteType = {
+		name = "GFX_idea_ITA_giuseppe_fanelli"
+		texturefile = "gfx/interface/ideas/ITA/idea_ITA_giuseppe_fanelli.dds"
+	}
 }

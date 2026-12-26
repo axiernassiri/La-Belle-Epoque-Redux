@@ -550,6 +550,163 @@ ideas = {
 				stability_weekly = -0.001
 			}
 		}
+		fpw_ITA_price_of_the_risorgimento = {
+			picture = great_depression
+			allowed = { original_tag = ITA }
+			removal_cost = -1
+			modifier = {
+				consumer_goods_factor = 0.10
+				production_speed_buildings_factor = -0.10
+			}
+		}
+		fpw_ITA_price_of_the_risorgimento_halved = {
+			picture = great_depression
+			allowed = { original_tag = ITA }
+			removal_cost = -1
+			modifier = {
+				consumer_goods_factor = 0.05
+				production_speed_buildings_factor = -0.05
+			}
+		}
+		fpw_ITA_the_latifondisti = {
+			picture = generic_agrarian_society
+			allowed = { original_tag = ITA }
+			removal_cost = -1
+			modifier = {
+				stability_factor = -0.08
+				conscription_factor = -0.04
+			}
+		}
+		fpw_ITA_the_latifondisti_eased = {
+			picture = generic_agrarian_society
+			allowed = { original_tag = ITA }
+			removal_cost = -1
+			modifier = {
+				stability_factor = -0.03
+				conscription_factor = -0.02
+			}
+		}
+		fpw_ITA_an_alphabetic_country = {
+			picture = generic_disjointed_gov
+			allowed = { original_tag = ITA }
+			removal_cost = -1
+			modifier = {
+				research_speed_factor = -0.10
+				political_power_gain = -0.25
+			}
+		}
+		fpw_ITA_the_north_and_the_south = {
+			picture = generic_goods_red_bonus
+			allowed = { original_tag = ITA }
+			removal_cost = -1
+			modifier = {
+				industrial_capacity_factory = -0.10
+				compliance_growth = -0.05
+			}
+		}
+		fpw_ITA_the_north_and_the_south_easing = {
+			picture = generic_goods_red_bonus
+			allowed = { original_tag = ITA }
+			removal_cost = -1
+			modifier = {
+				industrial_capacity_factory = -0.05
+				compliance_growth = -0.02
+			}
+		}
+		fpw_ITA_war_debt_payment = {
+			picture = great_depression
+			allowed = { original_tag = ITA }
+			removal_cost = -1
+			modifier = {
+				stability_factor = -0.05
+			}
+		}
+		fpw_ITA_reorganised_taxation = {
+			picture = generic_pp_unity_bonus
+			allowed = { original_tag = ITA }
+			removal_cost = -1
+			modifier = {
+				consumer_goods_factor = -0.03
+			}
+		}
+		fpw_ITA_kingdom_school_drive = {
+			picture = generic_research_bonus
+			allowed = { original_tag = ITA }
+			removal_cost = -1
+			modifier = {
+				consumer_goods_factor = 0.04
+			}
+		}
+		fpw_ITA_mutual_aid_societies = {
+			picture = generic_pp_unity_bonus
+			allowed = { original_tag = ITA }
+			removal_cost = -1
+			modifier = {
+				political_power_gain = 0.25
+				stability_factor = 0.03
+			}
+		}
+		fpw_ITA_southern_railway = {
+			picture = generic_exploit_mines
+			allowed = { original_tag = ITA }
+			removal_cost = -1
+			modifier = {
+				production_speed_infrastructure_factor = 0.10
+			}
+		}
+		fpw_ITA_banche_popolari = {
+			picture = generic_production_bonus
+			allowed = { original_tag = ITA }
+			removal_cost = -1
+			modifier = {
+				production_speed_buildings_factor = 0.05
+				consumer_goods_factor = -0.02
+			}
+		}
+		fpw_ITA_macinato_unrest = {
+			picture = generic_goods_red_bonus
+			allowed = { original_tag = ITA }
+			removal_cost = -1
+			modifier = {
+				stability_factor = -0.08
+				consumer_goods_factor = 0.03
+			}
+		}
+		fpw_ITA_countryside_wheat_relief = {
+			picture = generic_goods_red_bonus
+			allowed = { original_tag = ITA }
+			removal_cost = -1
+			modifier = {
+				consumer_goods_factor = 0.04
+			}
+		}
+		fpw_ITA_broadened_male_suffrage = {
+			picture = generic_pp_unity_bonus
+			allowed = { original_tag = ITA }
+			removal_cost = -1
+			modifier = {
+				political_power_gain = 0.35
+				fascism_drift = 0.02
+			}
+		}
+		fpw_ITA_strike_disruption = {
+			picture = generic_production_bonus
+			allowed = { original_tag = ITA }
+			removal_cost = -1
+			modifier = {
+				industrial_capacity_factory = -0.05
+			}
+		}
+		fpw_ITA_kingdom_of_citizens = {
+			picture = generic_victors_of_ww1
+			allowed = { original_tag = ITA }
+			removal_cost = -1
+			modifier = {
+				stability_factor = 0.08
+				political_power_factor = 0.05
+				research_speed_factor = 0.03
+			}
+		}
 	}
 	hidden_ideas = {
 		vittorio_emanuele = {

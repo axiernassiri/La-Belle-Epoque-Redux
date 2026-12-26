@@ -19,7 +19,6 @@ ITA_diplomatic_venetia = {
 		ITA_court_the_powers
 		ITA_a_diplomatic_settlement
 		ITA_peace_of_vienna
-		ITA_venetian_plebiscite
 		ITA_integrate_new_provinces
 		ITA_negotiate_the_roman_question
 		ITA_roman_diplomatic_patience
@@ -61,13 +60,28 @@ ITA_investment_path = {
 		ITA_lessons_of_custoza_and_lissa
 		ITA_peace_of_vienna
 		ITA_integrate_new_provinces
+		ITA_reform_public_finances
 		ITA_unify_national_market
+		ITA_normalise_customs_system
 		ITA_expand_railway_network
 		ITA_lessons_of_lissa
 		ITA_reorganise_regia_marina
+		ITA_unify_naval_command
+		ITA_officer_and_crew_training
+		ITA_revise_naval_doctrine
+		ITA_fleet_renewal_programme
 		ITA_arsenal_of_la_spezia
-		ITA_path_investment
+		ITA_expand_national_dockyards
+		ITA_modernise_naval_maintenance
+		ITA_protect_mediterranean_trade
+		ITA_manage_corso_forzoso
+		ITA_pay_the_risorgimento_debt
+		ITA_mobilise_ecclesiastical_assets
+		ITA_reorganise_taxation
+		ITA_tassa_sul_macinato
+		ITA_mitigate_fiscal_unrest
 		ITA_maritime_influence_priority
+		ITA_path_investment
 		ITA_accelerate_public_works
 		ITA_industrial_credit_expansion
 		ITA_italys_maritime_ambitions
@@ -113,14 +127,24 @@ ITA_democratic = {
 	ai_national_focuses = {
 		ITA_a_kingdom_to_consolidate
 		ITA_alliance_with_prussia
+		ITA_national_mobilisation
 		ITA_third_war_of_independence
 		ITA_lessons_of_custoza_and_lissa
+		ITA_peace_of_vienna
+		ITA_integrate_new_provinces
 		ITA_the_roman_question
 		ITA_crisis_of_mentana
+		ITA_consolidate_constitutional_monarchy
+		ITA_destra_storica
 		ITA_ministerial_crisis_1867
 		ITA_democratic_opposition
 		ITA_garibaldian_movement
 		ITA_a_new_italy
+		ITA_broaden_male_suffrage
+		ITA_liberal_labour_laws
+		ITA_reform_public_finances
+		ITA_school_for_the_kingdom
+		ITA_a_kingdom_of_citizens
 		ITA_reform_the_royal_army
 		ITA_lessons_of_lissa
 	}
@@ -168,10 +192,16 @@ ITA_autonomist = {
 		ITA_destra_storica
 		ITA_autonomist_path
 		ITA_reform_of_the_provinces
+		ITA_reform_public_finances
 		ITA_unify_national_market
+		ITA_normalise_customs_system
 		ITA_expand_railway_network
+		ITA_develop_po_valley
+		ITA_modernise_agriculture
+		ITA_extend_railways_south
 		ITA_mezzogiorno_infrastructure
 		ITA_alliance_with_prussia
+		ITA_national_mobilisation
 		ITA_third_war_of_independence
 	}
 

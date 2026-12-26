@@ -284,8 +284,62 @@ FRA_foreign_stuff_cat = {
 		available = {
 			has_completed_focus = FRA_restore_the_client_states
 			has_completed_focus = FRA_remake_the_italian_peninsula
-			
-		} 
+			is_subject = no
+			NOT = {
+				has_subject = ITA
+			}
+			custom_trigger_tooltip = {
+				tooltip = GER_reichskommissariat_highlighted_required_states
+				2 = {
+					is_controlled_by_ROOT_or_subject = yes
+				}
+				114 = {
+					is_controlled_by_ROOT_or_subject = yes
+				}
+				115 = {
+					is_controlled_by_ROOT_or_subject = yes
+				}
+				117 = {
+					is_controlled_by_ROOT_or_subject = yes
+				}
+				156 = {
+					is_controlled_by_ROOT_or_subject = yes
+				}
+				157 = {
+					is_controlled_by_ROOT_or_subject = yes
+				}
+				158 = {
+					is_controlled_by_ROOT_or_subject = yes
+				}
+				159 = {
+					is_controlled_by_ROOT_or_subject = yes
+				}
+				161 = {
+					is_controlled_by_ROOT_or_subject = yes
+				}
+				162 = {
+					is_controlled_by_ROOT_or_subject = yes
+				}
+				849 = {
+					is_controlled_by_ROOT_or_subject = yes
+				}
+			}
+		}
+		highlight_states = {
+			highlight_state_targets = {
+				state = 2
+				state = 114
+				state = 115
+				state = 117
+				state = 156
+				state = 157
+				state = 158
+				state = 159
+				state = 161
+				state = 162
+				state = 849
+			}
+		}
 
 		visible = { 
 			has_completed_focus = FRA_restore_the_client_states
@@ -297,6 +351,7 @@ FRA_foreign_stuff_cat = {
 		cost = 25
 		
 		complete_effect = {
+			country_event = french_empire_events.86
 		}
 	}
 	FRA_reorganize_iberia = {
@@ -439,7 +494,7 @@ FRA_foreign_stuff_cat = {
 			country_event = french_empire_events.73
 		}
 	}
-	FRA_liberate_czechoslovakia = {
+	FRA_create_kingdom_of_hungary = {
 
 		icon = GFX_decision_gre_paying_ifc_debt
 	
@@ -449,8 +504,75 @@ FRA_foreign_stuff_cat = {
 
 		available = {
 			has_completed_focus = FRA_restore_the_client_states
-			
-		} 
+			is_subject = no
+			custom_trigger_tooltip = {
+				tooltip = GER_reichskommissariat_highlighted_required_states
+				43 = {
+					is_controlled_by_ROOT_or_subject = yes
+				}
+				45 = {
+					is_controlled_by_ROOT_or_subject = yes
+				}
+				70 = {
+					is_controlled_by_ROOT_or_subject = yes
+				}
+				71 = {
+					is_controlled_by_ROOT_or_subject = yes
+				}
+				73 = {
+					is_controlled_by_ROOT_or_subject = yes
+				}
+				76 = {
+					is_controlled_by_ROOT_or_subject = yes
+				}
+				82 = {
+					is_controlled_by_ROOT_or_subject = yes
+				}
+				83 = {
+					is_controlled_by_ROOT_or_subject = yes
+				}
+				84 = {
+					is_controlled_by_ROOT_or_subject = yes
+				}
+				109 = {
+					is_controlled_by_ROOT_or_subject = yes
+				}
+				154 = {
+					is_controlled_by_ROOT_or_subject = yes
+				}
+				155 = {
+					is_controlled_by_ROOT_or_subject = yes
+				}
+				664 = {
+					is_controlled_by_ROOT_or_subject = yes
+				}
+				764 = {
+					is_controlled_by_ROOT_or_subject = yes
+				}
+				982 = {
+					is_controlled_by_ROOT_or_subject = yes
+				}
+			}
+		}
+		highlight_states = {
+			highlight_state_targets = {
+				state = 43
+				state = 45
+				state = 70
+				state = 71
+				state = 73
+				state = 76
+				state = 82
+				state = 83
+				state = 84
+				state = 109
+				state = 154
+				state = 155
+				state = 664
+				state = 764
+				state = 982
+			}
+		}
 
 		visible = { 
 			has_completed_focus = FRA_restore_the_client_states
@@ -462,6 +584,424 @@ FRA_foreign_stuff_cat = {
 		cost = 25
 		
 		complete_effect = {
+			custom_effect_tooltip = FRA_create_kingdom_of_hungary_tt
+			hidden_effect = {
+				FRA_austria_small_hungary = yes
+			}
+		}
+	}
+	FRA_liberate_czechoslovakia = {
+
+		icon = GFX_decision_gre_paying_ifc_debt
+	
+		allowed = {
+			tag = FRA
+		}
+
+		available = {
+			has_completed_focus = FRA_restore_the_client_states
+			is_subject = no
+			custom_trigger_tooltip = {
+				tooltip = GER_reichskommissariat_highlighted_required_states
+				9 = {
+					is_controlled_by_ROOT_or_subject = yes
+				}
+				69 = {
+					is_controlled_by_ROOT_or_subject = yes
+				}
+				72 = {
+					is_controlled_by_ROOT_or_subject = yes
+				}
+				74 = {
+					is_controlled_by_ROOT_or_subject = yes
+				}
+				75 = {
+					is_controlled_by_ROOT_or_subject = yes
+				}
+				978 = {
+					is_controlled_by_ROOT_or_subject = yes
+				}
+				979 = {
+					is_controlled_by_ROOT_or_subject = yes
+				}
+			}
+		}
+		highlight_states = {
+			highlight_state_targets = {
+				state = 9
+				state = 69
+				state = 72
+				state = 74
+				state = 75
+				state = 978
+				state = 979
+			}
+		}
+
+		visible = { 
+			has_completed_focus = FRA_restore_the_client_states
+			
+		}
+
+		fire_only_once = yes
+
+		cost = 25
+		
+		complete_effect = {
+			custom_effect_tooltip = FRA_liberate_czechoslovakia_tt
+			hidden_effect = {
+				FRA_austria_small_bohemia = yes
+			}
+		}
+	}
+	FRA_dismantle_austria = {
+
+		icon = GFX_decision_gre_paying_ifc_debt
+	
+		allowed = {
+			tag = FRA
+		}
+
+		available = {
+			has_completed_focus = FRA_restore_the_client_states
+			is_subject = no
+			custom_trigger_tooltip = {
+				tooltip = FRA_owns_austrian_lands_tt
+				4 = {
+					OWNER = {
+						OR = {
+							tag = ROOT
+							is_subject_of = ROOT
+						}
+					}
+				}
+				9 = {
+					OWNER = {
+						OR = {
+							tag = ROOT
+							is_subject_of = ROOT
+						}
+					}
+				}
+				39 = {
+					OWNER = {
+						OR = {
+							tag = ROOT
+							is_subject_of = ROOT
+						}
+					}
+				}
+				43 = {
+					OWNER = {
+						OR = {
+							tag = ROOT
+							is_subject_of = ROOT
+						}
+					}
+				}
+				45 = {
+					OWNER = {
+						OR = {
+							tag = ROOT
+							is_subject_of = ROOT
+						}
+					}
+				}
+				69 = {
+					OWNER = {
+						OR = {
+							tag = ROOT
+							is_subject_of = ROOT
+						}
+					}
+				}
+				70 = {
+					OWNER = {
+						OR = {
+							tag = ROOT
+							is_subject_of = ROOT
+						}
+					}
+				}
+				71 = {
+					OWNER = {
+						OR = {
+							tag = ROOT
+							is_subject_of = ROOT
+						}
+					}
+				}
+				72 = {
+					OWNER = {
+						OR = {
+							tag = ROOT
+							is_subject_of = ROOT
+						}
+					}
+				}
+				73 = {
+					OWNER = {
+						OR = {
+							tag = ROOT
+							is_subject_of = ROOT
+						}
+					}
+				}
+				74 = {
+					OWNER = {
+						OR = {
+							tag = ROOT
+							is_subject_of = ROOT
+						}
+					}
+				}
+				75 = {
+					OWNER = {
+						OR = {
+							tag = ROOT
+							is_subject_of = ROOT
+						}
+					}
+				}
+				76 = {
+					OWNER = {
+						OR = {
+							tag = ROOT
+							is_subject_of = ROOT
+						}
+					}
+				}
+				80 = {
+					OWNER = {
+						OR = {
+							tag = ROOT
+							is_subject_of = ROOT
+						}
+					}
+				}
+				82 = {
+					OWNER = {
+						OR = {
+							tag = ROOT
+							is_subject_of = ROOT
+						}
+					}
+				}
+				83 = {
+					OWNER = {
+						OR = {
+							tag = ROOT
+							is_subject_of = ROOT
+						}
+					}
+				}
+				84 = {
+					OWNER = {
+						OR = {
+							tag = ROOT
+							is_subject_of = ROOT
+						}
+					}
+				}
+				88 = {
+					OWNER = {
+						OR = {
+							tag = ROOT
+							is_subject_of = ROOT
+						}
+					}
+				}
+				89 = {
+					OWNER = {
+						OR = {
+							tag = ROOT
+							is_subject_of = ROOT
+						}
+					}
+				}
+				91 = {
+					OWNER = {
+						OR = {
+							tag = ROOT
+							is_subject_of = ROOT
+						}
+					}
+				}
+				102 = {
+					OWNER = {
+						OR = {
+							tag = ROOT
+							is_subject_of = ROOT
+						}
+					}
+				}
+				103 = {
+					OWNER = {
+						OR = {
+							tag = ROOT
+							is_subject_of = ROOT
+						}
+					}
+				}
+				109 = {
+					OWNER = {
+						OR = {
+							tag = ROOT
+							is_subject_of = ROOT
+						}
+					}
+				}
+				152 = {
+					OWNER = {
+						OR = {
+							tag = ROOT
+							is_subject_of = ROOT
+						}
+					}
+				}
+				153 = {
+					OWNER = {
+						OR = {
+							tag = ROOT
+							is_subject_of = ROOT
+						}
+					}
+				}
+				154 = {
+					OWNER = {
+						OR = {
+							tag = ROOT
+							is_subject_of = ROOT
+						}
+					}
+				}
+				155 = {
+					OWNER = {
+						OR = {
+							tag = ROOT
+							is_subject_of = ROOT
+						}
+					}
+				}
+				163 = {
+					OWNER = {
+						OR = {
+							tag = ROOT
+							is_subject_of = ROOT
+						}
+					}
+				}
+				664 = {
+					OWNER = {
+						OR = {
+							tag = ROOT
+							is_subject_of = ROOT
+						}
+					}
+				}
+				764 = {
+					OWNER = {
+						OR = {
+							tag = ROOT
+							is_subject_of = ROOT
+						}
+					}
+				}
+				848 = {
+					OWNER = {
+						OR = {
+							tag = ROOT
+							is_subject_of = ROOT
+						}
+					}
+				}
+				853 = {
+					OWNER = {
+						OR = {
+							tag = ROOT
+							is_subject_of = ROOT
+						}
+					}
+				}
+				978 = {
+					OWNER = {
+						OR = {
+							tag = ROOT
+							is_subject_of = ROOT
+						}
+					}
+				}
+				979 = {
+					OWNER = {
+						OR = {
+							tag = ROOT
+							is_subject_of = ROOT
+						}
+					}
+				}
+				982 = {
+					OWNER = {
+						OR = {
+							tag = ROOT
+							is_subject_of = ROOT
+						}
+					}
+				}
+			}
+		}
+		highlight_states = {
+			highlight_state_targets = {
+				state = 4
+				state = 9
+				state = 39
+				state = 43
+				state = 45
+				state = 69
+				state = 70
+				state = 71
+				state = 72
+				state = 73
+				state = 74
+				state = 75
+				state = 76
+				state = 80
+				state = 82
+				state = 83
+				state = 84
+				state = 88
+				state = 89
+				state = 91
+				state = 102
+				state = 103
+				state = 109
+				state = 152
+				state = 153
+				state = 154
+				state = 155
+				state = 163
+				state = 664
+				state = 764
+				state = 848
+				state = 853
+				state = 978
+				state = 979
+				state = 982
+			}
+		}
+
+		visible = { 
+			has_completed_focus = FRA_restore_the_client_states
+		}
+
+		fire_only_once = yes
+
+		cost = 25
+		
+		complete_effect = {
+			custom_effect_tooltip = FRA_dismantle_austria_tt
+			hidden_effect = {
+				FRA_dismantle_austria = yes
+			}
 		}
 	}
 	FRA_reinstate_the_polish_kingdom = {
@@ -474,8 +1014,27 @@ FRA_foreign_stuff_cat = {
 
 		available = {
 			has_completed_focus = FRA_restore_the_client_states
-			
-		} 
+			is_subject = no
+			custom_trigger_tooltip = {
+				tooltip = GER_reichskommissariat_highlighted_required_states
+				88 = {
+					is_controlled_by_ROOT_or_subject = yes
+				}
+				89 = {
+					is_controlled_by_ROOT_or_subject = yes
+				}
+				91 = {
+					is_controlled_by_ROOT_or_subject = yes
+				}
+			}
+		}
+		highlight_states = {
+			highlight_state_targets = {
+				state = 88
+				state = 89
+				state = 91
+			}
+		}
 
 		visible = { 
 			has_completed_focus = FRA_restore_the_client_states
@@ -487,6 +1046,57 @@ FRA_foreign_stuff_cat = {
 		cost = 25
 		
 		complete_effect = {
+			custom_effect_tooltip = FRA_reinstate_the_polish_kingdom_tt
+			hidden_effect = {
+				FRA_austria_small_poland = yes
+			}
+		}
+	}
+	FRA_question_of_the_polish_kingdom = {
+
+		icon = GFX_decision_gre_paying_ifc_debt
+
+		allowed = {
+			tag = FRA
+		}
+
+		visible = {
+			custom_trigger_tooltip = {
+				tooltip = GER_reichskommissariat_highlighted_required_states
+				807 = {
+					is_controlled_by_ROOT_or_subject = yes
+				}
+				86 = {
+					is_controlled_by_ROOT_or_subject = yes
+				}
+			}
+		}
+
+		available = {
+			is_subject = no
+			custom_trigger_tooltip = {
+				tooltip = GER_reichskommissariat_highlighted_required_states
+				807 = {
+					is_controlled_by_ROOT_or_subject = yes
+				}
+				86 = {
+					is_controlled_by_ROOT_or_subject = yes
+				}
+			}
+		}
+		highlight_states = {
+			highlight_state_targets = {
+				state = 807
+				state = 86
+			}
+		}
+
+		fire_only_once = yes
+
+		cost = 25
+
+		complete_effect = {
+			country_event = french_empire_events.91
 		}
 	}
 	FRA_dismantle_prussia = {
@@ -499,8 +1109,74 @@ FRA_foreign_stuff_cat = {
 
 		available = {
 			has_completed_focus = FRA_restore_the_client_states
-			
-		} 
+			is_subject = no
+			NOT = {
+				has_subject = PRS
+			}
+			custom_trigger_tooltip = {
+				tooltip = GER_reichskommissariat_highlighted_required_states
+				64 = {
+					is_controlled_by_ROOT_or_subject = yes
+				}
+				62 = {
+					is_controlled_by_ROOT_or_subject = yes
+				}
+				63 = {
+					is_controlled_by_ROOT_or_subject = yes
+				}
+				68 = {
+					is_controlled_by_ROOT_or_subject = yes
+				}
+				66 = {
+					is_controlled_by_ROOT_or_subject = yes
+				}
+				67 = {
+					is_controlled_by_ROOT_or_subject = yes
+				}
+				762 = {
+					is_controlled_by_ROOT_or_subject = yes
+				}
+				86 = {
+					is_controlled_by_ROOT_or_subject = yes
+				}
+				807 = {
+					is_controlled_by_ROOT_or_subject = yes
+				}
+				85 = {
+					is_controlled_by_ROOT_or_subject = yes
+				}
+				763 = {
+					is_controlled_by_ROOT_or_subject = yes
+				}
+				5 = {
+					is_controlled_by_ROOT_or_subject = yes
+				}
+				188 = {
+					is_controlled_by_ROOT_or_subject = yes
+				}
+				60 = {
+					is_controlled_by_ROOT_or_subject = yes
+				}
+			}
+		}
+		highlight_states = {
+			highlight_state_targets = {
+				state = 64
+				state = 62
+				state = 63
+				state = 68
+				state = 66
+				state = 67
+				state = 762
+				state = 86
+				state = 807
+				state = 85
+				state = 763
+				state = 5
+				state = 188
+				state = 60
+			}
+		}
 
 		visible = { 
 			has_completed_focus = FRA_restore_the_client_states
@@ -512,6 +1188,7 @@ FRA_foreign_stuff_cat = {
 		cost = 25
 		
 		complete_effect = {
+			country_event = french_empire_events.90
 		}
 	}
 	FRA_dismantle_the_united_kingdom = {
@@ -539,6 +1216,783 @@ FRA_foreign_stuff_cat = {
 		complete_effect = {
 		}
 	}
+	FRA_congress_poland = {
+
+		icon = GFX_decision_gre_paying_ifc_debt
+	
+		allowed = {
+			tag = FRA
+		}
+
+		available = {
+			has_completed_focus = FRA_restore_the_client_states
+			is_subject = no
+			custom_trigger_tooltip = {
+				tooltip = GER_reichskommissariat_highlighted_required_states
+				10 = {
+					is_controlled_by_ROOT_or_subject = yes
+				}
+				87 = {
+					is_controlled_by_ROOT_or_subject = yes
+				}
+				90 = {
+					is_controlled_by_ROOT_or_subject = yes
+				}
+				92 = {
+					is_controlled_by_ROOT_or_subject = yes
+				}
+				97 = {
+					is_controlled_by_ROOT_or_subject = yes
+				}
+				98 = {
+					is_controlled_by_ROOT_or_subject = yes
+				}
+			}
+		}
+		highlight_states = {
+			highlight_state_targets = {
+				state = 10
+				state = 87
+				state = 90
+				state = 92
+				state = 97
+				state = 98
+			}
+		}
+
+		visible = { 
+			has_completed_focus = FRA_restore_the_client_states
+		}
+
+		fire_only_once = yes
+
+		cost = 25
+		
+		complete_effect = {
+			custom_effect_tooltip = FRA_congress_poland_tt
+			hidden_effect = {
+				FRA_russia_congress_poland = yes
+			}
+		}
+	}
+	FRA_grand_duchy_of_lithuania = {
+
+		icon = GFX_decision_gre_paying_ifc_debt
+	
+		allowed = {
+			tag = FRA
+		}
+
+		available = {
+			has_completed_focus = FRA_restore_the_client_states
+			is_subject = no
+			custom_trigger_tooltip = {
+				tooltip = GER_reichskommissariat_highlighted_required_states
+				11 = {
+					is_controlled_by_ROOT_or_subject = yes
+				}
+				189 = {
+					is_controlled_by_ROOT_or_subject = yes
+				}
+				814 = {
+					is_controlled_by_ROOT_or_subject = yes
+				}
+				815 = {
+					is_controlled_by_ROOT_or_subject = yes
+				}
+				784 = {
+					is_controlled_by_ROOT_or_subject = yes
+				}
+				95 = {
+					is_controlled_by_ROOT_or_subject = yes
+				}
+				983 = {
+					is_controlled_by_ROOT_or_subject = yes
+				}
+				94 = {
+					is_controlled_by_ROOT_or_subject = yes
+				}
+				204 = {
+					is_controlled_by_ROOT_or_subject = yes
+				}
+				206 = {
+					is_controlled_by_ROOT_or_subject = yes
+				}
+				207 = {
+					is_controlled_by_ROOT_or_subject = yes
+				}
+				241 = {
+					is_controlled_by_ROOT_or_subject = yes
+				}
+				96 = {
+					is_controlled_by_ROOT_or_subject = yes
+				}
+			}
+		}
+		highlight_states = {
+			highlight_state_targets = {
+				state = 11
+				state = 189
+				state = 814
+				state = 815
+				state = 784
+				state = 95
+				state = 983
+				state = 94
+				state = 204
+				state = 206
+				state = 207
+				state = 241
+				state = 96
+			}
+		}
+
+		visible = { 
+			has_completed_focus = FRA_restore_the_client_states
+		}
+
+		fire_only_once = yes
+
+		cost = 25
+		
+		complete_effect = {
+			custom_effect_tooltip = FRA_grand_duchy_of_lithuania_tt
+			hidden_effect = {
+				FRA_russia_lithuania = yes
+			}
+		}
+	}
+	FRA_fate_of_belarus = {
+
+		icon = GFX_decision_gre_paying_ifc_debt
+
+		allowed = {
+			tag = FRA
+		}
+
+		visible = {
+			LIT = {
+				is_subject_of = ROOT
+				any_owned_state = {
+					OR = {
+						state = 983
+						state = 94
+						state = 204
+						state = 206
+						state = 207
+						state = 241
+						state = 96
+					}
+				}
+			}
+		}
+
+		available = {
+			LIT = {
+				is_subject_of = ROOT
+				any_owned_state = {
+					OR = {
+						state = 983
+						state = 94
+						state = 204
+						state = 206
+						state = 207
+						state = 241
+						state = 96
+					}
+				}
+			}
+		}
+
+		fire_only_once = yes
+
+		cost = 25
+
+		complete_effect = {
+			country_event = french_empire_events.92
+		}
+	}
+	FRA_united_baltic_duchy = {
+
+		icon = GFX_decision_gre_paying_ifc_debt
+	
+		allowed = {
+			tag = FRA
+		}
+
+		available = {
+			has_completed_focus = FRA_restore_the_client_states
+			is_subject = no
+			custom_trigger_tooltip = {
+				tooltip = GER_reichskommissariat_highlighted_required_states
+				808 = {
+					is_controlled_by_ROOT_or_subject = yes
+				}
+				12 = {
+					is_controlled_by_ROOT_or_subject = yes
+				}
+				190 = {
+					is_controlled_by_ROOT_or_subject = yes
+				}
+				809 = {
+					is_controlled_by_ROOT_or_subject = yes
+				}
+				810 = {
+					is_controlled_by_ROOT_or_subject = yes
+				}
+				811 = {
+					is_controlled_by_ROOT_or_subject = yes
+				}
+				812 = {
+					is_controlled_by_ROOT_or_subject = yes
+				}
+				813 = {
+					is_controlled_by_ROOT_or_subject = yes
+				}
+				13 = {
+					is_controlled_by_ROOT_or_subject = yes
+				}
+				191 = {
+					is_controlled_by_ROOT_or_subject = yes
+				}
+			}
+		}
+		highlight_states = {
+			highlight_state_targets = {
+				state = 808
+				state = 12
+				state = 190
+				state = 809
+				state = 810
+				state = 811
+				state = 812
+				state = 813
+				state = 13
+				state = 191
+			}
+		}
+
+		visible = { 
+			has_completed_focus = FRA_restore_the_client_states
+		}
+
+		fire_only_once = yes
+
+		cost = 25
+		
+		complete_effect = {
+			custom_effect_tooltip = FRA_united_baltic_duchy_tt
+			hidden_effect = {
+				FRA_russia_baltic_duchy = yes
+			}
+		}
+	}
+	FRA_ukraine_under_french_protection = {
+
+		icon = GFX_decision_gre_paying_ifc_debt
+	
+		allowed = {
+			tag = FRA
+		}
+
+		available = {
+			has_completed_focus = FRA_restore_the_client_states
+			is_subject = no
+			custom_trigger_tooltip = {
+				tooltip = GER_reichskommissariat_highlighted_required_states
+				202 = {
+					is_controlled_by_ROOT_or_subject = yes
+				}
+				201 = {
+					is_controlled_by_ROOT_or_subject = yes
+				}
+				198 = {
+					is_controlled_by_ROOT_or_subject = yes
+				}
+				199 = {
+					is_controlled_by_ROOT_or_subject = yes
+				}
+				93 = {
+					is_controlled_by_ROOT_or_subject = yes
+				}
+				194 = {
+					is_controlled_by_ROOT_or_subject = yes
+				}
+				193 = {
+					is_controlled_by_ROOT_or_subject = yes
+				}
+				225 = {
+					is_controlled_by_ROOT_or_subject = yes
+				}
+				259 = {
+					is_controlled_by_ROOT_or_subject = yes
+				}
+				221 = {
+					is_controlled_by_ROOT_or_subject = yes
+				}
+				226 = {
+					is_controlled_by_ROOT_or_subject = yes
+				}
+				227 = {
+					is_controlled_by_ROOT_or_subject = yes
+				}
+				228 = {
+					is_controlled_by_ROOT_or_subject = yes
+				}
+				200 = {
+					is_controlled_by_ROOT_or_subject = yes
+				}
+				197 = {
+					is_controlled_by_ROOT_or_subject = yes
+				}
+				192 = {
+					is_controlled_by_ROOT_or_subject = yes
+				}
+				196 = {
+					is_controlled_by_ROOT_or_subject = yes
+				}
+				834 = {
+					is_controlled_by_ROOT_or_subject = yes
+				}
+				203 = {
+					is_controlled_by_ROOT_or_subject = yes
+				}
+			}
+		}
+		highlight_states = {
+			highlight_state_targets = {
+				state = 202
+				state = 201
+				state = 198
+				state = 199
+				state = 93
+				state = 194
+				state = 193
+				state = 225
+				state = 259
+				state = 221
+				state = 226
+				state = 227
+				state = 228
+				state = 200
+				state = 197
+				state = 192
+				state = 196
+				state = 834
+				state = 203
+			}
+		}
+
+		visible = { 
+			has_completed_focus = FRA_restore_the_client_states
+		}
+
+		fire_only_once = yes
+
+		cost = 25
+		
+		complete_effect = {
+			custom_effect_tooltip = FRA_ukraine_under_french_protection_tt
+			hidden_effect = {
+				FRA_russia_ukraine = yes
+			}
+		}
+	}
+	FRA_question_of_bessarabia = {
+
+		icon = GFX_decision_gre_paying_ifc_debt
+
+		allowed = {
+			tag = FRA
+		}
+
+		visible = {
+			78 = {
+				is_controlled_by_ROOT_or_subject = yes
+			}
+		}
+
+		available = {
+			is_subject = no
+			78 = {
+				is_controlled_by_ROOT_or_subject = yes
+			}
+		}
+		highlight_states = {
+			highlight_state_targets = {
+				state = 78
+			}
+		}
+
+		fire_only_once = yes
+
+		cost = 25
+
+		complete_effect = {
+			country_event = french_empire_events.93
+		}
+	}
+	FRA_finland_under_french_protection = {
+
+		icon = GFX_decision_gre_paying_ifc_debt
+	
+		allowed = {
+			tag = FRA
+		}
+
+		available = {
+			has_completed_focus = FRA_restore_the_client_states
+			is_subject = no
+			custom_trigger_tooltip = {
+				tooltip = GER_reichskommissariat_highlighted_required_states
+				111 = {
+					is_controlled_by_ROOT_or_subject = yes
+				}
+				926 = {
+					is_controlled_by_ROOT_or_subject = yes
+				}
+				927 = {
+					is_controlled_by_ROOT_or_subject = yes
+				}
+				928 = {
+					is_controlled_by_ROOT_or_subject = yes
+				}
+				930 = {
+					is_controlled_by_ROOT_or_subject = yes
+				}
+				149 = {
+					is_controlled_by_ROOT_or_subject = yes
+				}
+				150 = {
+					is_controlled_by_ROOT_or_subject = yes
+				}
+				929 = {
+					is_controlled_by_ROOT_or_subject = yes
+				}
+				148 = {
+					is_controlled_by_ROOT_or_subject = yes
+				}
+				147 = {
+					is_controlled_by_ROOT_or_subject = yes
+				}
+				146 = {
+					is_controlled_by_ROOT_or_subject = yes
+				}
+				145 = {
+					is_controlled_by_ROOT_or_subject = yes
+				}
+				722 = {
+					is_controlled_by_ROOT_or_subject = yes
+				}
+			}
+		}
+		highlight_states = {
+			highlight_state_targets = {
+				state = 111
+				state = 926
+				state = 927
+				state = 928
+				state = 930
+				state = 149
+				state = 150
+				state = 929
+				state = 148
+				state = 147
+				state = 146
+				state = 145
+				state = 722
+			}
+		}
+
+		visible = { 
+			has_completed_focus = FRA_restore_the_client_states
+		}
+
+		fire_only_once = yes
+
+		cost = 25
+		
+		complete_effect = {
+			custom_effect_tooltip = FRA_finland_under_french_protection_tt
+			hidden_effect = {
+				FRA_russia_finland = yes
+			}
+		}
+	}
+	FRA_georgia_under_french_protection = {
+
+		icon = GFX_decision_gre_paying_ifc_debt
+	
+		allowed = {
+			tag = FRA
+		}
+
+		available = {
+			has_completed_focus = FRA_restore_the_client_states
+			is_subject = no
+			custom_trigger_tooltip = {
+				tooltip = GER_reichskommissariat_highlighted_required_states
+				231 = {
+					is_controlled_by_ROOT_or_subject = yes
+				}
+				826 = {
+					is_controlled_by_ROOT_or_subject = yes
+				}
+			}
+		}
+		highlight_states = {
+			highlight_state_targets = {
+				state = 231
+				state = 826
+			}
+		}
+
+		visible = { 
+			has_completed_focus = FRA_restore_the_client_states
+		}
+
+		fire_only_once = yes
+
+		cost = 25
+		
+		complete_effect = {
+			custom_effect_tooltip = FRA_georgia_under_french_protection_tt
+			hidden_effect = {
+				FRA_russia_georgia = yes
+			}
+		}
+	}
+	FRA_armenia_under_french_protection = {
+
+		icon = GFX_decision_gre_paying_ifc_debt
+	
+		allowed = {
+			tag = FRA
+		}
+
+		available = {
+			has_completed_focus = FRA_restore_the_client_states
+			is_subject = no
+			custom_trigger_tooltip = {
+				tooltip = GER_reichskommissariat_highlighted_required_states
+				230 = {
+					is_controlled_by_ROOT_or_subject = yes
+				}
+				229 = {
+					is_controlled_by_ROOT_or_subject = yes
+				}
+			}
+		}
+		highlight_states = {
+			highlight_state_targets = {
+				state = 230
+				state = 229
+			}
+		}
+
+		visible = { 
+			has_completed_focus = FRA_restore_the_client_states
+		}
+
+		fire_only_once = yes
+
+		cost = 25
+		
+		complete_effect = {
+			custom_effect_tooltip = FRA_armenia_under_french_protection_tt
+			hidden_effect = {
+				FRA_russia_armenia = yes
+			}
+		}
+	}
+	FRA_fate_of_the_caucasus = {
+
+		icon = GFX_decision_gre_paying_ifc_debt
+
+		allowed = {
+			tag = FRA
+		}
+
+		visible = {
+			custom_trigger_tooltip = {
+				tooltip = GER_reichskommissariat_highlighted_required_states
+				237 = {
+					is_controlled_by_ROOT_or_subject = yes
+				}
+				232 = {
+					is_controlled_by_ROOT_or_subject = yes
+				}
+				821 = {
+					is_controlled_by_ROOT_or_subject = yes
+				}
+				828 = {
+					is_controlled_by_ROOT_or_subject = yes
+				}
+				827 = {
+					is_controlled_by_ROOT_or_subject = yes
+				}
+			}
+		}
+
+		available = {
+			is_subject = no
+			custom_trigger_tooltip = {
+				tooltip = GER_reichskommissariat_highlighted_required_states
+				237 = {
+					is_controlled_by_ROOT_or_subject = yes
+				}
+				232 = {
+					is_controlled_by_ROOT_or_subject = yes
+				}
+				821 = {
+					is_controlled_by_ROOT_or_subject = yes
+				}
+				828 = {
+					is_controlled_by_ROOT_or_subject = yes
+				}
+				827 = {
+					is_controlled_by_ROOT_or_subject = yes
+				}
+			}
+		}
+		highlight_states = {
+			highlight_state_targets = {
+				state = 237
+				state = 232
+				state = 821
+				state = 828
+				state = 827
+			}
+		}
+
+		fire_only_once = yes
+
+		cost = 25
+
+		complete_effect = {
+			country_event = french_empire_events.94
+		}
+	}
+	FRA_enlarge_the_caucasian_confederation = {
+
+		icon = GFX_decision_gre_paying_ifc_debt
+
+		allowed = {
+			tag = FRA
+		}
+
+		visible = {
+			NOA = {
+				has_cosmetic_tag = NOA_caucasus_federation
+				is_subject_of = ROOT
+			}
+		}
+
+		available = {
+			is_subject = no
+			NOA = {
+				is_subject_of = ROOT
+			}
+			custom_trigger_tooltip = {
+				tooltip = GER_reichskommissariat_highlighted_required_states
+				233 = {
+					is_controlled_by_ROOT_or_subject = yes
+				}
+				234 = {
+					is_controlled_by_ROOT_or_subject = yes
+				}
+				235 = {
+					is_controlled_by_ROOT_or_subject = yes
+				}
+			}
+		}
+		highlight_states = {
+			highlight_state_targets = {
+				state = 233
+				state = 234
+				state = 235
+			}
+		}
+
+		fire_only_once = yes
+
+		cost = 25
+
+		complete_effect = {
+			custom_effect_tooltip = FRA_enlarge_the_caucasian_confederation_tt
+			hidden_effect = {
+				FRA_caucasus_enlarge = yes
+			}
+		}
+	}
+	FRA_question_of_crimea = {
+
+		icon = GFX_decision_gre_paying_ifc_debt
+
+		allowed = {
+			tag = FRA
+		}
+
+		visible = {
+			137 = {
+				is_controlled_by_ROOT_or_subject = yes
+			}
+		}
+
+		available = {
+			is_subject = no
+			137 = {
+				is_controlled_by_ROOT_or_subject = yes
+			}
+		}
+		highlight_states = {
+			highlight_state_targets = {
+				state = 137
+			}
+		}
+
+		fire_only_once = yes
+
+		cost = 25
+
+		complete_effect = {
+			country_event = french_empire_events.95
+		}
+	}
+	FRA_question_of_the_volga_germans = {
+
+		icon = GFX_decision_gre_paying_ifc_debt
+
+		allowed = {
+			tag = FRA
+		}
+
+		visible = {
+			829 = {
+				is_controlled_by_ROOT_or_subject = yes
+			}
+		}
+
+		available = {
+			is_subject = no
+			829 = {
+				is_controlled_by_ROOT_or_subject = yes
+			}
+		}
+		highlight_states = {
+			highlight_state_targets = {
+				state = 829
+			}
+		}
+
+		fire_only_once = yes
+
+		cost = 25
+
+		complete_effect = {
+			country_event = french_empire_events.96
+		}
+	}
 	FRA_dismantle_the_russian_empire = {
 
 		icon = GFX_decision_gre_paying_ifc_debt
@@ -549,12 +2003,26 @@ FRA_foreign_stuff_cat = {
 
 		available = {
 			has_completed_focus = FRA_restore_the_client_states
-			
-		} 
+			is_subject = no
+			custom_trigger_tooltip = {
+				tooltip = GER_reichskommissariat_highlighted_required_states
+				219 = {
+					is_controlled_by_ROOT_or_subject = yes
+				}
+				195 = {
+					is_controlled_by_ROOT_or_subject = yes
+				}
+			}
+		}
+		highlight_states = {
+			highlight_state_targets = {
+				state = 219
+				state = 195
+			}
+		}
 
 		visible = { 
 			has_completed_focus = FRA_restore_the_client_states
-			
 		}
 
 		fire_only_once = yes
@@ -562,6 +2030,19 @@ FRA_foreign_stuff_cat = {
 		cost = 25
 		
 		complete_effect = {
+			custom_effect_tooltip = FRA_dismantle_the_russian_empire_tt
+			custom_effect_tooltip = FRA_russia_collapse_tt
+			hidden_effect = {
+				FRA_russia_muscovy = yes
+				# Collapse of Russia, counted from the creation of Muscovy
+				set_global_flag = RUC_muscovy_created
+				RUC_alaska_to_usa = yes
+				country_event = { id = russia_collapse.1 days = 20 }
+				country_event = { id = russia_collapse.2 days = 22 }
+				country_event = { id = russia_collapse.3 days = 25 }
+				country_event = { id = russia_collapse.4 days = 40 }
+				country_event = { id = russia_collapse.5 days = 45 }
+			}
 		}
 	}
 	FRA_funds_to_balkan_nationalists = {
@@ -6091,7 +7572,7 @@ FRA_bop_blue_bonapartistes_category = {
 
 		days_re_enable = 21
 
-		cost = 50
+		cost = 25
 		
 		complete_effect = {
 			add_stability = -0.02
@@ -6128,7 +7609,7 @@ FRA_bop_blue_bonapartistes_category = {
 		fire_only_once = no
 		days_re_enable = 30
 
-		cost = 75
+		cost = 50
 		
 		complete_effect = {
 			
@@ -6169,7 +7650,7 @@ FRA_bop_blue_bonapartistes_category = {
 
 		fire_only_once = yes
 
-		cost = 100
+		cost = 75
 		
 		complete_effect = {
 			add_popularity = {

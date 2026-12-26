@@ -1,0 +1,23 @@
+# National spirits of the countries born from the collapse of Russia
+
+ideas = {
+	country = {
+		RFE_american_volunteers = {
+
+			picture = generic_volunteer_expedition_bonus
+
+			allowed = {
+				original_tag = RFE
+			}
+
+			removal_cost = -1
+
+			modifier = {
+				monthly_population = 0.1
+				army_org_factor = 0.05
+				experience_gain_army_unit_factor = 0.15
+				war_support_factor = 0.05
+			}
+		}
+	}
+}

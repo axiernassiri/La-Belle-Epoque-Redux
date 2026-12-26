@@ -1,0 +1,204 @@
+# The Italian Question (french_empire_events.86), scope: FRA
+# Only states controlled by France or its subjects change hands (Venetia may still be Austrian)
+
+# Marks the states France or its subjects control, before any peace hands them back
+FRA_italy_mark_states = {
+	every_state = {
+		limit = {
+			OR = {
+				state = 2
+				state = 114
+				state = 115
+				state = 117
+				state = 156
+				state = 157
+				state = 159
+				state = 160
+				state = 161
+				state = 162
+				state = 849
+			}
+			is_controlled_by_ROOT_or_subject = yes
+		}
+		set_state_flag = FRA_italy_reorganize
+	}
+}
+
+FRA_italy_clear_marks = {
+	every_state = {
+		limit = {
+			has_state_flag = FRA_italy_reorganize
+		}
+		clr_state_flag = FRA_italy_reorganize
+	}
+}
+
+# Ends any war still running with Italy or the Papal States, so they can be made subjects
+FRA_italy_end_wars = {
+	if = {
+		limit = {
+			has_war_with = ITA
+		}
+		white_peace = {
+			tag = ITA
+			message = FRA_italy_peace_tt
+		}
+	}
+	if = {
+		limit = {
+			has_war_with = PAP
+		}
+		white_peace = {
+			tag = PAP
+			message = FRA_italy_peace_tt
+		}
+	}
+}
+
+# Piedmont goes to France
+FRA_italy_annex_piedmont = {
+	ROOT = {
+		transfer_state = 158
+	}
+}
+
+# Option B: a Napoleonic Kingdom of Italy in the north, Naples in the south
+FRA_italy_north_and_south = {
+	every_state = {
+		limit = {
+			OR = {
+				state = 159
+				state = 160
+				state = 161
+				state = 162
+				state = 157
+				state = 2
+				state = 114
+			}
+			has_state_flag = FRA_italy_reorganize
+		}
+		ITA = {
+			transfer_state = PREV
+		}
+	}
+	every_state = {
+		limit = {
+			OR = {
+				state = 117
+				state = 156
+				state = 849
+				state = 115
+			}
+			has_state_flag = FRA_italy_reorganize
+		}
+		TTS = {
+			transfer_state = PREV
+		}
+	}
+	ITA = {
+		set_cosmetic_tag = ITA_napoleonic
+	}
+	ROOT = {
+		puppet = ITA
+		puppet = TTS
+	}
+}
+
+# Option C: the whole peninsula as a single Napoleonic Kingdom of Italy
+FRA_italy_single_kingdom = {
+	every_state = {
+		limit = {
+			OR = {
+				state = 159
+				state = 160
+				state = 161
+				state = 162
+				state = 157
+				state = 2
+				state = 114
+				state = 117
+				state = 156
+				state = 849
+				state = 115
+			}
+			has_state_flag = FRA_italy_reorganize
+		}
+		ITA = {
+			transfer_state = PREV
+		}
+	}
+	ITA = {
+		set_cosmetic_tag = ITA_napoleonic
+	}
+	ROOT = {
+		puppet = ITA
+	}
+}
+
+# Option D: the old Italian states restored
+FRA_italy_old_states = {
+	every_state = {
+		limit = {
+			OR = {
+				state = 159
+				state = 160
+			}
+			has_state_flag = FRA_italy_reorganize
+		}
+		LBV = {
+			transfer_state = PREV
+		}
+	}
+	every_state = {
+		limit = {
+			state = 162
+			has_state_flag = FRA_italy_reorganize
+		}
+		TOS = {
+			transfer_state = PREV
+		}
+	}
+	every_state = {
+		limit = {
+			OR = {
+				state = 2
+				state = 157
+				state = 161
+			}
+			has_state_flag = FRA_italy_reorganize
+		}
+		PAP = {
+			transfer_state = PREV
+		}
+	}
+	every_state = {
+		limit = {
+			OR = {
+				state = 117
+				state = 156
+				state = 849
+				state = 115
+			}
+			has_state_flag = FRA_italy_reorganize
+		}
+		TTS = {
+			transfer_state = PREV
+		}
+	}
+	every_state = {
+		limit = {
+			state = 114
+			has_state_flag = FRA_italy_reorganize
+		}
+		SPM = {
+			transfer_state = PREV
+		}
+	}
+	ROOT = {
+		puppet = LBV
+		puppet = TOS
+		puppet = PAP
+		puppet = TTS
+		puppet = SPM
+	}
+}

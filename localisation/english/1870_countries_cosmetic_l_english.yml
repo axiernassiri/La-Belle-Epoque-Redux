@@ -189,8 +189,13 @@
  MAD_subject: "Madagascar"
  MAD_subject_DEF: "Madagascar"
  
- PHI_SPAIN_subject: "Spanish East Indies"
- PHI_SPAIN_subject_DEF: "the Spanish East Indies"
+ PHI_SPAIN_subject:0 "Spanish East Indies"
+ PHI_SPAIN_subject_DEF:0 "the Spanish East Indies"
+ PHI_FRANCE:0 "French East Indies"
+ PHI_FRANCE_DEF:0 "the French East Indies"
+ PHI_FRANCE_ADJ:0 "Philippine"
+ PHI_FRANCE_subject:0 "French East Indies"
+ PHI_FRANCE_subject_DEF:0 "the French East Indies"
 
  OKL_unorganized_territory: "Indian Territory"
  OKL_unorganized_territory_DEF: "the Indian Territory"

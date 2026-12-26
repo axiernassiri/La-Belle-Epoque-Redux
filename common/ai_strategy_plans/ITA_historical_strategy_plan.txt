@@ -46,42 +46,69 @@ ITA_historical = {
 		ITA_coordinate_with_berlin
 		ITA_lessons_of_custoza_and_lissa
 		ITA_peace_of_vienna
-		ITA_venetian_plebiscite
 		ITA_integrate_new_provinces
-		ITA_fortify_the_isonzo
 		ITA_reform_public_finances
 		ITA_consolidate_constitutional_monarchy
 		ITA_destra_storica
 		ITA_unify_national_market
+		ITA_normalise_customs_system
+		ITA_pay_the_risorgimento_debt
 		ITA_reform_the_royal_army
 		ITA_the_roman_question
 		ITA_crisis_of_mentana
 		ITA_await_diplomatic_opportunity
 		ITA_lessons_of_lissa
 		ITA_manage_corso_forzoso
-		ITA_expand_railway_network
+		ITA_school_for_the_kingdom
+		ITA_mutual_aid_societies
+		ITA_banche_popolari
+		ITA_postal_savings_banks
 		ITA_northern_industrial_axis
+		ITA_expand_textile_industry
+		ITA_develop_po_valley
+		ITA_modernise_agriculture
 		ITA_national_general_staff
+		ITA_reorganise_military_districts
 		ITA_reorganise_regia_marina
 		ITA_strengthen_prefectures
+		ITA_mobilise_ecclesiastical_assets
+		ITA_reorganise_taxation
 		ITA_tassa_sul_macinato
+		ITA_mitigate_fiscal_unrest
+		ITA_expand_railway_network
+		ITA_link_industrial_centres
+		ITA_national_roads_and_bridges
+		ITA_national_telegraph_network
+		ITA_modernise_italian_ports
 		ITA_franco_prussian_war_opportunity
 		ITA_breach_of_porta_pia
 		ITA_end_of_french_protection
 		ITA_completion_of_national_unity
 		ITA_rome_capital_of_the_kingdom
 		ITA_law_of_guarantees
+		ITA_public_works_in_rome
+		ITA_continental_defence_priority
 		ITA_path_austerity
+		ITA_consolidate_conscription
+		ITA_engineering_and_land_logistics
+		ITA_common_infantry_training
+		ITA_an_army_for_all_italy
+		ITA_prepare_alpine_defence
 		ITA_create_the_alpini
+		ITA_ministerial_crisis_1867
 		ITA_lanza_government
 		ITA_minghetti_government
 		ITA_budgetary_equilibrium
 		ITA_sound_money
 		ITA_fall_of_minghetti
 		ITA_first_depretis_government
-		ITA_school_for_the_kingdom
 		ITA_metallurgy_and_machinery
 		ITA_polytechnic_institutes
+		ITA_extend_railways_south
+		ITA_mezzogiorno_infrastructure
+		ITA_cross_the_apennines
+		ITA_connect_adriatic_tyrrhenian
+		ITA_interconnected_national_economy
 	}
 
 	research = {

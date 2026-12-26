@@ -1158,3 +1158,45 @@ OFS = {
 	color = rgb { 230 150 60 }
 	color_ui = rgb { 230 150 60 }
 }
+
+# Collapse of Russia
+RUR = {
+	color = rgb { 70 100 180 }
+	color_ui = rgb { 70 100 180 }
+}
+KZN = {
+	color = rgb { 200 30 30 }
+	color_ui = rgb { 200 30 30 }
+}
+RFA = {
+	color = rgb { 40 30 30 }
+	color_ui = rgb { 40 30 30 }
+}
+TSB = {
+	color = rgb { 215 180 40 }
+	color_ui = rgb { 215 180 40 }
+}
+SBR = {
+	color = rgb { 70 140 70 }
+	color_ui = rgb { 70 140 70 }
+}
+GOM = {
+	color = rgb { 150 110 40 }
+	color_ui = rgb { 150 110 40 }
+}
+GFE = {
+	color = rgb { 230 145 20 }
+	color_ui = rgb { 230 145 20 }
+}
+CPM = {
+	color = rgb { 40 70 180 }
+	color_ui = rgb { 40 70 180 }
+}
+RFE = {
+	color = rgb { 200 70 60 }
+	color_ui = rgb { 200 70 60 }
+}
+TKR = {
+	color = rgb { 0 130 200 }
+	color_ui = rgb { 0 130 200 }
+}

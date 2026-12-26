@@ -17,7 +17,7 @@ focus_tree = {
 
 	default = no
 	reset_on_civilwar = no
-	continuous_focus_position = { x = 100 y = 1500 }
+	continuous_focus_position = { x = 120 y = 1700 }
 
 	focus = {
 		id = ITA_a_kingdom_to_consolidate
@@ -54,6 +54,18 @@ focus_tree = {
 			if = {
 				limit = { NOT = { has_idea = fpw_ITA_incomplete_unification } }
 				add_ideas = fpw_ITA_incomplete_unification
+			}
+			if = {
+				limit = { NOT = { has_idea = fpw_ITA_the_latifondisti } }
+				add_ideas = fpw_ITA_the_latifondisti
+			}
+			if = {
+				limit = { NOT = { has_idea = fpw_ITA_an_alphabetic_country } }
+				add_ideas = fpw_ITA_an_alphabetic_country
+			}
+			if = {
+				limit = { NOT = { has_idea = fpw_ITA_the_north_and_the_south } }
+				add_ideas = fpw_ITA_the_north_and_the_south
 			}
 			set_country_flag = ITA_focus_tree_started
 		}
@@ -1309,63 +1321,270 @@ focus_tree = {
 		}
 	}
 	focus = {
-		id = ITA_unify_national_market
+		id = ITA_reform_public_finances
 		relative_position_id = ITA_a_kingdom_to_consolidate
 		prerequisite = { focus = ITA_a_kingdom_to_consolidate }
-		available = {
+		icon = GFX_focus_generic_deal_with_debt
+		x = 29
+		y = 1
+		cost = 5
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		ai_will_do = { factor = 85 }
+		completion_reward = {
+			if = {
+				limit = { has_idea = fpw_ITA_fiscal_strain }
+				remove_ideas = fpw_ITA_fiscal_strain
+			}
+			if = {
+				limit = {
+					NOT = { has_idea = fpw_ITA_price_of_the_risorgimento }
+					NOT = { has_idea = fpw_ITA_price_of_the_risorgimento_halved }
+				}
+				add_ideas = fpw_ITA_price_of_the_risorgimento
+			}
+			add_political_power = 40
 		}
-		bypass = {
+	}
+	focus = {
+		id = ITA_manage_corso_forzoso
+		relative_position_id = ITA_reform_public_finances
+		prerequisite = { focus = ITA_reform_public_finances }
+		icon = GFX_focus_generic_deal_with_debt
+		x = -9
+		y = 1
+		cost = 5
+		search_filters = { FOCUS_FILTER_HISTORICAL }
+		ai_will_do = { factor = 75 }
+		completion_reward = {
+			add_political_power = 40
+			add_stability = -0.03
 		}
+	}
+	focus = {
+		id = ITA_pay_the_risorgimento_debt
+		relative_position_id = ITA_reform_public_finances
+		prerequisite = { focus = ITA_reform_public_finances }
+		icon = GFX_focus_generic_deal_with_debt
+		x = -7
+		y = 1
+		cost = 5
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		ai_will_do = { factor = 70 }
+		completion_reward = {
+			if = {
+				limit = { has_idea = fpw_ITA_price_of_the_risorgimento }
+				remove_ideas = fpw_ITA_price_of_the_risorgimento
+				add_ideas = fpw_ITA_price_of_the_risorgimento_halved
+			}
+			add_timed_idea = { idea = fpw_ITA_war_debt_payment days = 180 }
+		}
+	}
+	focus = {
+		id = ITA_unify_national_market
+		relative_position_id = ITA_reform_public_finances
+		prerequisite = { focus = ITA_reform_public_finances }
 		icon = GFX_goal_generic_trade
-		x = 23
+		x = -2
 		y = 1
 		cost = 5
 		search_filters = { FOCUS_FILTER_INDUSTRY }
-		ai_will_do = {
-			factor = 80
-		}
+		ai_will_do = { factor = 80 }
 		completion_reward = {
 			add_political_power = 40
 			add_stability = 0.02
 		}
 	}
 	focus = {
+		id = ITA_develop_po_valley
+		relative_position_id = ITA_reform_public_finances
+		prerequisite = { focus = ITA_reform_public_finances }
+		icon = GFX_focus_generic_land_reclamation
+		x = 2
+		y = 1
+		cost = 5
+		search_filters = { FOCUS_FILTER_HISTORICAL }
+		ai_will_do = { factor = 65 }
+		completion_reward = {
+			159 = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = { type = industrial_complex level = 1 instant_build = yes }
+			}
+			161 = { add_building_construction = { type = infrastructure level = 1 instant_build = yes } }
+		}
+	}
+	focus = {
+		id = ITA_northern_industrial_axis
+		relative_position_id = ITA_reform_public_finances
+		prerequisite = { focus = ITA_reform_public_finances }
+		icon = GFX_focus_ITA_northern_industry
+		x = 4
+		y = 1
+		cost = 6
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		ai_will_do = { factor = 75 }
+		completion_reward = {
+			158 = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = { type = industrial_complex level = 1 instant_build = yes }
+			}
+			159 = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = { type = industrial_complex level = 1 instant_build = yes }
+				add_building_construction = { type = arms_factory level = 1 instant_build = yes }
+			}
+		}
+	}
+	focus = {
+		id = ITA_school_for_the_kingdom
+		relative_position_id = ITA_reform_public_finances
+		prerequisite = { focus = ITA_reform_public_finances }
+		icon = GFX_focus_generic_education
+		x = 6
+		y = 1
+		cost = 7
+		search_filters = { FOCUS_FILTER_RESEARCH }
+		ai_will_do = { factor = 60 }
+		completion_reward = {
+			add_ideas = fpw_ITA_kingdom_school_drive
+			add_tech_bonus = { name = ITA_school_bonus bonus = 0.5 uses = 2 category = industry }
+			add_political_power = 40
+			country_event = { id = italy_fpw.81 days = 365 }
+			custom_effect_tooltip = ITA_kingdom_school_delay_tt
+		}
+	}
+	focus = {
+		id = ITA_mobilise_ecclesiastical_assets
+		relative_position_id = ITA_manage_corso_forzoso
+		prerequisite = { focus = ITA_manage_corso_forzoso }
+		icon = GFX_focus_generic_vatican_state
+		x = 0
+		y = 1
+		cost = 5
+		search_filters = { FOCUS_FILTER_HISTORICAL }
+		ai_will_do = { factor = 60 }
+		completion_reward = {
+			add_political_power = 50
+			158 = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = { type = industrial_complex level = 1 instant_build = yes }
+			}
+			add_stability = -0.02
+		}
+	}
+	focus = {
+		id = ITA_reorganise_taxation
+		relative_position_id = ITA_pay_the_risorgimento_debt
+		prerequisite = { focus = ITA_pay_the_risorgimento_debt }
+		icon = GFX_focus_generic_treaty
+		x = 0
+		y = 1
+		cost = 5
+		search_filters = { FOCUS_FILTER_HISTORICAL }
+		ai_will_do = { factor = 65 }
+		completion_reward = {
+			add_political_power = 60
+			add_ideas = fpw_ITA_reorganised_taxation
+		}
+	}
+	focus = {
 		id = ITA_normalise_customs_system
 		relative_position_id = ITA_unify_national_market
 		prerequisite = { focus = ITA_unify_national_market }
-		available = {
-		}
-		bypass = {
-		}
 		icon = GFX_goal_generic_trade
 		x = 0
 		y = 1
 		cost = 5
 		search_filters = { FOCUS_FILTER_HISTORICAL }
-		ai_will_do = {
-			factor = 70
-		}
+		ai_will_do = { factor = 70 }
 		completion_reward = {
 			add_political_power = 30
 			add_stability = 0.03
 		}
 	}
 	focus = {
+		id = ITA_modernise_agriculture
+		relative_position_id = ITA_reform_public_finances
+		prerequisite = { focus = ITA_develop_po_valley }
+		icon = GFX_focus_generic_modernizing_agriculture
+		x = 2
+		y = 2
+		cost = 5
+		search_filters = { FOCUS_FILTER_HISTORICAL }
+		ai_will_do = { factor = 55 }
+		completion_reward = {
+			if = {
+				limit = { has_idea = fpw_ITA_the_latifondisti }
+				remove_ideas = fpw_ITA_the_latifondisti
+				add_ideas = fpw_ITA_the_latifondisti_eased
+			}
+			add_manpower = 20000
+			add_stability = 0.02
+		}
+	}
+	focus = {
+		id = ITA_expand_textile_industry
+		relative_position_id = ITA_northern_industrial_axis
+		prerequisite = { focus = ITA_northern_industrial_axis }
+		icon = GFX_goal_generic_consumer_goods
+		x = 0
+		y = 1
+		cost = 5
+		search_filters = { FOCUS_FILTER_HISTORICAL }
+		ai_will_do = { factor = 50 }
+		completion_reward = {
+			159 = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = { type = industrial_complex level = 1 instant_build = yes }
+			}
+		}
+	}
+	focus = {
+		id = ITA_mutual_aid_societies
+		relative_position_id = ITA_school_for_the_kingdom
+		prerequisite = { focus = ITA_school_for_the_kingdom }
+		icon = GFX_focus_ITA_workers_unions
+		x = 0
+		y = 1
+		cost = 4
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		ai_will_do = { factor = 45 }
+		completion_reward = {
+			add_stability = 0.05
+			add_ideas = fpw_ITA_mutual_aid_societies
+		}
+	}
+	focus = {
+		id = ITA_tassa_sul_macinato
+		relative_position_id = ITA_manage_corso_forzoso
+		prerequisite = { focus = ITA_reorganise_taxation }
+		prerequisite = { focus = ITA_mobilise_ecclesiastical_assets }
+		available = {
+			date > 1868.1.1
+		}
+		icon = GFX_goal_generic_consumer_goods
+		x = 1
+		y = 2
+		cost = 5
+		search_filters = { FOCUS_FILTER_HISTORICAL }
+		ai_will_do = { factor = 55 }
+		completion_reward = {
+			add_political_power = 75
+			add_stability = -0.08
+			set_country_flag = ITA_macinato_active
+			country_event = { id = italy_fpw.80 days = 180 }
+			custom_effect_tooltip = ITA_macinato_delay_tt
+		}
+	}
+	focus = {
 		id = ITA_expand_railway_network
 		relative_position_id = ITA_normalise_customs_system
 		prerequisite = { focus = ITA_normalise_customs_system }
-		available = {
-		}
-		bypass = {
-		}
 		icon = GFX_focus_generic_railroad
 		x = 0
 		y = 1
 		cost = 7
 		search_filters = { FOCUS_FILTER_HISTORICAL }
-		ai_will_do = {
-			factor = 70
-		}
+		ai_will_do = { factor = 75 }
 		completion_reward = {
 			build_railway = { path = { 6788 771 9741 11730 6780 } }
 			build_railway = { path = { 6780 11730 9741 776 3780 } }
@@ -1374,159 +1593,135 @@ focus_tree = {
 		}
 	}
 	focus = {
-		id = ITA_northern_industrial_axis
-		relative_position_id = ITA_expand_railway_network
-		prerequisite = { focus = ITA_expand_railway_network }
-		available = {
-		}
-		bypass = {
-		}
-		icon = GFX_focus_ITA_northern_industry
-		x = -1
-		y = 1
-		cost = 7
+		id = ITA_modernise_italian_ports
+		relative_position_id = ITA_reform_public_finances
+		prerequisite = { focus = ITA_normalise_customs_system }
+		icon = GFX_goal_generic_construct_naval_dockyard
+		x = 0
+		y = 3
+		cost = 6
 		search_filters = { FOCUS_FILTER_HISTORICAL }
-		ai_will_do = {
-			factor = 70
-		}
+		ai_will_do = { factor = 55 }
 		completion_reward = {
-			159 = {
-			add_extra_state_shared_building_slots = 1
-			add_building_construction = { type = industrial_complex level = 1 instant_build = yes }
-			}
 			158 = {
-			add_extra_state_shared_building_slots = 1
-			add_building_construction = { type = industrial_complex level = 1 instant_build = yes }
+				add_building_construction = { type = naval_base level = 2 instant_build = yes province = 6788 }
+			}
+			117 = {
+				add_building_construction = { type = naval_base level = 1 instant_build = yes province = 819 }
+			}
+			if = {
+				limit = { owns_state = 115 }
+				115 = {
+					add_extra_state_shared_building_slots = 1
+					add_building_construction = { type = dockyard level = 1 instant_build = yes }
+					add_building_construction = { type = naval_base level = 1 instant_build = yes province = 10074 }
+				}
 			}
 		}
 	}
 	focus = {
-		id = ITA_link_industrial_centres
-		relative_position_id = ITA_northern_industrial_axis
-		prerequisite = { focus = ITA_northern_industrial_axis }
-		available = {
+		id = ITA_extend_railways_south
+		relative_position_id = ITA_reform_public_finances
+		prerequisite = { focus = ITA_modernise_agriculture }
+		icon = GFX_focus_generic_railroad
+		x = 2
+		y = 3
+		cost = 7
+		search_filters = { FOCUS_FILTER_HISTORICAL }
+		ai_will_do = { factor = 60 }
+		completion_reward = {
+			build_railway = { path = { 819 11803 883 } }
+			add_ideas = fpw_ITA_southern_railway
+			117 = { add_building_construction = { type = infrastructure level = 1 instant_build = yes } }
+			849 = { add_building_construction = { type = infrastructure level = 1 instant_build = yes } }
+			if = {
+				limit = { owns_state = 115 }
+				115 = { add_building_construction = { type = infrastructure level = 1 instant_build = yes } }
+			}
+			if = {
+				limit = { owns_state = 114 }
+				114 = { add_building_construction = { type = infrastructure level = 1 instant_build = yes } }
+			}
+			if = {
+				limit = { owns_state = 156 }
+				156 = { add_building_construction = { type = infrastructure level = 1 instant_build = yes } }
+			}
 		}
-		bypass = {
+	}
+	focus = {
+		id = ITA_metallurgy_and_machinery
+		relative_position_id = ITA_expand_textile_industry
+		prerequisite = { focus = ITA_expand_textile_industry }
+		icon = GFX_focus_generic_steel
+		x = 0
+		y = 1
+		cost = 7
+		search_filters = { FOCUS_FILTER_HISTORICAL }
+		ai_will_do = { factor = 55 }
+		completion_reward = {
+			158 = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = { type = arms_factory level = 1 instant_build = yes }
+			}
+			add_tech_bonus = { name = ITA_industry2_bonus bonus = 0.5 uses = 1 category = industry }
 		}
-		icon = GFX_focus_generic_industry_2
+	}
+	focus = {
+		id = ITA_banche_popolari
+		relative_position_id = ITA_mutual_aid_societies
+		prerequisite = { focus = ITA_mutual_aid_societies }
+		icon = GFX_focus_generic_deal_with_debt
+		x = 0
+		y = 1
+		cost = 5
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		ai_will_do = { factor = 50 }
+		completion_reward = {
+			add_offsite_building = { type = industrial_complex level = 2 }
+			add_ideas = fpw_ITA_banche_popolari
+		}
+	}
+	focus = {
+		id = ITA_mitigate_fiscal_unrest
+		relative_position_id = ITA_tassa_sul_macinato
+		prerequisite = { focus = ITA_tassa_sul_macinato }
+		icon = GFX_goal_generic_national_unity
 		x = 0
 		y = 1
 		cost = 5
 		search_filters = { FOCUS_FILTER_HISTORICAL }
-		ai_will_do = {
-			factor = 50
+		ai_will_do = { factor = 65 }
+		completion_reward = {
+			set_country_flag = ITA_macinato_unrest_mitigated
+			add_stability = 0.06
+			add_political_power = -25
 		}
+	}
+	focus = {
+		id = ITA_link_industrial_centres
+		relative_position_id = ITA_expand_railway_network
+		prerequisite = { focus = ITA_expand_railway_network }
+		icon = GFX_focus_generic_industry_2
+		x = -1
+		y = 1
+		cost = 5
+		search_filters = { FOCUS_FILTER_HISTORICAL }
+		ai_will_do = { factor = 50 }
 		completion_reward = {
 			build_railway = { path = { 3780 6790 9752 6606 } }
 			159 = { add_building_construction = { type = supply_node level = 1 instant_build = yes province = 3780 } }
 		}
 	}
 	focus = {
-		id = ITA_cross_the_apennines
-		relative_position_id = ITA_link_industrial_centres
-		prerequisite = { focus = ITA_link_industrial_centres }
-		available = {
-		}
-		bypass = {
-		}
-		icon = GFX_focus_generic_railroad
-		x = 0
-		y = 1
-		cost = 7
-		search_filters = { FOCUS_FILTER_HISTORICAL }
-		ai_will_do = {
-			factor = 50
-		}
-		completion_reward = {
-			161 = { add_building_construction = { type = infrastructure level = 1 instant_build = yes } }
-			162 = { add_building_construction = { type = infrastructure level = 1 instant_build = yes } }
-			build_railway = { path = { 9907 9750 11833 } }
-		}
-	}
-	focus = {
-		id = ITA_connect_adriatic_tyrrhenian
-		relative_position_id = ITA_cross_the_apennines
-		prerequisite = { focus = ITA_cross_the_apennines }
-		available = {
-		}
-		bypass = {
-		}
-		icon = GFX_focus_generic_railroad
-		x = 0
-		y = 1
-		cost = 7
-		search_filters = { FOCUS_FILTER_HISTORICAL }
-		ai_will_do = {
-			factor = 40
-		}
-		completion_reward = {
-			build_railway = { path = { 6973 9907 } }
-			161 = {
-			add_extra_state_shared_building_slots = 1
-			add_building_construction = { type = industrial_complex level = 1 instant_build = yes }
-			}
-		}
-	}
-	focus = {
-		id = ITA_extend_railways_south
-		relative_position_id = ITA_connect_adriatic_tyrrhenian
-		prerequisite = { focus = ITA_connect_adriatic_tyrrhenian }
-		available = {
-		}
-		bypass = {
-		}
-		icon = GFX_focus_generic_railroad
-		x = 0
-		y = 1
-		cost = 7
-		search_filters = { FOCUS_FILTER_HISTORICAL }
-		ai_will_do = {
-			factor = 40
-		}
-		completion_reward = {
-			build_railway = { path = { 819 11803 883 } }
-			117 = { add_building_construction = { type = infrastructure level = 1 instant_build = yes } }
-			849 = { add_building_construction = { type = infrastructure level = 1 instant_build = yes } }
-		}
-	}
-	focus = {
-		id = ITA_modernise_italian_ports
-		relative_position_id = ITA_normalise_customs_system
-		prerequisite = { focus = ITA_normalise_customs_system }
-		available = {
-		}
-		bypass = {
-		}
-		icon = GFX_goal_generic_construct_naval_dockyard
-		x = -2
-		y = 1
-		cost = 7
-		search_filters = { FOCUS_FILTER_HISTORICAL }
-		ai_will_do = {
-			factor = 50
-		}
-		completion_reward = {
-			6788 = { add_building_construction = { type = naval_base level = 2 instant_build = yes } }
-			819 = { add_building_construction = { type = naval_base level = 1 instant_build = yes } }
-			11837 = { add_building_construction = { type = naval_base level = 1 instant_build = yes } }
-		}
-	}
-	focus = {
 		id = ITA_national_roads_and_bridges
 		relative_position_id = ITA_expand_railway_network
 		prerequisite = { focus = ITA_expand_railway_network }
-		available = {
-		}
-		bypass = {
-		}
 		icon = GFX_focus_generic_improve_roads
 		x = 1
 		y = 1
 		cost = 5
 		search_filters = { FOCUS_FILTER_HISTORICAL }
-		ai_will_do = {
-			factor = 40
-		}
+		ai_will_do = { factor = 40 }
 		completion_reward = {
 			162 = { add_building_construction = { type = infrastructure level = 1 instant_build = yes } }
 			117 = { add_building_construction = { type = infrastructure level = 1 instant_build = yes } }
@@ -1534,42 +1729,56 @@ focus_tree = {
 		}
 	}
 	focus = {
-		id = ITA_national_telegraph_network
-		relative_position_id = ITA_national_roads_and_bridges
-		prerequisite = { focus = ITA_national_roads_and_bridges }
-		available = {
+		id = ITA_mezzogiorno_infrastructure
+		relative_position_id = ITA_reform_public_finances
+		prerequisite = { focus = ITA_extend_railways_south }
+		icon = GFX_focus_ITA_southern_industry
+		x = 2
+		y = 4
+		cost = 7
+		search_filters = { FOCUS_FILTER_HISTORICAL }
+		ai_will_do = { factor = 55 }
+		completion_reward = {
+			if = {
+				limit = { has_idea = fpw_ITA_the_north_and_the_south }
+				remove_ideas = fpw_ITA_the_north_and_the_south
+				add_ideas = fpw_ITA_the_north_and_the_south_easing
+			}
+			117 = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = { type = industrial_complex level = 1 instant_build = yes }
+			}
+			157 = { add_building_construction = { type = infrastructure level = 1 instant_build = yes } }
+			add_stability = 0.03
+			117 = { add_building_construction = { type = supply_node level = 1 instant_build = yes province = 819 } }
 		}
-		bypass = {
-		}
-		icon = GFX_focus_generic_radio_communication
+	}
+	focus = {
+		id = ITA_polytechnic_institutes
+		relative_position_id = ITA_metallurgy_and_machinery
+		prerequisite = { focus = ITA_metallurgy_and_machinery }
+		icon = GFX_focus_research
 		x = 0
 		y = 1
-		cost = 5
-		search_filters = { FOCUS_FILTER_HISTORICAL }
-		ai_will_do = {
-			factor = 30
-		}
+		cost = 8
+		search_filters = { FOCUS_FILTER_RESEARCH }
+		ai_will_do = { factor = 45 }
 		completion_reward = {
-			add_political_power = 50
-			add_tech_bonus = { name = ITA_industry_bonus bonus = 0.5 uses = 1 category = industry }
+			add_research_slot = 1
+			add_tech_bonus = { name = ITA_polytechnic_bonus bonus = 0.5 uses = 1 category = industry }
+			add_political_power = 25
 		}
 	}
 	focus = {
 		id = ITA_postal_savings_banks
-		relative_position_id = ITA_national_telegraph_network
-		prerequisite = { focus = ITA_national_telegraph_network }
-		available = {
-		}
-		bypass = {
-		}
+		relative_position_id = ITA_banche_popolari
+		prerequisite = { focus = ITA_banche_popolari }
 		icon = GFX_focus_generic_self_management
 		x = 0
 		y = 1
 		cost = 5
 		search_filters = { FOCUS_FILTER_INDUSTRY }
-		ai_will_do = {
-			factor = 35
-		}
+		ai_will_do = { factor = 40 }
 		completion_reward = {
 			add_political_power = 40
 			add_stability = 0.03
@@ -1580,361 +1789,164 @@ focus_tree = {
 		}
 	}
 	focus = {
-		id = ITA_develop_po_valley
-		relative_position_id = ITA_northern_industrial_axis
-		prerequisite = { focus = ITA_expand_railway_network }
-		available = {
-		}
-		bypass = {
-		}
-		icon = GFX_focus_generic_land_reclamation
-		x = -2
-		y = 0
-		cost = 5
-		search_filters = { FOCUS_FILTER_HISTORICAL }
-		ai_will_do = {
-			factor = 50
-		}
-		completion_reward = {
-			159 = {
-			add_extra_state_shared_building_slots = 1
-			add_building_construction = { type = industrial_complex level = 1 instant_build = yes }
-			}
-			161 = { add_building_construction = { type = infrastructure level = 1 instant_build = yes } }
-		}
-	}
-	focus = {
-		id = ITA_modernise_agriculture
-		relative_position_id = ITA_develop_po_valley
-		prerequisite = { focus = ITA_develop_po_valley }
-		available = {
-		}
-		bypass = {
-		}
-		icon = GFX_focus_generic_modernizing_agriculture
-		x = 0
-		y = 1
-		cost = 5
-		search_filters = { FOCUS_FILTER_HISTORICAL }
-		ai_will_do = {
-			factor = 40
-		}
-		completion_reward = {
-			add_manpower = 20000
-			add_stability = 0.02
-		}
-	}
-	focus = {
-		id = ITA_expand_textile_industry
-		relative_position_id = ITA_modernise_agriculture
-		prerequisite = { focus = ITA_modernise_agriculture }
-		available = {
-		}
-		bypass = {
-		}
-		icon = GFX_goal_generic_consumer_goods
-		x = 0
-		y = 1
-		cost = 5
-		search_filters = { FOCUS_FILTER_HISTORICAL }
-		ai_will_do = {
-			factor = 40
-		}
-		completion_reward = {
-			159 = {
-			add_extra_state_shared_building_slots = 1
-			add_building_construction = { type = industrial_complex level = 1 instant_build = yes }
-			}
-		}
-	}
-	focus = {
-		id = ITA_metallurgy_and_machinery
-		relative_position_id = ITA_expand_textile_industry
-		prerequisite = { focus = ITA_expand_textile_industry }
-		available = {
-		}
-		bypass = {
-		}
-		icon = GFX_focus_generic_steel
-		x = 0
-		y = 1
-		cost = 7
-		search_filters = { FOCUS_FILTER_HISTORICAL }
-		ai_will_do = {
-			factor = 40
-		}
-		completion_reward = {
-			158 = {
-			add_extra_state_shared_building_slots = 1
-			add_building_construction = { type = arms_factory level = 1 instant_build = yes }
-			}
-			add_tech_bonus = { name = ITA_industry2_bonus bonus = 0.5 uses = 1 category = industry }
-		}
-	}
-	focus = {
-		id = ITA_polytechnic_institutes
-		relative_position_id = ITA_metallurgy_and_machinery
-		prerequisite = { focus = ITA_metallurgy_and_machinery }
-		available = {
-		}
-		bypass = {
-		}
-		icon = GFX_focus_research
-		x = 0
-		y = 1
-		cost = 8
-		search_filters = { FOCUS_FILTER_RESEARCH }
-		ai_will_do = {
-			factor = 40
-		}
-		completion_reward = {
-			add_research_slot = 1
-			add_tech_bonus = { name = ITA_polytechnic_bonus bonus = 0.5 uses = 1 category = industry }
-			add_political_power = 25
-		}
-	}
-	focus = {
-		id = ITA_mezzogiorno_infrastructure
-		relative_position_id = ITA_extend_railways_south
-		prerequisite = { focus = ITA_extend_railways_south }
-		available = {
-		}
-		bypass = {
-		}
-		icon = GFX_focus_ITA_southern_industry
-		x = 0
-		y = 1
-		cost = 7
-		search_filters = { FOCUS_FILTER_HISTORICAL }
-		ai_will_do = {
-			factor = 40
-		}
-		completion_reward = {
-			117 = {
-			add_extra_state_shared_building_slots = 1
-			add_building_construction = { type = industrial_complex level = 1 instant_build = yes }
-			}
-			157 = { add_building_construction = { type = infrastructure level = 1 instant_build = yes } }
-			add_stability = 0.03
-			117 = { add_building_construction = { type = supply_node level = 1 instant_build = yes province = 819 } }
-		}
-	}
-	focus = {
 		id = ITA_public_works_in_rome
-		relative_position_id = ITA_rome_capital_of_the_kingdom
-		prerequisite = { focus = ITA_rome_capital_of_the_kingdom }
+		relative_position_id = ITA_national_roads_and_bridges
+		prerequisite = { focus = ITA_national_roads_and_bridges }
 		available = {
 			owns_state = 2
-		}
-		bypass = {
 		}
 		icon = GFX_focus_generic_public_works
 		x = 1
 		y = 1
 		cost = 7
 		search_filters = { FOCUS_FILTER_HISTORICAL }
-		ai_will_do = {
-			factor = 50
-		}
+		ai_will_do = { factor = 50 }
 		completion_reward = {
-			2 = {
-			add_extra_state_shared_building_slots = 2
-			add_building_construction = { type = industrial_complex level = 1 instant_build = yes }
-			add_building_construction = { type = infrastructure level = 1 instant_build = yes }
+			if = {
+				limit = { owns_state = 2 }
+				2 = {
+					add_extra_state_shared_building_slots = 2
+					add_building_construction = { type = industrial_complex level = 1 instant_build = yes }
+					add_building_construction = { type = infrastructure level = 1 instant_build = yes }
+				}
 			}
 		}
 	}
 	focus = {
-		id = ITA_interconnected_national_economy
-		relative_position_id = ITA_mezzogiorno_infrastructure
-		prerequisite = { focus = ITA_mezzogiorno_infrastructure }
+		id = ITA_the_tiber_embankments
+		relative_position_id = ITA_public_works_in_rome
+		prerequisite = { focus = ITA_public_works_in_rome }
 		available = {
-			has_completed_focus = ITA_national_telegraph_network
+			owns_state = 2
 		}
-		bypass = {
-		}
-		icon = GFX_focus_generic_industry_3
-		x = 0
-		y = 1
-		cost = 8
-		search_filters = { FOCUS_FILTER_HISTORICAL }
-		ai_will_do = {
-			factor = 40
-		}
-		completion_reward = {
-			add_ideas = fpw_ITA_integrated_economy
-			add_political_power = 75
-			add_stability = 0.05
-		}
-	}
-	focus = {
-		id = ITA_reform_public_finances
-		relative_position_id = ITA_a_kingdom_to_consolidate
-		prerequisite = { focus = ITA_a_kingdom_to_consolidate }
-		available = {
-		}
-		bypass = {
-		}
-		icon = GFX_focus_generic_deal_with_debt
-		x = 17
-		y = 1
-		cost = 5
-		search_filters = { FOCUS_FILTER_POLITICAL }
-		ai_will_do = {
-			factor = 80
-		}
-		completion_reward = {
-			add_political_power = 25
-		}
-	}
-	focus = {
-		id = ITA_manage_corso_forzoso
-		relative_position_id = ITA_reform_public_finances
-		prerequisite = { focus = ITA_reform_public_finances }
-		available = {
-		}
-		bypass = {
-		}
-		icon = GFX_focus_generic_deal_with_debt
+		icon = GFX_goal_generic_construct_infrastructure
 		x = 0
 		y = 1
 		cost = 5
-		search_filters = { FOCUS_FILTER_HISTORICAL }
-		ai_will_do = {
-			factor = 70
-		}
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		ai_will_do = { factor = 40 }
 		completion_reward = {
-			add_political_power = 40
-			add_stability = -0.03
+			if = {
+				limit = { owns_state = 2 }
+				2 = {
+					add_extra_state_shared_building_slots = 1
+					add_building_construction = { type = industrial_complex level = 1 instant_build = yes }
+					add_building_construction = { type = infrastructure level = 1 instant_build = yes }
+				}
+			}
 		}
 	}
 	focus = {
-		id = ITA_mobilise_ecclesiastical_assets
-		relative_position_id = ITA_manage_corso_forzoso
-		prerequisite = { focus = ITA_manage_corso_forzoso }
-		available = {
-		}
-		bypass = {
-		}
-		icon = GFX_focus_generic_vatican_state
-		x = 0
+		id = ITA_national_telegraph_network
+		relative_position_id = ITA_national_roads_and_bridges
+		prerequisite = { focus = ITA_national_roads_and_bridges }
+		icon = GFX_focus_generic_radio_communication
+		x = -1
 		y = 1
 		cost = 5
 		search_filters = { FOCUS_FILTER_HISTORICAL }
-		ai_will_do = {
-			factor = 60
-		}
+		ai_will_do = { factor = 40 }
 		completion_reward = {
 			add_political_power = 50
-			158 = {
-			add_extra_state_shared_building_slots = 1
-			add_building_construction = { type = industrial_complex level = 1 instant_build = yes }
+			add_tech_bonus = { name = ITA_industry_bonus bonus = 0.5 uses = 1 category = industry }
+		}
+	}
+	focus = {
+		id = ITA_cross_the_apennines
+		relative_position_id = ITA_reform_public_finances
+		prerequisite = { focus = ITA_link_industrial_centres }
+		icon = GFX_focus_generic_railroad
+		x = -4
+		y = 5
+		cost = 7
+		search_filters = { FOCUS_FILTER_HISTORICAL }
+		ai_will_do = { factor = 45 }
+		completion_reward = {
+			161 = { add_building_construction = { type = infrastructure level = 1 instant_build = yes } }
+			162 = { add_building_construction = { type = infrastructure level = 1 instant_build = yes } }
+			build_railway = { path = { 9907 1616 6985 6606 } }
+		}
+	}
+	focus = {
+		id = ITA_continental_defence_priority
+		relative_position_id = ITA_mitigate_fiscal_unrest
+		prerequisite = { focus = ITA_mitigate_fiscal_unrest }
+		mutually_exclusive = { focus = ITA_maritime_influence_priority }
+		available = {
+			has_completed_focus = ITA_reform_the_royal_army
+		}
+		icon = GFX_goal_generic_defence
+		x = -2
+		y = 1
+		cost = 5
+		search_filters = { FOCUS_FILTER_HISTORICAL }
+		ai_will_do = { factor = 50 }
+		completion_reward = {
+			add_ideas = fpw_ITA_continental_priority
+		}
+	}
+	focus = {
+		id = ITA_maritime_influence_priority
+		relative_position_id = ITA_mitigate_fiscal_unrest
+		prerequisite = { focus = ITA_mitigate_fiscal_unrest }
+		mutually_exclusive = { focus = ITA_continental_defence_priority }
+		available = {
+			has_completed_focus = ITA_reorganise_regia_marina
+		}
+		icon = GFX_focus_ITA_mare_nostrum
+		x = 2
+		y = 1
+		cost = 5
+		search_filters = { FOCUS_FILTER_HISTORICAL }
+		ai_will_do = { factor = 30 }
+		completion_reward = {
+			add_ideas = fpw_ITA_maritime_priority
+		}
+	}
+	focus = {
+		id = ITA_connect_adriatic_tyrrhenian
+		relative_position_id = ITA_cross_the_apennines
+		prerequisite = { focus = ITA_cross_the_apennines }
+		icon = GFX_focus_generic_railroad
+		x = 0
+		y = 1
+		cost = 7
+		search_filters = { FOCUS_FILTER_HISTORICAL }
+		ai_will_do = { factor = 40 }
+		completion_reward = {
+			build_railway = { path = { 6973 3976 6985 6606 } }
+			161 = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = { type = industrial_complex level = 1 instant_build = yes }
 			}
-			add_stability = -0.02
-		}
-	}
-	focus = {
-		id = ITA_reorganise_taxation
-		relative_position_id = ITA_mobilise_ecclesiastical_assets
-		prerequisite = { focus = ITA_mobilise_ecclesiastical_assets }
-		available = {
-		}
-		bypass = {
-		}
-		icon = GFX_focus_generic_treaty
-		x = 0
-		y = 1
-		cost = 5
-		search_filters = { FOCUS_FILTER_HISTORICAL }
-		ai_will_do = {
-			factor = 60
-		}
-		completion_reward = {
-			add_political_power = 60
-		}
-	}
-	focus = {
-		id = ITA_tassa_sul_macinato
-		relative_position_id = ITA_reorganise_taxation
-		prerequisite = { focus = ITA_reorganise_taxation }
-		available = {
-			date > 1868.1.1
-		}
-		bypass = {
-		}
-		icon = GFX_goal_generic_consumer_goods
-		x = 0
-		y = 1
-		cost = 5
-		search_filters = { FOCUS_FILTER_HISTORICAL }
-		ai_will_do = {
-			factor = 50
-		}
-		completion_reward = {
-			add_political_power = 75
-			add_stability = -0.08
-			set_country_flag = ITA_macinato_active
-		}
-	}
-	focus = {
-		id = ITA_mitigate_fiscal_unrest
-		relative_position_id = ITA_tassa_sul_macinato
-		prerequisite = { focus = ITA_tassa_sul_macinato }
-		available = {
-		}
-		bypass = {
-		}
-		icon = GFX_goal_generic_national_unity
-		x = 0
-		y = 1
-		cost = 5
-		search_filters = { FOCUS_FILTER_HISTORICAL }
-		ai_will_do = {
-			factor = 60
-		}
-		completion_reward = {
-			add_stability = 0.06
-			add_political_power = -25
 		}
 	}
 	focus = {
 		id = ITA_path_austerity
-		relative_position_id = ITA_mitigate_fiscal_unrest
+		relative_position_id = ITA_continental_defence_priority
 		prerequisite = { focus = ITA_continental_defence_priority focus = ITA_maritime_influence_priority }
 		mutually_exclusive = { focus = ITA_path_investment }
-		available = {
-		}
-		bypass = {
-		}
 		icon = GFX_focus_generic_deal_with_debt
-		x = -1
-		y = 2
+		x = 0
+		y = 1
 		cost = 5
 		search_filters = { FOCUS_FILTER_HISTORICAL }
-		ai_will_do = {
-			factor = 70
-		}
+		ai_will_do = { factor = 70 }
 		completion_reward = {
 			add_ideas = fpw_ITA_austerity_programme
 		}
 	}
 	focus = {
 		id = ITA_path_investment
-		relative_position_id = ITA_mitigate_fiscal_unrest
+		relative_position_id = ITA_maritime_influence_priority
 		prerequisite = { focus = ITA_continental_defence_priority focus = ITA_maritime_influence_priority }
 		mutually_exclusive = { focus = ITA_path_austerity }
-		available = {
-		}
-		bypass = {
-		}
 		icon = GFX_focus_generic_industry_investment
-		x = 1
-		y = 2
+		x = 0
+		y = 1
 		cost = 5
 		search_filters = { FOCUS_FILTER_HISTORICAL }
-		ai_will_do = {
-			factor = 30
-		}
+		ai_will_do = { factor = 30 }
 		completion_reward = {
 			add_ideas = fpw_ITA_investment_drive
 		}
@@ -1946,70 +1958,40 @@ focus_tree = {
 		available = {
 			date > 1875.1.1
 		}
-		bypass = {
-		}
 		icon = GFX_focus_generic_deal_with_debt
 		x = 0
 		y = 1
 		cost = 10
 		search_filters = { FOCUS_FILTER_HISTORICAL }
-		ai_will_do = {
-			factor = 80
-		}
+		ai_will_do = { factor = 80 }
 		completion_reward = {
-			remove_ideas = fpw_ITA_fiscal_strain
-			remove_ideas = fpw_ITA_austerity_programme
+			if = { limit = { has_idea = fpw_ITA_fiscal_strain } remove_ideas = fpw_ITA_fiscal_strain }
+			if = { limit = { has_idea = fpw_ITA_price_of_the_risorgimento } remove_ideas = fpw_ITA_price_of_the_risorgimento }
+			if = { limit = { has_idea = fpw_ITA_price_of_the_risorgimento_halved } remove_ideas = fpw_ITA_price_of_the_risorgimento_halved }
+			if = { limit = { has_idea = fpw_ITA_austerity_programme } remove_ideas = fpw_ITA_austerity_programme }
 			add_ideas = fpw_ITA_bilancio_in_pareggio
 			add_stability = 0.08
 			add_political_power = 100
 		}
 	}
 	focus = {
-		id = ITA_sound_money
-		relative_position_id = ITA_budgetary_equilibrium
-		prerequisite = { focus = ITA_budgetary_equilibrium }
-		available = {
-		}
-		bypass = {
-		}
-		icon = GFX_focus_generic_treaty
-		x = 0
-		y = 1
-		cost = 7
-		search_filters = { FOCUS_FILTER_HISTORICAL }
-		ai_will_do = {
-			factor = 60
-		}
-		completion_reward = {
-			add_stability = 0.05
-			add_political_power = 50
-			add_tech_bonus = { name = ITA_sound_money_bonus bonus = 0.5 uses = 1 category = industry }
-		}
-	}
-	focus = {
 		id = ITA_industrial_credit_expansion
 		relative_position_id = ITA_path_investment
 		prerequisite = { focus = ITA_path_investment }
-		available = {
-		}
-		bypass = {
-		}
 		icon = GFX_focus_generic_industry_investment
-		x = 0
+		x = -1
 		y = 1
 		cost = 7
 		search_filters = { FOCUS_FILTER_HISTORICAL }
-		ai_will_do = {
-			factor = 40
-		}
+		ai_will_do = { factor = 40 }
 		completion_reward = {
 			159 = {
-			add_extra_state_shared_building_slots = 1
-			add_building_construction = { type = industrial_complex level = 1 instant_build = yes }
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = { type = industrial_complex level = 1 instant_build = yes }
 			}
 			158 = {
-			add_extra_state_shared_building_slots = 1
-			add_building_construction = { type = industrial_complex level = 1 instant_build = yes }
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = { type = industrial_complex level = 1 instant_build = yes }
 			}
 			add_stability = -0.03
 		}
@@ -2018,24 +2000,59 @@ focus_tree = {
 		id = ITA_accelerate_public_works
 		relative_position_id = ITA_path_investment
 		prerequisite = { focus = ITA_path_investment }
-		available = {
-		}
-		bypass = {
-		}
 		icon = GFX_focus_generic_public_works
-		x = 2
+		x = 1
 		y = 1
 		cost = 5
 		search_filters = { FOCUS_FILTER_HISTORICAL }
-		ai_will_do = {
-			factor = 40
-		}
+		ai_will_do = { factor = 40 }
 		completion_reward = {
 			add_timed_idea = { idea = fpw_ITA_investment_drive days = 365 }
 			162 = { add_building_construction = { type = infrastructure level = 1 instant_build = yes } }
 			117 = { add_building_construction = { type = infrastructure level = 1 instant_build = yes } }
 		}
 	}
+	focus = {
+		id = ITA_sound_money
+		relative_position_id = ITA_budgetary_equilibrium
+		prerequisite = { focus = ITA_budgetary_equilibrium }
+		icon = GFX_focus_generic_treaty
+		x = 0
+		y = 1
+		cost = 7
+		search_filters = { FOCUS_FILTER_HISTORICAL }
+		ai_will_do = { factor = 60 }
+		completion_reward = {
+			add_stability = 0.05
+			add_political_power = 50
+			add_tech_bonus = { name = ITA_sound_money_bonus bonus = 0.5 uses = 1 category = industry }
+		}
+	}
+	focus = {
+		id = ITA_interconnected_national_economy
+		relative_position_id = ITA_reform_public_finances
+		prerequisite = { focus = ITA_mezzogiorno_infrastructure }
+		prerequisite = { focus = ITA_connect_adriatic_tyrrhenian }
+		prerequisite = { focus = ITA_polytechnic_institutes }
+		prerequisite = { focus = ITA_national_telegraph_network }
+		prerequisite = { focus = ITA_postal_savings_banks }
+		prerequisite = { focus = ITA_modernise_italian_ports }
+		icon = GFX_focus_generic_industry_3
+		x = 2
+		y = 7
+		cost = 8
+		search_filters = { FOCUS_FILTER_HISTORICAL }
+		ai_will_do = { factor = 50 }
+		completion_reward = {
+			if = { limit = { has_idea = fpw_ITA_the_north_and_the_south } remove_ideas = fpw_ITA_the_north_and_the_south }
+			if = { limit = { has_idea = fpw_ITA_the_north_and_the_south_easing } remove_ideas = fpw_ITA_the_north_and_the_south_easing }
+			add_ideas = fpw_ITA_integrated_economy
+			add_political_power = 75
+			add_stability = 0.05
+		}
+	}
+
+
 	focus = {
 		id = ITA_assert_royal_prerogative
 		relative_position_id = ITA_a_kingdom_to_consolidate
@@ -2318,15 +2335,15 @@ focus_tree = {
 	focus = {
 		id = ITA_irredentist_ambitions
 		icon = GFX_focus_ITA_italian_irredentism
-		prerequisite = {
-			focus = ITA_unredeemed_frontier
-			focus = ITA_completion_of_national_unity
-		}
 		x = 9
 		y = -2
 		relative_position_id = ITA_completion_of_national_unity
 		cost = 5
 		available = {
+			OR = {
+				has_completed_focus = ITA_unredeemed_frontier
+				has_completed_focus = ITA_completion_of_national_unity
+			}
 		}
 		bypass = {
 		}
@@ -2708,29 +2725,6 @@ focus_tree = {
 		}
 	}
 	focus = {
-		id = ITA_school_for_the_kingdom
-		relative_position_id = ITA_unify_legislation
-		prerequisite = { focus = ITA_unify_legislation }
-		available = {
-		}
-		bypass = {
-		}
-		icon = GFX_focus_generic_education
-		x = 0
-		y = 1
-		cost = 8
-		search_filters = { FOCUS_FILTER_RESEARCH }
-		ai_will_do = {
-			factor = 40
-		}
-		completion_reward = {
-			add_research_slot = 1
-			add_tech_bonus = { name = ITA_school_bonus bonus = 0.5 uses = 2 category = industry }
-			add_political_power = 40
-			add_stability = 0.03
-		}
-	}
-	focus = {
 		id = ITA_integrate_mezzogiorno
 		relative_position_id = ITA_destra_storica
 		prerequisite = { focus = ITA_destra_storica }
@@ -2877,50 +2871,6 @@ focus_tree = {
 		}
 	}
 	focus = {
-		id = ITA_continental_defence_priority
-		relative_position_id = ITA_mitigate_fiscal_unrest
-		prerequisite = { focus = ITA_mitigate_fiscal_unrest }
-		mutually_exclusive = { focus = ITA_maritime_influence_priority }
-		available = {
-			has_completed_focus = ITA_reform_the_royal_army
-		}
-		bypass = {
-		}
-		icon = GFX_goal_generic_defence
-		x = -1
-		y = 1
-		cost = 5
-		search_filters = { FOCUS_FILTER_HISTORICAL }
-		ai_will_do = {
-			factor = 50
-		}
-		completion_reward = {
-			add_ideas = fpw_ITA_continental_priority
-		}
-	}
-	focus = {
-		id = ITA_maritime_influence_priority
-		relative_position_id = ITA_mitigate_fiscal_unrest
-		prerequisite = { focus = ITA_mitigate_fiscal_unrest }
-		mutually_exclusive = { focus = ITA_continental_defence_priority }
-		available = {
-			has_completed_focus = ITA_reorganise_regia_marina
-		}
-		bypass = {
-		}
-		icon = GFX_focus_ITA_mare_nostrum
-		x = 1
-		y = 1
-		cost = 5
-		search_filters = { FOCUS_FILTER_HISTORICAL }
-		ai_will_do = {
-			factor = 30
-		}
-		completion_reward = {
-			add_ideas = fpw_ITA_maritime_priority
-		}
-	}
-	focus = {
 		id = ITA_democratic_opposition
 		relative_position_id = ITA_ministerial_crisis_1867
 		prerequisite = { focus = ITA_ministerial_crisis_1867 }
@@ -2929,7 +2879,7 @@ focus_tree = {
 		bypass = {
 		}
 		icon = GFX_focus_ITA_democratic_leadership
-		x = 2
+		x = 3
 		y = 1
 		cost = 5
 		search_filters = { FOCUS_FILTER_HISTORICAL }
@@ -2988,7 +2938,57 @@ focus_tree = {
 		}
 	}
 	focus = {
+		id = ITA_broaden_male_suffrage
+		relative_position_id = ITA_a_new_italy
+		prerequisite = { focus = ITA_a_new_italy }
+		icon = GFX_focus_ITA_democratic_leadership
+		x = -1
+		y = 1
+		cost = 6
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		ai_will_do = { factor = 40 }
+		completion_reward = {
+			add_ideas = fpw_ITA_broadened_male_suffrage
+			add_popularity = { ideology = fascism popularity = 0.06 }
+			add_political_power = 50
+		}
+	}
+	focus = {
+		id = ITA_liberal_labour_laws
+		relative_position_id = ITA_a_new_italy
+		prerequisite = { focus = ITA_a_new_italy }
+		icon = GFX_focus_generic_workers
+		x = 1
+		y = 1
+		cost = 5
+		search_filters = { FOCUS_FILTER_POLITICAL FOCUS_FILTER_INDUSTRY }
+		ai_will_do = { factor = 35 }
+		completion_reward = {
+			add_stability = 0.05
+			add_timed_idea = { idea = fpw_ITA_strike_disruption days = 180 }
+			add_popularity = { ideology = communism popularity = 0.04 }
+		}
+	}
+	focus = {
+		id = ITA_a_kingdom_of_citizens
+		relative_position_id = ITA_a_new_italy
+		prerequisite = { focus = ITA_broaden_male_suffrage }
+		prerequisite = { focus = ITA_liberal_labour_laws }
+		icon = GFX_focus_ITA_greater_italy
+		x = 0
+		y = 2
+		cost = 8
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		ai_will_do = { factor = 40 }
+		completion_reward = {
+			add_political_power = 100
+			add_stability = 0.08
+			add_ideas = fpw_ITA_kingdom_of_citizens
+		}
+	}
+	focus = {
 		id = ITA_commune_a_new_idea
+
 		mutually_exclusive = { focus = ITA_a_kingdom_to_consolidate }
 		available = {
 		}

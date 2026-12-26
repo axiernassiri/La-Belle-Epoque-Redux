@@ -18,6 +18,10 @@ opinion_modifiers = {
 	FRA_claimed_brazilian_throne = {
 		value = -50
 	}
+
+	FRA_anglo_french_rapprochement = { # Approach Britain focus, Britain towards France
+		value = 25
+	}
 }	
 
 
