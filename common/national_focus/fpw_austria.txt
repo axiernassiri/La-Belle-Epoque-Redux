@@ -535,10 +535,10 @@ focus_tree = {
 		x = 8
 		y = 0
 		relative_position_id = AUS_austria_in_despair
-		#prerequisite = { focus = AUS_peace_of_vienna }
+		#prerequisite = { focus = AUS_peace_of_prague }
 		cost = 5
 		available = {
-			has_completed_focus = AUS_peace_of_vienna
+			has_completed_focus = AUS_peace_of_prague
 		}
 		search_filters = {FOCUS_FILTER_HISTORICAL}
 		search_filters = {FOCUS_FILTER_POLITICAL}
