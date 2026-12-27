@@ -1,0 +1,33 @@
+add_namespace = lbe_colonial_claim_refresh
+
+# Reopens the claim window after Claim Territory so the button can become Claimed
+# and the state view can show the player's foreign claim.
+country_event = {
+	id = lbe_colonial_claim_refresh.1
+	hidden = yes
+	is_triggered_only = yes
+
+	immediate = {
+		clr_country_flag = lbe_claim_ui_refreshing
+		set_variable = { lbe_colonial_closed_state = 0 }
+		force_update_map_mode = {
+			limit = { always = yes }
+			mapmode = lbe_colonial_regions
+		}
+		if = {
+			limit = {
+				event_target:lbe_claimed_state = {
+					lbe_this_region_has_claimable_state = yes
+				}
+			}
+			log = "LBE_CLAIM_REFRESH still_claimable region=[?lbe_ui_claimed_region]"
+		}
+		else = {
+			log = "LBE_CLAIM_REFRESH claimed region=[?lbe_ui_claimed_region]"
+		}
+	}
+
+	option = {
+		name = lbe_colonial_claim_refresh.1.a
+	}
+}

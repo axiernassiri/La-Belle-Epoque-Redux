@@ -1,9 +1,10 @@
 guiTypes = {
 	containerWindowType = {
 		name = "lbe_colonization_region_window"
-		position = { x = 10 y = 34 }
-		size = { width = 532 height = 186 }
+		position = { x = 0 y = 36 }
+		size = { width = 552 height = 180 }
 		orientation = upper_left
+		moveable = no
 
 		background = {
 			name = "lbe_colonization_region_bg"
@@ -11,81 +12,451 @@ guiTypes = {
 		}
 
 		instantTextBoxType = {
-			name = "lbe_colonization_region_header"
-			position = { x = 16 y = 6 }
-			font = "hoi_18mbs"
-			text = "lbe_colonization_region_header"
-			maxWidth = 500
-			maxHeight = 24
+			name = "lbe_status_need"
+			position = { x = 24 y = 8 }
+			font = "hoi_16mbs"
+			text = "lbe_colonization_status_need_marker"
+			maxWidth = 504
+			maxHeight = 22
 			format = center
 		}
 
 		instantTextBoxType = {
-			name = "lbe_colonization_region_body"
-			position = { x = 24 y = 36 }
-			font = "hoi_16mbs"
-			text = "lbe_colonization_region_body_text"
-			maxWidth = 484
-			maxHeight = 44
-			format = left
-		}
-
-		instantTextBoxType = {
-			name = "lbe_status_need"
-			position = { x = 24 y = 86 }
-			font = "hoi_16mbs"
-			text = "lbe_colonization_status_need_marker"
-			maxWidth = 484
-			maxHeight = 40
-			format = left
-		}
-
-		instantTextBoxType = {
 			name = "lbe_status_claimable"
-			position = { x = 24 y = 86 }
+			position = { x = 24 y = 8 }
 			font = "hoi_16mbs"
 			text = "lbe_colonization_claimable"
-			maxWidth = 484
-			maxHeight = 40
-			format = left
+			maxWidth = 504
+			maxHeight = 22
+			format = center
 		}
 
 		instantTextBoxType = {
 			name = "lbe_status_done"
-			position = { x = 24 y = 86 }
+			position = { x = 24 y = 8 }
 			font = "hoi_16mbs"
 			text = "lbe_colonization_claim_done"
-			maxWidth = 484
-			maxHeight = 40
-			format = left
+			maxWidth = 504
+			maxHeight = 22
+			format = center
 		}
 
 		instantTextBoxType = {
 			name = "lbe_status_blocked"
-			position = { x = 24 y = 86 }
+			position = { x = 24 y = 8 }
 			font = "hoi_16mbs"
 			text = "lbe_colonization_blocked"
-			maxWidth = 484
-			maxHeight = 40
-			format = left
+			maxWidth = 504
+			maxHeight = 22
+			format = center
 		}
 
 		instantTextBoxType = {
 			name = "lbe_status_none"
-			position = { x = 24 y = 86 }
+			position = { x = 24 y = 8 }
 			font = "hoi_16mbs"
 			text = "lbe_colonization_no_wilderness"
-			maxWidth = 484
-			maxHeight = 40
+			maxWidth = 504
+			maxHeight = 22
+			format = center
+		}
+
+		iconType = {
+			name = "lbe_res_oil_icon"
+			spriteType = "GFX_resources_strip"
+			position = { x = 40 y = 48 }
+			frame = 1
+			alwaystransparent = yes
+			pdx_tooltip = "lbe_col_tt_oil"
+		}
+		instantTextBoxType = {
+			name = "lbe_res_oil_amount"
+			position = { x = 70 y = 54 }
+			font = "hoi_16mbs"
+			text = "lbe_f3_amount_oil"
+			maxWidth = 32
+			maxHeight = 18
 			format = left
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "lbe_res_aluminium_icon"
+			spriteType = "GFX_resources_strip"
+			position = { x = 108 y = 48 }
+			frame = 2
+			alwaystransparent = yes
+			pdx_tooltip = "lbe_col_tt_aluminium"
+		}
+		instantTextBoxType = {
+			name = "lbe_res_aluminium_amount"
+			position = { x = 138 y = 54 }
+			font = "hoi_16mbs"
+			text = "lbe_f3_amount_aluminium"
+			maxWidth = 32
+			maxHeight = 18
+			format = left
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "lbe_res_wood_icon"
+			spriteType = "GFX_resources_strip"
+			position = { x = 176 y = 48 }
+			frame = 3
+			alwaystransparent = yes
+			pdx_tooltip = "lbe_col_tt_wood"
+		}
+		instantTextBoxType = {
+			name = "lbe_res_wood_amount"
+			position = { x = 206 y = 54 }
+			font = "hoi_16mbs"
+			text = "lbe_f3_amount_wood"
+			maxWidth = 32
+			maxHeight = 18
+			format = left
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "lbe_res_rubber_icon"
+			spriteType = "GFX_resources_strip"
+			position = { x = 244 y = 48 }
+			frame = 4
+			alwaystransparent = yes
+			pdx_tooltip = "lbe_col_tt_rubber"
+		}
+		instantTextBoxType = {
+			name = "lbe_res_rubber_amount"
+			position = { x = 274 y = 54 }
+			font = "hoi_16mbs"
+			text = "lbe_f3_amount_rubber"
+			maxWidth = 32
+			maxHeight = 18
+			format = left
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "lbe_res_steel_icon"
+			spriteType = "GFX_resources_strip"
+			position = { x = 312 y = 48 }
+			frame = 5
+			alwaystransparent = yes
+			pdx_tooltip = "lbe_col_tt_steel"
+		}
+		instantTextBoxType = {
+			name = "lbe_res_steel_amount"
+			position = { x = 342 y = 54 }
+			font = "hoi_16mbs"
+			text = "lbe_f3_amount_steel"
+			maxWidth = 32
+			maxHeight = 18
+			format = left
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "lbe_res_tungsten_icon"
+			spriteType = "GFX_resources_strip"
+			position = { x = 380 y = 48 }
+			frame = 6
+			alwaystransparent = yes
+			pdx_tooltip = "lbe_col_tt_tungsten"
+		}
+		instantTextBoxType = {
+			name = "lbe_res_tungsten_amount"
+			position = { x = 410 y = 54 }
+			font = "hoi_16mbs"
+			text = "lbe_f3_amount_tungsten"
+			maxWidth = 32
+			maxHeight = 18
+			format = left
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "lbe_res_coal_icon"
+			spriteType = "GFX_resources_strip"
+			position = { x = 448 y = 48 }
+			frame = 7
+			alwaystransparent = yes
+			pdx_tooltip = "lbe_col_tt_coal"
+		}
+		instantTextBoxType = {
+			name = "lbe_res_coal_amount"
+			position = { x = 478 y = 54 }
+			font = "hoi_16mbs"
+			text = "lbe_f3_amount_coal"
+			maxWidth = 32
+			maxHeight = 18
+			format = left
+			alwaystransparent = yes
+		}
+
+		buttonType = {
+			name = "lbe_claimed_region_button"
+			position = { x = 202 y = 108 }
+			quadTextureSprite = "GFX_button_148x34"
+			buttonText = "lbe_colonization_claimed_button"
+			buttonFont = "hoi_16mbs"
+			clicksound = click_default
+			alwaystransparent = yes
+			pdx_tooltip = "lbe_colonization_claimed_button_tt"
 		}
 
 		buttonType = {
 			name = "lbe_claim_region_button"
-			position = { x = 192 y = 140 }
+			position = { x = 202 y = 108 }
 			quadTextureSprite = "GFX_button_148x34"
 			buttonText = "lbe_colonization_claim_button"
 			buttonFont = "hoi_16mbs"
+			clicksound = click_default
+			pdx_tooltip = "lbe_colonization_claim_button_tt"
+		}
+
+		buttonType = {
+			name = "lbe_colonization_region_close"
+			position = { x = -4000 y = -4000 }
+			spriteType = "GFX_closebutton_small"
+			clicksound = click_close
+		}
+	}
+
+	containerWindowType = {
+		name = "lbe_colonization_region_fallback_window"
+		position = { x = -276 y = -110 }
+		size = { width = 552 height = 220 }
+		orientation = center
+		moveable = yes
+
+		background = {
+			name = "lbe_fb_bg"
+			spriteType = "GFX_tiled_window_1b_thin_border"
+		}
+
+		instantTextBoxType = {
+			name = "lbe_fb_title"
+			position = { x = 16 y = 8 }
+			font = "hoi_18mbs"
+			text = "lbe_colonization_selected_region_name"
+			maxWidth = 480
+			maxHeight = 24
+			format = center
+			alwaystransparent = yes
+		}
+
+		instantTextBoxType = {
+			name = "lbe_fb_status_need"
+			position = { x = 24 y = 44 }
+			font = "hoi_16mbs"
+			text = "lbe_colonization_status_need_marker"
+			maxWidth = 504
+			maxHeight = 22
+			format = center
+		}
+
+		instantTextBoxType = {
+			name = "lbe_fb_status_claimable"
+			position = { x = 24 y = 44 }
+			font = "hoi_16mbs"
+			text = "lbe_colonization_claimable"
+			maxWidth = 504
+			maxHeight = 22
+			format = center
+		}
+
+		instantTextBoxType = {
+			name = "lbe_fb_status_done"
+			position = { x = 24 y = 44 }
+			font = "hoi_16mbs"
+			text = "lbe_colonization_claim_done"
+			maxWidth = 504
+			maxHeight = 22
+			format = center
+		}
+
+		instantTextBoxType = {
+			name = "lbe_fb_status_blocked"
+			position = { x = 24 y = 44 }
+			font = "hoi_16mbs"
+			text = "lbe_colonization_blocked"
+			maxWidth = 504
+			maxHeight = 22
+			format = center
+		}
+
+		instantTextBoxType = {
+			name = "lbe_fb_status_none"
+			position = { x = 24 y = 44 }
+			font = "hoi_16mbs"
+			text = "lbe_colonization_no_wilderness"
+			maxWidth = 504
+			maxHeight = 22
+			format = center
+		}
+
+		iconType = {
+			name = "lbe_fb_res_oil_icon"
+			spriteType = "GFX_resources_strip"
+			position = { x = 40 y = 84 }
+			frame = 1
+			alwaystransparent = yes
+			pdx_tooltip = "lbe_col_tt_oil"
+		}
+		instantTextBoxType = {
+			name = "lbe_fb_res_oil_amount"
+			position = { x = 70 y = 90 }
+			font = "hoi_16mbs"
+			text = "lbe_f3_amount_oil"
+			maxWidth = 32
+			maxHeight = 18
+			format = left
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "lbe_fb_res_aluminium_icon"
+			spriteType = "GFX_resources_strip"
+			position = { x = 108 y = 84 }
+			frame = 2
+			alwaystransparent = yes
+			pdx_tooltip = "lbe_col_tt_aluminium"
+		}
+		instantTextBoxType = {
+			name = "lbe_fb_res_aluminium_amount"
+			position = { x = 138 y = 90 }
+			font = "hoi_16mbs"
+			text = "lbe_f3_amount_aluminium"
+			maxWidth = 32
+			maxHeight = 18
+			format = left
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "lbe_fb_res_wood_icon"
+			spriteType = "GFX_resources_strip"
+			position = { x = 176 y = 84 }
+			frame = 3
+			alwaystransparent = yes
+			pdx_tooltip = "lbe_col_tt_wood"
+		}
+		instantTextBoxType = {
+			name = "lbe_fb_res_wood_amount"
+			position = { x = 206 y = 90 }
+			font = "hoi_16mbs"
+			text = "lbe_f3_amount_wood"
+			maxWidth = 32
+			maxHeight = 18
+			format = left
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "lbe_fb_res_rubber_icon"
+			spriteType = "GFX_resources_strip"
+			position = { x = 244 y = 84 }
+			frame = 4
+			alwaystransparent = yes
+			pdx_tooltip = "lbe_col_tt_rubber"
+		}
+		instantTextBoxType = {
+			name = "lbe_fb_res_rubber_amount"
+			position = { x = 274 y = 90 }
+			font = "hoi_16mbs"
+			text = "lbe_f3_amount_rubber"
+			maxWidth = 32
+			maxHeight = 18
+			format = left
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "lbe_fb_res_steel_icon"
+			spriteType = "GFX_resources_strip"
+			position = { x = 312 y = 84 }
+			frame = 5
+			alwaystransparent = yes
+			pdx_tooltip = "lbe_col_tt_steel"
+		}
+		instantTextBoxType = {
+			name = "lbe_fb_res_steel_amount"
+			position = { x = 342 y = 90 }
+			font = "hoi_16mbs"
+			text = "lbe_f3_amount_steel"
+			maxWidth = 32
+			maxHeight = 18
+			format = left
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "lbe_fb_res_tungsten_icon"
+			spriteType = "GFX_resources_strip"
+			position = { x = 380 y = 84 }
+			frame = 6
+			alwaystransparent = yes
+			pdx_tooltip = "lbe_col_tt_tungsten"
+		}
+		instantTextBoxType = {
+			name = "lbe_fb_res_tungsten_amount"
+			position = { x = 410 y = 90 }
+			font = "hoi_16mbs"
+			text = "lbe_f3_amount_tungsten"
+			maxWidth = 32
+			maxHeight = 18
+			format = left
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "lbe_fb_res_coal_icon"
+			spriteType = "GFX_resources_strip"
+			position = { x = 448 y = 84 }
+			frame = 7
+			alwaystransparent = yes
+			pdx_tooltip = "lbe_col_tt_coal"
+		}
+		instantTextBoxType = {
+			name = "lbe_fb_res_coal_amount"
+			position = { x = 478 y = 90 }
+			font = "hoi_16mbs"
+			text = "lbe_f3_amount_coal"
+			maxWidth = 32
+			maxHeight = 18
+			format = left
+			alwaystransparent = yes
+		}
+
+		buttonType = {
+			name = "lbe_fb_claimed_region_button"
+			position = { x = 202 y = 144 }
+			quadTextureSprite = "GFX_button_148x34"
+			buttonText = "lbe_colonization_claimed_button"
+			buttonFont = "hoi_16mbs"
+			clicksound = click_default
+			alwaystransparent = yes
+			pdx_tooltip = "lbe_colonization_claimed_button_tt"
+		}
+
+		buttonType = {
+			name = "lbe_fb_claim_region_button"
+			position = { x = 202 y = 144 }
+			quadTextureSprite = "GFX_button_148x34"
+			buttonText = "lbe_colonization_claim_button"
+			buttonFont = "hoi_16mbs"
+			clicksound = click_default
+			pdx_tooltip = "lbe_colonization_claim_button_tt"
+		}
+
+		buttonType = {
+			name = "lbe_fb_close"
+			position = { x = 512 y = 6 }
+			spriteType = "GFX_closebutton_small"
+			clicksound = click_close
+		}
+	}
+
+	containerWindowType = {
+		name = "lbe_colonization_region_pick_icon"
+		position = { x = 0 y = 0 }
+		size = { width = 48 height = 48 }
+		orientation = center
+
+		buttonType = {
+			name = "lbe_region_pick"
+			position = { x = 0 y = 0 }
+			quadTextureSprite = "GFX_lbe_colonial_claim_hit"
+			size = { x = 48 y = 48 }
 			clicksound = click_default
 			pdx_tooltip = "lbe_colonization_claim_button_tt"
 		}
@@ -102,6 +473,16 @@ guiTypes = {
 		background = {
 			name = "lbe_colonization_popup_bg"
 			spriteType = "GFX_tiled_window_1b_thin_border"
+		}
+
+		instantTextBoxType = {
+			name = "lbe_popup_region_title"
+			position = { x = 16 y = 8 }
+			font = "hoi_18mbs"
+			text = "lbe_colonization_this_region_name"
+			maxWidth = 480
+			maxHeight = 24
+			format = center
 		}
 
 		instantTextBoxType = {
@@ -1064,7 +1445,7 @@ guiTypes = {
 			name = "lbe_colonization_popup_body"
 			position = { x = 34 y = 72 }
 			font = "hoi_16mbs"
-			text = "lbe_colonization_region_body_text"
+			text = ""
 			maxWidth = 484
 			maxHeight = 44
 			format = left
@@ -1131,14 +1512,14 @@ guiTypes = {
 		iconType = {
 			name = "lbe_popup_res_aluminium_icon"
 			spriteType = "GFX_resources_strip"
-			position = { x = 40 y = 154 }
+			position = { x = 108 y = 154 }
 			frame = 2
 			alwaystransparent = yes
 			pdx_tooltip = "lbe_col_tt_aluminium"
 		}
 		instantTextBoxType = {
 			name = "lbe_popup_res_aluminium_amount"
-			position = { x = 72 y = 160 }
+			position = { x = 140 y = 160 }
 			font = "hoi_16mbs"
 			text = "lbe_col_amount_aluminium"
 			maxWidth = 32
@@ -1149,14 +1530,14 @@ guiTypes = {
 		iconType = {
 			name = "lbe_popup_res_wood_icon"
 			spriteType = "GFX_resources_strip"
-			position = { x = 40 y = 154 }
+			position = { x = 176 y = 154 }
 			frame = 3
 			alwaystransparent = yes
 			pdx_tooltip = "lbe_col_tt_wood"
 		}
 		instantTextBoxType = {
 			name = "lbe_popup_res_wood_amount"
-			position = { x = 72 y = 160 }
+			position = { x = 208 y = 160 }
 			font = "hoi_16mbs"
 			text = "lbe_col_amount_wood"
 			maxWidth = 32
@@ -1167,14 +1548,14 @@ guiTypes = {
 		iconType = {
 			name = "lbe_popup_res_rubber_icon"
 			spriteType = "GFX_resources_strip"
-			position = { x = 40 y = 154 }
+			position = { x = 244 y = 154 }
 			frame = 4
 			alwaystransparent = yes
 			pdx_tooltip = "lbe_col_tt_rubber"
 		}
 		instantTextBoxType = {
 			name = "lbe_popup_res_rubber_amount"
-			position = { x = 72 y = 160 }
+			position = { x = 276 y = 160 }
 			font = "hoi_16mbs"
 			text = "lbe_col_amount_rubber"
 			maxWidth = 32
@@ -1185,14 +1566,14 @@ guiTypes = {
 		iconType = {
 			name = "lbe_popup_res_steel_icon"
 			spriteType = "GFX_resources_strip"
-			position = { x = 40 y = 154 }
+			position = { x = 312 y = 154 }
 			frame = 5
 			alwaystransparent = yes
 			pdx_tooltip = "lbe_col_tt_steel"
 		}
 		instantTextBoxType = {
 			name = "lbe_popup_res_steel_amount"
-			position = { x = 72 y = 160 }
+			position = { x = 344 y = 160 }
 			font = "hoi_16mbs"
 			text = "lbe_col_amount_steel"
 			maxWidth = 32
@@ -1203,14 +1584,14 @@ guiTypes = {
 		iconType = {
 			name = "lbe_popup_res_tungsten_icon"
 			spriteType = "GFX_resources_strip"
-			position = { x = 40 y = 154 }
+			position = { x = 380 y = 154 }
 			frame = 6
 			alwaystransparent = yes
 			pdx_tooltip = "lbe_col_tt_tungsten"
 		}
 		instantTextBoxType = {
 			name = "lbe_popup_res_tungsten_amount"
-			position = { x = 72 y = 160 }
+			position = { x = 412 y = 160 }
 			font = "hoi_16mbs"
 			text = "lbe_col_amount_tungsten"
 			maxWidth = 32
@@ -1221,14 +1602,14 @@ guiTypes = {
 		iconType = {
 			name = "lbe_popup_res_coal_icon"
 			spriteType = "GFX_resources_strip"
-			position = { x = 40 y = 154 }
+			position = { x = 448 y = 154 }
 			frame = 7
 			alwaystransparent = yes
 			pdx_tooltip = "lbe_col_tt_coal"
 		}
 		instantTextBoxType = {
 			name = "lbe_popup_res_coal_amount"
-			position = { x = 72 y = 160 }
+			position = { x = 480 y = 160 }
 			font = "hoi_16mbs"
 			text = "lbe_col_amount_coal"
 			maxWidth = 32
@@ -1244,14 +1625,13 @@ guiTypes = {
 			buttonText = "lbe_colonization_claimed_button"
 			buttonFont = "hoi_16mbs"
 			clicksound = click_default
-			alwaystransparent = yes
 			pdx_tooltip = "lbe_colonization_claimed_button_tt"
 		}
 
 		buttonType = {
 			name = "lbe_popup_claim_region_button"
 			position = { x = 202 y = 190 }
-			quadTextureSprite = "GFX_btn_green"
+			quadTextureSprite = "GFX_button_148x34"
 			buttonText = "lbe_colonization_claim_button"
 			buttonFont = "hoi_16mbs"
 			clicksound = click_default
@@ -1260,14 +1640,1170 @@ guiTypes = {
 	}
 
 	containerWindowType = {
-		name = "lbe_colonization_region_pick_icon"
+		name = "lbe_colonization_f3_state_window"
 		position = { x = 0 y = 0 }
-		size = { width = 180 height = 180 }
+		size = { width = 552 height = 268 }
+		orientation = upper_left
+		moveable = yes
+		clipping = no
+
+		background = {
+			name = "lbe_f3s_bg"
+			spriteType = "GFX_tiled_window_1b_thin_border"
+		}
+
+		instantTextBoxType = {
+			name = "lbe_f3s_region_289"
+			position = { x = 16 y = 8 }
+			font = "hoi_18mbs"
+			text = "STATE_1013"
+			maxWidth = 480
+			maxHeight = 24
+			format = center
+		}
+		instantTextBoxType = {
+			name = "lbe_f3s_region_290"
+			position = { x = 16 y = 8 }
+			font = "hoi_18mbs"
+			text = "STATE_1014"
+			maxWidth = 480
+			maxHeight = 24
+			format = center
+		}
+		instantTextBoxType = {
+			name = "lbe_f3s_region_291"
+			position = { x = 16 y = 8 }
+			font = "hoi_18mbs"
+			text = "STATE_1016"
+			maxWidth = 480
+			maxHeight = 24
+			format = center
+		}
+		instantTextBoxType = {
+			name = "lbe_f3s_region_292"
+			position = { x = 16 y = 8 }
+			font = "hoi_18mbs"
+			text = "STATE_1017"
+			maxWidth = 480
+			maxHeight = 24
+			format = center
+		}
+		instantTextBoxType = {
+			name = "lbe_f3s_region_293"
+			position = { x = 16 y = 8 }
+			font = "hoi_18mbs"
+			text = "STATE_1018"
+			maxWidth = 480
+			maxHeight = 24
+			format = center
+		}
+		instantTextBoxType = {
+			name = "lbe_f3s_region_294"
+			position = { x = 16 y = 8 }
+			font = "hoi_18mbs"
+			text = "STATE_1019"
+			maxWidth = 480
+			maxHeight = 24
+			format = center
+		}
+		instantTextBoxType = {
+			name = "lbe_f3s_region_295"
+			position = { x = 16 y = 8 }
+			font = "hoi_18mbs"
+			text = "STATE_1020"
+			maxWidth = 480
+			maxHeight = 24
+			format = center
+		}
+		instantTextBoxType = {
+			name = "lbe_f3s_region_296"
+			position = { x = 16 y = 8 }
+			font = "hoi_18mbs"
+			text = "STATE_1021"
+			maxWidth = 480
+			maxHeight = 24
+			format = center
+		}
+		instantTextBoxType = {
+			name = "lbe_f3s_region_297"
+			position = { x = 16 y = 8 }
+			font = "hoi_18mbs"
+			text = "STATE_1023"
+			maxWidth = 480
+			maxHeight = 24
+			format = center
+		}
+		instantTextBoxType = {
+			name = "lbe_f3s_region_298"
+			position = { x = 16 y = 8 }
+			font = "hoi_18mbs"
+			text = "STATE_1024"
+			maxWidth = 480
+			maxHeight = 24
+			format = center
+		}
+		instantTextBoxType = {
+			name = "lbe_f3s_region_299"
+			position = { x = 16 y = 8 }
+			font = "hoi_18mbs"
+			text = "STATE_1026"
+			maxWidth = 480
+			maxHeight = 24
+			format = center
+		}
+		instantTextBoxType = {
+			name = "lbe_f3s_region_300"
+			position = { x = 16 y = 8 }
+			font = "hoi_18mbs"
+			text = "STATE_1027"
+			maxWidth = 480
+			maxHeight = 24
+			format = center
+		}
+		instantTextBoxType = {
+			name = "lbe_f3s_region_301"
+			position = { x = 16 y = 8 }
+			font = "hoi_18mbs"
+			text = "STATE_1028"
+			maxWidth = 480
+			maxHeight = 24
+			format = center
+		}
+		instantTextBoxType = {
+			name = "lbe_f3s_region_302"
+			position = { x = 16 y = 8 }
+			font = "hoi_18mbs"
+			text = "STATE_1029"
+			maxWidth = 480
+			maxHeight = 24
+			format = center
+		}
+		instantTextBoxType = {
+			name = "lbe_f3s_region_303"
+			position = { x = 16 y = 8 }
+			font = "hoi_18mbs"
+			text = "STATE_269"
+			maxWidth = 480
+			maxHeight = 24
+			format = center
+		}
+		instantTextBoxType = {
+			name = "lbe_f3s_region_304"
+			position = { x = 16 y = 8 }
+			font = "hoi_18mbs"
+			text = "STATE_273"
+			maxWidth = 480
+			maxHeight = 24
+			format = center
+		}
+		instantTextBoxType = {
+			name = "lbe_f3s_region_305"
+			position = { x = 16 y = 8 }
+			font = "hoi_18mbs"
+			text = "STATE_274"
+			maxWidth = 480
+			maxHeight = 24
+			format = center
+		}
+		instantTextBoxType = {
+			name = "lbe_f3s_region_306"
+			position = { x = 16 y = 8 }
+			font = "hoi_18mbs"
+			text = "STATE_275"
+			maxWidth = 480
+			maxHeight = 24
+			format = center
+		}
+		instantTextBoxType = {
+			name = "lbe_f3s_region_307"
+			position = { x = 16 y = 8 }
+			font = "hoi_18mbs"
+			text = "STATE_286"
+			maxWidth = 480
+			maxHeight = 24
+			format = center
+		}
+		instantTextBoxType = {
+			name = "lbe_f3s_region_308"
+			position = { x = 16 y = 8 }
+			font = "hoi_18mbs"
+			text = "STATE_293"
+			maxWidth = 480
+			maxHeight = 24
+			format = center
+		}
+		instantTextBoxType = {
+			name = "lbe_f3s_region_309"
+			position = { x = 16 y = 8 }
+			font = "hoi_18mbs"
+			text = "STATE_295"
+			maxWidth = 480
+			maxHeight = 24
+			format = center
+		}
+		instantTextBoxType = {
+			name = "lbe_f3s_region_310"
+			position = { x = 16 y = 8 }
+			font = "hoi_18mbs"
+			text = "STATE_297"
+			maxWidth = 480
+			maxHeight = 24
+			format = center
+		}
+		instantTextBoxType = {
+			name = "lbe_f3s_region_311"
+			position = { x = 16 y = 8 }
+			font = "hoi_18mbs"
+			text = "STATE_333"
+			maxWidth = 480
+			maxHeight = 24
+			format = center
+		}
+		instantTextBoxType = {
+			name = "lbe_f3s_region_312"
+			position = { x = 16 y = 8 }
+			font = "hoi_18mbs"
+			text = "STATE_336"
+			maxWidth = 480
+			maxHeight = 24
+			format = center
+		}
+		instantTextBoxType = {
+			name = "lbe_f3s_region_313"
+			position = { x = 16 y = 8 }
+			font = "hoi_18mbs"
+			text = "STATE_507"
+			maxWidth = 480
+			maxHeight = 24
+			format = center
+		}
+		instantTextBoxType = {
+			name = "lbe_f3s_region_314"
+			position = { x = 16 y = 8 }
+			font = "hoi_18mbs"
+			text = "STATE_511"
+			maxWidth = 480
+			maxHeight = 24
+			format = center
+		}
+		instantTextBoxType = {
+			name = "lbe_f3s_region_315"
+			position = { x = 16 y = 8 }
+			font = "hoi_18mbs"
+			text = "STATE_512"
+			maxWidth = 480
+			maxHeight = 24
+			format = center
+		}
+		instantTextBoxType = {
+			name = "lbe_f3s_region_316"
+			position = { x = 16 y = 8 }
+			font = "hoi_18mbs"
+			text = "STATE_514"
+			maxWidth = 480
+			maxHeight = 24
+			format = center
+		}
+		instantTextBoxType = {
+			name = "lbe_f3s_region_317"
+			position = { x = 16 y = 8 }
+			font = "hoi_18mbs"
+			text = "STATE_515"
+			maxWidth = 480
+			maxHeight = 24
+			format = center
+		}
+		instantTextBoxType = {
+			name = "lbe_f3s_region_318"
+			position = { x = 16 y = 8 }
+			font = "hoi_18mbs"
+			text = "STATE_523"
+			maxWidth = 480
+			maxHeight = 24
+			format = center
+		}
+		instantTextBoxType = {
+			name = "lbe_f3s_region_319"
+			position = { x = 16 y = 8 }
+			font = "hoi_18mbs"
+			text = "STATE_536"
+			maxWidth = 480
+			maxHeight = 24
+			format = center
+		}
+		instantTextBoxType = {
+			name = "lbe_f3s_region_320"
+			position = { x = 16 y = 8 }
+			font = "hoi_18mbs"
+			text = "STATE_537"
+			maxWidth = 480
+			maxHeight = 24
+			format = center
+		}
+		instantTextBoxType = {
+			name = "lbe_f3s_region_321"
+			position = { x = 16 y = 8 }
+			font = "hoi_18mbs"
+			text = "STATE_538"
+			maxWidth = 480
+			maxHeight = 24
+			format = center
+		}
+		instantTextBoxType = {
+			name = "lbe_f3s_region_322"
+			position = { x = 16 y = 8 }
+			font = "hoi_18mbs"
+			text = "STATE_539"
+			maxWidth = 480
+			maxHeight = 24
+			format = center
+		}
+		instantTextBoxType = {
+			name = "lbe_f3s_region_323"
+			position = { x = 16 y = 8 }
+			font = "hoi_18mbs"
+			text = "STATE_541"
+			maxWidth = 480
+			maxHeight = 24
+			format = center
+		}
+		instantTextBoxType = {
+			name = "lbe_f3s_region_324"
+			position = { x = 16 y = 8 }
+			font = "hoi_18mbs"
+			text = "STATE_542"
+			maxWidth = 480
+			maxHeight = 24
+			format = center
+		}
+		instantTextBoxType = {
+			name = "lbe_f3s_region_325"
+			position = { x = 16 y = 8 }
+			font = "hoi_18mbs"
+			text = "STATE_544"
+			maxWidth = 480
+			maxHeight = 24
+			format = center
+		}
+		instantTextBoxType = {
+			name = "lbe_f3s_region_326"
+			position = { x = 16 y = 8 }
+			font = "hoi_18mbs"
+			text = "STATE_545"
+			maxWidth = 480
+			maxHeight = 24
+			format = center
+		}
+		instantTextBoxType = {
+			name = "lbe_f3s_region_327"
+			position = { x = 16 y = 8 }
+			font = "hoi_18mbs"
+			text = "STATE_546"
+			maxWidth = 480
+			maxHeight = 24
+			format = center
+		}
+		instantTextBoxType = {
+			name = "lbe_f3s_region_328"
+			position = { x = 16 y = 8 }
+			font = "hoi_18mbs"
+			text = "STATE_547"
+			maxWidth = 480
+			maxHeight = 24
+			format = center
+		}
+		instantTextBoxType = {
+			name = "lbe_f3s_region_329"
+			position = { x = 16 y = 8 }
+			font = "hoi_18mbs"
+			text = "STATE_548"
+			maxWidth = 480
+			maxHeight = 24
+			format = center
+		}
+		instantTextBoxType = {
+			name = "lbe_f3s_region_330"
+			position = { x = 16 y = 8 }
+			font = "hoi_18mbs"
+			text = "STATE_549"
+			maxWidth = 480
+			maxHeight = 24
+			format = center
+		}
+		instantTextBoxType = {
+			name = "lbe_f3s_region_331"
+			position = { x = 16 y = 8 }
+			font = "hoi_18mbs"
+			text = "STATE_556"
+			maxWidth = 480
+			maxHeight = 24
+			format = center
+		}
+		instantTextBoxType = {
+			name = "lbe_f3s_region_332"
+			position = { x = 16 y = 8 }
+			font = "hoi_18mbs"
+			text = "STATE_557"
+			maxWidth = 480
+			maxHeight = 24
+			format = center
+		}
+		instantTextBoxType = {
+			name = "lbe_f3s_region_333"
+			position = { x = 16 y = 8 }
+			font = "hoi_18mbs"
+			text = "STATE_558"
+			maxWidth = 480
+			maxHeight = 24
+			format = center
+		}
+		instantTextBoxType = {
+			name = "lbe_f3s_region_334"
+			position = { x = 16 y = 8 }
+			font = "hoi_18mbs"
+			text = "STATE_559"
+			maxWidth = 480
+			maxHeight = 24
+			format = center
+		}
+		instantTextBoxType = {
+			name = "lbe_f3s_region_335"
+			position = { x = 16 y = 8 }
+			font = "hoi_18mbs"
+			text = "STATE_627"
+			maxWidth = 480
+			maxHeight = 24
+			format = center
+		}
+		instantTextBoxType = {
+			name = "lbe_f3s_region_336"
+			position = { x = 16 y = 8 }
+			font = "hoi_18mbs"
+			text = "STATE_630"
+			maxWidth = 480
+			maxHeight = 24
+			format = center
+		}
+		instantTextBoxType = {
+			name = "lbe_f3s_region_337"
+			position = { x = 16 y = 8 }
+			font = "hoi_18mbs"
+			text = "STATE_631"
+			maxWidth = 480
+			maxHeight = 24
+			format = center
+		}
+		instantTextBoxType = {
+			name = "lbe_f3s_region_338"
+			position = { x = 16 y = 8 }
+			font = "hoi_18mbs"
+			text = "STATE_632"
+			maxWidth = 480
+			maxHeight = 24
+			format = center
+		}
+		instantTextBoxType = {
+			name = "lbe_f3s_region_339"
+			position = { x = 16 y = 8 }
+			font = "hoi_18mbs"
+			text = "STATE_634"
+			maxWidth = 480
+			maxHeight = 24
+			format = center
+		}
+		instantTextBoxType = {
+			name = "lbe_f3s_region_340"
+			position = { x = 16 y = 8 }
+			font = "hoi_18mbs"
+			text = "STATE_638"
+			maxWidth = 480
+			maxHeight = 24
+			format = center
+		}
+		instantTextBoxType = {
+			name = "lbe_f3s_region_341"
+			position = { x = 16 y = 8 }
+			font = "hoi_18mbs"
+			text = "STATE_642"
+			maxWidth = 480
+			maxHeight = 24
+			format = center
+		}
+		instantTextBoxType = {
+			name = "lbe_f3s_region_342"
+			position = { x = 16 y = 8 }
+			font = "hoi_18mbs"
+			text = "STATE_645"
+			maxWidth = 480
+			maxHeight = 24
+			format = center
+		}
+		instantTextBoxType = {
+			name = "lbe_f3s_region_343"
+			position = { x = 16 y = 8 }
+			font = "hoi_18mbs"
+			text = "STATE_648"
+			maxWidth = 480
+			maxHeight = 24
+			format = center
+		}
+		instantTextBoxType = {
+			name = "lbe_f3s_region_344"
+			position = { x = 16 y = 8 }
+			font = "hoi_18mbs"
+			text = "STATE_660"
+			maxWidth = 480
+			maxHeight = 24
+			format = center
+		}
+		instantTextBoxType = {
+			name = "lbe_f3s_region_345"
+			position = { x = 16 y = 8 }
+			font = "hoi_18mbs"
+			text = "STATE_669"
+			maxWidth = 480
+			maxHeight = 24
+			format = center
+		}
+		instantTextBoxType = {
+			name = "lbe_f3s_region_346"
+			position = { x = 16 y = 8 }
+			font = "hoi_18mbs"
+			text = "STATE_678"
+			maxWidth = 480
+			maxHeight = 24
+			format = center
+		}
+		instantTextBoxType = {
+			name = "lbe_f3s_region_347"
+			position = { x = 16 y = 8 }
+			font = "hoi_18mbs"
+			text = "STATE_718"
+			maxWidth = 480
+			maxHeight = 24
+			format = center
+		}
+		instantTextBoxType = {
+			name = "lbe_f3s_region_348"
+			position = { x = 16 y = 8 }
+			font = "hoi_18mbs"
+			text = "STATE_727"
+			maxWidth = 480
+			maxHeight = 24
+			format = center
+		}
+		instantTextBoxType = {
+			name = "lbe_f3s_region_349"
+			position = { x = 16 y = 8 }
+			font = "hoi_18mbs"
+			text = "STATE_737"
+			maxWidth = 480
+			maxHeight = 24
+			format = center
+		}
+		instantTextBoxType = {
+			name = "lbe_f3s_region_350"
+			position = { x = 16 y = 8 }
+			font = "hoi_18mbs"
+			text = "STATE_767"
+			maxWidth = 480
+			maxHeight = 24
+			format = center
+		}
+		instantTextBoxType = {
+			name = "lbe_f3s_region_351"
+			position = { x = 16 y = 8 }
+			font = "hoi_18mbs"
+			text = "STATE_769"
+			maxWidth = 480
+			maxHeight = 24
+			format = center
+		}
+		instantTextBoxType = {
+			name = "lbe_f3s_region_352"
+			position = { x = 16 y = 8 }
+			font = "hoi_18mbs"
+			text = "STATE_770"
+			maxWidth = 480
+			maxHeight = 24
+			format = center
+		}
+		instantTextBoxType = {
+			name = "lbe_f3s_region_353"
+			position = { x = 16 y = 8 }
+			font = "hoi_18mbs"
+			text = "STATE_771"
+			maxWidth = 480
+			maxHeight = 24
+			format = center
+		}
+		instantTextBoxType = {
+			name = "lbe_f3s_region_354"
+			position = { x = 16 y = 8 }
+			font = "hoi_18mbs"
+			text = "STATE_772"
+			maxWidth = 480
+			maxHeight = 24
+			format = center
+		}
+		instantTextBoxType = {
+			name = "lbe_f3s_region_355"
+			position = { x = 16 y = 8 }
+			font = "hoi_18mbs"
+			text = "STATE_773"
+			maxWidth = 480
+			maxHeight = 24
+			format = center
+		}
+		instantTextBoxType = {
+			name = "lbe_f3s_region_356"
+			position = { x = 16 y = 8 }
+			font = "hoi_18mbs"
+			text = "STATE_774"
+			maxWidth = 480
+			maxHeight = 24
+			format = center
+		}
+		instantTextBoxType = {
+			name = "lbe_f3s_region_357"
+			position = { x = 16 y = 8 }
+			font = "hoi_18mbs"
+			text = "STATE_775"
+			maxWidth = 480
+			maxHeight = 24
+			format = center
+		}
+		instantTextBoxType = {
+			name = "lbe_f3s_region_358"
+			position = { x = 16 y = 8 }
+			font = "hoi_18mbs"
+			text = "STATE_776"
+			maxWidth = 480
+			maxHeight = 24
+			format = center
+		}
+		instantTextBoxType = {
+			name = "lbe_f3s_region_359"
+			position = { x = 16 y = 8 }
+			font = "hoi_18mbs"
+			text = "STATE_777"
+			maxWidth = 480
+			maxHeight = 24
+			format = center
+		}
+		instantTextBoxType = {
+			name = "lbe_f3s_region_360"
+			position = { x = 16 y = 8 }
+			font = "hoi_18mbs"
+			text = "STATE_778"
+			maxWidth = 480
+			maxHeight = 24
+			format = center
+		}
+		instantTextBoxType = {
+			name = "lbe_f3s_region_361"
+			position = { x = 16 y = 8 }
+			font = "hoi_18mbs"
+			text = "STATE_779"
+			maxWidth = 480
+			maxHeight = 24
+			format = center
+		}
+		instantTextBoxType = {
+			name = "lbe_f3s_region_362"
+			position = { x = 16 y = 8 }
+			font = "hoi_18mbs"
+			text = "STATE_780"
+			maxWidth = 480
+			maxHeight = 24
+			format = center
+		}
+		instantTextBoxType = {
+			name = "lbe_f3s_region_363"
+			position = { x = 16 y = 8 }
+			font = "hoi_18mbs"
+			text = "STATE_781"
+			maxWidth = 480
+			maxHeight = 24
+			format = center
+		}
+		instantTextBoxType = {
+			name = "lbe_f3s_region_364"
+			position = { x = 16 y = 8 }
+			font = "hoi_18mbs"
+			text = "STATE_782"
+			maxWidth = 480
+			maxHeight = 24
+			format = center
+		}
+		instantTextBoxType = {
+			name = "lbe_f3s_region_365"
+			position = { x = 16 y = 8 }
+			font = "hoi_18mbs"
+			text = "STATE_786"
+			maxWidth = 480
+			maxHeight = 24
+			format = center
+		}
+		instantTextBoxType = {
+			name = "lbe_f3s_region_366"
+			position = { x = 16 y = 8 }
+			font = "hoi_18mbs"
+			text = "STATE_796"
+			maxWidth = 480
+			maxHeight = 24
+			format = center
+		}
+		instantTextBoxType = {
+			name = "lbe_f3s_region_367"
+			position = { x = 16 y = 8 }
+			font = "hoi_18mbs"
+			text = "STATE_835"
+			maxWidth = 480
+			maxHeight = 24
+			format = center
+		}
+		instantTextBoxType = {
+			name = "lbe_f3s_region_368"
+			position = { x = 16 y = 8 }
+			font = "hoi_18mbs"
+			text = "STATE_836"
+			maxWidth = 480
+			maxHeight = 24
+			format = center
+		}
+		instantTextBoxType = {
+			name = "lbe_f3s_region_369"
+			position = { x = 16 y = 8 }
+			font = "hoi_18mbs"
+			text = "STATE_837"
+			maxWidth = 480
+			maxHeight = 24
+			format = center
+		}
+		instantTextBoxType = {
+			name = "lbe_f3s_region_370"
+			position = { x = 16 y = 8 }
+			font = "hoi_18mbs"
+			text = "STATE_970"
+			maxWidth = 480
+			maxHeight = 24
+			format = center
+		}
+		instantTextBoxType = {
+			name = "lbe_f3s_region_371"
+			position = { x = 16 y = 8 }
+			font = "hoi_18mbs"
+			text = "STATE_844"
+			maxWidth = 480
+			maxHeight = 24
+			format = center
+		}
+		instantTextBoxType = {
+			name = "lbe_f3s_region_372"
+			position = { x = 16 y = 8 }
+			font = "hoi_18mbs"
+			text = "STATE_858"
+			maxWidth = 480
+			maxHeight = 24
+			format = center
+		}
+		instantTextBoxType = {
+			name = "lbe_f3s_region_373"
+			position = { x = 16 y = 8 }
+			font = "hoi_18mbs"
+			text = "STATE_884"
+			maxWidth = 480
+			maxHeight = 24
+			format = center
+		}
+		instantTextBoxType = {
+			name = "lbe_f3s_region_374"
+			position = { x = 16 y = 8 }
+			font = "hoi_18mbs"
+			text = "STATE_885"
+			maxWidth = 480
+			maxHeight = 24
+			format = center
+		}
+		instantTextBoxType = {
+			name = "lbe_f3s_region_375"
+			position = { x = 16 y = 8 }
+			font = "hoi_18mbs"
+			text = "STATE_887"
+			maxWidth = 480
+			maxHeight = 24
+			format = center
+		}
+		instantTextBoxType = {
+			name = "lbe_f3s_region_376"
+			position = { x = 16 y = 8 }
+			font = "hoi_18mbs"
+			text = "STATE_888"
+			maxWidth = 480
+			maxHeight = 24
+			format = center
+		}
+		instantTextBoxType = {
+			name = "lbe_f3s_region_377"
+			position = { x = 16 y = 8 }
+			font = "hoi_18mbs"
+			text = "STATE_889"
+			maxWidth = 480
+			maxHeight = 24
+			format = center
+		}
+		instantTextBoxType = {
+			name = "lbe_f3s_region_378"
+			position = { x = 16 y = 8 }
+			font = "hoi_18mbs"
+			text = "STATE_890"
+			maxWidth = 480
+			maxHeight = 24
+			format = center
+		}
+		instantTextBoxType = {
+			name = "lbe_f3s_region_379"
+			position = { x = 16 y = 8 }
+			font = "hoi_18mbs"
+			text = "STATE_891"
+			maxWidth = 480
+			maxHeight = 24
+			format = center
+		}
+		instantTextBoxType = {
+			name = "lbe_f3s_region_380"
+			position = { x = 16 y = 8 }
+			font = "hoi_18mbs"
+			text = "STATE_893"
+			maxWidth = 480
+			maxHeight = 24
+			format = center
+		}
+		instantTextBoxType = {
+			name = "lbe_f3s_region_381"
+			position = { x = 16 y = 8 }
+			font = "hoi_18mbs"
+			text = "STATE_894"
+			maxWidth = 480
+			maxHeight = 24
+			format = center
+		}
+		instantTextBoxType = {
+			name = "lbe_f3s_region_382"
+			position = { x = 16 y = 8 }
+			font = "hoi_18mbs"
+			text = "STATE_895"
+			maxWidth = 480
+			maxHeight = 24
+			format = center
+		}
+		instantTextBoxType = {
+			name = "lbe_f3s_region_383"
+			position = { x = 16 y = 8 }
+			font = "hoi_18mbs"
+			text = "STATE_898"
+			maxWidth = 480
+			maxHeight = 24
+			format = center
+		}
+		instantTextBoxType = {
+			name = "lbe_f3s_region_384"
+			position = { x = 16 y = 8 }
+			font = "hoi_18mbs"
+			text = "STATE_899"
+			maxWidth = 480
+			maxHeight = 24
+			format = center
+		}
+		instantTextBoxType = {
+			name = "lbe_f3s_region_385"
+			position = { x = 16 y = 8 }
+			font = "hoi_18mbs"
+			text = "STATE_900"
+			maxWidth = 480
+			maxHeight = 24
+			format = center
+		}
+		instantTextBoxType = {
+			name = "lbe_f3s_region_386"
+			position = { x = 16 y = 8 }
+			font = "hoi_18mbs"
+			text = "STATE_901"
+			maxWidth = 480
+			maxHeight = 24
+			format = center
+		}
+		instantTextBoxType = {
+			name = "lbe_f3s_region_387"
+			position = { x = 16 y = 8 }
+			font = "hoi_18mbs"
+			text = "STATE_902"
+			maxWidth = 480
+			maxHeight = 24
+			format = center
+		}
+		instantTextBoxType = {
+			name = "lbe_f3s_region_388"
+			position = { x = 16 y = 8 }
+			font = "hoi_18mbs"
+			text = "STATE_903"
+			maxWidth = 480
+			maxHeight = 24
+			format = center
+		}
+		instantTextBoxType = {
+			name = "lbe_f3s_region_389"
+			position = { x = 16 y = 8 }
+			font = "hoi_18mbs"
+			text = "STATE_904"
+			maxWidth = 480
+			maxHeight = 24
+			format = center
+		}
+		instantTextBoxType = {
+			name = "lbe_f3s_region_390"
+			position = { x = 16 y = 8 }
+			font = "hoi_18mbs"
+			text = "STATE_905"
+			maxWidth = 480
+			maxHeight = 24
+			format = center
+		}
+		instantTextBoxType = {
+			name = "lbe_f3s_region_391"
+			position = { x = 16 y = 8 }
+			font = "hoi_18mbs"
+			text = "STATE_969"
+			maxWidth = 480
+			maxHeight = 24
+			format = center
+		}
+		instantTextBoxType = {
+			name = "lbe_f3s_region_392"
+			position = { x = 16 y = 8 }
+			font = "hoi_18mbs"
+			text = "STATE_2716"
+			maxWidth = 480
+			maxHeight = 24
+			format = center
+		}
 
 		buttonType = {
-			name = "lbe_colonial_region_pick"
-			position = { x = -90 y = -90 }
-			quadTextureSprite = "GFX_lbe_colonial_claim_hit"
+			name = "lbe_f3s_close"
+			position = { x = 516 y = 4 }
+			spriteType = "GFX_closebutton_small"
+			clicksound = click_close
+			shortcut = "ESCAPE"
+			pdx_tooltip = "CLOSE"
+		}
+
+		instantTextBoxType = {
+			name = "lbe_f3s_header"
+			position = { x = 26 y = 42 }
+			font = "hoi_18mbs"
+			text = "lbe_colonization_region_header"
+			maxWidth = 500
+			maxHeight = 24
+			format = center
+		}
+
+		instantTextBoxType = {
+			name = "lbe_f3s_body"
+			position = { x = 34 y = 72 }
+			font = "hoi_16mbs"
+			text = "lbe_colonization_region_body_text"
+			maxWidth = 484
+			maxHeight = 44
+			format = left
+		}
+
+		instantTextBoxType = {
+			name = "lbe_f3s_status_claimable"
+			position = { x = 34 y = 122 }
+			font = "hoi_16mbs"
+			text = "lbe_colonization_claimable"
+			maxWidth = 484
+			maxHeight = 40
+			format = left
+		}
+
+		instantTextBoxType = {
+			name = "lbe_f3s_status_done"
+			position = { x = 34 y = 122 }
+			font = "hoi_16mbs"
+			text = "lbe_colonization_already_claimed"
+			maxWidth = 484
+			maxHeight = 40
+			format = left
+		}
+
+		instantTextBoxType = {
+			name = "lbe_f3s_status_blocked"
+			position = { x = 34 y = 122 }
+			font = "hoi_16mbs"
+			text = "lbe_colonization_blocked"
+			maxWidth = 484
+			maxHeight = 40
+			format = left
+		}
+
+		instantTextBoxType = {
+			name = "lbe_f3s_status_none"
+			position = { x = 34 y = 122 }
+			font = "hoi_16mbs"
+			text = "lbe_colonization_no_wilderness"
+			maxWidth = 484
+			maxHeight = 40
+			format = left
+		}
+
+		iconType = {
+			name = "lbe_f3s_res_oil_icon"
+			spriteType = "GFX_resources_strip"
+			position = { x = 40 y = 154 }
+			frame = 1
+			alwaystransparent = yes
+			pdx_tooltip = "lbe_col_tt_oil"
+		}
+		instantTextBoxType = {
+			name = "lbe_f3s_res_oil_amount"
+			position = { x = 72 y = 160 }
+			font = "hoi_16mbs"
+			text = "lbe_col_amount_oil"
+			maxWidth = 32
+			maxHeight = 18
+			format = left
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "lbe_f3s_res_aluminium_icon"
+			spriteType = "GFX_resources_strip"
+			position = { x = 108 y = 154 }
+			frame = 2
+			alwaystransparent = yes
+			pdx_tooltip = "lbe_col_tt_aluminium"
+		}
+		instantTextBoxType = {
+			name = "lbe_f3s_res_aluminium_amount"
+			position = { x = 140 y = 160 }
+			font = "hoi_16mbs"
+			text = "lbe_col_amount_aluminium"
+			maxWidth = 32
+			maxHeight = 18
+			format = left
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "lbe_f3s_res_wood_icon"
+			spriteType = "GFX_resources_strip"
+			position = { x = 176 y = 154 }
+			frame = 3
+			alwaystransparent = yes
+			pdx_tooltip = "lbe_col_tt_wood"
+		}
+		instantTextBoxType = {
+			name = "lbe_f3s_res_wood_amount"
+			position = { x = 208 y = 160 }
+			font = "hoi_16mbs"
+			text = "lbe_col_amount_wood"
+			maxWidth = 32
+			maxHeight = 18
+			format = left
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "lbe_f3s_res_rubber_icon"
+			spriteType = "GFX_resources_strip"
+			position = { x = 244 y = 154 }
+			frame = 4
+			alwaystransparent = yes
+			pdx_tooltip = "lbe_col_tt_rubber"
+		}
+		instantTextBoxType = {
+			name = "lbe_f3s_res_rubber_amount"
+			position = { x = 276 y = 160 }
+			font = "hoi_16mbs"
+			text = "lbe_col_amount_rubber"
+			maxWidth = 32
+			maxHeight = 18
+			format = left
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "lbe_f3s_res_steel_icon"
+			spriteType = "GFX_resources_strip"
+			position = { x = 312 y = 154 }
+			frame = 5
+			alwaystransparent = yes
+			pdx_tooltip = "lbe_col_tt_steel"
+		}
+		instantTextBoxType = {
+			name = "lbe_f3s_res_steel_amount"
+			position = { x = 344 y = 160 }
+			font = "hoi_16mbs"
+			text = "lbe_col_amount_steel"
+			maxWidth = 32
+			maxHeight = 18
+			format = left
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "lbe_f3s_res_tungsten_icon"
+			spriteType = "GFX_resources_strip"
+			position = { x = 380 y = 154 }
+			frame = 6
+			alwaystransparent = yes
+			pdx_tooltip = "lbe_col_tt_tungsten"
+		}
+		instantTextBoxType = {
+			name = "lbe_f3s_res_tungsten_amount"
+			position = { x = 412 y = 160 }
+			font = "hoi_16mbs"
+			text = "lbe_col_amount_tungsten"
+			maxWidth = 32
+			maxHeight = 18
+			format = left
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "lbe_f3s_res_coal_icon"
+			spriteType = "GFX_resources_strip"
+			position = { x = 448 y = 154 }
+			frame = 7
+			alwaystransparent = yes
+			pdx_tooltip = "lbe_col_tt_coal"
+		}
+		instantTextBoxType = {
+			name = "lbe_f3s_res_coal_amount"
+			position = { x = 480 y = 160 }
+			font = "hoi_16mbs"
+			text = "lbe_col_amount_coal"
+			maxWidth = 32
+			maxHeight = 18
+			format = left
+			alwaystransparent = yes
+		}
+
+		buttonType = {
+			name = "lbe_f3s_claimed_button"
+			position = { x = 202 y = 190 }
+			quadTextureSprite = "GFX_button_148x34"
+			buttonText = "lbe_colonization_claimed_button"
+			buttonFont = "hoi_16mbs"
+			clicksound = click_default
+			alwaystransparent = yes
+			pdx_tooltip = "lbe_colonization_claimed_button_tt"
+		}
+
+		buttonType = {
+			name = "lbe_f3s_claim_region_button"
+			position = { x = 202 y = 190 }
+			quadTextureSprite = "GFX_button_148x34"
+			buttonText = "lbe_colonization_claim_button"
+			buttonFont = "hoi_16mbs"
+			clicksound = click_default
+			pdx_tooltip = "lbe_colonization_claim_button_tt"
 		}
 	}
 }

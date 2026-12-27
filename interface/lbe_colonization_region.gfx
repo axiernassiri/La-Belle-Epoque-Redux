@@ -1,6 +1,8 @@
 spriteTypes = {
 	spriteType = {
 		name = "GFX_lbe_colonial_claim_hit"
-		texturefile = "gfx/interface/lbe_colonial_claim_hit.png"
+		texturefile = "gfx/interface/lbe_colonial_claim_hit.dds"
+		transparencecheck = yes
+		noOfFrames = 1
 	}
 }

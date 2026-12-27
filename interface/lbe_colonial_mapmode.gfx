@@ -1,0 +1,18 @@
+spriteTypes = {
+	spriteType = {
+		name = "GFX_mapmode_buttons_deselected_small_lbe_colonial_regions"
+		texturefile = "gfx/interface/deselected_colonization_mapmode.dds"
+	}
+	spriteType = {
+		name = "GFX_mapmode_buttons_selected_small_lbe_colonial_regions"
+		texturefile = "gfx/interface/selected_colonization_mapmode.dds"
+	}
+	spriteType = {
+		name = "GFX_lbe_mapmode_colonial_deselected"
+		texturefile = "gfx/interface/lbe_mapmode_colonial_deselected.dds"
+	}
+	spriteType = {
+		name = "GFX_lbe_mapmode_colonial_selected"
+		texturefile = "gfx/interface/lbe_mapmode_colonial_selected.dds"
+	}
+}

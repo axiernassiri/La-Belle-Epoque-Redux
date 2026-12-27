@@ -1,0 +1,65 @@
+# Claim Territory. State scope.
+# The clicked state decides the region. Every unowned state of that region is claimed.
+lbe_claim_clicked_state_region = {
+	log = "LBE_CLAIM_CLICK"
+	set_variable = { ROOT.lbe_selected_colonial_region = 0 }
+	if = {
+		limit = {
+			has_variable = lbe_strategic_region
+			check_variable = { lbe_strategic_region > 0 }
+		}
+		set_variable = { ROOT.lbe_selected_colonial_region = lbe_strategic_region }
+	}
+	else = {
+		lbe_set_selected_colonial_region_from_state = yes
+	}
+	save_global_event_target_as = lbe_claimed_state
+	ROOT = {
+		log = "LBE_CLAIM region=[?lbe_selected_colonial_region]"
+		lbe_claim_territory_for_open_region = yes
+		if = {
+			limit = { check_variable = { lbe_selected_colonial_region > 0 } }
+			set_variable = { lbe_ui_claimed_region = lbe_selected_colonial_region }
+		}
+		set_country_flag = lbe_claim_ui_refreshing
+		force_update_map_mode = {
+			limit = { always = yes }
+			mapmode = lbe_colonial_regions
+		}
+		country_event = { id = lbe_colonial_claim_refresh.1 }
+	}
+}
+
+# Claim Territory. Country scope.
+# Claims every state of lbe_selected_colonial_region that the player does not own.
+lbe_claim_territory_for_open_region = {
+	if = {
+		limit = {
+			lbe_can_pursue_colonization = yes
+			check_variable = { lbe_selected_colonial_region > 0 }
+		}
+		every_state = {
+			limit = {
+				check_variable = { lbe_strategic_region = ROOT.lbe_selected_colonial_region }
+				NOT = { is_owned_by = ROOT }
+			}
+			add_claim_by = ROOT
+		}
+		lbe_claim_saved_region = yes
+		every_state = {
+			limit = {
+				check_variable = { lbe_strategic_region = ROOT.lbe_selected_colonial_region }
+				NOT = { is_owned_by = ROOT }
+				NOT = { is_claimed_by = ROOT }
+			}
+			add_claim_by = ROOT
+		}
+		lbe_refresh_colonial_resources = yes
+		lbe_log_colonial_claim_result = yes
+		set_country_flag = lbe_colonial_claim_issued
+		log = "LBE_CLAIM_APPLIED region=[?lbe_selected_colonial_region]"
+	}
+	else = {
+		log = "LBE_CLAIM_NO_REGION"
+	}
+}

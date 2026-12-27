@@ -1,0 +1,2947 @@
+lbe_f3_oil_visible = {
+	OR = {
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 289 }
+			1013 = { check_variable = { lbe_reg_oil > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 290 }
+			1014 = { check_variable = { lbe_reg_oil > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 291 }
+			1016 = { check_variable = { lbe_reg_oil > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 292 }
+			1017 = { check_variable = { lbe_reg_oil > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 293 }
+			1018 = { check_variable = { lbe_reg_oil > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 294 }
+			1019 = { check_variable = { lbe_reg_oil > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 295 }
+			1020 = { check_variable = { lbe_reg_oil > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 296 }
+			1021 = { check_variable = { lbe_reg_oil > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 297 }
+			1023 = { check_variable = { lbe_reg_oil > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 298 }
+			1024 = { check_variable = { lbe_reg_oil > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 299 }
+			1026 = { check_variable = { lbe_reg_oil > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 300 }
+			1027 = { check_variable = { lbe_reg_oil > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 301 }
+			1028 = { check_variable = { lbe_reg_oil > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 302 }
+			1029 = { check_variable = { lbe_reg_oil > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 303 }
+			269 = { check_variable = { lbe_reg_oil > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 304 }
+			273 = { check_variable = { lbe_reg_oil > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 305 }
+			274 = { check_variable = { lbe_reg_oil > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 306 }
+			275 = { check_variable = { lbe_reg_oil > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 307 }
+			286 = { check_variable = { lbe_reg_oil > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 308 }
+			293 = { check_variable = { lbe_reg_oil > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 309 }
+			295 = { check_variable = { lbe_reg_oil > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 310 }
+			297 = { check_variable = { lbe_reg_oil > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 311 }
+			333 = { check_variable = { lbe_reg_oil > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 312 }
+			336 = { check_variable = { lbe_reg_oil > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 313 }
+			507 = { check_variable = { lbe_reg_oil > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 314 }
+			511 = { check_variable = { lbe_reg_oil > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 315 }
+			512 = { check_variable = { lbe_reg_oil > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 316 }
+			514 = { check_variable = { lbe_reg_oil > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 317 }
+			515 = { check_variable = { lbe_reg_oil > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 318 }
+			523 = { check_variable = { lbe_reg_oil > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 319 }
+			536 = { check_variable = { lbe_reg_oil > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 320 }
+			537 = { check_variable = { lbe_reg_oil > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 321 }
+			538 = { check_variable = { lbe_reg_oil > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 322 }
+			539 = { check_variable = { lbe_reg_oil > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 323 }
+			541 = { check_variable = { lbe_reg_oil > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 324 }
+			542 = { check_variable = { lbe_reg_oil > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 325 }
+			544 = { check_variable = { lbe_reg_oil > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 326 }
+			545 = { check_variable = { lbe_reg_oil > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 327 }
+			546 = { check_variable = { lbe_reg_oil > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 328 }
+			547 = { check_variable = { lbe_reg_oil > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 329 }
+			548 = { check_variable = { lbe_reg_oil > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 330 }
+			549 = { check_variable = { lbe_reg_oil > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 331 }
+			556 = { check_variable = { lbe_reg_oil > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 332 }
+			557 = { check_variable = { lbe_reg_oil > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 333 }
+			558 = { check_variable = { lbe_reg_oil > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 334 }
+			559 = { check_variable = { lbe_reg_oil > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 335 }
+			627 = { check_variable = { lbe_reg_oil > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 336 }
+			630 = { check_variable = { lbe_reg_oil > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 337 }
+			631 = { check_variable = { lbe_reg_oil > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 338 }
+			632 = { check_variable = { lbe_reg_oil > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 339 }
+			634 = { check_variable = { lbe_reg_oil > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 340 }
+			638 = { check_variable = { lbe_reg_oil > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 341 }
+			642 = { check_variable = { lbe_reg_oil > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 342 }
+			645 = { check_variable = { lbe_reg_oil > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 343 }
+			648 = { check_variable = { lbe_reg_oil > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 344 }
+			660 = { check_variable = { lbe_reg_oil > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 345 }
+			669 = { check_variable = { lbe_reg_oil > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 346 }
+			678 = { check_variable = { lbe_reg_oil > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 347 }
+			718 = { check_variable = { lbe_reg_oil > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 348 }
+			727 = { check_variable = { lbe_reg_oil > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 349 }
+			737 = { check_variable = { lbe_reg_oil > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 350 }
+			767 = { check_variable = { lbe_reg_oil > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 351 }
+			769 = { check_variable = { lbe_reg_oil > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 352 }
+			770 = { check_variable = { lbe_reg_oil > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 353 }
+			771 = { check_variable = { lbe_reg_oil > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 354 }
+			772 = { check_variable = { lbe_reg_oil > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 355 }
+			773 = { check_variable = { lbe_reg_oil > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 356 }
+			774 = { check_variable = { lbe_reg_oil > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 357 }
+			775 = { check_variable = { lbe_reg_oil > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 358 }
+			776 = { check_variable = { lbe_reg_oil > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 359 }
+			777 = { check_variable = { lbe_reg_oil > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 360 }
+			778 = { check_variable = { lbe_reg_oil > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 361 }
+			779 = { check_variable = { lbe_reg_oil > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 362 }
+			780 = { check_variable = { lbe_reg_oil > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 363 }
+			781 = { check_variable = { lbe_reg_oil > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 364 }
+			782 = { check_variable = { lbe_reg_oil > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 365 }
+			786 = { check_variable = { lbe_reg_oil > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 366 }
+			796 = { check_variable = { lbe_reg_oil > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 367 }
+			835 = { check_variable = { lbe_reg_oil > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 368 }
+			836 = { check_variable = { lbe_reg_oil > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 369 }
+			837 = { check_variable = { lbe_reg_oil > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 370 }
+			970 = { check_variable = { lbe_reg_oil > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 371 }
+			844 = { check_variable = { lbe_reg_oil > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 372 }
+			858 = { check_variable = { lbe_reg_oil > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 373 }
+			884 = { check_variable = { lbe_reg_oil > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 374 }
+			885 = { check_variable = { lbe_reg_oil > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 375 }
+			887 = { check_variable = { lbe_reg_oil > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 376 }
+			888 = { check_variable = { lbe_reg_oil > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 377 }
+			889 = { check_variable = { lbe_reg_oil > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 378 }
+			890 = { check_variable = { lbe_reg_oil > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 379 }
+			891 = { check_variable = { lbe_reg_oil > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 380 }
+			893 = { check_variable = { lbe_reg_oil > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 381 }
+			894 = { check_variable = { lbe_reg_oil > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 382 }
+			895 = { check_variable = { lbe_reg_oil > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 383 }
+			898 = { check_variable = { lbe_reg_oil > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 384 }
+			899 = { check_variable = { lbe_reg_oil > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 385 }
+			900 = { check_variable = { lbe_reg_oil > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 386 }
+			901 = { check_variable = { lbe_reg_oil > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 387 }
+			902 = { check_variable = { lbe_reg_oil > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 388 }
+			903 = { check_variable = { lbe_reg_oil > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 389 }
+			904 = { check_variable = { lbe_reg_oil > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 390 }
+			905 = { check_variable = { lbe_reg_oil > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 391 }
+			969 = { check_variable = { lbe_reg_oil > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 392 }
+			2716 = { check_variable = { lbe_reg_oil > 0 } }
+		}
+	}
+}
+
+lbe_f3_aluminium_visible = {
+	OR = {
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 289 }
+			1013 = { check_variable = { lbe_reg_aluminium > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 290 }
+			1014 = { check_variable = { lbe_reg_aluminium > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 291 }
+			1016 = { check_variable = { lbe_reg_aluminium > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 292 }
+			1017 = { check_variable = { lbe_reg_aluminium > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 293 }
+			1018 = { check_variable = { lbe_reg_aluminium > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 294 }
+			1019 = { check_variable = { lbe_reg_aluminium > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 295 }
+			1020 = { check_variable = { lbe_reg_aluminium > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 296 }
+			1021 = { check_variable = { lbe_reg_aluminium > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 297 }
+			1023 = { check_variable = { lbe_reg_aluminium > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 298 }
+			1024 = { check_variable = { lbe_reg_aluminium > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 299 }
+			1026 = { check_variable = { lbe_reg_aluminium > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 300 }
+			1027 = { check_variable = { lbe_reg_aluminium > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 301 }
+			1028 = { check_variable = { lbe_reg_aluminium > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 302 }
+			1029 = { check_variable = { lbe_reg_aluminium > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 303 }
+			269 = { check_variable = { lbe_reg_aluminium > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 304 }
+			273 = { check_variable = { lbe_reg_aluminium > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 305 }
+			274 = { check_variable = { lbe_reg_aluminium > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 306 }
+			275 = { check_variable = { lbe_reg_aluminium > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 307 }
+			286 = { check_variable = { lbe_reg_aluminium > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 308 }
+			293 = { check_variable = { lbe_reg_aluminium > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 309 }
+			295 = { check_variable = { lbe_reg_aluminium > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 310 }
+			297 = { check_variable = { lbe_reg_aluminium > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 311 }
+			333 = { check_variable = { lbe_reg_aluminium > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 312 }
+			336 = { check_variable = { lbe_reg_aluminium > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 313 }
+			507 = { check_variable = { lbe_reg_aluminium > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 314 }
+			511 = { check_variable = { lbe_reg_aluminium > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 315 }
+			512 = { check_variable = { lbe_reg_aluminium > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 316 }
+			514 = { check_variable = { lbe_reg_aluminium > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 317 }
+			515 = { check_variable = { lbe_reg_aluminium > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 318 }
+			523 = { check_variable = { lbe_reg_aluminium > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 319 }
+			536 = { check_variable = { lbe_reg_aluminium > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 320 }
+			537 = { check_variable = { lbe_reg_aluminium > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 321 }
+			538 = { check_variable = { lbe_reg_aluminium > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 322 }
+			539 = { check_variable = { lbe_reg_aluminium > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 323 }
+			541 = { check_variable = { lbe_reg_aluminium > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 324 }
+			542 = { check_variable = { lbe_reg_aluminium > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 325 }
+			544 = { check_variable = { lbe_reg_aluminium > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 326 }
+			545 = { check_variable = { lbe_reg_aluminium > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 327 }
+			546 = { check_variable = { lbe_reg_aluminium > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 328 }
+			547 = { check_variable = { lbe_reg_aluminium > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 329 }
+			548 = { check_variable = { lbe_reg_aluminium > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 330 }
+			549 = { check_variable = { lbe_reg_aluminium > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 331 }
+			556 = { check_variable = { lbe_reg_aluminium > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 332 }
+			557 = { check_variable = { lbe_reg_aluminium > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 333 }
+			558 = { check_variable = { lbe_reg_aluminium > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 334 }
+			559 = { check_variable = { lbe_reg_aluminium > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 335 }
+			627 = { check_variable = { lbe_reg_aluminium > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 336 }
+			630 = { check_variable = { lbe_reg_aluminium > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 337 }
+			631 = { check_variable = { lbe_reg_aluminium > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 338 }
+			632 = { check_variable = { lbe_reg_aluminium > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 339 }
+			634 = { check_variable = { lbe_reg_aluminium > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 340 }
+			638 = { check_variable = { lbe_reg_aluminium > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 341 }
+			642 = { check_variable = { lbe_reg_aluminium > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 342 }
+			645 = { check_variable = { lbe_reg_aluminium > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 343 }
+			648 = { check_variable = { lbe_reg_aluminium > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 344 }
+			660 = { check_variable = { lbe_reg_aluminium > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 345 }
+			669 = { check_variable = { lbe_reg_aluminium > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 346 }
+			678 = { check_variable = { lbe_reg_aluminium > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 347 }
+			718 = { check_variable = { lbe_reg_aluminium > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 348 }
+			727 = { check_variable = { lbe_reg_aluminium > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 349 }
+			737 = { check_variable = { lbe_reg_aluminium > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 350 }
+			767 = { check_variable = { lbe_reg_aluminium > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 351 }
+			769 = { check_variable = { lbe_reg_aluminium > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 352 }
+			770 = { check_variable = { lbe_reg_aluminium > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 353 }
+			771 = { check_variable = { lbe_reg_aluminium > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 354 }
+			772 = { check_variable = { lbe_reg_aluminium > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 355 }
+			773 = { check_variable = { lbe_reg_aluminium > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 356 }
+			774 = { check_variable = { lbe_reg_aluminium > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 357 }
+			775 = { check_variable = { lbe_reg_aluminium > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 358 }
+			776 = { check_variable = { lbe_reg_aluminium > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 359 }
+			777 = { check_variable = { lbe_reg_aluminium > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 360 }
+			778 = { check_variable = { lbe_reg_aluminium > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 361 }
+			779 = { check_variable = { lbe_reg_aluminium > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 362 }
+			780 = { check_variable = { lbe_reg_aluminium > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 363 }
+			781 = { check_variable = { lbe_reg_aluminium > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 364 }
+			782 = { check_variable = { lbe_reg_aluminium > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 365 }
+			786 = { check_variable = { lbe_reg_aluminium > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 366 }
+			796 = { check_variable = { lbe_reg_aluminium > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 367 }
+			835 = { check_variable = { lbe_reg_aluminium > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 368 }
+			836 = { check_variable = { lbe_reg_aluminium > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 369 }
+			837 = { check_variable = { lbe_reg_aluminium > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 370 }
+			970 = { check_variable = { lbe_reg_aluminium > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 371 }
+			844 = { check_variable = { lbe_reg_aluminium > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 372 }
+			858 = { check_variable = { lbe_reg_aluminium > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 373 }
+			884 = { check_variable = { lbe_reg_aluminium > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 374 }
+			885 = { check_variable = { lbe_reg_aluminium > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 375 }
+			887 = { check_variable = { lbe_reg_aluminium > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 376 }
+			888 = { check_variable = { lbe_reg_aluminium > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 377 }
+			889 = { check_variable = { lbe_reg_aluminium > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 378 }
+			890 = { check_variable = { lbe_reg_aluminium > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 379 }
+			891 = { check_variable = { lbe_reg_aluminium > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 380 }
+			893 = { check_variable = { lbe_reg_aluminium > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 381 }
+			894 = { check_variable = { lbe_reg_aluminium > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 382 }
+			895 = { check_variable = { lbe_reg_aluminium > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 383 }
+			898 = { check_variable = { lbe_reg_aluminium > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 384 }
+			899 = { check_variable = { lbe_reg_aluminium > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 385 }
+			900 = { check_variable = { lbe_reg_aluminium > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 386 }
+			901 = { check_variable = { lbe_reg_aluminium > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 387 }
+			902 = { check_variable = { lbe_reg_aluminium > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 388 }
+			903 = { check_variable = { lbe_reg_aluminium > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 389 }
+			904 = { check_variable = { lbe_reg_aluminium > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 390 }
+			905 = { check_variable = { lbe_reg_aluminium > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 391 }
+			969 = { check_variable = { lbe_reg_aluminium > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 392 }
+			2716 = { check_variable = { lbe_reg_aluminium > 0 } }
+		}
+	}
+}
+
+lbe_f3_wood_visible = {
+	OR = {
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 289 }
+			1013 = { check_variable = { lbe_reg_wood > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 290 }
+			1014 = { check_variable = { lbe_reg_wood > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 291 }
+			1016 = { check_variable = { lbe_reg_wood > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 292 }
+			1017 = { check_variable = { lbe_reg_wood > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 293 }
+			1018 = { check_variable = { lbe_reg_wood > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 294 }
+			1019 = { check_variable = { lbe_reg_wood > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 295 }
+			1020 = { check_variable = { lbe_reg_wood > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 296 }
+			1021 = { check_variable = { lbe_reg_wood > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 297 }
+			1023 = { check_variable = { lbe_reg_wood > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 298 }
+			1024 = { check_variable = { lbe_reg_wood > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 299 }
+			1026 = { check_variable = { lbe_reg_wood > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 300 }
+			1027 = { check_variable = { lbe_reg_wood > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 301 }
+			1028 = { check_variable = { lbe_reg_wood > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 302 }
+			1029 = { check_variable = { lbe_reg_wood > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 303 }
+			269 = { check_variable = { lbe_reg_wood > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 304 }
+			273 = { check_variable = { lbe_reg_wood > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 305 }
+			274 = { check_variable = { lbe_reg_wood > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 306 }
+			275 = { check_variable = { lbe_reg_wood > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 307 }
+			286 = { check_variable = { lbe_reg_wood > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 308 }
+			293 = { check_variable = { lbe_reg_wood > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 309 }
+			295 = { check_variable = { lbe_reg_wood > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 310 }
+			297 = { check_variable = { lbe_reg_wood > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 311 }
+			333 = { check_variable = { lbe_reg_wood > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 312 }
+			336 = { check_variable = { lbe_reg_wood > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 313 }
+			507 = { check_variable = { lbe_reg_wood > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 314 }
+			511 = { check_variable = { lbe_reg_wood > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 315 }
+			512 = { check_variable = { lbe_reg_wood > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 316 }
+			514 = { check_variable = { lbe_reg_wood > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 317 }
+			515 = { check_variable = { lbe_reg_wood > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 318 }
+			523 = { check_variable = { lbe_reg_wood > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 319 }
+			536 = { check_variable = { lbe_reg_wood > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 320 }
+			537 = { check_variable = { lbe_reg_wood > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 321 }
+			538 = { check_variable = { lbe_reg_wood > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 322 }
+			539 = { check_variable = { lbe_reg_wood > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 323 }
+			541 = { check_variable = { lbe_reg_wood > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 324 }
+			542 = { check_variable = { lbe_reg_wood > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 325 }
+			544 = { check_variable = { lbe_reg_wood > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 326 }
+			545 = { check_variable = { lbe_reg_wood > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 327 }
+			546 = { check_variable = { lbe_reg_wood > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 328 }
+			547 = { check_variable = { lbe_reg_wood > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 329 }
+			548 = { check_variable = { lbe_reg_wood > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 330 }
+			549 = { check_variable = { lbe_reg_wood > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 331 }
+			556 = { check_variable = { lbe_reg_wood > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 332 }
+			557 = { check_variable = { lbe_reg_wood > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 333 }
+			558 = { check_variable = { lbe_reg_wood > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 334 }
+			559 = { check_variable = { lbe_reg_wood > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 335 }
+			627 = { check_variable = { lbe_reg_wood > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 336 }
+			630 = { check_variable = { lbe_reg_wood > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 337 }
+			631 = { check_variable = { lbe_reg_wood > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 338 }
+			632 = { check_variable = { lbe_reg_wood > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 339 }
+			634 = { check_variable = { lbe_reg_wood > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 340 }
+			638 = { check_variable = { lbe_reg_wood > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 341 }
+			642 = { check_variable = { lbe_reg_wood > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 342 }
+			645 = { check_variable = { lbe_reg_wood > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 343 }
+			648 = { check_variable = { lbe_reg_wood > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 344 }
+			660 = { check_variable = { lbe_reg_wood > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 345 }
+			669 = { check_variable = { lbe_reg_wood > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 346 }
+			678 = { check_variable = { lbe_reg_wood > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 347 }
+			718 = { check_variable = { lbe_reg_wood > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 348 }
+			727 = { check_variable = { lbe_reg_wood > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 349 }
+			737 = { check_variable = { lbe_reg_wood > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 350 }
+			767 = { check_variable = { lbe_reg_wood > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 351 }
+			769 = { check_variable = { lbe_reg_wood > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 352 }
+			770 = { check_variable = { lbe_reg_wood > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 353 }
+			771 = { check_variable = { lbe_reg_wood > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 354 }
+			772 = { check_variable = { lbe_reg_wood > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 355 }
+			773 = { check_variable = { lbe_reg_wood > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 356 }
+			774 = { check_variable = { lbe_reg_wood > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 357 }
+			775 = { check_variable = { lbe_reg_wood > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 358 }
+			776 = { check_variable = { lbe_reg_wood > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 359 }
+			777 = { check_variable = { lbe_reg_wood > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 360 }
+			778 = { check_variable = { lbe_reg_wood > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 361 }
+			779 = { check_variable = { lbe_reg_wood > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 362 }
+			780 = { check_variable = { lbe_reg_wood > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 363 }
+			781 = { check_variable = { lbe_reg_wood > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 364 }
+			782 = { check_variable = { lbe_reg_wood > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 365 }
+			786 = { check_variable = { lbe_reg_wood > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 366 }
+			796 = { check_variable = { lbe_reg_wood > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 367 }
+			835 = { check_variable = { lbe_reg_wood > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 368 }
+			836 = { check_variable = { lbe_reg_wood > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 369 }
+			837 = { check_variable = { lbe_reg_wood > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 370 }
+			970 = { check_variable = { lbe_reg_wood > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 371 }
+			844 = { check_variable = { lbe_reg_wood > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 372 }
+			858 = { check_variable = { lbe_reg_wood > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 373 }
+			884 = { check_variable = { lbe_reg_wood > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 374 }
+			885 = { check_variable = { lbe_reg_wood > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 375 }
+			887 = { check_variable = { lbe_reg_wood > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 376 }
+			888 = { check_variable = { lbe_reg_wood > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 377 }
+			889 = { check_variable = { lbe_reg_wood > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 378 }
+			890 = { check_variable = { lbe_reg_wood > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 379 }
+			891 = { check_variable = { lbe_reg_wood > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 380 }
+			893 = { check_variable = { lbe_reg_wood > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 381 }
+			894 = { check_variable = { lbe_reg_wood > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 382 }
+			895 = { check_variable = { lbe_reg_wood > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 383 }
+			898 = { check_variable = { lbe_reg_wood > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 384 }
+			899 = { check_variable = { lbe_reg_wood > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 385 }
+			900 = { check_variable = { lbe_reg_wood > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 386 }
+			901 = { check_variable = { lbe_reg_wood > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 387 }
+			902 = { check_variable = { lbe_reg_wood > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 388 }
+			903 = { check_variable = { lbe_reg_wood > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 389 }
+			904 = { check_variable = { lbe_reg_wood > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 390 }
+			905 = { check_variable = { lbe_reg_wood > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 391 }
+			969 = { check_variable = { lbe_reg_wood > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 392 }
+			2716 = { check_variable = { lbe_reg_wood > 0 } }
+		}
+	}
+}
+
+lbe_f3_rubber_visible = {
+	OR = {
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 289 }
+			1013 = { check_variable = { lbe_reg_rubber > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 290 }
+			1014 = { check_variable = { lbe_reg_rubber > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 291 }
+			1016 = { check_variable = { lbe_reg_rubber > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 292 }
+			1017 = { check_variable = { lbe_reg_rubber > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 293 }
+			1018 = { check_variable = { lbe_reg_rubber > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 294 }
+			1019 = { check_variable = { lbe_reg_rubber > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 295 }
+			1020 = { check_variable = { lbe_reg_rubber > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 296 }
+			1021 = { check_variable = { lbe_reg_rubber > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 297 }
+			1023 = { check_variable = { lbe_reg_rubber > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 298 }
+			1024 = { check_variable = { lbe_reg_rubber > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 299 }
+			1026 = { check_variable = { lbe_reg_rubber > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 300 }
+			1027 = { check_variable = { lbe_reg_rubber > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 301 }
+			1028 = { check_variable = { lbe_reg_rubber > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 302 }
+			1029 = { check_variable = { lbe_reg_rubber > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 303 }
+			269 = { check_variable = { lbe_reg_rubber > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 304 }
+			273 = { check_variable = { lbe_reg_rubber > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 305 }
+			274 = { check_variable = { lbe_reg_rubber > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 306 }
+			275 = { check_variable = { lbe_reg_rubber > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 307 }
+			286 = { check_variable = { lbe_reg_rubber > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 308 }
+			293 = { check_variable = { lbe_reg_rubber > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 309 }
+			295 = { check_variable = { lbe_reg_rubber > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 310 }
+			297 = { check_variable = { lbe_reg_rubber > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 311 }
+			333 = { check_variable = { lbe_reg_rubber > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 312 }
+			336 = { check_variable = { lbe_reg_rubber > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 313 }
+			507 = { check_variable = { lbe_reg_rubber > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 314 }
+			511 = { check_variable = { lbe_reg_rubber > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 315 }
+			512 = { check_variable = { lbe_reg_rubber > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 316 }
+			514 = { check_variable = { lbe_reg_rubber > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 317 }
+			515 = { check_variable = { lbe_reg_rubber > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 318 }
+			523 = { check_variable = { lbe_reg_rubber > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 319 }
+			536 = { check_variable = { lbe_reg_rubber > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 320 }
+			537 = { check_variable = { lbe_reg_rubber > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 321 }
+			538 = { check_variable = { lbe_reg_rubber > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 322 }
+			539 = { check_variable = { lbe_reg_rubber > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 323 }
+			541 = { check_variable = { lbe_reg_rubber > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 324 }
+			542 = { check_variable = { lbe_reg_rubber > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 325 }
+			544 = { check_variable = { lbe_reg_rubber > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 326 }
+			545 = { check_variable = { lbe_reg_rubber > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 327 }
+			546 = { check_variable = { lbe_reg_rubber > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 328 }
+			547 = { check_variable = { lbe_reg_rubber > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 329 }
+			548 = { check_variable = { lbe_reg_rubber > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 330 }
+			549 = { check_variable = { lbe_reg_rubber > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 331 }
+			556 = { check_variable = { lbe_reg_rubber > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 332 }
+			557 = { check_variable = { lbe_reg_rubber > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 333 }
+			558 = { check_variable = { lbe_reg_rubber > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 334 }
+			559 = { check_variable = { lbe_reg_rubber > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 335 }
+			627 = { check_variable = { lbe_reg_rubber > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 336 }
+			630 = { check_variable = { lbe_reg_rubber > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 337 }
+			631 = { check_variable = { lbe_reg_rubber > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 338 }
+			632 = { check_variable = { lbe_reg_rubber > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 339 }
+			634 = { check_variable = { lbe_reg_rubber > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 340 }
+			638 = { check_variable = { lbe_reg_rubber > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 341 }
+			642 = { check_variable = { lbe_reg_rubber > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 342 }
+			645 = { check_variable = { lbe_reg_rubber > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 343 }
+			648 = { check_variable = { lbe_reg_rubber > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 344 }
+			660 = { check_variable = { lbe_reg_rubber > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 345 }
+			669 = { check_variable = { lbe_reg_rubber > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 346 }
+			678 = { check_variable = { lbe_reg_rubber > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 347 }
+			718 = { check_variable = { lbe_reg_rubber > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 348 }
+			727 = { check_variable = { lbe_reg_rubber > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 349 }
+			737 = { check_variable = { lbe_reg_rubber > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 350 }
+			767 = { check_variable = { lbe_reg_rubber > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 351 }
+			769 = { check_variable = { lbe_reg_rubber > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 352 }
+			770 = { check_variable = { lbe_reg_rubber > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 353 }
+			771 = { check_variable = { lbe_reg_rubber > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 354 }
+			772 = { check_variable = { lbe_reg_rubber > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 355 }
+			773 = { check_variable = { lbe_reg_rubber > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 356 }
+			774 = { check_variable = { lbe_reg_rubber > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 357 }
+			775 = { check_variable = { lbe_reg_rubber > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 358 }
+			776 = { check_variable = { lbe_reg_rubber > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 359 }
+			777 = { check_variable = { lbe_reg_rubber > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 360 }
+			778 = { check_variable = { lbe_reg_rubber > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 361 }
+			779 = { check_variable = { lbe_reg_rubber > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 362 }
+			780 = { check_variable = { lbe_reg_rubber > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 363 }
+			781 = { check_variable = { lbe_reg_rubber > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 364 }
+			782 = { check_variable = { lbe_reg_rubber > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 365 }
+			786 = { check_variable = { lbe_reg_rubber > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 366 }
+			796 = { check_variable = { lbe_reg_rubber > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 367 }
+			835 = { check_variable = { lbe_reg_rubber > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 368 }
+			836 = { check_variable = { lbe_reg_rubber > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 369 }
+			837 = { check_variable = { lbe_reg_rubber > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 370 }
+			970 = { check_variable = { lbe_reg_rubber > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 371 }
+			844 = { check_variable = { lbe_reg_rubber > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 372 }
+			858 = { check_variable = { lbe_reg_rubber > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 373 }
+			884 = { check_variable = { lbe_reg_rubber > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 374 }
+			885 = { check_variable = { lbe_reg_rubber > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 375 }
+			887 = { check_variable = { lbe_reg_rubber > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 376 }
+			888 = { check_variable = { lbe_reg_rubber > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 377 }
+			889 = { check_variable = { lbe_reg_rubber > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 378 }
+			890 = { check_variable = { lbe_reg_rubber > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 379 }
+			891 = { check_variable = { lbe_reg_rubber > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 380 }
+			893 = { check_variable = { lbe_reg_rubber > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 381 }
+			894 = { check_variable = { lbe_reg_rubber > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 382 }
+			895 = { check_variable = { lbe_reg_rubber > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 383 }
+			898 = { check_variable = { lbe_reg_rubber > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 384 }
+			899 = { check_variable = { lbe_reg_rubber > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 385 }
+			900 = { check_variable = { lbe_reg_rubber > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 386 }
+			901 = { check_variable = { lbe_reg_rubber > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 387 }
+			902 = { check_variable = { lbe_reg_rubber > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 388 }
+			903 = { check_variable = { lbe_reg_rubber > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 389 }
+			904 = { check_variable = { lbe_reg_rubber > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 390 }
+			905 = { check_variable = { lbe_reg_rubber > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 391 }
+			969 = { check_variable = { lbe_reg_rubber > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 392 }
+			2716 = { check_variable = { lbe_reg_rubber > 0 } }
+		}
+	}
+}
+
+lbe_f3_steel_visible = {
+	OR = {
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 289 }
+			1013 = { check_variable = { lbe_reg_steel > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 290 }
+			1014 = { check_variable = { lbe_reg_steel > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 291 }
+			1016 = { check_variable = { lbe_reg_steel > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 292 }
+			1017 = { check_variable = { lbe_reg_steel > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 293 }
+			1018 = { check_variable = { lbe_reg_steel > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 294 }
+			1019 = { check_variable = { lbe_reg_steel > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 295 }
+			1020 = { check_variable = { lbe_reg_steel > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 296 }
+			1021 = { check_variable = { lbe_reg_steel > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 297 }
+			1023 = { check_variable = { lbe_reg_steel > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 298 }
+			1024 = { check_variable = { lbe_reg_steel > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 299 }
+			1026 = { check_variable = { lbe_reg_steel > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 300 }
+			1027 = { check_variable = { lbe_reg_steel > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 301 }
+			1028 = { check_variable = { lbe_reg_steel > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 302 }
+			1029 = { check_variable = { lbe_reg_steel > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 303 }
+			269 = { check_variable = { lbe_reg_steel > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 304 }
+			273 = { check_variable = { lbe_reg_steel > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 305 }
+			274 = { check_variable = { lbe_reg_steel > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 306 }
+			275 = { check_variable = { lbe_reg_steel > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 307 }
+			286 = { check_variable = { lbe_reg_steel > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 308 }
+			293 = { check_variable = { lbe_reg_steel > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 309 }
+			295 = { check_variable = { lbe_reg_steel > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 310 }
+			297 = { check_variable = { lbe_reg_steel > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 311 }
+			333 = { check_variable = { lbe_reg_steel > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 312 }
+			336 = { check_variable = { lbe_reg_steel > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 313 }
+			507 = { check_variable = { lbe_reg_steel > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 314 }
+			511 = { check_variable = { lbe_reg_steel > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 315 }
+			512 = { check_variable = { lbe_reg_steel > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 316 }
+			514 = { check_variable = { lbe_reg_steel > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 317 }
+			515 = { check_variable = { lbe_reg_steel > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 318 }
+			523 = { check_variable = { lbe_reg_steel > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 319 }
+			536 = { check_variable = { lbe_reg_steel > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 320 }
+			537 = { check_variable = { lbe_reg_steel > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 321 }
+			538 = { check_variable = { lbe_reg_steel > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 322 }
+			539 = { check_variable = { lbe_reg_steel > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 323 }
+			541 = { check_variable = { lbe_reg_steel > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 324 }
+			542 = { check_variable = { lbe_reg_steel > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 325 }
+			544 = { check_variable = { lbe_reg_steel > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 326 }
+			545 = { check_variable = { lbe_reg_steel > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 327 }
+			546 = { check_variable = { lbe_reg_steel > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 328 }
+			547 = { check_variable = { lbe_reg_steel > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 329 }
+			548 = { check_variable = { lbe_reg_steel > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 330 }
+			549 = { check_variable = { lbe_reg_steel > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 331 }
+			556 = { check_variable = { lbe_reg_steel > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 332 }
+			557 = { check_variable = { lbe_reg_steel > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 333 }
+			558 = { check_variable = { lbe_reg_steel > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 334 }
+			559 = { check_variable = { lbe_reg_steel > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 335 }
+			627 = { check_variable = { lbe_reg_steel > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 336 }
+			630 = { check_variable = { lbe_reg_steel > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 337 }
+			631 = { check_variable = { lbe_reg_steel > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 338 }
+			632 = { check_variable = { lbe_reg_steel > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 339 }
+			634 = { check_variable = { lbe_reg_steel > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 340 }
+			638 = { check_variable = { lbe_reg_steel > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 341 }
+			642 = { check_variable = { lbe_reg_steel > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 342 }
+			645 = { check_variable = { lbe_reg_steel > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 343 }
+			648 = { check_variable = { lbe_reg_steel > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 344 }
+			660 = { check_variable = { lbe_reg_steel > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 345 }
+			669 = { check_variable = { lbe_reg_steel > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 346 }
+			678 = { check_variable = { lbe_reg_steel > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 347 }
+			718 = { check_variable = { lbe_reg_steel > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 348 }
+			727 = { check_variable = { lbe_reg_steel > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 349 }
+			737 = { check_variable = { lbe_reg_steel > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 350 }
+			767 = { check_variable = { lbe_reg_steel > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 351 }
+			769 = { check_variable = { lbe_reg_steel > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 352 }
+			770 = { check_variable = { lbe_reg_steel > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 353 }
+			771 = { check_variable = { lbe_reg_steel > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 354 }
+			772 = { check_variable = { lbe_reg_steel > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 355 }
+			773 = { check_variable = { lbe_reg_steel > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 356 }
+			774 = { check_variable = { lbe_reg_steel > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 357 }
+			775 = { check_variable = { lbe_reg_steel > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 358 }
+			776 = { check_variable = { lbe_reg_steel > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 359 }
+			777 = { check_variable = { lbe_reg_steel > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 360 }
+			778 = { check_variable = { lbe_reg_steel > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 361 }
+			779 = { check_variable = { lbe_reg_steel > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 362 }
+			780 = { check_variable = { lbe_reg_steel > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 363 }
+			781 = { check_variable = { lbe_reg_steel > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 364 }
+			782 = { check_variable = { lbe_reg_steel > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 365 }
+			786 = { check_variable = { lbe_reg_steel > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 366 }
+			796 = { check_variable = { lbe_reg_steel > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 367 }
+			835 = { check_variable = { lbe_reg_steel > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 368 }
+			836 = { check_variable = { lbe_reg_steel > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 369 }
+			837 = { check_variable = { lbe_reg_steel > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 370 }
+			970 = { check_variable = { lbe_reg_steel > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 371 }
+			844 = { check_variable = { lbe_reg_steel > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 372 }
+			858 = { check_variable = { lbe_reg_steel > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 373 }
+			884 = { check_variable = { lbe_reg_steel > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 374 }
+			885 = { check_variable = { lbe_reg_steel > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 375 }
+			887 = { check_variable = { lbe_reg_steel > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 376 }
+			888 = { check_variable = { lbe_reg_steel > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 377 }
+			889 = { check_variable = { lbe_reg_steel > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 378 }
+			890 = { check_variable = { lbe_reg_steel > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 379 }
+			891 = { check_variable = { lbe_reg_steel > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 380 }
+			893 = { check_variable = { lbe_reg_steel > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 381 }
+			894 = { check_variable = { lbe_reg_steel > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 382 }
+			895 = { check_variable = { lbe_reg_steel > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 383 }
+			898 = { check_variable = { lbe_reg_steel > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 384 }
+			899 = { check_variable = { lbe_reg_steel > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 385 }
+			900 = { check_variable = { lbe_reg_steel > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 386 }
+			901 = { check_variable = { lbe_reg_steel > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 387 }
+			902 = { check_variable = { lbe_reg_steel > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 388 }
+			903 = { check_variable = { lbe_reg_steel > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 389 }
+			904 = { check_variable = { lbe_reg_steel > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 390 }
+			905 = { check_variable = { lbe_reg_steel > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 391 }
+			969 = { check_variable = { lbe_reg_steel > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 392 }
+			2716 = { check_variable = { lbe_reg_steel > 0 } }
+		}
+	}
+}
+
+lbe_f3_tungsten_visible = {
+	OR = {
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 289 }
+			1013 = { check_variable = { lbe_reg_tungsten > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 290 }
+			1014 = { check_variable = { lbe_reg_tungsten > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 291 }
+			1016 = { check_variable = { lbe_reg_tungsten > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 292 }
+			1017 = { check_variable = { lbe_reg_tungsten > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 293 }
+			1018 = { check_variable = { lbe_reg_tungsten > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 294 }
+			1019 = { check_variable = { lbe_reg_tungsten > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 295 }
+			1020 = { check_variable = { lbe_reg_tungsten > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 296 }
+			1021 = { check_variable = { lbe_reg_tungsten > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 297 }
+			1023 = { check_variable = { lbe_reg_tungsten > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 298 }
+			1024 = { check_variable = { lbe_reg_tungsten > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 299 }
+			1026 = { check_variable = { lbe_reg_tungsten > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 300 }
+			1027 = { check_variable = { lbe_reg_tungsten > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 301 }
+			1028 = { check_variable = { lbe_reg_tungsten > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 302 }
+			1029 = { check_variable = { lbe_reg_tungsten > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 303 }
+			269 = { check_variable = { lbe_reg_tungsten > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 304 }
+			273 = { check_variable = { lbe_reg_tungsten > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 305 }
+			274 = { check_variable = { lbe_reg_tungsten > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 306 }
+			275 = { check_variable = { lbe_reg_tungsten > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 307 }
+			286 = { check_variable = { lbe_reg_tungsten > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 308 }
+			293 = { check_variable = { lbe_reg_tungsten > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 309 }
+			295 = { check_variable = { lbe_reg_tungsten > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 310 }
+			297 = { check_variable = { lbe_reg_tungsten > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 311 }
+			333 = { check_variable = { lbe_reg_tungsten > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 312 }
+			336 = { check_variable = { lbe_reg_tungsten > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 313 }
+			507 = { check_variable = { lbe_reg_tungsten > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 314 }
+			511 = { check_variable = { lbe_reg_tungsten > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 315 }
+			512 = { check_variable = { lbe_reg_tungsten > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 316 }
+			514 = { check_variable = { lbe_reg_tungsten > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 317 }
+			515 = { check_variable = { lbe_reg_tungsten > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 318 }
+			523 = { check_variable = { lbe_reg_tungsten > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 319 }
+			536 = { check_variable = { lbe_reg_tungsten > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 320 }
+			537 = { check_variable = { lbe_reg_tungsten > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 321 }
+			538 = { check_variable = { lbe_reg_tungsten > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 322 }
+			539 = { check_variable = { lbe_reg_tungsten > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 323 }
+			541 = { check_variable = { lbe_reg_tungsten > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 324 }
+			542 = { check_variable = { lbe_reg_tungsten > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 325 }
+			544 = { check_variable = { lbe_reg_tungsten > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 326 }
+			545 = { check_variable = { lbe_reg_tungsten > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 327 }
+			546 = { check_variable = { lbe_reg_tungsten > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 328 }
+			547 = { check_variable = { lbe_reg_tungsten > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 329 }
+			548 = { check_variable = { lbe_reg_tungsten > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 330 }
+			549 = { check_variable = { lbe_reg_tungsten > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 331 }
+			556 = { check_variable = { lbe_reg_tungsten > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 332 }
+			557 = { check_variable = { lbe_reg_tungsten > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 333 }
+			558 = { check_variable = { lbe_reg_tungsten > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 334 }
+			559 = { check_variable = { lbe_reg_tungsten > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 335 }
+			627 = { check_variable = { lbe_reg_tungsten > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 336 }
+			630 = { check_variable = { lbe_reg_tungsten > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 337 }
+			631 = { check_variable = { lbe_reg_tungsten > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 338 }
+			632 = { check_variable = { lbe_reg_tungsten > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 339 }
+			634 = { check_variable = { lbe_reg_tungsten > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 340 }
+			638 = { check_variable = { lbe_reg_tungsten > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 341 }
+			642 = { check_variable = { lbe_reg_tungsten > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 342 }
+			645 = { check_variable = { lbe_reg_tungsten > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 343 }
+			648 = { check_variable = { lbe_reg_tungsten > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 344 }
+			660 = { check_variable = { lbe_reg_tungsten > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 345 }
+			669 = { check_variable = { lbe_reg_tungsten > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 346 }
+			678 = { check_variable = { lbe_reg_tungsten > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 347 }
+			718 = { check_variable = { lbe_reg_tungsten > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 348 }
+			727 = { check_variable = { lbe_reg_tungsten > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 349 }
+			737 = { check_variable = { lbe_reg_tungsten > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 350 }
+			767 = { check_variable = { lbe_reg_tungsten > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 351 }
+			769 = { check_variable = { lbe_reg_tungsten > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 352 }
+			770 = { check_variable = { lbe_reg_tungsten > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 353 }
+			771 = { check_variable = { lbe_reg_tungsten > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 354 }
+			772 = { check_variable = { lbe_reg_tungsten > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 355 }
+			773 = { check_variable = { lbe_reg_tungsten > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 356 }
+			774 = { check_variable = { lbe_reg_tungsten > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 357 }
+			775 = { check_variable = { lbe_reg_tungsten > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 358 }
+			776 = { check_variable = { lbe_reg_tungsten > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 359 }
+			777 = { check_variable = { lbe_reg_tungsten > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 360 }
+			778 = { check_variable = { lbe_reg_tungsten > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 361 }
+			779 = { check_variable = { lbe_reg_tungsten > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 362 }
+			780 = { check_variable = { lbe_reg_tungsten > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 363 }
+			781 = { check_variable = { lbe_reg_tungsten > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 364 }
+			782 = { check_variable = { lbe_reg_tungsten > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 365 }
+			786 = { check_variable = { lbe_reg_tungsten > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 366 }
+			796 = { check_variable = { lbe_reg_tungsten > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 367 }
+			835 = { check_variable = { lbe_reg_tungsten > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 368 }
+			836 = { check_variable = { lbe_reg_tungsten > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 369 }
+			837 = { check_variable = { lbe_reg_tungsten > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 370 }
+			970 = { check_variable = { lbe_reg_tungsten > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 371 }
+			844 = { check_variable = { lbe_reg_tungsten > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 372 }
+			858 = { check_variable = { lbe_reg_tungsten > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 373 }
+			884 = { check_variable = { lbe_reg_tungsten > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 374 }
+			885 = { check_variable = { lbe_reg_tungsten > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 375 }
+			887 = { check_variable = { lbe_reg_tungsten > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 376 }
+			888 = { check_variable = { lbe_reg_tungsten > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 377 }
+			889 = { check_variable = { lbe_reg_tungsten > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 378 }
+			890 = { check_variable = { lbe_reg_tungsten > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 379 }
+			891 = { check_variable = { lbe_reg_tungsten > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 380 }
+			893 = { check_variable = { lbe_reg_tungsten > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 381 }
+			894 = { check_variable = { lbe_reg_tungsten > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 382 }
+			895 = { check_variable = { lbe_reg_tungsten > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 383 }
+			898 = { check_variable = { lbe_reg_tungsten > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 384 }
+			899 = { check_variable = { lbe_reg_tungsten > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 385 }
+			900 = { check_variable = { lbe_reg_tungsten > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 386 }
+			901 = { check_variable = { lbe_reg_tungsten > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 387 }
+			902 = { check_variable = { lbe_reg_tungsten > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 388 }
+			903 = { check_variable = { lbe_reg_tungsten > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 389 }
+			904 = { check_variable = { lbe_reg_tungsten > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 390 }
+			905 = { check_variable = { lbe_reg_tungsten > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 391 }
+			969 = { check_variable = { lbe_reg_tungsten > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 392 }
+			2716 = { check_variable = { lbe_reg_tungsten > 0 } }
+		}
+	}
+}
+
+lbe_f3_coal_visible = {
+	OR = {
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 289 }
+			1013 = { check_variable = { lbe_reg_coal > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 290 }
+			1014 = { check_variable = { lbe_reg_coal > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 291 }
+			1016 = { check_variable = { lbe_reg_coal > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 292 }
+			1017 = { check_variable = { lbe_reg_coal > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 293 }
+			1018 = { check_variable = { lbe_reg_coal > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 294 }
+			1019 = { check_variable = { lbe_reg_coal > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 295 }
+			1020 = { check_variable = { lbe_reg_coal > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 296 }
+			1021 = { check_variable = { lbe_reg_coal > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 297 }
+			1023 = { check_variable = { lbe_reg_coal > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 298 }
+			1024 = { check_variable = { lbe_reg_coal > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 299 }
+			1026 = { check_variable = { lbe_reg_coal > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 300 }
+			1027 = { check_variable = { lbe_reg_coal > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 301 }
+			1028 = { check_variable = { lbe_reg_coal > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 302 }
+			1029 = { check_variable = { lbe_reg_coal > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 303 }
+			269 = { check_variable = { lbe_reg_coal > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 304 }
+			273 = { check_variable = { lbe_reg_coal > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 305 }
+			274 = { check_variable = { lbe_reg_coal > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 306 }
+			275 = { check_variable = { lbe_reg_coal > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 307 }
+			286 = { check_variable = { lbe_reg_coal > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 308 }
+			293 = { check_variable = { lbe_reg_coal > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 309 }
+			295 = { check_variable = { lbe_reg_coal > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 310 }
+			297 = { check_variable = { lbe_reg_coal > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 311 }
+			333 = { check_variable = { lbe_reg_coal > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 312 }
+			336 = { check_variable = { lbe_reg_coal > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 313 }
+			507 = { check_variable = { lbe_reg_coal > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 314 }
+			511 = { check_variable = { lbe_reg_coal > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 315 }
+			512 = { check_variable = { lbe_reg_coal > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 316 }
+			514 = { check_variable = { lbe_reg_coal > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 317 }
+			515 = { check_variable = { lbe_reg_coal > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 318 }
+			523 = { check_variable = { lbe_reg_coal > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 319 }
+			536 = { check_variable = { lbe_reg_coal > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 320 }
+			537 = { check_variable = { lbe_reg_coal > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 321 }
+			538 = { check_variable = { lbe_reg_coal > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 322 }
+			539 = { check_variable = { lbe_reg_coal > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 323 }
+			541 = { check_variable = { lbe_reg_coal > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 324 }
+			542 = { check_variable = { lbe_reg_coal > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 325 }
+			544 = { check_variable = { lbe_reg_coal > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 326 }
+			545 = { check_variable = { lbe_reg_coal > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 327 }
+			546 = { check_variable = { lbe_reg_coal > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 328 }
+			547 = { check_variable = { lbe_reg_coal > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 329 }
+			548 = { check_variable = { lbe_reg_coal > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 330 }
+			549 = { check_variable = { lbe_reg_coal > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 331 }
+			556 = { check_variable = { lbe_reg_coal > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 332 }
+			557 = { check_variable = { lbe_reg_coal > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 333 }
+			558 = { check_variable = { lbe_reg_coal > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 334 }
+			559 = { check_variable = { lbe_reg_coal > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 335 }
+			627 = { check_variable = { lbe_reg_coal > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 336 }
+			630 = { check_variable = { lbe_reg_coal > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 337 }
+			631 = { check_variable = { lbe_reg_coal > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 338 }
+			632 = { check_variable = { lbe_reg_coal > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 339 }
+			634 = { check_variable = { lbe_reg_coal > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 340 }
+			638 = { check_variable = { lbe_reg_coal > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 341 }
+			642 = { check_variable = { lbe_reg_coal > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 342 }
+			645 = { check_variable = { lbe_reg_coal > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 343 }
+			648 = { check_variable = { lbe_reg_coal > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 344 }
+			660 = { check_variable = { lbe_reg_coal > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 345 }
+			669 = { check_variable = { lbe_reg_coal > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 346 }
+			678 = { check_variable = { lbe_reg_coal > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 347 }
+			718 = { check_variable = { lbe_reg_coal > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 348 }
+			727 = { check_variable = { lbe_reg_coal > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 349 }
+			737 = { check_variable = { lbe_reg_coal > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 350 }
+			767 = { check_variable = { lbe_reg_coal > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 351 }
+			769 = { check_variable = { lbe_reg_coal > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 352 }
+			770 = { check_variable = { lbe_reg_coal > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 353 }
+			771 = { check_variable = { lbe_reg_coal > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 354 }
+			772 = { check_variable = { lbe_reg_coal > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 355 }
+			773 = { check_variable = { lbe_reg_coal > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 356 }
+			774 = { check_variable = { lbe_reg_coal > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 357 }
+			775 = { check_variable = { lbe_reg_coal > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 358 }
+			776 = { check_variable = { lbe_reg_coal > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 359 }
+			777 = { check_variable = { lbe_reg_coal > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 360 }
+			778 = { check_variable = { lbe_reg_coal > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 361 }
+			779 = { check_variable = { lbe_reg_coal > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 362 }
+			780 = { check_variable = { lbe_reg_coal > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 363 }
+			781 = { check_variable = { lbe_reg_coal > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 364 }
+			782 = { check_variable = { lbe_reg_coal > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 365 }
+			786 = { check_variable = { lbe_reg_coal > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 366 }
+			796 = { check_variable = { lbe_reg_coal > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 367 }
+			835 = { check_variable = { lbe_reg_coal > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 368 }
+			836 = { check_variable = { lbe_reg_coal > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 369 }
+			837 = { check_variable = { lbe_reg_coal > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 370 }
+			970 = { check_variable = { lbe_reg_coal > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 371 }
+			844 = { check_variable = { lbe_reg_coal > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 372 }
+			858 = { check_variable = { lbe_reg_coal > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 373 }
+			884 = { check_variable = { lbe_reg_coal > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 374 }
+			885 = { check_variable = { lbe_reg_coal > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 375 }
+			887 = { check_variable = { lbe_reg_coal > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 376 }
+			888 = { check_variable = { lbe_reg_coal > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 377 }
+			889 = { check_variable = { lbe_reg_coal > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 378 }
+			890 = { check_variable = { lbe_reg_coal > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 379 }
+			891 = { check_variable = { lbe_reg_coal > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 380 }
+			893 = { check_variable = { lbe_reg_coal > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 381 }
+			894 = { check_variable = { lbe_reg_coal > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 382 }
+			895 = { check_variable = { lbe_reg_coal > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 383 }
+			898 = { check_variable = { lbe_reg_coal > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 384 }
+			899 = { check_variable = { lbe_reg_coal > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 385 }
+			900 = { check_variable = { lbe_reg_coal > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 386 }
+			901 = { check_variable = { lbe_reg_coal > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 387 }
+			902 = { check_variable = { lbe_reg_coal > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 388 }
+			903 = { check_variable = { lbe_reg_coal > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 389 }
+			904 = { check_variable = { lbe_reg_coal > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 390 }
+			905 = { check_variable = { lbe_reg_coal > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 391 }
+			969 = { check_variable = { lbe_reg_coal > 0 } }
+		}
+		AND = {
+			check_variable = { global.lbe_f3_open_region = 392 }
+			2716 = { check_variable = { lbe_reg_coal > 0 } }
+		}
+	}
+}
+

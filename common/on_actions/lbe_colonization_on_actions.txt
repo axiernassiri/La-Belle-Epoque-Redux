@@ -4,7 +4,21 @@ on_actions = {
 			TRB = {
 				lbe_colonization_setup_regions = yes
 				lbe_colonization_build_region_list = yes
+				lbe_colonization_precompute_region_resources = yes
+				lbe_colonization_precompute_all_region_resources = yes
+				set_country_flag = lbe_reg_resources_v2
+				set_country_flag = lbe_reg_resources_v3
 			}
+			every_state = {
+				set_variable = { lbe_claim_hide = 0 }
+				set_variable = { lbe_state_id = id }
+			}
+			clear_array = global.lbe_claim_map_states
+			set_global_flag = lbe_region_list_v3
+			set_global_flag = lbe_claim_map_states_ready
+			set_global_flag = lbe_claim_map_states_v4
+			set_variable = { global.lbe_f3_open_region = 0 }
+			set_variable = { global.lbe_colonial_claim_ui_version = 0 }
 			every_country = {
 				if = {
 					limit = {
@@ -13,9 +27,17 @@ on_actions = {
 					set_variable = { lbe_colonization_prestige = 0 }
 				}
 				set_variable = { lbe_selected_colonial_region = 0 }
+				set_variable = { lbe_ui_claimed_region = 0 }
+				set_variable = { lbe_colonial_closed_state = 0 }
+				clr_country_flag = lbe_claim_ui_refreshing
+				set_variable = { lbe_refresh_claim_state = 0 }
+				set_variable = { lbe_f3_seen_state = 0 }
+				lbe_refresh_colonial_resources = yes
 				set_variable = { lbe_colonial_list_version = 1 }
 				clr_country_flag = lbe_colonial_claim_issued
 				clr_country_flag = lbe_colonial_ui_open
+				clr_country_flag = lbe_colonial_claim_open
+				clr_country_flag = lbe_claim_pending
 				if = {
 					limit = {
 						has_tech = fpw_basic_train
@@ -27,6 +49,47 @@ on_actions = {
 						producer = THIS
 					}
 				}
+			}
+		}
+	}
+
+	on_daily = {
+		effect = {
+			TRB = {
+				if = {
+					limit = { NOT = { has_country_flag = lbe_reg_resources_v2 } }
+					lbe_colonization_setup_regions = yes
+					lbe_colonization_build_region_list = yes
+					lbe_colonization_precompute_region_resources = yes
+					set_country_flag = lbe_reg_resources_v2
+				}
+				if = {
+					limit = { NOT = { has_country_flag = lbe_reg_resources_v3 } }
+					lbe_colonization_setup_regions = yes
+					lbe_colonization_precompute_all_region_resources = yes
+					set_country_flag = lbe_reg_resources_v3
+				}
+			}
+			every_state = {
+				limit = { check_variable = { lbe_claim_hide > 0 } }
+				set_variable = { lbe_claim_hide = 0 }
+			}
+			every_state = {
+				limit = { NOT = { has_variable = lbe_state_id } }
+				set_variable = { lbe_state_id = id }
+			}
+			clear_array = global.lbe_claim_map_states
+			if = {
+				limit = { NOT = { has_global_flag = lbe_region_list_v3 } }
+				TRB = { lbe_colonization_build_region_list = yes }
+				set_global_flag = lbe_region_list_v3
+			}
+			every_country = {
+				limit = {
+					is_ai = no
+					check_variable = { lbe_selected_colonial_region > 0 }
+				}
+				lbe_refresh_colonial_resources = yes
 			}
 		}
 	}

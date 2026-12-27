@@ -2,6 +2,8 @@ NDefines_CareerProfile.NCareerProfile.MOD_STATISTICS_GROUP = "la_belle_epoque"
 NDefines_CareerProfile.NCareerProfile.MOD_STATISTICS_GROUP_NAME = "la_belle_epoque"
 NDefines.NMilitary.GENERATE_AI_DIV_COMMAND_HISTORY_ENTRIES = false
 
+NDefines.NMapMode.UI_CONFIGURABLE_SLOT_FROM = 2
+NDefines_Graphics.NMapMode.UI_CONFIGURABLE_SLOT_FROM = 2
 NDefines.NGame.START_DATE = "1866.1.1.12"
 NDefines.NGame.END_DATE = "1874.1.1.1"
 

@@ -1,0 +1,126 @@
+# Colonization map mode. The click selects the state under the cursor.
+# Every state of the same strategic region shares a colour, and the claim
+# window uses that state's region for the title, resources, and claim.
+scripted_map_modes = {
+	lbe_colonial_regions = {
+		top = {
+			type = state
+
+			color = {
+				if = {
+					limit = {
+						FROM = {
+							is_owned_by = TRB
+							NOT = { is_claimed_by = ROOT }
+						}
+					}
+					set_temp_variable = { red = 0.82 }
+					set_temp_variable = { green = 0.62 }
+					set_temp_variable = { blue = 0.22 }
+					set_temp_variable = { alpha = 0.95 }
+				}
+				else_if = {
+					limit = {
+						FROM = {
+							is_owned_by = TRB
+							is_claimed_by = ROOT
+						}
+					}
+					set_temp_variable = { red = 0.28 }
+					set_temp_variable = { green = 0.62 }
+					set_temp_variable = { blue = 0.32 }
+					set_temp_variable = { alpha = 0.95 }
+				}
+				else = {
+					set_temp_variable = { hue = 0 }
+					if = {
+						limit = { FROM = { has_variable = lbe_strategic_region } }
+						set_temp_variable = { hue = FROM.lbe_strategic_region }
+						modulo_temp_variable = { hue = 12 }
+					}
+					if = {
+						limit = { check_variable = { hue = 0 } }
+						set_temp_variable = { red = 0.55 }
+						set_temp_variable = { green = 0.32 }
+						set_temp_variable = { blue = 0.28 }
+					}
+					else_if = {
+						limit = { check_variable = { hue = 1 } }
+						set_temp_variable = { red = 0.32 }
+						set_temp_variable = { green = 0.46 }
+						set_temp_variable = { blue = 0.58 }
+					}
+					else_if = {
+						limit = { check_variable = { hue = 2 } }
+						set_temp_variable = { red = 0.46 }
+						set_temp_variable = { green = 0.40 }
+						set_temp_variable = { blue = 0.28 }
+					}
+					else_if = {
+						limit = { check_variable = { hue = 3 } }
+						set_temp_variable = { red = 0.36 }
+						set_temp_variable = { green = 0.50 }
+						set_temp_variable = { blue = 0.34 }
+					}
+					else_if = {
+						limit = { check_variable = { hue = 4 } }
+						set_temp_variable = { red = 0.50 }
+						set_temp_variable = { green = 0.34 }
+						set_temp_variable = { blue = 0.48 }
+					}
+					else_if = {
+						limit = { check_variable = { hue = 5 } }
+						set_temp_variable = { red = 0.30 }
+						set_temp_variable = { green = 0.42 }
+						set_temp_variable = { blue = 0.40 }
+					}
+					else_if = {
+						limit = { check_variable = { hue = 6 } }
+						set_temp_variable = { red = 0.58 }
+						set_temp_variable = { green = 0.44 }
+						set_temp_variable = { blue = 0.30 }
+					}
+					else_if = {
+						limit = { check_variable = { hue = 7 } }
+						set_temp_variable = { red = 0.34 }
+						set_temp_variable = { green = 0.36 }
+						set_temp_variable = { blue = 0.54 }
+					}
+					else_if = {
+						limit = { check_variable = { hue = 8 } }
+						set_temp_variable = { red = 0.48 }
+						set_temp_variable = { green = 0.38 }
+						set_temp_variable = { blue = 0.32 }
+					}
+					else_if = {
+						limit = { check_variable = { hue = 9 } }
+						set_temp_variable = { red = 0.40 }
+						set_temp_variable = { green = 0.48 }
+						set_temp_variable = { blue = 0.30 }
+					}
+					else_if = {
+						limit = { check_variable = { hue = 10 } }
+						set_temp_variable = { red = 0.44 }
+						set_temp_variable = { green = 0.30 }
+						set_temp_variable = { blue = 0.38 }
+					}
+					else = {
+						set_temp_variable = { red = 0.30 }
+						set_temp_variable = { green = 0.40 }
+						set_temp_variable = { blue = 0.46 }
+					}
+					set_temp_variable = { alpha = 0.72 }
+				}
+				always = yes
+			}
+		}
+
+		bottom = {
+			type = none
+		}
+
+		far_text = none
+		near_text = none
+		update_daily = yes
+	}
+}

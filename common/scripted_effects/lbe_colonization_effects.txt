@@ -18,15 +18,13 @@ lbe_refresh_colonial_resources = {
 		limit = {
 			check_variable = { lbe_strategic_region = ROOT.lbe_selected_colonial_region }
 		}
-		ROOT = {
-			add_to_variable = { lbe_col_oil = PREV.resource@oil }
-			add_to_variable = { lbe_col_aluminium = PREV.resource@aluminium }
-			add_to_variable = { lbe_col_wood = PREV.resource@wood }
-			add_to_variable = { lbe_col_rubber = PREV.resource@rubber }
-			add_to_variable = { lbe_col_steel = PREV.resource@steel }
-			add_to_variable = { lbe_col_tungsten = PREV.resource@tungsten }
-			add_to_variable = { lbe_col_coal = PREV.resource@coal }
-		}
+		add_to_variable = { ROOT.lbe_col_oil = resource@oil }
+		add_to_variable = { ROOT.lbe_col_aluminium = resource@aluminium }
+		add_to_variable = { ROOT.lbe_col_wood = resource@wood }
+		add_to_variable = { ROOT.lbe_col_rubber = resource@rubber }
+		add_to_variable = { ROOT.lbe_col_steel = resource@steel }
+		add_to_variable = { ROOT.lbe_col_tungsten = resource@tungsten }
+		add_to_variable = { ROOT.lbe_col_coal = resource@coal }
 	}
 
 	set_variable = { lbe_col_res_count = 0 }
@@ -59,11 +57,10 @@ lbe_refresh_colonial_resources = {
 		add_to_variable = { lbe_col_res_count = 1 }
 	}
 
-	# Center the row on the 552px window: start = 276 - count * 34.
-	# Each slot is a 27px icon plus the amount beside it.
+	# Center the row on the 532px claim window. Each slot is an icon plus its amount.
 	set_variable = { lbe_col_res_half = lbe_col_res_count }
-	multiply_variable = { lbe_col_res_half = 34 }
-	set_variable = { lbe_col_res_cursor = 276 }
+	multiply_variable = { lbe_col_res_half = 36 }
+	set_variable = { lbe_col_res_cursor = 266 }
 	subtract_from_variable = { lbe_col_res_cursor = lbe_col_res_half }
 
 	if = {
@@ -71,48 +68,136 @@ lbe_refresh_colonial_resources = {
 		set_variable = { lbe_col_oil_x = lbe_col_res_cursor }
 		set_variable = { lbe_col_oil_amt_x = lbe_col_res_cursor }
 		add_to_variable = { lbe_col_oil_amt_x = 30 }
-		add_to_variable = { lbe_col_res_cursor = 68 }
+		add_to_variable = { lbe_col_res_cursor = 72 }
 	}
 	if = {
 		limit = { check_variable = { lbe_col_aluminium > 0 } }
 		set_variable = { lbe_col_aluminium_x = lbe_col_res_cursor }
 		set_variable = { lbe_col_aluminium_amt_x = lbe_col_res_cursor }
 		add_to_variable = { lbe_col_aluminium_amt_x = 30 }
-		add_to_variable = { lbe_col_res_cursor = 68 }
+		add_to_variable = { lbe_col_res_cursor = 72 }
 	}
 	if = {
 		limit = { check_variable = { lbe_col_wood > 0 } }
 		set_variable = { lbe_col_wood_x = lbe_col_res_cursor }
 		set_variable = { lbe_col_wood_amt_x = lbe_col_res_cursor }
 		add_to_variable = { lbe_col_wood_amt_x = 30 }
-		add_to_variable = { lbe_col_res_cursor = 68 }
+		add_to_variable = { lbe_col_res_cursor = 72 }
 	}
 	if = {
 		limit = { check_variable = { lbe_col_rubber > 0 } }
 		set_variable = { lbe_col_rubber_x = lbe_col_res_cursor }
 		set_variable = { lbe_col_rubber_amt_x = lbe_col_res_cursor }
 		add_to_variable = { lbe_col_rubber_amt_x = 30 }
-		add_to_variable = { lbe_col_res_cursor = 68 }
+		add_to_variable = { lbe_col_res_cursor = 72 }
 	}
 	if = {
 		limit = { check_variable = { lbe_col_steel > 0 } }
 		set_variable = { lbe_col_steel_x = lbe_col_res_cursor }
 		set_variable = { lbe_col_steel_amt_x = lbe_col_res_cursor }
 		add_to_variable = { lbe_col_steel_amt_x = 30 }
-		add_to_variable = { lbe_col_res_cursor = 68 }
+		add_to_variable = { lbe_col_res_cursor = 72 }
 	}
 	if = {
 		limit = { check_variable = { lbe_col_tungsten > 0 } }
 		set_variable = { lbe_col_tungsten_x = lbe_col_res_cursor }
 		set_variable = { lbe_col_tungsten_amt_x = lbe_col_res_cursor }
 		add_to_variable = { lbe_col_tungsten_amt_x = 30 }
-		add_to_variable = { lbe_col_res_cursor = 68 }
+		add_to_variable = { lbe_col_res_cursor = 72 }
 	}
 	if = {
 		limit = { check_variable = { lbe_col_coal > 0 } }
 		set_variable = { lbe_col_coal_x = lbe_col_res_cursor }
 		set_variable = { lbe_col_coal_amt_x = lbe_col_res_cursor }
 		add_to_variable = { lbe_col_coal_amt_x = 30 }
-		add_to_variable = { lbe_col_res_cursor = 68 }
+		add_to_variable = { lbe_col_res_cursor = 72 }
+	}
+}
+
+# Pack the selected state's regional resource icons. Scope is the state.
+lbe_pack_state_region_resources = {
+	set_variable = { lbe_reg_res_count = 0 }
+	if = {
+		limit = { check_variable = { lbe_reg_oil > 0 } }
+		add_to_variable = { lbe_reg_res_count = 1 }
+	}
+	if = {
+		limit = { check_variable = { lbe_reg_aluminium > 0 } }
+		add_to_variable = { lbe_reg_res_count = 1 }
+	}
+	if = {
+		limit = { check_variable = { lbe_reg_wood > 0 } }
+		add_to_variable = { lbe_reg_res_count = 1 }
+	}
+	if = {
+		limit = { check_variable = { lbe_reg_rubber > 0 } }
+		add_to_variable = { lbe_reg_res_count = 1 }
+	}
+	if = {
+		limit = { check_variable = { lbe_reg_steel > 0 } }
+		add_to_variable = { lbe_reg_res_count = 1 }
+	}
+	if = {
+		limit = { check_variable = { lbe_reg_tungsten > 0 } }
+		add_to_variable = { lbe_reg_res_count = 1 }
+	}
+	if = {
+		limit = { check_variable = { lbe_reg_coal > 0 } }
+		add_to_variable = { lbe_reg_res_count = 1 }
+	}
+
+	set_variable = { lbe_reg_res_half = lbe_reg_res_count }
+	multiply_variable = { lbe_reg_res_half = 36 }
+	set_variable = { lbe_reg_res_cursor = 266 }
+	subtract_from_variable = { lbe_reg_res_cursor = lbe_reg_res_half }
+
+	if = {
+		limit = { check_variable = { lbe_reg_oil > 0 } }
+		set_variable = { lbe_reg_oil_x = lbe_reg_res_cursor }
+		set_variable = { lbe_reg_oil_amt_x = lbe_reg_res_cursor }
+		add_to_variable = { lbe_reg_oil_amt_x = 30 }
+		add_to_variable = { lbe_reg_res_cursor = 72 }
+	}
+	if = {
+		limit = { check_variable = { lbe_reg_aluminium > 0 } }
+		set_variable = { lbe_reg_aluminium_x = lbe_reg_res_cursor }
+		set_variable = { lbe_reg_aluminium_amt_x = lbe_reg_res_cursor }
+		add_to_variable = { lbe_reg_aluminium_amt_x = 30 }
+		add_to_variable = { lbe_reg_res_cursor = 72 }
+	}
+	if = {
+		limit = { check_variable = { lbe_reg_wood > 0 } }
+		set_variable = { lbe_reg_wood_x = lbe_reg_res_cursor }
+		set_variable = { lbe_reg_wood_amt_x = lbe_reg_res_cursor }
+		add_to_variable = { lbe_reg_wood_amt_x = 30 }
+		add_to_variable = { lbe_reg_res_cursor = 72 }
+	}
+	if = {
+		limit = { check_variable = { lbe_reg_rubber > 0 } }
+		set_variable = { lbe_reg_rubber_x = lbe_reg_res_cursor }
+		set_variable = { lbe_reg_rubber_amt_x = lbe_reg_res_cursor }
+		add_to_variable = { lbe_reg_rubber_amt_x = 30 }
+		add_to_variable = { lbe_reg_res_cursor = 72 }
+	}
+	if = {
+		limit = { check_variable = { lbe_reg_steel > 0 } }
+		set_variable = { lbe_reg_steel_x = lbe_reg_res_cursor }
+		set_variable = { lbe_reg_steel_amt_x = lbe_reg_res_cursor }
+		add_to_variable = { lbe_reg_steel_amt_x = 30 }
+		add_to_variable = { lbe_reg_res_cursor = 72 }
+	}
+	if = {
+		limit = { check_variable = { lbe_reg_tungsten > 0 } }
+		set_variable = { lbe_reg_tungsten_x = lbe_reg_res_cursor }
+		set_variable = { lbe_reg_tungsten_amt_x = lbe_reg_res_cursor }
+		add_to_variable = { lbe_reg_tungsten_amt_x = 30 }
+		add_to_variable = { lbe_reg_res_cursor = 72 }
+	}
+	if = {
+		limit = { check_variable = { lbe_reg_coal > 0 } }
+		set_variable = { lbe_reg_coal_x = lbe_reg_res_cursor }
+		set_variable = { lbe_reg_coal_amt_x = lbe_reg_res_cursor }
+		add_to_variable = { lbe_reg_coal_amt_x = 30 }
+		add_to_variable = { lbe_reg_res_cursor = 72 }
 	}
 }

@@ -10,9 +10,5 @@ fpw_colonization_category = {
 
 	visible = {
 		lbe_can_pursue_colonization = yes
-		any_state = {
-			is_owned_by = TRB
-			is_claimed_by = ROOT
-		}
 	}
 }

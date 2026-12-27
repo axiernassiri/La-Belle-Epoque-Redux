@@ -1,0 +1,423 @@
+# Sets the country colonial region from the selected state's strategic region.
+lbe_set_selected_colonial_region_from_state = {
+	if = {
+		limit = { has_variable = lbe_strategic_region }
+		set_variable = { ROOT.lbe_selected_colonial_region = lbe_strategic_region }
+	}
+	else_if = {
+		limit = { region = 289 }
+		set_variable = { ROOT.lbe_selected_colonial_region = 289 }
+	}
+	else_if = {
+		limit = { region = 290 }
+		set_variable = { ROOT.lbe_selected_colonial_region = 290 }
+	}
+	else_if = {
+		limit = { region = 291 }
+		set_variable = { ROOT.lbe_selected_colonial_region = 291 }
+	}
+	else_if = {
+		limit = { region = 292 }
+		set_variable = { ROOT.lbe_selected_colonial_region = 292 }
+	}
+	else_if = {
+		limit = { region = 293 }
+		set_variable = { ROOT.lbe_selected_colonial_region = 293 }
+	}
+	else_if = {
+		limit = { region = 294 }
+		set_variable = { ROOT.lbe_selected_colonial_region = 294 }
+	}
+	else_if = {
+		limit = { region = 295 }
+		set_variable = { ROOT.lbe_selected_colonial_region = 295 }
+	}
+	else_if = {
+		limit = { region = 296 }
+		set_variable = { ROOT.lbe_selected_colonial_region = 296 }
+	}
+	else_if = {
+		limit = { region = 297 }
+		set_variable = { ROOT.lbe_selected_colonial_region = 297 }
+	}
+	else_if = {
+		limit = { region = 298 }
+		set_variable = { ROOT.lbe_selected_colonial_region = 298 }
+	}
+	else_if = {
+		limit = { region = 299 }
+		set_variable = { ROOT.lbe_selected_colonial_region = 299 }
+	}
+	else_if = {
+		limit = { region = 300 }
+		set_variable = { ROOT.lbe_selected_colonial_region = 300 }
+	}
+	else_if = {
+		limit = { region = 301 }
+		set_variable = { ROOT.lbe_selected_colonial_region = 301 }
+	}
+	else_if = {
+		limit = { region = 302 }
+		set_variable = { ROOT.lbe_selected_colonial_region = 302 }
+	}
+	else_if = {
+		limit = { region = 303 }
+		set_variable = { ROOT.lbe_selected_colonial_region = 303 }
+	}
+	else_if = {
+		limit = { region = 304 }
+		set_variable = { ROOT.lbe_selected_colonial_region = 304 }
+	}
+	else_if = {
+		limit = { region = 305 }
+		set_variable = { ROOT.lbe_selected_colonial_region = 305 }
+	}
+	else_if = {
+		limit = { region = 306 }
+		set_variable = { ROOT.lbe_selected_colonial_region = 306 }
+	}
+	else_if = {
+		limit = { region = 307 }
+		set_variable = { ROOT.lbe_selected_colonial_region = 307 }
+	}
+	else_if = {
+		limit = { region = 308 }
+		set_variable = { ROOT.lbe_selected_colonial_region = 308 }
+	}
+	else_if = {
+		limit = { region = 309 }
+		set_variable = { ROOT.lbe_selected_colonial_region = 309 }
+	}
+	else_if = {
+		limit = { region = 310 }
+		set_variable = { ROOT.lbe_selected_colonial_region = 310 }
+	}
+	else_if = {
+		limit = { region = 311 }
+		set_variable = { ROOT.lbe_selected_colonial_region = 311 }
+	}
+	else_if = {
+		limit = { region = 312 }
+		set_variable = { ROOT.lbe_selected_colonial_region = 312 }
+	}
+	else_if = {
+		limit = { region = 313 }
+		set_variable = { ROOT.lbe_selected_colonial_region = 313 }
+	}
+	else_if = {
+		limit = { region = 314 }
+		set_variable = { ROOT.lbe_selected_colonial_region = 314 }
+	}
+	else_if = {
+		limit = { region = 315 }
+		set_variable = { ROOT.lbe_selected_colonial_region = 315 }
+	}
+	else_if = {
+		limit = { region = 316 }
+		set_variable = { ROOT.lbe_selected_colonial_region = 316 }
+	}
+	else_if = {
+		limit = { region = 317 }
+		set_variable = { ROOT.lbe_selected_colonial_region = 317 }
+	}
+	else_if = {
+		limit = { region = 318 }
+		set_variable = { ROOT.lbe_selected_colonial_region = 318 }
+	}
+	else_if = {
+		limit = { region = 319 }
+		set_variable = { ROOT.lbe_selected_colonial_region = 319 }
+	}
+	else_if = {
+		limit = { region = 320 }
+		set_variable = { ROOT.lbe_selected_colonial_region = 320 }
+	}
+	else_if = {
+		limit = { region = 321 }
+		set_variable = { ROOT.lbe_selected_colonial_region = 321 }
+	}
+	else_if = {
+		limit = { region = 322 }
+		set_variable = { ROOT.lbe_selected_colonial_region = 322 }
+	}
+	else_if = {
+		limit = { region = 323 }
+		set_variable = { ROOT.lbe_selected_colonial_region = 323 }
+	}
+	else_if = {
+		limit = { region = 324 }
+		set_variable = { ROOT.lbe_selected_colonial_region = 324 }
+	}
+	else_if = {
+		limit = { region = 325 }
+		set_variable = { ROOT.lbe_selected_colonial_region = 325 }
+	}
+	else_if = {
+		limit = { region = 326 }
+		set_variable = { ROOT.lbe_selected_colonial_region = 326 }
+	}
+	else_if = {
+		limit = { region = 327 }
+		set_variable = { ROOT.lbe_selected_colonial_region = 327 }
+	}
+	else_if = {
+		limit = { region = 328 }
+		set_variable = { ROOT.lbe_selected_colonial_region = 328 }
+	}
+	else_if = {
+		limit = { region = 329 }
+		set_variable = { ROOT.lbe_selected_colonial_region = 329 }
+	}
+	else_if = {
+		limit = { region = 330 }
+		set_variable = { ROOT.lbe_selected_colonial_region = 330 }
+	}
+	else_if = {
+		limit = { region = 331 }
+		set_variable = { ROOT.lbe_selected_colonial_region = 331 }
+	}
+	else_if = {
+		limit = { region = 332 }
+		set_variable = { ROOT.lbe_selected_colonial_region = 332 }
+	}
+	else_if = {
+		limit = { region = 333 }
+		set_variable = { ROOT.lbe_selected_colonial_region = 333 }
+	}
+	else_if = {
+		limit = { region = 334 }
+		set_variable = { ROOT.lbe_selected_colonial_region = 334 }
+	}
+	else_if = {
+		limit = { region = 335 }
+		set_variable = { ROOT.lbe_selected_colonial_region = 335 }
+	}
+	else_if = {
+		limit = { region = 336 }
+		set_variable = { ROOT.lbe_selected_colonial_region = 336 }
+	}
+	else_if = {
+		limit = { region = 337 }
+		set_variable = { ROOT.lbe_selected_colonial_region = 337 }
+	}
+	else_if = {
+		limit = { region = 338 }
+		set_variable = { ROOT.lbe_selected_colonial_region = 338 }
+	}
+	else_if = {
+		limit = { region = 339 }
+		set_variable = { ROOT.lbe_selected_colonial_region = 339 }
+	}
+	else_if = {
+		limit = { region = 340 }
+		set_variable = { ROOT.lbe_selected_colonial_region = 340 }
+	}
+	else_if = {
+		limit = { region = 341 }
+		set_variable = { ROOT.lbe_selected_colonial_region = 341 }
+	}
+	else_if = {
+		limit = { region = 342 }
+		set_variable = { ROOT.lbe_selected_colonial_region = 342 }
+	}
+	else_if = {
+		limit = { region = 343 }
+		set_variable = { ROOT.lbe_selected_colonial_region = 343 }
+	}
+	else_if = {
+		limit = { region = 344 }
+		set_variable = { ROOT.lbe_selected_colonial_region = 344 }
+	}
+	else_if = {
+		limit = { region = 345 }
+		set_variable = { ROOT.lbe_selected_colonial_region = 345 }
+	}
+	else_if = {
+		limit = { region = 346 }
+		set_variable = { ROOT.lbe_selected_colonial_region = 346 }
+	}
+	else_if = {
+		limit = { region = 347 }
+		set_variable = { ROOT.lbe_selected_colonial_region = 347 }
+	}
+	else_if = {
+		limit = { region = 348 }
+		set_variable = { ROOT.lbe_selected_colonial_region = 348 }
+	}
+	else_if = {
+		limit = { region = 349 }
+		set_variable = { ROOT.lbe_selected_colonial_region = 349 }
+	}
+	else_if = {
+		limit = { region = 350 }
+		set_variable = { ROOT.lbe_selected_colonial_region = 350 }
+	}
+	else_if = {
+		limit = { region = 351 }
+		set_variable = { ROOT.lbe_selected_colonial_region = 351 }
+	}
+	else_if = {
+		limit = { region = 352 }
+		set_variable = { ROOT.lbe_selected_colonial_region = 352 }
+	}
+	else_if = {
+		limit = { region = 353 }
+		set_variable = { ROOT.lbe_selected_colonial_region = 353 }
+	}
+	else_if = {
+		limit = { region = 354 }
+		set_variable = { ROOT.lbe_selected_colonial_region = 354 }
+	}
+	else_if = {
+		limit = { region = 355 }
+		set_variable = { ROOT.lbe_selected_colonial_region = 355 }
+	}
+	else_if = {
+		limit = { region = 356 }
+		set_variable = { ROOT.lbe_selected_colonial_region = 356 }
+	}
+	else_if = {
+		limit = { region = 357 }
+		set_variable = { ROOT.lbe_selected_colonial_region = 357 }
+	}
+	else_if = {
+		limit = { region = 358 }
+		set_variable = { ROOT.lbe_selected_colonial_region = 358 }
+	}
+	else_if = {
+		limit = { region = 359 }
+		set_variable = { ROOT.lbe_selected_colonial_region = 359 }
+	}
+	else_if = {
+		limit = { region = 360 }
+		set_variable = { ROOT.lbe_selected_colonial_region = 360 }
+	}
+	else_if = {
+		limit = { region = 361 }
+		set_variable = { ROOT.lbe_selected_colonial_region = 361 }
+	}
+	else_if = {
+		limit = { region = 362 }
+		set_variable = { ROOT.lbe_selected_colonial_region = 362 }
+	}
+	else_if = {
+		limit = { region = 363 }
+		set_variable = { ROOT.lbe_selected_colonial_region = 363 }
+	}
+	else_if = {
+		limit = { region = 364 }
+		set_variable = { ROOT.lbe_selected_colonial_region = 364 }
+	}
+	else_if = {
+		limit = { region = 365 }
+		set_variable = { ROOT.lbe_selected_colonial_region = 365 }
+	}
+	else_if = {
+		limit = { region = 366 }
+		set_variable = { ROOT.lbe_selected_colonial_region = 366 }
+	}
+	else_if = {
+		limit = { region = 367 }
+		set_variable = { ROOT.lbe_selected_colonial_region = 367 }
+	}
+	else_if = {
+		limit = { region = 368 }
+		set_variable = { ROOT.lbe_selected_colonial_region = 368 }
+	}
+	else_if = {
+		limit = { region = 369 }
+		set_variable = { ROOT.lbe_selected_colonial_region = 369 }
+	}
+	else_if = {
+		limit = { region = 370 }
+		set_variable = { ROOT.lbe_selected_colonial_region = 370 }
+	}
+	else_if = {
+		limit = { region = 371 }
+		set_variable = { ROOT.lbe_selected_colonial_region = 371 }
+	}
+	else_if = {
+		limit = { region = 372 }
+		set_variable = { ROOT.lbe_selected_colonial_region = 372 }
+	}
+	else_if = {
+		limit = { region = 373 }
+		set_variable = { ROOT.lbe_selected_colonial_region = 373 }
+	}
+	else_if = {
+		limit = { region = 374 }
+		set_variable = { ROOT.lbe_selected_colonial_region = 374 }
+	}
+	else_if = {
+		limit = { region = 375 }
+		set_variable = { ROOT.lbe_selected_colonial_region = 375 }
+	}
+	else_if = {
+		limit = { region = 376 }
+		set_variable = { ROOT.lbe_selected_colonial_region = 376 }
+	}
+	else_if = {
+		limit = { region = 377 }
+		set_variable = { ROOT.lbe_selected_colonial_region = 377 }
+	}
+	else_if = {
+		limit = { region = 378 }
+		set_variable = { ROOT.lbe_selected_colonial_region = 378 }
+	}
+	else_if = {
+		limit = { region = 379 }
+		set_variable = { ROOT.lbe_selected_colonial_region = 379 }
+	}
+	else_if = {
+		limit = { region = 380 }
+		set_variable = { ROOT.lbe_selected_colonial_region = 380 }
+	}
+	else_if = {
+		limit = { region = 381 }
+		set_variable = { ROOT.lbe_selected_colonial_region = 381 }
+	}
+	else_if = {
+		limit = { region = 382 }
+		set_variable = { ROOT.lbe_selected_colonial_region = 382 }
+	}
+	else_if = {
+		limit = { region = 383 }
+		set_variable = { ROOT.lbe_selected_colonial_region = 383 }
+	}
+	else_if = {
+		limit = { region = 384 }
+		set_variable = { ROOT.lbe_selected_colonial_region = 384 }
+	}
+	else_if = {
+		limit = { region = 385 }
+		set_variable = { ROOT.lbe_selected_colonial_region = 385 }
+	}
+	else_if = {
+		limit = { region = 386 }
+		set_variable = { ROOT.lbe_selected_colonial_region = 386 }
+	}
+	else_if = {
+		limit = { region = 387 }
+		set_variable = { ROOT.lbe_selected_colonial_region = 387 }
+	}
+	else_if = {
+		limit = { region = 388 }
+		set_variable = { ROOT.lbe_selected_colonial_region = 388 }
+	}
+	else_if = {
+		limit = { region = 389 }
+		set_variable = { ROOT.lbe_selected_colonial_region = 389 }
+	}
+	else_if = {
+		limit = { region = 390 }
+		set_variable = { ROOT.lbe_selected_colonial_region = 390 }
+	}
+	else_if = {
+		limit = { region = 391 }
+		set_variable = { ROOT.lbe_selected_colonial_region = 391 }
+	}
+	else_if = {
+		limit = { region = 392 }
+		set_variable = { ROOT.lbe_selected_colonial_region = 392 }
+	}
+}
