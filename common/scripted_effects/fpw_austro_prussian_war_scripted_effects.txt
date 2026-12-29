@@ -198,6 +198,9 @@ prussian_surrender = {
 		159 = {
 			transfer_state_to = AUS
 		}
+		160 = {
+			transfer_state_to = AUS
+		}
 		if = {
 			limit = {
 				OR = {
