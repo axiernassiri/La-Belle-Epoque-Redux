@@ -119,7 +119,7 @@ minor_german_states_involvement = {
 	}
 }	
 
-# a historic peace if austria wins
+# a-historic peace if austria wins
 prussian_surrender = {
 	# Austria
 	every_country = {
