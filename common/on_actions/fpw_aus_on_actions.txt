@@ -88,6 +88,7 @@ on_actions = {
 					date < 1866.12.22
 					NOT = {
 						has_war_with = PRS
+						has_completed_focus = AUS_peace_of_vienna
 					}
 				}
 				country_event = fpw_austria.20
