@@ -214,7 +214,7 @@ ideas = {
 				NOT = { has_completed_focus = PAP_cut_the_zouaves }
 			}
 			
-			picture = idea_papal_zouaves
+			picture = papal_zouaves
 			removal_cost = -1
 			
 			modifier = {
@@ -234,7 +234,7 @@ ideas = {
 				NOT = { has_completed_focus = PAP_cut_the_zouaves }
 			}
 			
-			picture = idea_papal_zouaves
+			picture = papal_zouaves
 			removal_cost = -1
 			
 			modifier = {
@@ -256,7 +256,7 @@ ideas = {
 				NOT = { has_completed_focus = PAP_cut_the_zouaves }
 			}
 			
-			picture = idea_papal_zouaves
+			picture = papal_zouaves
 			removal_cost = -1
 			
 			modifier = {
@@ -334,7 +334,7 @@ ideas = {
 				always = yes
 			}
 			
-			picture = idea_protect_papal
+			picture = protect_papal
 			removal_cost = -1
 			
 			rule = {

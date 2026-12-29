@@ -4,6 +4,8 @@
  PAP_catholic_tradition:0 "Maintain Catholic Tradition"
  PAP_catholic_tradition_desc:0 "Our traditions as the catholic headquarters of the world dates back all the way to 756 AD. It has taken us this far, why abandon it?"
  french_garrison_renewed:0 "Garrison from [FRA.GetNameDef]"
+ french_garrison_renewed_desc:0 ""
+ french_garrison_desc:0 "The only force stopping the Italians from conquering the rest of our lands is France, our closest ally and protector, who has been providing us with a military garrison since 1849. However, France has promised Italy to withdraw their forces from our lands before the end of the year, leaving us vulnerable to a potential invasion from the Kingdom of Italy."
  
  PAP_austria:0 "Secret Pact with the Habsburgs"
  PAP_austria_desc:0 "In order to reclaim our lost lands, we should sign a treaty with [AUS.GetNameDef], who has been having increasingly hostile tensions with [ITA.GetNameDef]. If we play our cards right, we might be able to regain our lost lands, and potentially even more."
@@ -34,6 +36,7 @@
  PAP_undereducated_populace:0 "Undereducated Populace"
  PAP_catholic_hegemon:0 "Catholic Hegemon"
  PAP_papal_zouaves:0 "The Papal Zouaves"
+ PAP_papal_zouaves_desc:0 "The Papal Zouaves is the major military force of the Papal States. The program relies on foreign volunteers from countries like Belgium, Switzerland, and France; the military is completely reliant upon these volunteers. Some in [PAP.GetNameDef] wonder if their sovereignty can confortably rely on such an inefficient program."
  PAP_papal_zouaves_2:0 "The Papal Zouaves"
  PAP_papal_zouaves_3:0 "The Papal Zouaves"
  
