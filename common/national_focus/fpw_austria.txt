@@ -2210,7 +2210,6 @@ focus_tree = {
 		available = {
 			OR = {
 				has_completed_focus = AUS_great_humiliation
-				has_completed_focus = AUS_victory_over_prussia
 			}
 		}
 		completion_reward = {
@@ -2233,8 +2232,8 @@ focus_tree = {
 		icon = GFX_focus_ETH_freedom_at_gunpoint
 		x = 1
 		y = 1
-		relative_position_id = AUS_lessons_from_konigratz
-		prerequisite = { focus =  AUS_lessons_from_konigratz }
+		relative_position_id = AUS_for_the_emporer
+		prerequisite = { focus = AUS_for_the_emporer focus = AUS_lessons_from_konigratz }
 		cost = 3
 		available = {
 		}
