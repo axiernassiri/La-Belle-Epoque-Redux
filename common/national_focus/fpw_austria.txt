@@ -3623,14 +3623,12 @@ focus_tree = {
 		x = 47
 		y = 10
 		#relative_position_id = AUS_rebuild_imperial_treasury
-		cost = 2
+		cost = 1
 		#prerequisite = { focus = AUS_rebuild_imperial_treasury }
 		available = {
-			has_completed_focus = AUS_peace_of_vienna
+			always = no
 		}
 		completion_reward = {
-			add_stability = 0.10
-			add_war_support = 0.20
 			hidden_effect = {
 				country_event = {
 					id = fpw_austria.5
