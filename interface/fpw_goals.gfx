@@ -40,6 +40,22 @@ spriteTypes = {
 		name = "GFX_focus_ITA_proclaim_the_italian_commune"
 		texturefile = "gfx/interface/goals/ITA/ITA_proclaim_the_italian_commune.png"
 	}
+	spriteType = {
+		name = "GFX_focus_generic_napoleon"
+		texturefile = "gfx/interface/goals/napoleon_focus.png"
+	}
+	spriteType = {
+		name = "GFX_focus_generic_napoleon_2"
+		texturefile = "gfx/interface/goals/nothing_we_can_do.png"
+	}
+	spriteType = {
+		name = "GFX_focus_generic_france_mission"
+		texturefile = "gfx/interface/goals/generic_france_mission.png"
+	}
+	spriteType = {
+		name = "GFX_focus_generic_artillery_research"
+		texturefile = "gfx/interface/goals/generic_artillery_research.png"
+	}
 }
 # SPAIN #
 spriteTypes = {
@@ -139,5 +155,17 @@ spriteTypes = {
 	spriteType = {
 		name = "GFX_focus_PAP_memories_of_1849"
 		texturefile = "gfx/interface/goals/PAP/PAP_memories_of_1849.png"
+	}
+	spriteType = {
+		name = "GFX_focus_PAP_removal_of_french_garrison"
+		texturefile = "gfx/interface/goals/PAP/PAP_removal_of_french_garrison.png"
+	}
+	spriteType = {
+		name = "GFX_focus_PAP_artillery_reform"
+		texturefile = "gfx/interface/goals/PAP/PAP_artillery_reform.png"
+	}
+	spriteType = {
+		name = "GFX_focus_PAP_cavalry_reform"
+		texturefile = "gfx/interface/goals/PAP/PAP_cavalry_reform.png"
 	}
 }

@@ -12,7 +12,7 @@
 	
 	default = no
 	reset_on_civilwar = no
-	continuous_focus_position = { x = 3750 y = 1000 }
+	continuous_focus_position = { x = 5000 y = 1000 }
 
 	focus = {
 		id = PAP_catholic_tradition
@@ -2222,7 +2222,7 @@
 	}
 	focus = {
 		id = PAP_upgrading_cavalry
-		icon = GFX_goal_unknown
+		icon = GFX_focus_PAP_cavalry_reform
 		prerequisite = { focus = PAP_cavalry_tactics }
 		prerequisite = { focus = PAP_lessons_of_legends }
 		available = {
@@ -2313,7 +2313,7 @@
 	}
 	focus = {
 		id = PAP_lessons_of_legends
-		icon = GFX_focus_unknown
+		icon = GFX_focus_generic_napoleon
 		prerequisite = { focus = PAP_pontificial_cavalry }
 		available = {
 			
@@ -2434,7 +2434,7 @@
 	}
 	focus = {
 		id = PAP_developing_the_guns
-		icon = GFX_goal_unknown
+		icon = GFX_focus_generic_artillery_research
 		prerequisite = { focus = PAP_roman_artillery_batteries }
 		available = {
 			
@@ -2463,7 +2463,7 @@
 	}
 	focus = {
 		id = PAP_upgrading_artillery
-		icon = GFX_goal_unknown
+		icon = GFX_focus_PAP_artillery_reform
 		prerequisite = { focus = PAP_artillery_unit_tactics }
 		prerequisite = { focus = PAP_developing_the_guns }
 		available = {
@@ -2716,7 +2716,7 @@
 	
 	focus = {
 		id = PAP_removal_of_french_garrison
-		icon = GFX_goal_unknown
+		icon = GFX_focus_PAP_removal_of_french_garrison
 		available = {
 			always = no
 		}
@@ -2776,7 +2776,7 @@
 	}
 	focus = {
 		id = PAP_emergency_measures
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_more_territorial_claims
 		prerequisite = { focus = PAP_removal_of_french_garrison }
 		available = {
 			
@@ -2851,14 +2851,14 @@
 	}
 	focus = {
 		id = PAP_garribaldis_campagin
-		icon = GFX_goal_unknown
+		icon = GFX_focus_generic_provoke_border_clashes
 		available = {
 			always = no
 		}
 		bypass = {
 			
 		}
-		x = 35
+		x = 39
 		y = 8
 		cost = 1
 		ai_will_do = {
@@ -2878,7 +2878,7 @@
 	}
 	focus = {
 		id = PAP_recall_french_garrison
-		icon = GFX_focus_chi_reach_out_to_france
+		icon = GFX_focus_generic_france_mission
 		prerequisite = { focus = PAP_garribaldis_campagin }
 		available = {
 			
@@ -2909,6 +2909,37 @@
 					random_days = 1
 					
 				}
+			}
+		}
+	}
+	focus = {
+		id = PAP_defend_rome
+		icon = GFX_goal_generic_position_armies
+		prerequisite = { focus = PAP_garribaldis_campagin }
+		available = {
+			has_war = yes
+			#enemy near
+		}
+		bypass = {
+			
+		}
+		ai_will_do = {
+			base = 10
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		x = 1
+		y = 1
+		relative_position_id = PAP_garribaldis_campagin
+		cost = 3
+
+		search_filters = { FOCUS_FILTER_HISTORICAL } 
+		
+		available_if_capitulated = yes
+
+		completion_reward = {
+			2 = {
+				#add state idea for defense
 			}
 		}
 	}
