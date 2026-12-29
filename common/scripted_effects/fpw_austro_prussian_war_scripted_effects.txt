@@ -164,7 +164,7 @@ prussian_surrender = {
 	}	
 	AUS = {
 		clr_country_flag = austro_prussian_war
-		complete_national_focus = AUS_victory_over_prussia
+		complete_national_focus = AUS_peace_of_vienna
 		add_dynamic_modifier = { 
 			modifier = fpw_PRS_victor_of_the_brothers_war
 		}
@@ -424,7 +424,7 @@ prussian_surrender = {
 	set_global_flag = fpw_prussia_lost_apw
 }
 
-austrian_surrender = {
+prussian_surrender_2 = {
 	every_country = {
 		limit = {
 			is_in_faction_with = PRS
@@ -543,7 +543,6 @@ austrian_surrender = {
 	}	
 	AUS = {
 		dismantle_faction = yes
-		complete_national_focus = AUS_peace_of_vienna
 		clr_country_flag = austro_prussian_war
 		add_dynamic_modifier = { 
 			modifier = fpw_AUS_loser_of_the_brotherswar
