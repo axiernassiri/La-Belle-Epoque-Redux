@@ -119,6 +119,7 @@ minor_german_states_involvement = {
 	}
 }	
 
+# a historic peace if austria wins
 prussian_surrender = {
 	# Austria
 	every_country = {
@@ -424,6 +425,7 @@ prussian_surrender = {
 	set_global_flag = fpw_prussia_lost_apw
 }
 
+# some strange peace treaty idk
 prussian_surrender_2 = {
 	every_country = {
 		limit = {
@@ -552,6 +554,7 @@ prussian_surrender_2 = {
 	disband_german_confederation = yes
 }
 
+# historical peace if prussia wins
 austrian_surrender_2 = {
 	every_country = {
 		limit = {
@@ -693,7 +696,7 @@ austrian_surrender_2 = {
 }
 
 
-
+# peace if austria completely falls apart (restart advised)
 austrian_surrender_3 = {
 	ITA = {
 		if = {
@@ -842,6 +845,7 @@ ITA_join_austro_prussian_war = {
 
 # if the war ends before 4/11/1866 veneto goes to france, otherwise, italy
 # if the war ends before 4/11/1866, starts a countdown for france to transfer it to italy
+# has to be edited as this breaks the peace treaty shit
 ITA_handle_veneto_french_cession = {
 	if = {
 		limit = {
