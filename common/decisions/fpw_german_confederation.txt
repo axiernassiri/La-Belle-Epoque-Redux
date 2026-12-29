@@ -129,7 +129,7 @@ fpw_german_unification_category = {
 
 		timeout_effect = {
 
-			austrian_surrender = yes
+			prussian_surrender_2 = yes
 			if = {
 				limit = { ITA = { has_completed_focus = ITA_alliance_with_prussia } }
 				ITA = { country_event = austro_prussian_fpw.4 }
