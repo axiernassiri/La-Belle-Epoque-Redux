@@ -235,6 +235,10 @@ spriteTypes = {
 		name = "GFX_idea_stupid_people"
 		texturefile = "gfx/interface/ideas/stupid_people.png"
 	}
+	SpriteType = {
+		name = "GFX_idea_protect_papal"
+		texturefile = "gfx/interface/ideas/PAP/protect_papal.png"
+	}
 	spriteType = {
 		name = "GFX_idea_PAP_giacomo_antonelli"
 		texturefile = "gfx/interface/ideas/PAP/idea_PAP_giacomo_antonelli.dds"

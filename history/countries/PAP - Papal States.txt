@@ -23,6 +23,13 @@ set_technology = {
     tech_support = 1
 }
 
+add_equipment_production = {
+    equipment = {
+        type = fpw_infantry_equipment_0
+    }
+    requested_factories = 1
+}
+
 add_ideas = french_garrison
 add_ideas = PAP_undereducated_populace
 add_ideas = PAP_catholic_traditions

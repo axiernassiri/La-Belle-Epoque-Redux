@@ -1,0 +1,13 @@
+fpw_PAP_roman_resistance = {
+	enable = {
+		PAP = {
+			has_war = yes
+		}
+	}
+
+	icon = modifier_generic_guerilla_base
+
+	enemy_attrition = 0.2
+	army_speed_factor_for_controller = 0.5
+	enemy_local_supplies = -0.15
+}

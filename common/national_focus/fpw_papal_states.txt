@@ -2108,7 +2108,7 @@
 		available_if_capitulated = yes
 
 		completion_reward = {
-			custom_effect_tooltip = PAP_evolving_tt
+			unlock_decision_tooltip = PAP_add_infantry_1
 		}
 	}
 	focus = {
@@ -2138,7 +2138,11 @@
 				uses = 2
 				category = support_tech
 			}
-			unlock_decision_tooltip = 
+			custom_effect_tooltip = PAP_evolving_tt
+			set_variable = {
+				var = PAP_companies
+				value = 0
+			}
 		}
 	}
 	focus = {
@@ -2244,6 +2248,10 @@
 
 		completion_reward = {
 			custom_effect_tooltip = PAP_upgrading_cavalry_tt
+			set_variable = {
+				var = PAP_companies_cavalry
+				value = 0
+			}
 		}
 	}
 	focus = {
@@ -2485,6 +2493,10 @@
 
 		completion_reward = {
 			custom_effect_tooltip = PAP_upgrading_artillery_tt
+			set_variable = {
+				var = PAP_companies_artillery
+				value = 0
+			}
 		}
 	}
 	focus = {
@@ -2806,6 +2818,9 @@
 		available = {
 			
 		}
+		bypass = {
+			has_idea = partial_economic_mobilisation
+		}
 		ai_will_do = {
 			base = 10
 		}
@@ -2814,14 +2829,14 @@
 		x = -1
 		y = 1
 		relative_position_id = PAP_emergency_measures
-		cost = 5
+		cost = 4
 
 		search_filters = { FOCUS_FILTER_RESEARCH } 
 		
 		available_if_capitulated = yes
 
 		completion_reward = {
-			
+			add_ideas = partial_economic_mobilisation
 		}
 	}
 	focus = {
@@ -2831,6 +2846,9 @@
 		available = {
 			
 		}
+		bypass = {
+			has_idea = limited_conscription
+		}
 		ai_will_do = {
 			base = 10
 		}
@@ -2839,14 +2857,14 @@
 		x = 1
 		y = 1
 		relative_position_id = PAP_emergency_measures
-		cost = 5
+		cost = 4
 
 		search_filters = { FOCUS_FILTER_RESEARCH } 
 		
 		available_if_capitulated = yes
 
 		completion_reward = {
-			
+			add_ideas = limited_conscription
 		}
 	}
 	focus = {
@@ -2938,8 +2956,9 @@
 		available_if_capitulated = yes
 
 		completion_reward = {
-			2 = {
-				#add state idea for defense
+			add_dynamic_modifier = {
+				modifier = fpw_PAP_roman_resistance
+				scope = 2
 			}
 		}
 	}

@@ -92,15 +92,17 @@
  PAP_roman_artillery_batteries:0 "Roman Artillery Batteries"
  PAP_artillery_unit_tactics:0 "Artillery Unit Tactics"
  PAP_artillery_unit_tactics_tt:0 "Create a division template with §Y5 £GFX_unit_infantry_icon_small Infantry batallions, 2 £GFX_unit_cannon_brigade_icon_small Cannon artillery brigades, and £GFX_unit_cannon_artillery_icon_small Support cannon artillery company.§!"
- PAP_doctrine_of_support:0 "Theory of Support"
+ PAP_doctrine_of_support:0 "Support Theory"
  PAP_developing_the_guns:0 "Developing the Guns"
  PAP_upgrading_artillery:0 "Artillery Reform"
  PAP_upgrading_artillery_tt:0 "Unlocks decisions allowing you to upgrade the §YBatterie Pontificie§! division template."
  PAP_roman_elite_forces:0 "Roman Elite Forces"
- PAP_zouavi_alpini:0 "Zouavi Alpini"
+ PAP_zouavi_alpini:0 "Zuavi Alpini"
  PAP_kickstart_arms_industry:0 "Kickstart the Arms Industry"
  PAP_fortify_the_border_2:0 "Defensive Stance"
  PAP_military_industry_injection:0 "Military Industry Injection"
+ 
+ #decisions
  
  PAP_diplomatic_authority_of_the_holy_see_category:0 "Diplomatic Authority of the Holy See"
  PAP_diplomatic_authority_of_the_holy_see_category_desc:0 "After the Risorgimento of 1861, [PAP.GetNameDef] stands as the last remaining free Italian nation other than [ITA.GetNameDef], even though more than half of our territory was taken from us. Despite our autonomy, Italy still remains as a threat, as there is nothing stopping them from taking further territory from us except [FRA.GetNameDef], our closest ally and protector. In the event [FRA.GetNameDef] gets into a major war, they may not protect us further. This leaves us vulernable to a potential attack in the future, especially considering growing tensions between [PRS.GetNameDef] and [FRA.GetNameDef]. We must prepare for such an event by gathering new allies and, if it comes to it, taking the initiative and attacking first."
@@ -118,6 +120,24 @@
  PAP_seek_international_volunteers:0 "Seek International Volunteers"
  PAP_seek_international_volunteers_cavalry:0 "Seek International Volunteers (Cavalry)"
  PAP_seek_international_volunteers_artillery:0 "Seek International Volunteers (Artillery)"
+ PAP_add_infantry_1:0 "Upgrade Zuavi Pontifici"
+ PAP_add_infantry_1_tt:0 "Adds §Y1 £GFX_unit_infantry_icon_small Infantry batallion§! to §YZuavi Pontifici§!"
+ PAP_add_engineer_company:0 "Add Engineer Company to Zuavi Pontifici"
+ PAP_add_engineer_company_tt:0 "Adds £GFX_unit_category_divisional_support_battalions_icon_small Engineer Company§! to §YZuavi Pontifici§!"
+ PAP_add_recon_company:0 "Add Cavalry Recon Detachment to Zuavi Pontifici"
+ PAP_add_recon_company_tt:0 "Adds £GFX_unit_category_recon_icon_small Cavalry Recon Detachment§! to §YZuavi Pontifici§!"
+ PAP_add_military_police:0 "Add Military Police to Zuavi Pontifici"
+ PAP_add_military_police_tt:0 "Adds £GFX_unit_military_police_icon_small Military Police§! to §YZuavi Pontifici§!"
+ PAP_add_maintenance_company:0 "Add Maintenance Company to Zuavi Pontifici"
+ PAP_add_maintenance_company_tt:0 "Adds £GFX_unit_maintenance_company_icon_small Maintenance Company§! to §YZuavi Pontifici§!"
+ PAP_add_field_hospital:0 "Add Field Hospital to Zuavi Pontifici"
+ PAP_add_field_hospital_tt:0 "Adds £GFX_unit_field_hospital_icon_small Field Hospital§! to §YZuavi Pontifici§!"
+ PAP_add_logistics_company:0 "Add Logistics Company to Zuavi Pontifici"
+ PAP_add_logistics_company_tt:0 "Adds £GFX_unit_logistics_company_icon_small Logistics Company§! to §YZuavi Pontifici§!"
+ PAP_add_pigeon_company:0 "Add Pigeon Company to Zuavi Pontifici"
+ PAP_add_pigeon_company_tt:0 "Adds £GFX_unit_signal_company_icon_small Pigeon Company§! to §YZuavi Pontifici§!"
+ PAP_company_var_tt:0 "Has less than §Y5§! support companies added."
+ PAP_add_company_tt:0 "§OOnce you add a Support Company, you cannot remove it.§!"
  PAP_reach_out_to_catholic_nations:0 "Reach out to Catholic Nations"
  
  news_papal.5.d:0 "The [PAP.GetAdjective] military currently relies mostly on foreign volunteers from countries like Belgium, France, Switzerland, and many more. These men volunteer to be part of the Papal Zouaves, the guard of the Pope and military force of [PAP.GetNameDef]. However, this current system has a problem. It gets increasingly more difficult to recruit foreign volunteers. At some point, we might reach a point where we are no longer able to recruit members for our military. Additionally, our men have little loyalty to our country, and may be inclined to abandon us in times of war. However, the Zouave system has proven to be convenient for us since losing most of our land. Since our population has gone down, we can't recruit as many men for our own military as we could before. Some argue that we must cut the Zouaves and replace them with a more domestic military, reliant on itself."
@@ -177,6 +197,9 @@
  PAP_papal_zouaves_cannot_train_desc:0 "You can only deploy divisions with foreign volunteers!"
  PAP_idea_papal_zouaves_tt:0 "Can train units manually: §Rno§!."
  PAP_on_action_1_tt:0 "§O[FRA.GetNameDefCap] may return their garrison to [PAP.GetNameDef].§!"
+ PAP_decision_cost_upgrade:0 "£GFX_army_experience  §Y15§!  £GFX_command_power  §Y20§!"
+ PAP_decision_cost_upgrade_blocked:0 "£GFX_army_experience  §R15§! £GFX_command_power  §R20§!"
+ PAP_decision_cost_upgrade_tooltip:0 "It costs £GFX_army_experience  §Y15§! and £GFX_command_power  §Y20§! to take the decision"
  
  papal.1.d:0 "This morning, [PAP.GetNameDef] has formally requested to take control of the remaining Italian lands we occupy. They claim that they have the right to own it, due to their Italian connections."
  papal.2.d:0 "Shockingly, Pope Pius IX, leader of [PAP.GetNameDef] has offered terms of annexation, stating that they wish for some compensation in exchange for nearly all of their land, except for a small plot outside of Rome, that shall be known as the Vatican City. This comes from seemingly out of nowhere, as Pope Pius IX is known to be strongly anti-unification."
@@ -194,4 +217,4 @@
  
  news_papal.4.d:0 "In a shocking turn of events, the Papal States have submitted to [ITA.GetNameDef] today. This comes from seemingly out of nowhere, as Pope Pius IX is known to be strongly anti-unification. Some speculate if some other popular figureheads, or if the Italians themselves had something to do with this. [ITA.GetName] has yet to comment on their new territorial gains, and [FRA.GetNameDef] has expressed dissaproval over the matter. Experts are not yet sure how this will shift the balance of power in Europe."
  
- 
+ fpw_PAP_roman_resistance:0 "Papal Resistance"
