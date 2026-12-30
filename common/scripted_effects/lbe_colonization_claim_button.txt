@@ -1,7 +1,6 @@
 # Claim Territory. State scope.
 # The clicked state decides the region. Every unowned state of that region is claimed.
 lbe_claim_clicked_state_region = {
-	log = "LBE_CLAIM_CLICK"
 	set_variable = { ROOT.lbe_selected_colonial_region = 0 }
 	if = {
 		limit = {
@@ -13,9 +12,7 @@ lbe_claim_clicked_state_region = {
 	else = {
 		lbe_set_selected_colonial_region_from_state = yes
 	}
-	save_global_event_target_as = lbe_claimed_state
 	ROOT = {
-		log = "LBE_CLAIM region=[?lbe_selected_colonial_region]"
 		lbe_claim_territory_for_open_region = yes
 		if = {
 			limit = { check_variable = { lbe_selected_colonial_region > 0 } }
@@ -35,9 +32,10 @@ lbe_claim_clicked_state_region = {
 lbe_claim_territory_for_open_region = {
 	if = {
 		limit = {
-			lbe_can_pursue_colonization = yes
+			lbe_can_claim_colonial_region = yes
 			check_variable = { lbe_selected_colonial_region > 0 }
 		}
+		add_political_power = -10
 		every_state = {
 			limit = {
 				check_variable = { lbe_strategic_region = ROOT.lbe_selected_colonial_region }
@@ -54,12 +52,5 @@ lbe_claim_territory_for_open_region = {
 			}
 			add_claim_by = ROOT
 		}
-		lbe_refresh_colonial_resources = yes
-		lbe_log_colonial_claim_result = yes
-		set_country_flag = lbe_colonial_claim_issued
-		log = "LBE_CLAIM_APPLIED region=[?lbe_selected_colonial_region]"
-	}
-	else = {
-		log = "LBE_CLAIM_NO_REGION"
 	}
 }

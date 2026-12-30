@@ -4,8 +4,6 @@
  prague_peace_tt: "Пражская мирная конференция" #NT!
  paris_peace_tt: "Парижская мирная конференция" #NT!
  versailles_preliminary_peace_tt: "Предварительный Версальский мир" #NT!
- fpw_colonize_button_tt: "Колонизируйте §Y[This.GetName]§!." #NT!
- fpw_colonize_debuff_modifier_tt: "Содержание колоний обходится вам в §R[?ROOT.debuff_tt]%§! политической власти!" #NT!
  fpw_annex_and_integrate_tt: "Мы аннексируем и оккупируем следующие государства:" #NT!
  fpw_annex_and_integrate_single_tt: "Мы аннексируем и оккупируем следующее государство:" #NT!
  fpw_annex_tt: "Мы аннексируем следующие государства:" #NT!

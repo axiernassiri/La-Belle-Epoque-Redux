@@ -1,116 +1,61 @@
-lbe_cancel_region_colonization = {
+lbe_clear_colonization = {
 	clr_country_flag = lbe_colonizing
 	set_variable = { lbe_colonizing_region = 0 }
-	add_political_power = 150
+	set_variable = { lbe_colonizing_state = 0 }
 }
 
-# Sum natural resources in the selected colonial region and pack the icons left to right.
-lbe_refresh_colonial_resources = {
-	set_variable = { lbe_col_oil = 0 }
-	set_variable = { lbe_col_aluminium = 0 }
-	set_variable = { lbe_col_wood = 0 }
-	set_variable = { lbe_col_rubber = 0 }
-	set_variable = { lbe_col_steel = 0 }
-	set_variable = { lbe_col_tungsten = 0 }
-	set_variable = { lbe_col_coal = 0 }
+lbe_cancel_region_colonization = {
+	lbe_clear_colonization = yes
+	add_political_power = 70
+}
 
+lbe_fail_region_colonization = {
+	lbe_clear_colonization = yes
+	country_event = { id = lbe_colonization.1 }
+}
+
+# Country scope. Transfers only the state saved when the expedition started.
+lbe_finish_colonized_state = {
+	if = {
+		limit = {
+			NOT = { check_variable = { lbe_colonizing_state > 0 } }
+			FROM = {
+				is_owned_by = TRB
+				is_claimed_by = ROOT
+			}
+		}
+		set_variable = { lbe_colonizing_state = FROM.lbe_state_id }
+	}
 	every_state = {
 		limit = {
-			check_variable = { lbe_strategic_region = ROOT.lbe_selected_colonial_region }
+			check_variable = { lbe_state_id = ROOT.lbe_colonizing_state }
+			is_owned_by = TRB
+			is_claimed_by = ROOT
 		}
-		add_to_variable = { ROOT.lbe_col_oil = resource@oil }
-		add_to_variable = { ROOT.lbe_col_aluminium = resource@aluminium }
-		add_to_variable = { ROOT.lbe_col_wood = resource@wood }
-		add_to_variable = { ROOT.lbe_col_rubber = resource@rubber }
-		add_to_variable = { ROOT.lbe_col_steel = resource@steel }
-		add_to_variable = { ROOT.lbe_col_tungsten = resource@tungsten }
-		add_to_variable = { ROOT.lbe_col_coal = resource@coal }
+		transfer_state_to = ROOT
+		add_core_of = ROOT
+		clr_state_flag = tribe_state
+		remove_dynamic_modifier = { modifier = fpw_tribal_state }
+		remove_claim_by = ROOT
+		ROOT = {
+			add_to_variable = { lbe_colonization_prestige = 1 }
+			calculate_prestige = yes
+		}
 	}
+	lbe_clear_colonization = yes
+}
 
-	set_variable = { lbe_col_res_count = 0 }
+# Timeout of the colonization mission. Rival claims can make the expedition fail.
+lbe_resolve_region_colonization = {
 	if = {
-		limit = { check_variable = { lbe_col_oil > 0 } }
-		add_to_variable = { lbe_col_res_count = 1 }
+		limit = { lbe_colonizing_region_has_rival_claim = yes }
+		random_list = {
+			25 = { lbe_fail_region_colonization = yes }
+			75 = { lbe_finish_colonized_state = yes }
+		}
 	}
-	if = {
-		limit = { check_variable = { lbe_col_aluminium > 0 } }
-		add_to_variable = { lbe_col_res_count = 1 }
-	}
-	if = {
-		limit = { check_variable = { lbe_col_wood > 0 } }
-		add_to_variable = { lbe_col_res_count = 1 }
-	}
-	if = {
-		limit = { check_variable = { lbe_col_rubber > 0 } }
-		add_to_variable = { lbe_col_res_count = 1 }
-	}
-	if = {
-		limit = { check_variable = { lbe_col_steel > 0 } }
-		add_to_variable = { lbe_col_res_count = 1 }
-	}
-	if = {
-		limit = { check_variable = { lbe_col_tungsten > 0 } }
-		add_to_variable = { lbe_col_res_count = 1 }
-	}
-	if = {
-		limit = { check_variable = { lbe_col_coal > 0 } }
-		add_to_variable = { lbe_col_res_count = 1 }
-	}
-
-	# Center the row on the 532px claim window. Each slot is an icon plus its amount.
-	set_variable = { lbe_col_res_half = lbe_col_res_count }
-	multiply_variable = { lbe_col_res_half = 36 }
-	set_variable = { lbe_col_res_cursor = 266 }
-	subtract_from_variable = { lbe_col_res_cursor = lbe_col_res_half }
-
-	if = {
-		limit = { check_variable = { lbe_col_oil > 0 } }
-		set_variable = { lbe_col_oil_x = lbe_col_res_cursor }
-		set_variable = { lbe_col_oil_amt_x = lbe_col_res_cursor }
-		add_to_variable = { lbe_col_oil_amt_x = 30 }
-		add_to_variable = { lbe_col_res_cursor = 72 }
-	}
-	if = {
-		limit = { check_variable = { lbe_col_aluminium > 0 } }
-		set_variable = { lbe_col_aluminium_x = lbe_col_res_cursor }
-		set_variable = { lbe_col_aluminium_amt_x = lbe_col_res_cursor }
-		add_to_variable = { lbe_col_aluminium_amt_x = 30 }
-		add_to_variable = { lbe_col_res_cursor = 72 }
-	}
-	if = {
-		limit = { check_variable = { lbe_col_wood > 0 } }
-		set_variable = { lbe_col_wood_x = lbe_col_res_cursor }
-		set_variable = { lbe_col_wood_amt_x = lbe_col_res_cursor }
-		add_to_variable = { lbe_col_wood_amt_x = 30 }
-		add_to_variable = { lbe_col_res_cursor = 72 }
-	}
-	if = {
-		limit = { check_variable = { lbe_col_rubber > 0 } }
-		set_variable = { lbe_col_rubber_x = lbe_col_res_cursor }
-		set_variable = { lbe_col_rubber_amt_x = lbe_col_res_cursor }
-		add_to_variable = { lbe_col_rubber_amt_x = 30 }
-		add_to_variable = { lbe_col_res_cursor = 72 }
-	}
-	if = {
-		limit = { check_variable = { lbe_col_steel > 0 } }
-		set_variable = { lbe_col_steel_x = lbe_col_res_cursor }
-		set_variable = { lbe_col_steel_amt_x = lbe_col_res_cursor }
-		add_to_variable = { lbe_col_steel_amt_x = 30 }
-		add_to_variable = { lbe_col_res_cursor = 72 }
-	}
-	if = {
-		limit = { check_variable = { lbe_col_tungsten > 0 } }
-		set_variable = { lbe_col_tungsten_x = lbe_col_res_cursor }
-		set_variable = { lbe_col_tungsten_amt_x = lbe_col_res_cursor }
-		add_to_variable = { lbe_col_tungsten_amt_x = 30 }
-		add_to_variable = { lbe_col_res_cursor = 72 }
-	}
-	if = {
-		limit = { check_variable = { lbe_col_coal > 0 } }
-		set_variable = { lbe_col_coal_x = lbe_col_res_cursor }
-		set_variable = { lbe_col_coal_amt_x = lbe_col_res_cursor }
-		add_to_variable = { lbe_col_coal_amt_x = 30 }
-		add_to_variable = { lbe_col_res_cursor = 72 }
+	else = {
+		lbe_finish_colonized_state = yes
 	}
 }
 

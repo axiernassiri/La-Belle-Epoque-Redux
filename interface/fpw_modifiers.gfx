@@ -1,6 +1,0 @@
-spriteTypes = {	
-	spriteType = {
-		name = "GFX_modifier_colonization_debuff"
-		texturefile = "gfx/interface/modifiers/MODIFIER_COLONIZATION_DEBUFF.dds"
-	}
-}

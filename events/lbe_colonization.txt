@@ -1,0 +1,13 @@
+add_namespace = lbe_colonization
+
+country_event = {
+	id = lbe_colonization.1
+	title = lbe_colonization.1.t
+	desc = lbe_colonization.1.d
+	picture = GFX_fpw_report_event_002
+	is_triggered_only = yes
+
+	option = {
+		name = lbe_colonization.1.a
+	}
+}

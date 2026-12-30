@@ -18,7 +18,7 @@ fpw_colonization_category = {
 
 		available = {
 			lbe_can_pursue_colonization = yes
-			has_political_power > 149
+			has_political_power > 69
 			NOT = { has_country_flag = lbe_colonizing }
 			custom_trigger_tooltip = {
 				tooltip = lbe_colonization_logistics_tt
@@ -26,24 +26,32 @@ fpw_colonization_category = {
 			}
 		}
 
-		cost = 150
+		cost = 70
 		fire_only_once = no
 		days_re_enable = 1
 
 		highlight_states = {
 			highlight_states_trigger = {
-				is_owned_by = TRB
-				is_claimed_by = ROOT
-				check_variable = { lbe_strategic_region = FROM.lbe_strategic_region }
+				state = FROM
 			}
 		}
 
 		complete_effect = {
 			set_country_flag = lbe_colonizing
 			set_variable = { lbe_colonizing_region = FROM.lbe_strategic_region }
-			activate_targeted_decision = {
-				target = FROM
-				decision = lbe_colonization_mission
+			set_variable = { lbe_colonizing_state = FROM.lbe_state_id }
+			if = {
+				limit = { is_debug = yes }
+				activate_targeted_decision = {
+					target = FROM
+					decision = lbe_colonization_mission_debug
+				}
+			}
+			else = {
+				activate_targeted_decision = {
+					target = FROM
+					decision = lbe_colonization_mission
+				}
 			}
 		}
 
@@ -72,12 +80,13 @@ fpw_colonization_category = {
 		target_trigger = {
 			FROM = {
 				is_owned_by = TRB
+				is_claimed_by = ROOT
 			}
 		}
 
 		is_good = yes
 		fire_only_once = no
-		days_mission_timeout = 180
+		days_mission_timeout = 15
 
 		cancel_trigger = {
 			OR = {
@@ -91,7 +100,55 @@ fpw_colonization_category = {
 		}
 
 		timeout_effect = {
-			lbe_finish_region_colonization = yes
+			lbe_resolve_region_colonization = yes
+		}
+
+		ai_will_do = {
+			factor = 0
+		}
+	}
+
+	lbe_colonization_mission_debug = {
+		icon = GFX_decision_colonize
+
+		activation = {
+			always = no
+		}
+
+		available = {
+			always = no
+		}
+
+		allowed = {
+			always = no
+		}
+
+		state_target = yes
+		target_array = TRB.owned_states
+		target_trigger = {
+			FROM = {
+				is_owned_by = TRB
+				is_claimed_by = ROOT
+			}
+		}
+
+		is_good = yes
+		fire_only_once = no
+		days_mission_timeout = 1
+
+		cancel_trigger = {
+			OR = {
+				has_war = yes
+				is_puppet = yes
+			}
+		}
+
+		cancel_effect = {
+			lbe_cancel_region_colonization = yes
+		}
+
+		timeout_effect = {
+			lbe_resolve_region_colonization = yes
 		}
 
 		ai_will_do = {

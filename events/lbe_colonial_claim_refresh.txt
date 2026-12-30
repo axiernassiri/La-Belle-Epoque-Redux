@@ -14,17 +14,6 @@ country_event = {
 			limit = { always = yes }
 			mapmode = lbe_colonial_regions
 		}
-		if = {
-			limit = {
-				event_target:lbe_claimed_state = {
-					lbe_this_region_has_claimable_state = yes
-				}
-			}
-			log = "LBE_CLAIM_REFRESH still_claimable region=[?lbe_ui_claimed_region]"
-		}
-		else = {
-			log = "LBE_CLAIM_REFRESH claimed region=[?lbe_ui_claimed_region]"
-		}
 	}
 
 	option = {

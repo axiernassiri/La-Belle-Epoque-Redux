@@ -4,8 +4,6 @@
  prague_peace_tt: "Conferencia de Paz de Praga" #NT!
  paris_peace_tt: "Conferencia de Paz de París" #NT!
  versailles_preliminary_peace_tt: "Paz preliminar de Versalles" #NT!
- fpw_colonize_button_tt: "Colonizar §Y[This.GetName]§!." #NT!
- fpw_colonize_debuff_modifier_tt: "¡Mantener tus colonias te está costando §R[?ROOT.debuff_tt]%§! de poder político!" #NT!
  fpw_annex_and_integrate_tt: "Anexaremos y crearemos los siguientes Estados:" #NT!
  fpw_annex_and_integrate_single_tt: "Anexaremos y consolidaremos el siguiente Estado:" #NT!
  fpw_annex_tt: "Anexaremos los siguientes Estados:" #NT!

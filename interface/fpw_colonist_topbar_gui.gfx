@@ -1,6 +1,0 @@
-spriteTypes = {
-	spriteType = {
-		name = "GFX_colonists_icon"
-		texturefile = "gfx/interface/topbar/colonists_icon.png"
-	}
-}
