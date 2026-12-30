@@ -1085,7 +1085,6 @@ PAP_surviving_italy_category = {
 				has_border_war = yes
 				is_debug = yes
 			}
-			
 		}
 		available = {
 			
@@ -1132,12 +1131,12 @@ PAP_surviving_italy_category = {
 		}
 
 		#days_remove = 365
-		fire_only_once = no
+		fire_only_once = yes
 		
 		cost = 50
 		
 		complete_effect = {
-			add_war_support = 0.1
+			add_war_support = 0.05
 		}
 	}
 }

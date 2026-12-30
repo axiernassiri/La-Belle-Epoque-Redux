@@ -2869,7 +2869,7 @@
 	}
 	focus = {
 		id = PAP_garribaldis_campagin
-		icon = GFX_focus_generic_provoke_border_clashes
+		icon = GFX_focus_PAP_repel_garribaldi
 		available = {
 			always = no
 		}
@@ -2941,7 +2941,7 @@
 	}
 	focus = {
 		id = PAP_use_french_guns
-		icon = GFX_focus_generic_france_mission
+		icon = GFX_focus_ETH_freedom_at_gunpoint
 		prerequisite = { focus = PAP_recall_french_garrison }
 		available = {
 			
@@ -3006,7 +3006,7 @@
 	}
 	focus = {
 		id = PAP_defend_rome
-		icon = GFX_goal_generic_position_armies
+		icon = GFX_focus_PAP_defend_rome
 		prerequisite = { focus = PAP_supress_revolutionary_sentiment }
 		available = {
 			or = {
@@ -3046,7 +3046,7 @@
 	}
 	focus = {
 		id = PAP_battle_of_mentana
-		icon = GFX_goal_generic_position_armies
+		icon = GFX_focus_generic_provoke_border_clashes
 		prerequisite = { focus = PAP_defend_rome }
 		prerequisite = { focus = PAP_use_french_guns }
 		available = {
