@@ -1950,7 +1950,7 @@
 		y = 1
 		relative_position_id = PAP_the_papal_army
 		mutually_exclusive = { focus = PAP_cut_the_zouaves }
-		cost = 5
+		cost = 4
 
 		search_filters = { FOCUS_FILTER_HISTORICAL } 
 		
@@ -2899,7 +2899,16 @@
 		icon = GFX_focus_generic_france_mission
 		prerequisite = { focus = PAP_garribaldis_campagin }
 		available = {
-			
+			or = {
+				has_border_war_with = ITA
+				2 = {
+					any_neighbor_state = {
+						controller = {
+							has_war_with = PAP
+						}
+					}
+				}
+			}
 		}
 		bypass = {
 			has_idea = french_garrison
@@ -2912,7 +2921,7 @@
 		x = -1
 		y = 1
 		relative_position_id = PAP_garribaldis_campagin
-		cost = 3
+		cost = 0.5
 
 		search_filters = { FOCUS_FILTER_HISTORICAL } 
 		
@@ -2931,12 +2940,85 @@
 		}
 	}
 	focus = {
-		id = PAP_defend_rome
-		icon = GFX_goal_generic_position_armies
+		id = PAP_use_french_guns
+		icon = GFX_focus_generic_france_mission
+		prerequisite = { focus = PAP_recall_french_garrison }
+		available = {
+			
+		}
+		bypass = {
+			
+		}
+		ai_will_do = {
+			base = 10
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		x = -1
+		y = 2
+		relative_position_id = PAP_garribaldis_campagin
+		cost = 1
+
+		search_filters = { FOCUS_FILTER_HISTORICAL } 
+		
+		available_if_capitulated = yes
+
+		completion_reward = {
+			add_equipment_to_stockpile = {
+				type = fpw_infantry_equipment_1
+				amount = 1000
+				producer = FRA
+			}
+		}
+	}
+	focus = {
+		id = PAP_supress_revolutionary_sentiment
+		icon = GFX_focus_spr_crush_the_revolution
 		prerequisite = { focus = PAP_garribaldis_campagin }
 		available = {
-			has_war = yes
-			#enemy near
+			has_active_mission = PAP_revolutionary_activity
+		}
+		bypass = {
+			not = {
+				has_government = neutrality
+			}
+		}
+		ai_will_do = {
+			base = 10
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		x = 1
+		y = 1
+		relative_position_id = PAP_garribaldis_campagin
+		cost = 1
+
+		search_filters = { FOCUS_FILTER_HISTORICAL } 
+		
+		available_if_capitulated = yes
+
+		completion_reward = {
+			add_days_mission_timeout = {
+				mission = PAP_revolutionary_activity
+				days = 20
+			}
+		}
+	}
+	focus = {
+		id = PAP_defend_rome
+		icon = GFX_goal_generic_position_armies
+		prerequisite = { focus = PAP_supress_revolutionary_sentiment }
+		available = {
+			or = {
+				has_border_war_with = ITA
+				2 = {
+					any_neighbor_state = {
+						controller = {
+							has_war_with = PAP
+						}
+					}
+				}
+			}
 		}
 		bypass = {
 			
@@ -2947,9 +3029,9 @@
 		cancel_if_invalid = yes
 		continue_if_invalid = no
 		x = 1
-		y = 1
+		y = 2
 		relative_position_id = PAP_garribaldis_campagin
-		cost = 3
+		cost = 1
 
 		search_filters = { FOCUS_FILTER_HISTORICAL } 
 		
@@ -2960,6 +3042,44 @@
 				modifier = fpw_PAP_roman_resistance
 				scope = 2
 			}
+		}
+	}
+	focus = {
+		id = PAP_battle_of_mentana
+		icon = GFX_goal_generic_position_armies
+		prerequisite = { focus = PAP_defend_rome }
+		prerequisite = { focus = PAP_use_french_guns }
+		available = {
+			or = {
+				has_border_war_with = ITA
+				2 = {
+					any_neighbor_state = {
+						controller = {
+							has_war_with = PAP
+						}
+					}
+				}
+			}
+		}
+		bypass = {
+			
+		}
+		ai_will_do = {
+			base = 10
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		x = 0
+		y = 3
+		relative_position_id = PAP_garribaldis_campagin
+		cost = 1
+
+		search_filters = { FOCUS_FILTER_HISTORICAL } 
+		
+		available_if_capitulated = yes
+
+		completion_reward = {
+			
 		}
 	}
 }

@@ -1078,3 +1078,66 @@ PAP_the_opposition_category = {
 		}
 	}
 }
+PAP_surviving_italy_category = {
+	PAP_revolutionary_activity = {
+		activation = {
+			or = {
+				has_border_war = yes
+				is_debug = yes
+			}
+			
+		}
+		available = {
+			
+		}
+		cancel_trigger = {
+			has_border_war = no
+		}
+		icon = GFX_decision_revolt
+		is_good = no
+		days_mission_timeout = 30
+		selectable_mission = no
+		complete_effect = {
+			
+		}
+		timeout_effect = {
+			set_politics = {
+				ruling_party = democratic
+				elections_allowed = yes
+				election_frequency = 72
+			}
+			custom_effect_tooltip = PAP_revolutionary_activity_tt
+			country_event = papal.25
+		}
+	}
+	PAP_issue_a_call_to_arms = {
+		priority = 100
+		
+		icon = GFX_decision_generic_nationalism
+
+		allowed = {
+			original_tag = PAP
+		}
+
+		visible = {
+			always = yes
+		}
+
+		available = {
+			
+		}
+		
+		ai_will_do = {
+			base = 100
+		}
+
+		#days_remove = 365
+		fire_only_once = no
+		
+		cost = 50
+		
+		complete_effect = {
+			add_war_support = 0.1
+		}
+	}
+}

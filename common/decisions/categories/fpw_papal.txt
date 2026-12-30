@@ -58,3 +58,22 @@ PAP_the_opposition_category = {
 		has_completed_focus = PAP_liberal_opposition
 	}
 }
+PAP_surviving_italy_category = {
+
+	icon = GFX_decision_category_border_conflicts
+	
+	allowed = {
+		original_tag = PAP
+	}
+
+	priority = {
+		base = 2001
+	}
+
+	visible = {
+		or = {
+			has_border_war = yes
+			is_debug = yes
+		}
+	}
+}
