@@ -520,7 +520,7 @@ country_event = {
 			limit = {
 				has_global_flag = austro_prussian_war
 			}
-			prussian_surrender_2 = yes
+			austrian_surrender = yes
 			if = {
 				limit = { ITA = { has_completed_focus = ITA_alliance_with_prussia } }
 				ITA = { country_event = austro_prussian_fpw.4 }
@@ -576,7 +576,7 @@ country_event = {
 	}
 
 	immediate = {
-		prussian_surrender_2 = yes
+		prussian_surrender = yes
 		if = {
 			limit = { ITA = { has_completed_focus = ITA_alliance_with_prussia } }
 			ITA = { country_event = austro_prussian_fpw.5 }

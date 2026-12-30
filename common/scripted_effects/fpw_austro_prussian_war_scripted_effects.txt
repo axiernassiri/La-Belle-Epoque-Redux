@@ -199,6 +199,11 @@ prussian_surrender = {
 			transfer_state_to = AUS
 		}
 		160 = {
+			add_core_of = AUS
+			transfer_state_to = AUS
+		}
+		850 = {
+			add_core_of = AUS
 			transfer_state_to = AUS
 		}
 		if = {
@@ -427,7 +432,7 @@ prussian_surrender = {
 	set_global_flag = fpw_prussia_lost_apw
 }
 
-prussian_surrender_2 = {
+austrian_surrender = {
 	every_country = {
 		limit = {
 			is_in_faction_with = PRS
