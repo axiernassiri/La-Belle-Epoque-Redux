@@ -220,6 +220,17 @@
 
  lbe_ROM_neutrality_party:0 "Cuzistii"
  lbe_ROM_neutrality_party_long:0 "Cuzistii"
+ 
+ # PAP
 
- lbe_ROM_communism_party:0 "Rosii"
- lbe_ROM_communism_party_long:0 "Liberalii Radicali"
+ lbe_PAP_communism_party:0 "Radical Socialists"
+ lbe_PAP_communism_party_long:0 "Radical Socialists"
+ 
+ lbe_PAP_democratic_party:0 "Conservatives"
+ lbe_PAP_democratic_party_long:0 "Conservatives"
+
+ lbe_PAP_fascism_party:0 "Republicans"
+ lbe_PAP_fascism_party_long:0 "Republicans"
+
+ lbe_PAP_neutrality_party:0 "Papal Supporters"
+ lbe_PAP_neutrality_party_long:0 "Papal Supporters"
