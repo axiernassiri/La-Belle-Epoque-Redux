@@ -284,3 +284,87 @@ country_event = {
 	}
 	
 }
+
+#######the aden issue
+country_event = {
+	id = fpw_ottoman.12
+	title = ottoman_fpw.12.t
+	desc = ottoman_fpw.12.d  
+	
+	is_triggered_only = yes
+
+	fire_only_once=yes
+
+	
+
+	option = {
+		name = fpw_ottoman.12.a
+		ai_chance =  {factor = 100}
+		
+		ENG = {
+			country_event = britain_fpw.7
+		}
+	}
+	option = {
+		name = fpw_ottoman.12.b
+		ai_chance =  {factor = 100}
+		
+		add_political_power = 30
+	}
+	
+}
+#####Britian accepts
+country_event = {
+	id = fpw_ottoman.13
+	title = ottoman_fpw.13.t
+	desc = ottoman_fpw.13.d  
+	
+	is_triggered_only = yes
+
+	fire_only_once=yes
+
+	
+
+	option = {
+		name = fpw_ottoman.13.a
+		ai_chance =  {factor = 100}
+		
+		TUR = {
+			transfer_state = 659
+		   }
+		add_stability = 0.02
+	}
+	
+	
+}
+#####britian refuses
+country_event = {
+	id = fpw_ottoman.14
+	title = ottoman_fpw.14.t
+	desc = ottoman_fpw.14.d  
+	
+	is_triggered_only = yes
+
+	fire_only_once=yes
+
+	
+
+	option = {
+		name = fpw_ottoman.14.a
+		ai_chance =  {factor = 100}
+		
+		add_political_power = -30
+	}
+	option = {
+		name = fpw_ottoman.14.b
+		ai_chance =  {factor = 100}
+		
+		add_political_power = -230
+		add_war_support = -0.14
+		ENG = {
+			country_event = britain_fpw.8
+		}
+	}
+	
+	
+}

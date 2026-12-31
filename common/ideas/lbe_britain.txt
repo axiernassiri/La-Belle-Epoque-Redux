@@ -777,5 +777,45 @@ ideas = {
 				army_morale_factor = -0.2
             }
 		}
+		fpw_eng_caliph_authority_granted = {
+			allowed = {
+				always = yes
+			}
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+			removal_cost = -1
+
+			picture = tur_disorganised_armed_forces
+
+			on_add = {
+				RAJ = {
+					every_owned_state = {
+						add_dynamic_modifier = {
+							modifier = fpw_eng_caliph_authority_raj_recruitment
+						}
+					}
+				}
+			}
+
+			on_remove = {
+				RAJ = {
+					every_owned_state = {
+						remove_dynamic_modifier = {
+							modifier = fpw_eng_caliph_authority_raj_recruitment
+						}
+					}
+				}
+			}
+
+			modifier = {
+				stability_weekly = 0.004
+				production_factory_efficiency_gain_factor = 0.02
+				industrial_capacity_factory = 0.02
+				industrial_capacity_dockyard = 0.02
+            }
+		}
 	}
 }

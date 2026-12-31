@@ -247,3 +247,164 @@ country_event = {
 			end_puppet = RAJ
 	}
 }
+
+####the Aden issue (source is in ottoman events)
+country_event = {
+	id = britain_fpw.7
+	title = britain_fpw.7.t
+	desc = britain_fpw.7.d
+	picture = GFX_report_event_generic_read_write
+
+	fire_only_once = yes
+
+	is_triggered_only = yes
+
+	
+#####britian accepts
+	option = { 
+		name = britain_fpw.7.a
+		   
+		   add_ideas = fpw_eng_caliph_authority_granted
+		   add_political_power = 100
+		   TUR = {
+			country_event = {
+				id = fpw_ottoman.13
+				days = 4
+			}
+		   }
+	}
+####britian refuses
+	option = { 
+		name = britain_fpw.7.b
+		   
+		add_political_power = 40   
+		TUR = {
+			country_event = {
+				id = fpw_ottoman.14
+				days = 4
+			}
+		   }
+	}
+}
+
+#####ottoman retaliation (refuses aden issue)
+country_event = {
+	id = britain_fpw.8
+	title = britain_fpw.8.t
+	desc = britain_fpw.8.d
+	picture = GFX_report_event_generic_read_write
+
+	fire_only_once = yes
+
+	is_triggered_only = yes
+
+	
+#####show force
+	option = { 
+		name = britain_fpw.8.a
+		add_manpower = -23000
+		RAJ = {
+			439 = {
+				add_dynamic_modifier = {
+					modifier = fpw_eng_raj_northern_instability
+				}
+				add_resistance = 14
+			}
+			440 = {
+				add_dynamic_modifier = {
+					modifier = fpw_eng_raj_northern_instability
+				}
+				add_resistance = 14
+			}
+			441 = {
+				add_dynamic_modifier = {
+					modifier = fpw_eng_raj_northern_instability
+				}
+				add_resistance = 14
+			}
+			787 = {
+				add_dynamic_modifier = {
+					modifier = fpw_eng_raj_northern_instability
+				}
+				add_resistance = 14
+			}
+			438 = {
+				add_dynamic_modifier = {
+					modifier = fpw_eng_raj_northern_instability
+				}
+				add_resistance = 14
+			}
+
+			random_list = {
+				1 = {
+					439 = {
+						damage_building = {
+							type = infrastructure
+							damage = 1
+						}
+					}
+				}
+				1 = {
+					439 = {
+						damage_building = {
+							type = industrial_complex
+							damage = 1
+						}
+					}
+				}
+				1 = {
+					440 = {
+						damage_building = {
+							type = infrastructure
+							damage = 1
+						}
+					}
+				}
+				1 = {
+					441 = {
+						damage_building = {
+							type = infrastructure
+							damage = 1
+						}
+					}
+				}
+				1 = {
+					787 = {
+						damage_building = {
+							type = infrastructure
+							damage = 1
+						}
+					}
+				}
+				1 = {
+					438 = {
+						damage_building = {
+							type = infrastructure
+							damage = 1
+						}
+					}
+				}
+				1 = {
+					438 = {
+						damage_building = {
+							type = industrial_complex
+							damage = 1
+						}
+					}
+				}
+			}
+		}
+	}
+####accept the deal
+	option = { 
+		name = britain_fpw.8.b
+		   
+		  
+		TUR = {
+			country_event = {
+				id = fpw_ottoman.13
+				days = 4
+			}
+		   }
+	}
+}
