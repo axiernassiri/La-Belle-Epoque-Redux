@@ -115,6 +115,10 @@
  fpw_eng_blocked_legislation_desc:0 "The House of Lords, one of the three components of Parliament, has been at odds with the House of Commons throughout the 19th Century- blocking proposals and generally being a nuisance throughout the legislative process, tampering with our ability to pass reforms and create new laws."
  fpw_eng_workshop_of_the_world:0 "Workshop of the World"
  fpw_eng_workshop_of_the_world_desc:0 "Britain has long enjoyed control over international trade, largely caused by our mass production and exportation of goods. This has fostered economic growth across our nation and will continue to benefit us in the years to come."
+ fpw_eng_caliph_authority_granted:0 "Caliphate Authority Granted"
+ fpw_eng_caliph_authority_granted_desc:0 "The authority of the Caliphate improves stability and production in Britain, while increasing recruitment in the British Raj."
+ fpw_eng_caliph_authority_raj_recruitment:0 "Caliphate Authority"
+ fpw_eng_raj_northern_instability:0 "Northern Indian Unrest"
  ENG_matthew_arnold:0 "Matthew Arnold"
  ENG_william_stanley_jevons:0 "William Stanley Jevons"
  ENG_charles_darwin:0 "Charles Darwin"
@@ -130,6 +134,7 @@
  britain_fpw.6.t:0 "Our Dominions Abandon Us!"
  britain_fpw.6.d:0 "Various far flung colonies and dominions have officially severed ties with us in defiance of the workers' revolution. Within their independence declarations, they strongly denounced the idea of Marxism and declared our regime to be illegitimate."
  britain_fpw.6.a:0 "Wankers"
+ 
  
 #traits 
  fpw_liberal_critic:0 "Liberal Critic"

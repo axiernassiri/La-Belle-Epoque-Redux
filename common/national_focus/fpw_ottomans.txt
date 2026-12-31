@@ -3626,7 +3626,7 @@ focus_tree = {
 		}
 	}
 	focus = {
-		id = TUR_occupy_al_hassa
+		id = TUR_restore_order_in_yemen
 		icon = GFX_focus_AFG_quami
 
 		search_filters = { FOCUS_FILTER_HISTORICAL }
@@ -3655,8 +3655,51 @@ focus_tree = {
 
 		completion_reward = {
 			TUR = {
-				transfer_state = 859
+				transfer_state = 293
+				transfer_state = 678
+				transfer_state = 1137
+				transfer_state = 1139
+				transfer_state = 1140
+				transfer_state = 1138
 			}
+			add_stability = -0.02
+			add_victory_points = {
+				province = 10840
+				value = 15
+			}
+		}
+	}
+
+	focus = {
+		id = TUR_the_aden_issue
+		icon = GFX_focus_AFG_quami
+
+		search_filters = { FOCUS_FILTER_HISTORICAL }
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		search_filters = { FOCUS_FILTER_MANPOWER }
+
+		x = -5
+		y = 3
+
+		cost = 5
+
+		ai_will_do = {
+			factor = 1
+		}
+		
+		available_if_capitulated = yes
+		relative_position_id = TUR_control_over_vassals
+		prerequisite = {
+			focus = TUR_restore_order_in_yemen
+			
+			
+		}
+		
+       
+
+
+		completion_reward = {
+			country_event = fpw_ottoman.12
 		}
 	}
 

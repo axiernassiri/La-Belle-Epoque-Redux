@@ -29,3 +29,21 @@ fpw_eng_workshop_of_the_world = {
 	production_speed_buildings_factor = ENG_production_speed_buildings_factor #0.1
 	local_resources_factor = ENG_local_resources_factor
 }
+fpw_eng_caliph_authority_raj_recruitment = {
+	remove_trigger = {
+		NOT = {
+			is_owned_by = RAJ
+		}
+	}
+
+	icon = GFX_idea_eng_britain_the_sun_never_sets
+
+	recruitable_population_factor = 0.02
+}
+
+fpw_eng_raj_northern_instability = {
+	enable = { always = yes }
+	icon = GFX_idea_eng_britain_the_sun_never_sets
+
+	resistance_target = 0.26
+}

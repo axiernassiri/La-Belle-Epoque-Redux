@@ -54,6 +54,18 @@
  ottoman_fpw.11.t: "Kuwait accepts Ottoman suzerainty"
  ottoman_fpw.11.d: "Abdullah Al-Sabah has accepted our offer of the title of Kaymakam and has accepted the suzerainty of the Caliph. We have won a great diplomatic victory over the British who have been trying to undermine our authority in Arabia for a while."
  fpw_ottoman.11.a: "Good."
+ ottoman_fpw.12.t: "The Aden Issue"
+ ottoman_fpw.12.d: "We have successfully re-established our presence in Yemen after centuries of local resistence and defiance. Despite this, the British hold the port town of Aden and its surrounding areas, which is a key chokepoint on the entrance to the Red Sea and a gate to expand British influence in the Middle East. If we prove to the British that we are formidable but also willing to cooperate, we can perhaps entice them to a deal which will lead them to withdraw from Aden."
+ fpw_ottoman.12.a: "Press the Issue with the British"
+ fpw_ottoman.12.b: "It's not worth it"
+ ottoman_fpw.13.t: "Britian Accepts"
+ ottoman_fpw.13.d: ""
+ fpw_ottoman.13.a: "Wonderful!"
+ ottoman_fpw.14.t: "Britian Refuses"
+ ottoman_fpw.14.d: ""
+ fpw_ottoman.14.a: "Very Well"
+ fpw_ottoman.14.b: "Send the Order"
+
 
 
 
