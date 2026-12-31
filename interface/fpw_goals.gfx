@@ -168,4 +168,12 @@ spriteTypes = {
 		name = "GFX_focus_PAP_cavalry_reform"
 		texturefile = "gfx/interface/goals/PAP/PAP_cavalry_reform.png"
 	}
+	spriteType = {
+		name = "GFX_focus_PAP_defend_rome"
+		texturefile = "gfx/interface/goals/PAP/PAP_defend_rome.png"
+	}
+	spriteType = {
+		name = "GFX_focus_PAP_repel_garribaldi"
+		texturefile = "gfx/interface/goals/PAP/PAP_repel_garribaldi.png"
+	}
 }

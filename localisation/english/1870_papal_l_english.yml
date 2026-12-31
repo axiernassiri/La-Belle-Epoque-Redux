@@ -143,6 +143,9 @@
  PAP_add_company_tt:0 "§OOnce you add a Support Company, you cannot remove it.§!"
  PAP_reach_out_to_catholic_nations:0 "Reach out to Catholic Nations"
  
+ PAP_revolutionary_activity:0 "Republican Resistance Rising"
+ PAP_revolutionary_activity_tt:0 "§OAny national focuses you have completed under the §YMaintain Catholic Tradition§O focus will be uncompleted.§!§!§!"
+ 
  news_papal.5.d:0 "The [PAP.GetAdjective] military currently relies mostly on foreign volunteers from countries like Belgium, France, Switzerland, and many more. These men volunteer to be part of the Papal Zouaves, the guard of the Pope and military force of [PAP.GetNameDef]. However, this current system has a problem. It gets increasingly more difficult to recruit foreign volunteers. At some point, we might reach a point where we are no longer able to recruit members for our military. Additionally, our men have little loyalty to our country, and may be inclined to abandon us in times of war. However, the Zouave system has proven to be convenient for us since losing most of our land. Since our population has gone down, we can't recruit as many men for our own military as we could before. Some argue that we must cut the Zouaves and replace them with a more domestic military, reliant on itself."
 
  PAP_request_french_aid:0 "Request French Aid"

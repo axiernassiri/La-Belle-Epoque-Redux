@@ -627,3 +627,23 @@ country_event = {
 		recruit_character = PAP_alfonso_carlos
 	}
 }
+country_event = {
+	id = papal.25
+	title = "Revolutionaries Arise"
+	desc = papal.24.d #need
+	picture = GFX_fpw_italy_event
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = "We will see if this new regime will accomplish better than the last."
+		ai_chance = {
+			base = 1
+		}
+		unlock_national_focus = PAP_revive_the_roman_republic
+		uncomplete_national_focus = {
+			focus = PAP_catholic_tradition
+			uncomplete_children = yes
+		}
+	}
+}
