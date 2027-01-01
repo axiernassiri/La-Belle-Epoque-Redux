@@ -1,42 +1,92 @@
-﻿l_english:
- lbe_colonial_claim_refresh.1.a:0 "OK"
- lbe_colonization_region_header:0 "Colonial Administration"
- lbe_colonization_this_region_name:0 "[lbe_colonial_this_region_name]"
- lbe_colonization_already_claimed:0 "Your claim on this region's wilderness is already complete. Open the Colonization decisions to begin settling it."
- lbe_colonization_claimable:0 "You may claim every unclaimed state in this region for 10 Political Power."
- lbe_colonization_blocked:0 "Claims require peace, independence, and 10 Political Power."
- lbe_colonization_claim_button:0 "Claim Territory"
- lbe_colonization_claimed_button:0 "Claimed"
- lbe_colonization_claimed_button_tt:0 "Every state in this region is already yours or claimed."
- lbe_colonization_claim_button_tt:0 "Claim every state in this region that you do not own and have not claimed.\nCosts §Y10§! Political Power.\nRequires peace and independence."
- lbe_start_colonization:0 "Colonize §Y[FROM.GetName]§!"
- lbe_start_colonization_desc:0 "Dispatch a colonial expedition to §Y[FROM.GetName]§!. The expedition takes 15 days and settles only this state. If another country also claims this region, the expedition may fail."
- lbe_colonization_mission:0 "Colonizing §Y[FROM.GetName]§!"
- lbe_colonization_mission_debug:0 "Colonizing §Y[FROM.GetName]§!"
- lbe_colonization_mission_desc:0 "The expedition is establishing control over this state. War or becoming a puppet cancels the expedition and refunds the political cost. Rival claims on the same region can make the expedition fail."
- lbe_colonization_mission_debug_desc:0 "The expedition is establishing control over this state. War or becoming a puppet cancels the expedition and refunds the political cost. Rival claims on the same region can make the expedition fail."
- lbe_colonization.1.t:0 "Colonial Expedition Failed"
- lbe_colonization.1.d:0 "Our settlers could not establish a firm claim. Another power also claims this wilderness, and the expedition has collapsed. The state remains with the tribes, and we may try again."
- lbe_colonization.1.a:0 "We will try again."
- lbe_colonization_logistics_tt:0 "A coastal state requires at least §Y10§! convoys. An inland state requires at least §Y5§! trains."
- fpw_colonization_category:0 "Colonization"
- fpw_colonization_category_desc:0 "Settle wilderness you have claimed from the Colonial Claim map mode."
- lbe_col_amount_oil:0 "[?lbe_reg_oil|0]"
- lbe_col_amount_aluminium:0 "[?lbe_reg_aluminium|0]"
- lbe_col_amount_wood:0 "[?lbe_reg_wood|0]"
- lbe_col_amount_rubber:0 "[?lbe_reg_rubber|0]"
- lbe_col_amount_steel:0 "[?lbe_reg_steel|0]"
- lbe_col_amount_tungsten:0 "[?lbe_reg_tungsten|0]"
- lbe_col_amount_coal:0 "[?lbe_reg_coal|0]"
- MAPMODE_LBE_COLONIAL_REGIONS:0 "§HColonial Regions§! map mode"
- MAPMODE_LBE_COLONIAL_REGIONS_NAME:0 "Colonial Regions"
- MAPMODE_LBE_COLONIAL_REGIONS_DESCRIPTION:0 "States of the same region share a colour. Click a state to open that region's claim window."
- lbe_colonial_regions_tooltip:0 "Colonial Regions"
- lbe_colonial_regions_tooltip_delayed:0 "Gold states are unclaimed wilderness. Green states are wilderness you have already claimed. Click a state to claim every state in its region."
- lbe_col_tt_oil:0 "Oil"
- lbe_col_tt_aluminium:0 "Aluminium"
- lbe_col_tt_wood:0 "Wood"
- lbe_col_tt_rubber:0 "Rubber"
- lbe_col_tt_steel:0 "Steel"
- lbe_col_tt_tungsten:0 "Tungsten"
- lbe_col_tt_coal:0 "Coal"
+﻿l_english:
+
+ lbe_colonial_claim_refresh.1.a:0 "OK"
+
+ lbe_colonization_region_header:0 "Colonial Administration"
+
+ lbe_colonization_this_region_name:0 "[lbe_colonial_this_region_name]"
+
+ lbe_colonization_already_claimed:0 "Every wilderness state in this region is already claimed by you."
+
+ lbe_colonization_claimable:0 "You may claim every unclaimed state in this region. The claim covers the whole region, not only the selected state."
+
+ lbe_colonization_blocked:0 "You may not claim this region, for this you need to be at peace, independent, and have 10 Political Power."
+
+ lbe_colonization_resources_header:0 "Regional Resources"
+
+ lbe_colonization_no_resources:0 "No notable resources in this region."
+
+ lbe_colonization_claim_cost:0 "Cost: §Y10§! Political Power"
+
+ lbe_colonization_next_step:0 "Open the Colonization decisions to dispatch a settler expedition."
+
+ lbe_colonization_claim_button:0 "Claim Territory"
+
+ lbe_colonization_claimed_button:0 "Claimed"
+
+ lbe_colonization_claimed_button_tt:0 "Every state in this region is already yours or claimed."
+
+ lbe_colonization_claim_button_tt:0 "Costs §Y10§! Political Power."
+
+ lbe_start_colonization:0 "Colonize §Y[FROM.GetName]§!"
+
+ lbe_start_colonization_desc:0 "Dispatch a colonial expedition to §Y[FROM.GetName]§!. The expedition takes 15 days and settles only this state. If another country also claims this region, the expedition may fail."
+
+ lbe_colonization_mission:0 "Colonizing §Y[FROM.GetName]§!"
+
+ lbe_colonization_mission_debug:0 "Colonizing §Y[FROM.GetName]§!"
+
+ lbe_colonization_mission_desc:0 "The expedition is establishing control over this state. War or becoming a puppet cancels the expedition and refunds the political cost. Rival claims on the same region can make the expedition fail."
+
+ lbe_colonization_mission_debug_desc:0 "The expedition is establishing control over this state. War or becoming a puppet cancels the expedition and refunds the political cost. Rival claims on the same region can make the expedition fail."
+
+ lbe_colonization.1.t:0 "Colonial Expedition Failed"
+
+ lbe_colonization.1.d:0 "Our settlers could not establish a firm claim. Another power also claims this wilderness, and the expedition has collapsed. The state remains with the tribes, and we may try again."
+
+ lbe_colonization.1.a:0 "We will try again."
+
+ lbe_colonization_logistics_tt:0 "A coastal state requires at least §Y10§! convoys. An inland state requires at least §Y5§! trains."
+
+ fpw_colonization_category:0 "Colonization"
+
+ fpw_colonization_category_desc:0 "Settle wilderness you have claimed from the Colonial Claim map mode."
+
+ lbe_col_amount_oil:0 "[?lbe_reg_oil|0]"
+
+ lbe_col_amount_aluminium:0 "[?lbe_reg_aluminium|0]"
+
+ lbe_col_amount_wood:0 "[?lbe_reg_wood|0]"
+
+ lbe_col_amount_rubber:0 "[?lbe_reg_rubber|0]"
+
+ lbe_col_amount_steel:0 "[?lbe_reg_steel|0]"
+
+ lbe_col_amount_tungsten:0 "[?lbe_reg_tungsten|0]"
+
+ lbe_col_amount_coal:0 "[?lbe_reg_coal|0]"
+
+ MAPMODE_LBE_COLONIAL_REGIONS:0 "§HColonial Regions§! map mode"
+
+ MAPMODE_LBE_COLONIAL_REGIONS_NAME:0 "Colonial Regions"
+
+ MAPMODE_LBE_COLONIAL_REGIONS_DESCRIPTION:0 "States of the same region share a colour. Click a state to open that region's claim window."
+
+ lbe_colonial_regions_tooltip:0 "Colonial Regions"
+
+ lbe_colonial_regions_tooltip_delayed:0 "Gold states are unclaimed wilderness. Green states are wilderness you have already claimed. Click a state to claim every state in its region."
+
+ lbe_col_tt_oil:0 "Oil"
+
+ lbe_col_tt_aluminium:0 "Aluminium"
+
+ lbe_col_tt_wood:0 "Wood"
+
+ lbe_col_tt_rubber:0 "Rubber"
+
+ lbe_col_tt_steel:0 "Steel"
+
+ lbe_col_tt_tungsten:0 "Tungsten"
+
+ lbe_col_tt_coal:0 "Coal"
+

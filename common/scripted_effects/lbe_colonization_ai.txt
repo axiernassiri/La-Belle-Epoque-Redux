@@ -1,0 +1,234 @@
+# AI colonization. One or two powers are checked each day so the work is spread out.
+# Claims stay coastal or next to land the country already owns.
+
+lbe_ai_colonization_pulse = {
+	if = {
+		limit = {
+			is_ai = yes
+			lbe_is_colonial_power = yes
+			lbe_can_pursue_colonization = yes
+			NOT = { has_country_flag = lbe_colonizing }
+		}
+		lbe_ai_refresh_claim_flag = yes
+		if = {
+			limit = { has_country_flag = lbe_has_colonial_claim }
+			random_list = {
+				70 = { lbe_ai_start_colonization = yes }
+				30 = { }
+			}
+		}
+		else_if = {
+			limit = { has_political_power > 39 }
+			lbe_ai_try_claim_region = yes
+		}
+	}
+}
+
+lbe_ai_try_claim_region = {
+	random_list = {
+		30 = { lbe_ai_pick_and_claim_wilderness = yes }
+		70 = { }
+	}
+}
+
+# Prefer wilderness that already borders owned land. Otherwise take a coastal foothold.
+# The border search starts from the country's own states, not from every tribal state.
+lbe_ai_pick_and_claim_wilderness = {
+	set_variable = { lbe_ai_claim_found = 0 }
+	random_owned_state = {
+		limit = {
+			any_neighbor_state = {
+				lbe_ai_can_claim_border_wilderness = yes
+				lbe_state_logistics_ready_for_root = yes
+			}
+		}
+		random_neighbor_state = {
+			limit = {
+				lbe_ai_can_claim_border_wilderness = yes
+				lbe_state_logistics_ready_for_root = yes
+			}
+			ROOT = { set_variable = { lbe_ai_claim_found = 1 } }
+			lbe_ai_claim_this_wilderness_region = yes
+		}
+	}
+	if = {
+		limit = { check_variable = { lbe_ai_claim_found = 0 } }
+		TRB = {
+			random_owned_state = {
+				limit = {
+					is_coastal = yes
+					lbe_ai_can_claim_coastal_wilderness = yes
+					lbe_state_logistics_ready_for_root = yes
+				}
+				ROOT = { set_variable = { lbe_ai_claim_found = 1 } }
+				lbe_ai_claim_this_wilderness_region = yes
+			}
+		}
+	}
+}
+
+# State scope. Claims the wilderness of this state's region without the player UI refresh.
+lbe_ai_claim_this_wilderness_region = {
+	if = {
+		limit = { has_variable = lbe_strategic_region }
+		set_variable = { ROOT.lbe_selected_colonial_region = lbe_strategic_region }
+	}
+	ROOT = {
+		if = {
+			limit = {
+				lbe_can_claim_colonial_region = yes
+				check_variable = { lbe_selected_colonial_region > 0 }
+			}
+			add_political_power = -10
+			TRB = {
+				every_owned_state = {
+					limit = {
+						check_variable = { lbe_strategic_region = ROOT.lbe_selected_colonial_region }
+						NOT = { is_claimed_by = ROOT }
+					}
+					add_claim_by = ROOT
+					lbe_calc_state_colonization_cost = yes
+				}
+			}
+			set_country_flag = lbe_has_colonial_claim
+			lbe_refresh_colonial_map_for_players = yes
+		}
+	}
+}
+
+lbe_ai_start_colonization = {
+	set_variable = { lbe_ai_target_state = 0 }
+	random_owned_state = {
+		limit = {
+			any_neighbor_state = {
+				lbe_ai_can_settle_claimed_state = yes
+				NOT = { check_variable = { ROOT.political_power < lbe_col_pp_cost } }
+			}
+		}
+		random_neighbor_state = {
+			limit = {
+				lbe_ai_can_settle_claimed_state = yes
+				NOT = { check_variable = { ROOT.political_power < lbe_col_pp_cost } }
+			}
+			ROOT = {
+				set_variable = { lbe_ai_target_state = PREV.lbe_state_id }
+				set_variable = { lbe_colonizing_region = PREV.lbe_strategic_region }
+			}
+		}
+	}
+	if = {
+		limit = { check_variable = { lbe_ai_target_state = 0 } }
+		TRB = {
+			random_owned_state = {
+				limit = {
+					is_coastal = yes
+					lbe_ai_can_settle_coastal_claim = yes
+					NOT = { check_variable = { ROOT.political_power < lbe_col_pp_cost } }
+				}
+				ROOT = {
+					set_variable = { lbe_ai_target_state = PREV.lbe_state_id }
+					set_variable = { lbe_colonizing_region = PREV.lbe_strategic_region }
+				}
+			}
+		}
+	}
+
+	if = {
+		limit = {
+			check_variable = { lbe_ai_target_state > 0 }
+			NOT = { has_country_flag = lbe_colonizing }
+		}
+		clr_country_flag = lbe_ai_expedition_started
+		TRB = {
+			every_owned_state = {
+				limit = {
+					check_variable = { lbe_state_id = ROOT.lbe_ai_target_state }
+					is_claimed_by = ROOT
+				}
+				lbe_calc_state_colonization_cost = yes
+				ROOT = {
+					set_variable = { lbe_colonizing_pp_paid = PREV.lbe_col_pp_cost }
+					set_variable = { lbe_pp_pay = lbe_colonizing_pp_paid }
+					multiply_variable = { lbe_pp_pay = -1 }
+					add_political_power = lbe_pp_pay
+					set_country_flag = lbe_colonizing
+					set_variable = { lbe_colonizing_state = ROOT.lbe_ai_target_state }
+					set_country_flag = lbe_ai_expedition_started
+					activate_targeted_decision = {
+						target = PREV
+						decision = lbe_colonization_mission
+					}
+				}
+			}
+		}
+		if = {
+			limit = { NOT = { has_country_flag = lbe_ai_expedition_started } }
+			if = {
+				limit = { check_variable = { lbe_colonizing_pp_paid > 0 } }
+				add_political_power = lbe_colonizing_pp_paid
+			}
+			lbe_clear_colonization = yes
+		}
+		clr_country_flag = lbe_ai_expedition_started
+	}
+}
+
+# Country scope. Clears the claim flag when no tribal wilderness remains claimed.
+lbe_ai_refresh_claim_flag = {
+	if = {
+		limit = {
+			TRB = {
+				any_owned_state = { is_claimed_by = ROOT }
+			}
+		}
+		set_country_flag = lbe_has_colonial_claim
+	}
+	else = {
+		clr_country_flag = lbe_has_colonial_claim
+	}
+}
+
+# One pulse group per day. Each power is still considered about once a week.
+lbe_ai_colonization_daily = {
+	if = {
+		limit = { NOT = { has_global_flag = lbe_ai_day_ready } }
+		set_variable = { global.lbe_ai_day = 0 }
+		set_global_flag = lbe_ai_day_ready
+	}
+
+	if = {
+		limit = { check_variable = { global.lbe_ai_day = 0 } }
+		if = { limit = { country_exists = POR } POR = { lbe_ai_colonization_pulse = yes } }
+		if = { limit = { country_exists = SPR } SPR = { lbe_ai_colonization_pulse = yes } }
+	}
+	else_if = {
+		limit = { check_variable = { global.lbe_ai_day = 1 } }
+		if = { limit = { country_exists = FRA } FRA = { lbe_ai_colonization_pulse = yes } }
+		if = { limit = { country_exists = BEL } BEL = { lbe_ai_colonization_pulse = yes } }
+	}
+	else_if = {
+		limit = { check_variable = { global.lbe_ai_day = 2 } }
+		if = { limit = { country_exists = HOL } HOL = { lbe_ai_colonization_pulse = yes } }
+		if = { limit = { country_exists = ITA } ITA = { lbe_ai_colonization_pulse = yes } }
+	}
+	else_if = {
+		limit = { check_variable = { global.lbe_ai_day = 3 } }
+		if = { limit = { country_exists = ENG } ENG = { lbe_ai_colonization_pulse = yes } }
+	}
+	else_if = {
+		limit = { check_variable = { global.lbe_ai_day = 4 } }
+		if = { limit = { country_exists = TUR } TUR = { lbe_ai_colonization_pulse = yes } }
+		if = { limit = { country_exists = AUS } AUS = { lbe_ai_colonization_pulse = yes } }
+	}
+	else_if = {
+		limit = { check_variable = { global.lbe_ai_day = 5 } }
+		if = { limit = { country_exists = PRS } PRS = { lbe_ai_colonization_pulse = yes } }
+		if = { limit = { country_exists = GER } GER = { lbe_ai_colonization_pulse = yes } }
+	}
+
+	add_to_variable = { global.lbe_ai_day = 1 }
+	if = {
+		limit = { check_variable = { global.lbe_ai_day > 6 } }
+		set_variable = { global.lbe_ai_day = 0 }
+	}
+}

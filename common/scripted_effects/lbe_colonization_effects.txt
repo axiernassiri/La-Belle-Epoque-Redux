@@ -2,15 +2,60 @@ lbe_clear_colonization = {
 	clr_country_flag = lbe_colonizing
 	set_variable = { lbe_colonizing_region = 0 }
 	set_variable = { lbe_colonizing_state = 0 }
+	set_variable = { lbe_colonizing_pp_paid = 0 }
 }
 
 lbe_cancel_region_colonization = {
+	add_political_power = lbe_colonizing_pp_paid
 	lbe_clear_colonization = yes
-	add_political_power = 70
+	lbe_ai_refresh_claim_flag = yes
+}
+
+# State scope. 5 PP per 1000 population, 3 PP per resource unit, minimum 5, maximum 500.
+lbe_calc_state_colonization_cost = {
+	set_variable = { lbe_col_pp_cost = state_population_k }
+	multiply_variable = { lbe_col_pp_cost = 5 }
+	set_variable = { lbe_col_resource_units = resource@oil }
+	add_to_variable = { lbe_col_resource_units = resource@aluminium }
+	add_to_variable = { lbe_col_resource_units = resource@rubber }
+	add_to_variable = { lbe_col_resource_units = resource@tungsten }
+	add_to_variable = { lbe_col_resource_units = resource@steel }
+	add_to_variable = { lbe_col_resource_units = resource@chromium }
+	add_to_variable = { lbe_col_resource_units = resource@coal }
+	add_to_variable = { lbe_col_resource_units = resource@wood }
+	multiply_variable = { lbe_col_resource_units = 3 }
+	add_to_variable = { lbe_col_pp_cost = lbe_col_resource_units }
+	round_variable = lbe_col_pp_cost
+	if = {
+		limit = { check_variable = { lbe_col_pp_cost < 5 } }
+		set_variable = { lbe_col_pp_cost = 5 }
+	}
+	if = {
+		limit = { check_variable = { lbe_col_pp_cost > 500 } }
+		set_variable = { lbe_col_pp_cost = 500 }
+	}
+}
+
+# Country scope. Recalculates the cost of every tribal state.
+lbe_refresh_tribal_colonization_costs = {
+	every_state = {
+		limit = { is_owned_by = TRB }
+		lbe_calc_state_colonization_cost = yes
+	}
+}
+
+# Country scope. FROM is the state being colonized. Deducts that state's current cost.
+lbe_pay_colonization_cost = {
+	FROM = { lbe_calc_state_colonization_cost = yes }
+	set_variable = { lbe_colonizing_pp_paid = FROM.lbe_col_pp_cost }
+	set_variable = { lbe_pp_pay = lbe_colonizing_pp_paid }
+	multiply_variable = { lbe_pp_pay = -1 }
+	add_political_power = lbe_pp_pay
 }
 
 lbe_fail_region_colonization = {
 	lbe_clear_colonization = yes
+	lbe_ai_refresh_claim_flag = yes
 	country_event = { id = lbe_colonization.1 }
 }
 
@@ -26,23 +71,36 @@ lbe_finish_colonized_state = {
 		}
 		set_variable = { lbe_colonizing_state = FROM.lbe_state_id }
 	}
-	every_state = {
-		limit = {
-			check_variable = { lbe_state_id = ROOT.lbe_colonizing_state }
-			is_owned_by = TRB
-			is_claimed_by = ROOT
-		}
-		transfer_state_to = ROOT
-		add_core_of = ROOT
-		clr_state_flag = tribe_state
-		remove_dynamic_modifier = { modifier = fpw_tribal_state }
-		remove_claim_by = ROOT
-		ROOT = {
-			add_to_variable = { lbe_colonization_prestige = 1 }
-			calculate_prestige = yes
+	TRB = {
+		every_owned_state = {
+			limit = {
+				check_variable = { lbe_state_id = ROOT.lbe_colonizing_state }
+				is_claimed_by = ROOT
+			}
+			transfer_state_to = ROOT
+			add_core_of = ROOT
+			clr_state_flag = tribe_state
+			remove_dynamic_modifier = { modifier = fpw_tribal_state }
+			remove_claim_by = ROOT
+			ROOT = {
+				add_to_variable = { lbe_colonization_prestige = 1 }
+				calculate_prestige = yes
+			}
 		}
 	}
 	lbe_clear_colonization = yes
+	lbe_ai_refresh_claim_flag = yes
+	lbe_refresh_colonial_map_for_players = yes
+}
+
+# Refreshes the colonial map for human players after a claim or a completed expedition.
+lbe_refresh_colonial_map_for_players = {
+	every_country = {
+		limit = { is_ai = no }
+		force_update_map_mode = {
+			mapmode = lbe_colonial_regions
+		}
+	}
 }
 
 # Timeout of the colonization mission. Rival claims can make the expedition fail.
@@ -93,7 +151,7 @@ lbe_pack_state_region_resources = {
 
 	set_variable = { lbe_reg_res_half = lbe_reg_res_count }
 	multiply_variable = { lbe_reg_res_half = 36 }
-	set_variable = { lbe_reg_res_cursor = 266 }
+	set_variable = { lbe_reg_res_cursor = 270 }
 	subtract_from_variable = { lbe_reg_res_cursor = lbe_reg_res_half }
 
 	if = {

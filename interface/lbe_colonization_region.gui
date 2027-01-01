@@ -1,30 +1,50 @@
 guiTypes = {
 	containerWindowType = {
 		name = "lbe_colonization_popup_window"
-		position = { x = -276 y = -130 }
-		size = { width = 552 height = 250 }
+		position = { x = -280 y = -152 }
+		size = { width = 560 height = 304 }
 		orientation = center
 		moveable = yes
 		clipping = no
 
 		background = {
 			name = "lbe_colonization_popup_bg"
-			spriteType = "GFX_tiled_window_1b_thin_border"
+			spriteType = "GFX_tiled_window_2b_border"
+		}
+
+		containerWindowType = {
+			name = "lbe_popup_header_bar"
+			position = { x = 10 y = 11 }
+			size = { width = 530 height = 35 }
+			clipping = no
+
+			background = {
+				name = "lbe_popup_header_bar_bg"
+				quadTextureSprite = "GFX_tiled_header_1"
+			}
+		}
+
+		iconType = {
+			name = "lbe_popup_header_icon"
+			spriteType = "GFX_decision_colonize"
+			position = { x = 16 y = 16 }
+			scale = 0.78
+			alwaystransparent = yes
 		}
 
 		instantTextBoxType = {
-			name = "lbe_popup_region_title"
-			position = { x = 16 y = 8 }
+			name = "lbe_colonization_popup_header"
+			position = { x = 50 y = 18 }
 			font = "hoi_18mbs"
-			text = "lbe_colonization_this_region_name"
-			maxWidth = 480
-			maxHeight = 24
-			format = center
+			text = "lbe_colonization_region_header"
+			maxWidth = 440
+			maxHeight = 22
+			format = left
 		}
 
 		buttonType = {
 			name = "lbe_colonization_popup_close"
-			position = { x = 516 y = 4 }
+			position = { x = 508 y = 16 }
 			spriteType = "GFX_closebutton_small"
 			clicksound = click_close
 			shortcut = "ESCAPE"
@@ -32,56 +52,100 @@ guiTypes = {
 		}
 
 		instantTextBoxType = {
-			name = "lbe_colonization_popup_header"
-			position = { x = 26 y = 42 }
-			font = "hoi_18mbs"
-			text = "lbe_colonization_region_header"
-			maxWidth = 500
-			maxHeight = 24
+			name = "lbe_popup_region_title"
+			position = { x = 20 y = 54 }
+			font = "hoi_24header"
+			text = "lbe_colonization_this_region_name"
+			maxWidth = 520
+			maxHeight = 28
 			format = center
+		}
+
+		containerWindowType = {
+			name = "lbe_popup_status_panel"
+			position = { x = 16 y = 88 }
+			size = { width = 516 height = 58 }
+			clipping = no
+
+			background = {
+				name = "lbe_popup_status_panel_bg"
+				quadTextureSprite = "GFX_tiled_generic_bg_1"
+			}
 		}
 
 		instantTextBoxType = {
 			name = "lbe_popup_status_claimable"
-			position = { x = 34 y = 122 }
+			position = { x = 28 y = 98 }
 			font = "hoi_16mbs"
 			text = "lbe_colonization_claimable"
-			maxWidth = 484
+			maxWidth = 504
 			maxHeight = 40
-			format = left
+			format = center
 		}
 
 		instantTextBoxType = {
 			name = "lbe_popup_status_done"
-			position = { x = 34 y = 122 }
+			position = { x = 28 y = 98 }
 			font = "hoi_16mbs"
 			text = "lbe_colonization_already_claimed"
-			maxWidth = 484
+			maxWidth = 504
 			maxHeight = 40
-			format = left
+			format = center
 		}
 
 		instantTextBoxType = {
 			name = "lbe_popup_status_blocked"
-			position = { x = 34 y = 122 }
+			position = { x = 28 y = 98 }
 			font = "hoi_16mbs"
 			text = "lbe_colonization_blocked"
-			maxWidth = 484
+			maxWidth = 504
 			maxHeight = 40
-			format = left
+			format = center
+		}
+
+		containerWindowType = {
+			name = "lbe_popup_resources_panel"
+			position = { x = 16 y = 154 }
+			size = { width = 516 height = 64 }
+			clipping = no
+
+			background = {
+				name = "lbe_popup_resources_panel_bg"
+				quadTextureSprite = "GFX_tiled_generic_bg_1"
+			}
+		}
+
+		instantTextBoxType = {
+			name = "lbe_popup_resources_header"
+			position = { x = 28 y = 158 }
+			font = "hoi_16mbs"
+			text = "lbe_colonization_resources_header"
+			maxWidth = 504
+			maxHeight = 18
+			format = center
+		}
+
+		instantTextBoxType = {
+			name = "lbe_popup_no_resources"
+			position = { x = 28 y = 184 }
+			font = "hoi_16mbs"
+			text = "lbe_colonization_no_resources"
+			maxWidth = 504
+			maxHeight = 20
+			format = center
 		}
 
 		iconType = {
 			name = "lbe_popup_res_oil_icon"
 			spriteType = "GFX_resources_strip"
-			position = { x = 40 y = 154 }
+			position = { x = 40 y = 180 }
 			frame = 1
 			alwaystransparent = yes
 			pdx_tooltip = "lbe_col_tt_oil"
 		}
 		instantTextBoxType = {
 			name = "lbe_popup_res_oil_amount"
-			position = { x = 72 y = 160 }
+			position = { x = 72 y = 186 }
 			font = "hoi_16mbs"
 			text = "lbe_col_amount_oil"
 			maxWidth = 32
@@ -92,14 +156,14 @@ guiTypes = {
 		iconType = {
 			name = "lbe_popup_res_aluminium_icon"
 			spriteType = "GFX_resources_strip"
-			position = { x = 108 y = 154 }
+			position = { x = 108 y = 180 }
 			frame = 2
 			alwaystransparent = yes
 			pdx_tooltip = "lbe_col_tt_aluminium"
 		}
 		instantTextBoxType = {
 			name = "lbe_popup_res_aluminium_amount"
-			position = { x = 140 y = 160 }
+			position = { x = 140 y = 186 }
 			font = "hoi_16mbs"
 			text = "lbe_col_amount_aluminium"
 			maxWidth = 32
@@ -110,14 +174,14 @@ guiTypes = {
 		iconType = {
 			name = "lbe_popup_res_wood_icon"
 			spriteType = "GFX_resources_strip"
-			position = { x = 176 y = 154 }
+			position = { x = 176 y = 180 }
 			frame = 3
 			alwaystransparent = yes
 			pdx_tooltip = "lbe_col_tt_wood"
 		}
 		instantTextBoxType = {
 			name = "lbe_popup_res_wood_amount"
-			position = { x = 208 y = 160 }
+			position = { x = 208 y = 186 }
 			font = "hoi_16mbs"
 			text = "lbe_col_amount_wood"
 			maxWidth = 32
@@ -128,14 +192,14 @@ guiTypes = {
 		iconType = {
 			name = "lbe_popup_res_rubber_icon"
 			spriteType = "GFX_resources_strip"
-			position = { x = 244 y = 154 }
+			position = { x = 244 y = 180 }
 			frame = 4
 			alwaystransparent = yes
 			pdx_tooltip = "lbe_col_tt_rubber"
 		}
 		instantTextBoxType = {
 			name = "lbe_popup_res_rubber_amount"
-			position = { x = 276 y = 160 }
+			position = { x = 276 y = 186 }
 			font = "hoi_16mbs"
 			text = "lbe_col_amount_rubber"
 			maxWidth = 32
@@ -146,14 +210,14 @@ guiTypes = {
 		iconType = {
 			name = "lbe_popup_res_steel_icon"
 			spriteType = "GFX_resources_strip"
-			position = { x = 312 y = 154 }
+			position = { x = 312 y = 180 }
 			frame = 5
 			alwaystransparent = yes
 			pdx_tooltip = "lbe_col_tt_steel"
 		}
 		instantTextBoxType = {
 			name = "lbe_popup_res_steel_amount"
-			position = { x = 344 y = 160 }
+			position = { x = 344 y = 186 }
 			font = "hoi_16mbs"
 			text = "lbe_col_amount_steel"
 			maxWidth = 32
@@ -164,14 +228,14 @@ guiTypes = {
 		iconType = {
 			name = "lbe_popup_res_tungsten_icon"
 			spriteType = "GFX_resources_strip"
-			position = { x = 380 y = 154 }
+			position = { x = 380 y = 180 }
 			frame = 6
 			alwaystransparent = yes
 			pdx_tooltip = "lbe_col_tt_tungsten"
 		}
 		instantTextBoxType = {
 			name = "lbe_popup_res_tungsten_amount"
-			position = { x = 412 y = 160 }
+			position = { x = 412 y = 186 }
 			font = "hoi_16mbs"
 			text = "lbe_col_amount_tungsten"
 			maxWidth = 32
@@ -182,14 +246,14 @@ guiTypes = {
 		iconType = {
 			name = "lbe_popup_res_coal_icon"
 			spriteType = "GFX_resources_strip"
-			position = { x = 448 y = 154 }
+			position = { x = 448 y = 180 }
 			frame = 7
 			alwaystransparent = yes
 			pdx_tooltip = "lbe_col_tt_coal"
 		}
 		instantTextBoxType = {
 			name = "lbe_popup_res_coal_amount"
-			position = { x = 480 y = 160 }
+			position = { x = 480 y = 186 }
 			font = "hoi_16mbs"
 			text = "lbe_col_amount_coal"
 			maxWidth = 32
@@ -198,10 +262,20 @@ guiTypes = {
 			alwaystransparent = yes
 		}
 
+		instantTextBoxType = {
+			name = "lbe_popup_next_step"
+			position = { x = 20 y = 223 }
+			font = "hoi_16mbs"
+			text = "lbe_colonization_next_step"
+			maxWidth = 520
+			maxHeight = 20
+			format = center
+		}
+
 		buttonType = {
 			name = "lbe_popup_claimed_button"
-			position = { x = 202 y = 190 }
-			quadTextureSprite = "GFX_button_148x34"
+			position = { x = 149 y = 240 }
+			quadTextureSprite = "GFX_button_261x34"
 			buttonText = "lbe_colonization_claimed_button"
 			buttonFont = "hoi_16mbs"
 			clicksound = click_default
@@ -210,8 +284,8 @@ guiTypes = {
 
 		buttonType = {
 			name = "lbe_popup_claim_region_button"
-			position = { x = 202 y = 190 }
-			quadTextureSprite = "GFX_button_148x34"
+			position = { x = 149 y = 240 }
+			quadTextureSprite = "GFX_button_261x34"
 			buttonText = "lbe_colonization_claim_button"
 			buttonFont = "hoi_16mbs"
 			clicksound = click_default

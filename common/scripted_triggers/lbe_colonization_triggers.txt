@@ -46,15 +46,153 @@ lbe_can_claim_colonial_region = {
 	has_political_power > 9
 }
 
-# Country scope. Another country also claims wilderness in the region being colonized.
+# Country scope. AI colonization is limited to these powers.
+# GER is included so a formed Germany keeps Prussia's colonial role.
+lbe_is_colonial_power = {
+	OR = {
+		original_tag = POR
+		original_tag = SPR
+		original_tag = FRA
+		original_tag = BEL
+		original_tag = HOL
+		original_tag = ITA
+		original_tag = ENG
+		original_tag = TUR
+		original_tag = AUS
+		original_tag = PRS
+		original_tag = GER
+	}
+}
+
+# State scope. ROOT can supply an expedition to this state.
+lbe_state_logistics_ready_for_root = {
+	OR = {
+		AND = {
+			is_coastal = yes
+			ROOT = { has_navy_size = { size > 9 type = convoy } }
+		}
+		AND = {
+			NOT = { is_coastal = yes }
+			ROOT = { has_equipment = { train_equipment > 4 } }
+		}
+	}
+}
+
+# State scope. Coastal wilderness the AI may claim.
+lbe_ai_can_claim_coastal_wilderness = {
+	is_owned_by = TRB
+	is_coastal = yes
+	lbe_this_state_is_colonial_region = yes
+	NOT = { is_claimed_by = ROOT }
+}
+
+# State scope. Wilderness that borders land the country already owns.
+lbe_ai_can_claim_border_wilderness = {
+	is_owned_by = TRB
+	lbe_this_state_is_colonial_region = yes
+	NOT = { is_claimed_by = ROOT }
+	any_neighbor_state = { is_owned_by = ROOT }
+}
+
+# State scope. Claimed wilderness that continues from owned land or the coast.
+lbe_ai_can_settle_claimed_state = {
+	is_owned_by = TRB
+	is_claimed_by = ROOT
+	lbe_state_logistics_ready_for_root = yes
+	OR = {
+		is_coastal = yes
+		any_neighbor_state = { is_owned_by = ROOT }
+	}
+}
+
+# State scope. Claimed coastal wilderness. Used when the coastal search already knows the state is coastal.
+lbe_ai_can_settle_coastal_claim = {
+	is_owned_by = TRB
+	is_claimed_by = ROOT
+	is_coastal = yes
+	lbe_state_logistics_ready_for_root = yes
+}
+
+# Country scope. The current country claims wilderness in ROOT's active colonial region.
+# any_state keeps PREV as the claimant country.
+lbe_country_claims_colonizing_region = {
+	any_state = {
+		is_owned_by = TRB
+		is_claimed_by = PREV
+		check_variable = { lbe_strategic_region = ROOT.lbe_colonizing_region }
+	}
+}
+
+# Country scope. Another colonial power also claims wilderness in the region being colonized.
+# One pass over tribal states covers the AI powers. Human players are checked separately.
 lbe_colonizing_region_has_rival_claim = {
-	any_country = {
-		NOT = { tag = ROOT }
-		NOT = { original_tag = TRB }
-		any_state = {
-			is_owned_by = TRB
-			is_claimed_by = PREV
-			check_variable = { lbe_strategic_region = ROOT.lbe_colonizing_region }
+	OR = {
+		TRB = {
+			any_owned_state = {
+				check_variable = { lbe_strategic_region = ROOT.lbe_colonizing_region }
+				OR = {
+					AND = {
+						ROOT = { NOT = { tag = POR } }
+						country_exists = POR
+						is_claimed_by = POR
+					}
+					AND = {
+						ROOT = { NOT = { tag = SPR } }
+						country_exists = SPR
+						is_claimed_by = SPR
+					}
+					AND = {
+						ROOT = { NOT = { tag = FRA } }
+						country_exists = FRA
+						is_claimed_by = FRA
+					}
+					AND = {
+						ROOT = { NOT = { tag = BEL } }
+						country_exists = BEL
+						is_claimed_by = BEL
+					}
+					AND = {
+						ROOT = { NOT = { tag = HOL } }
+						country_exists = HOL
+						is_claimed_by = HOL
+					}
+					AND = {
+						ROOT = { NOT = { tag = ITA } }
+						country_exists = ITA
+						is_claimed_by = ITA
+					}
+					AND = {
+						ROOT = { NOT = { tag = ENG } }
+						country_exists = ENG
+						is_claimed_by = ENG
+					}
+					AND = {
+						ROOT = { NOT = { tag = TUR } }
+						country_exists = TUR
+						is_claimed_by = TUR
+					}
+					AND = {
+						ROOT = { NOT = { tag = AUS } }
+						country_exists = AUS
+						is_claimed_by = AUS
+					}
+					AND = {
+						ROOT = { NOT = { tag = PRS } }
+						country_exists = PRS
+						is_claimed_by = PRS
+					}
+					AND = {
+						ROOT = { NOT = { tag = GER } }
+						country_exists = GER
+						is_claimed_by = GER
+					}
+				}
+			}
+		}
+		any_country = {
+			is_ai = no
+			NOT = { tag = ROOT }
+			lbe_country_claims_colonizing_region = yes
 		}
 	}
 }

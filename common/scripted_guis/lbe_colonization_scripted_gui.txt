@@ -83,6 +83,16 @@ scripted_gui = {
 				lbe_this_region_has_claimable_state = yes
 				ROOT = { NOT = { lbe_can_claim_colonial_region = yes } }
 			}
+			lbe_popup_next_step_visible = {
+				OR = {
+					lbe_this_region_fully_claimed_all = yes
+					check_variable = { lbe_strategic_region = ROOT.lbe_ui_claimed_region }
+				}
+			}
+			lbe_popup_no_resources_visible = {
+				has_variable = lbe_reg_res_count
+				check_variable = { lbe_reg_res_count = 0 }
+			}
 			lbe_popup_res_oil_icon_visible = { check_variable = { lbe_reg_oil > 0 } }
 			lbe_popup_res_oil_amount_visible = { check_variable = { lbe_reg_oil > 0 } }
 			lbe_popup_res_aluminium_icon_visible = { check_variable = { lbe_reg_aluminium > 0 } }

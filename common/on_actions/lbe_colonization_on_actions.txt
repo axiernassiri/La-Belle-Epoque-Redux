@@ -4,11 +4,15 @@ on_actions = {
 			TRB = {
 				lbe_colonization_setup_regions = yes
 				lbe_colonization_precompute_all_region_resources = yes
-				set_country_flag = lbe_reg_resources_v3
+				set_country_flag = lbe_reg_resources_v5
 			}
 			every_state = {
 				set_variable = { lbe_state_id = id }
 			}
+			set_global_flag = lbe_state_ids_ready
+			lbe_refresh_tribal_colonization_costs = yes
+			set_global_flag = lbe_col_costs_ready
+			set_global_flag = lbe_col_cost_cap_500
 			every_country = {
 				if = {
 					limit = {
@@ -39,16 +43,31 @@ on_actions = {
 		effect = {
 			TRB = {
 				if = {
-					limit = { NOT = { has_country_flag = lbe_reg_resources_v3 } }
+					limit = { NOT = { has_country_flag = lbe_reg_resources_v5 } }
 					lbe_colonization_setup_regions = yes
 					lbe_colonization_precompute_all_region_resources = yes
-					set_country_flag = lbe_reg_resources_v3
+					set_country_flag = lbe_reg_resources_v5
 				}
 			}
-			every_state = {
-				limit = { NOT = { has_variable = lbe_state_id } }
-				set_variable = { lbe_state_id = id }
+			if = {
+				limit = { NOT = { has_global_flag = lbe_state_ids_ready } }
+				every_state = {
+					set_variable = { lbe_state_id = id }
+				}
+				set_global_flag = lbe_state_ids_ready
 			}
+			if = {
+				limit = {
+					OR = {
+						NOT = { has_global_flag = lbe_col_costs_ready }
+						NOT = { has_global_flag = lbe_col_cost_cap_500 }
+					}
+				}
+				lbe_refresh_tribal_colonization_costs = yes
+				set_global_flag = lbe_col_costs_ready
+				set_global_flag = lbe_col_cost_cap_500
+			}
+			lbe_ai_colonization_daily = yes
 		}
 	}
 }
