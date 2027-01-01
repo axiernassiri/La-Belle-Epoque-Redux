@@ -589,6 +589,12 @@ PAP_the_papal_army_category = {
 
 		available = {
 			has_completed_focus = PAP_evolving
+			custom_trigger_tooltip = {
+				tooltip = PAP_add_brigade_tt
+				check_variable = {
+					PAP_brigade < 5
+				}
+			}
 		}
 		
 		ai_will_do = {
@@ -614,6 +620,10 @@ PAP_the_papal_army_category = {
 					regiments = {
 						infantry = 1
 					}
+				}
+				add_to_variable = {
+					var = PAP_brigade
+					value = 1
 				}
 			}
 		}
@@ -1031,6 +1041,1017 @@ PAP_the_papal_army_category = {
 			}
 		}
 	}
+	PAP_add_cavalry_1 = {
+		priority = 85
+		
+		icon = GFX_decision_generic_cavalry
+
+		allowed = {
+			original_tag = PAP
+		}
+
+		visible = {
+			OR = {
+				is_debug = yes
+				has_completed_focus = PAP_upgrading_cavalry
+			}
+		}
+
+		available = {
+			has_completed_focus = PAP_upgrading_cavalry
+			custom_trigger_tooltip = {
+				tooltip = PAP_add_brigade_tt
+				check_variable = {
+					PAP_brigade_cavalry < 5
+				}
+			}
+		}
+		
+		ai_will_do = {
+			base = 10
+		}
+
+		#days_remove = 60
+		fire_only_once = no
+		
+		custom_cost_trigger = {
+			has_army_experience > 14
+			command_power > 19
+		}
+		custom_cost_text = PAP_decision_cost_upgrade
+		
+		complete_effect = {
+			custom_effect_tooltip = PAP_add_cavalry_1_tt
+			hidden_effect = {
+				army_experience = -15
+				add_command_power = -20
+				add_units_to_division_template = {
+					template_name = "Cavalleggeri Pontifici"
+					regiments = {
+						cavalry = 1
+					}
+				}
+				add_to_variable = {
+					var = PAP_brigade_cavalry
+					value = 1
+				}
+			}
+		}
+	}
+	PAP_add_engineer_company_cavalry = {
+		priority = 83
+		
+		icon = GFX_decision_generic_cavalry
+
+		allowed = {
+			original_tag = PAP
+		}
+
+		visible = {
+			OR = {
+				is_debug = yes
+				has_completed_focus = PAP_upgrading_cavalry
+			}
+		}
+
+		available = {
+			has_completed_focus = PAP_upgrading_cavalry
+			has_completed_focus = PAP_doctrine_of_support
+			has_tech = tech_engineers
+			custom_trigger_tooltip = {
+				tooltip = PAP_company_var_tt	
+				check_variable = {
+					PAP_companies_cavalry < 5
+				}
+			}
+		}
+		
+		ai_will_do = {
+			base = 10
+		}
+
+		#days_remove = 60
+		fire_only_once = yes
+		
+		custom_cost_trigger = {
+			has_army_experience > 14
+			command_power > 19
+		}
+		custom_cost_text = PAP_decision_cost_upgrade
+		
+		complete_effect = {
+			custom_effect_tooltip = PAP_add_engineer_company_cavalry_tt
+			custom_effect_tooltip = PAP_add_company_tt
+			hidden_effect = {
+				army_experience = -15
+				add_command_power = -20
+				add_units_to_division_template = {
+					template_name = "Cavalleggeri Pontifici"
+					support = {
+						engineer = 0
+					}
+				}
+				add_to_variable = {
+					var = PAP_companies_cavalry
+					value = 1
+				}
+			}
+		}
+	}
+	PAP_add_recon_company_cavalry = {
+		priority = 82
+		
+		icon = GFX_decision_generic_cavalry
+
+		allowed = {
+			original_tag = PAP
+		}
+
+		visible = {
+			OR = {
+				is_debug = yes
+				has_completed_focus = PAP_upgrading_cavalry
+			}
+		}
+
+		available = {
+			has_completed_focus = PAP_upgrading_cavalry
+			has_completed_focus = PAP_doctrine_of_support
+			has_tech = tech_recon
+			custom_trigger_tooltip = {
+				tooltip = PAP_company_var_tt		
+				check_variable = {
+					PAP_companies_cavalry < 5
+				}
+			}
+		}
+		
+		ai_will_do = {
+			base = 10
+		}
+
+		#days_remove = 60
+		fire_only_once = yes
+		
+		custom_cost_trigger = {
+			has_army_experience > 14
+			command_power > 19
+		}
+		custom_cost_text = PAP_decision_cost_upgrade
+		
+		complete_effect = {
+			custom_effect_tooltip = PAP_add_recon_company_cavalry_tt
+			custom_effect_tooltip = PAP_add_company_tt
+			hidden_effect = {
+				army_experience = -15
+				add_command_power = -20
+				add_units_to_division_template = {
+					template_name = "Cavalleggeri Pontifici"
+					support = {
+						recon = 0
+					}
+				}
+				add_to_variable = {
+					var = PAP_companies_cavalry
+					value = 1
+				}
+			}
+		}
+	}
+	PAP_add_military_police_cavalry = {
+		priority = 81
+		
+		icon = GFX_decision_generic_cavalry
+
+		allowed = {
+			original_tag = PAP
+		}
+
+		visible = {
+			OR = {
+				is_debug = yes
+				has_completed_focus = PAP_upgrading_cavalry
+			}
+		}
+
+		available = {
+			has_completed_focus = PAP_upgrading_cavalry
+			has_completed_focus = PAP_doctrine_of_support
+			has_tech = tech_military_police
+			custom_trigger_tooltip = {
+				tooltip = PAP_company_var_tt		
+				check_variable = {
+					PAP_companies_cavalry < 5
+				}
+			}
+		}
+		
+		ai_will_do = {
+			base = 10
+		}
+
+		#days_remove = 60
+		fire_only_once = yes
+		
+		custom_cost_trigger = {
+			has_army_experience > 14
+			command_power > 19
+		}
+		custom_cost_text = PAP_decision_cost_upgrade
+		
+		complete_effect = {
+			custom_effect_tooltip = PAP_add_military_police_cavalry_tt
+			custom_effect_tooltip = PAP_add_company_tt
+			hidden_effect = {
+				army_experience = -15
+				add_command_power = -20
+				add_units_to_division_template = {
+					template_name = "Cavalleggeri Pontifici"
+					support = {
+						military_police = 0
+					}
+				}
+				add_to_variable = {
+					var = PAP_companies_cavalry
+					value = 1
+				}
+			}
+		}
+	}
+	PAP_add_maintenance_company_cavalry = {
+		priority = 80
+		
+		icon = GFX_decision_generic_cavalry
+
+		allowed = {
+			original_tag = PAP
+		}
+
+		visible = {
+			OR = {
+				is_debug = yes
+				has_completed_focus = PAP_upgrading_cavalry
+			}
+		}
+
+		available = {
+			has_completed_focus = PAP_upgrading_cavalry
+			has_completed_focus = PAP_doctrine_of_support
+			has_tech = tech_maintenance_company
+			custom_trigger_tooltip = {
+				tooltip = PAP_company_var_tt		
+				check_variable = {
+					PAP_companies_cavalry < 5
+				}
+			}
+		}
+		
+		ai_will_do = {
+			base = 10
+		}
+
+		#days_remove = 60
+		fire_only_once = yes
+		
+		custom_cost_trigger = {
+			has_army_experience > 14
+			command_power > 19
+		}
+		custom_cost_text = PAP_decision_cost_upgrade
+		
+		complete_effect = {
+			custom_effect_tooltip = PAP_add_maintenance_company_cavalry_tt
+			custom_effect_tooltip = PAP_add_company_tt
+			hidden_effect = {
+				army_experience = -15
+				add_command_power = -20
+				add_units_to_division_template = {
+					template_name = "Cavalleggeri Pontifici"
+					support = {
+						maintenance_company = 0
+					}
+				}
+				add_to_variable = {
+					var = PAP_companies_cavalry
+					value = 1
+				}
+			}
+		}
+	}
+	PAP_add_field_hospital_cavalry = {
+		priority = 79
+		
+		icon = GFX_decision_generic_cavalry
+
+		allowed = {
+			original_tag = PAP
+		}
+
+		visible = {
+			OR = {
+				is_debug = yes
+				has_completed_focus = PAP_upgrading_cavalry
+			}
+		}
+
+		available = {
+			has_completed_focus = PAP_upgrading_cavalry
+			has_completed_focus = PAP_doctrine_of_support
+			has_tech = tech_field_hospital
+			custom_trigger_tooltip = {
+				tooltip = PAP_company_var_tt		
+				check_variable = {
+					PAP_companies_cavalry < 5
+				}
+			}
+		}
+		
+		ai_will_do = {
+			base = 10
+		}
+
+		#days_remove = 60
+		fire_only_once = yes
+		
+		custom_cost_trigger = {
+			has_army_experience > 14
+			command_power > 19
+		}
+		custom_cost_text = PAP_decision_cost_upgrade
+		
+		complete_effect = {
+			custom_effect_tooltip = PAP_add_field_hospital_cavalry_tt
+			custom_effect_tooltip = PAP_add_company_tt
+			hidden_effect = {
+				army_experience = -15
+				add_command_power = -20
+				add_units_to_division_template = {
+					template_name = "Cavalleggeri Pontifici"
+					support = {
+						field_hospital = 0
+					}
+				}
+				add_to_variable = {
+					var = PAP_companies_cavalry
+					value = 1
+				}
+			}
+		}
+	}
+	PAP_add_logistics_company_cavalry = {
+		priority = 78
+		
+		icon = GFX_decision_generic_cavalry
+
+		allowed = {
+			original_tag = PAP
+		}
+
+		visible = {
+			OR = {
+				is_debug = yes
+				has_completed_focus = PAP_upgrading_cavalry
+			}
+		}
+
+		available = {
+			has_completed_focus = PAP_upgrading_cavalry
+			has_completed_focus = PAP_doctrine_of_support
+			has_tech = tech_logistics_company
+			custom_trigger_tooltip = {
+				tooltip = PAP_company_var_tt		
+				check_variable = {
+					PAP_companies_cavalry < 5
+				}
+			}
+		}
+		
+		ai_will_do = {
+			base = 10
+		}
+
+		#days_remove = 60
+		fire_only_once = yes
+		
+		custom_cost_trigger = {
+			has_army_experience > 14
+			command_power > 19
+		}
+		custom_cost_text = PAP_decision_cost_upgrade
+		
+		complete_effect = {
+			custom_effect_tooltip = PAP_add_logistics_company_cavalry_tt
+			custom_effect_tooltip = PAP_add_company_tt
+			hidden_effect = {
+				army_experience = -15
+				add_command_power = -20
+				add_units_to_division_template = {
+					template_name = "Cavalleggeri Pontifici"
+					support = {
+						logistics_company = 0
+					}
+				}
+				add_to_variable = {
+					var = PAP_companies_cavalry
+					value = 1
+				}
+			}
+		}
+	}
+	PAP_add_pigeon_company_cavalry = {
+		priority = 77
+		
+		icon = GFX_decision_generic_cavalry
+
+		allowed = {
+			original_tag = PAP
+		}
+
+		visible = {
+			OR = {
+				is_debug = yes
+				has_completed_focus = PAP_upgrading_cavalry
+			}
+		}
+
+		available = {
+			has_completed_focus = PAP_upgrading_cavalry
+			has_completed_focus = PAP_doctrine_of_support
+			has_tech = tech_signal_company
+			custom_trigger_tooltip = {
+				tooltip = PAP_company_var_tt		
+				check_variable = {
+					PAP_companies_cavalry < 5
+				}
+			}
+		}
+		
+		ai_will_do = {
+			base = 10
+		}
+
+		#days_remove = 60
+		fire_only_once = yes
+		
+		custom_cost_trigger = {
+			has_army_experience > 14
+			command_power > 19
+		}
+		custom_cost_text = PAP_decision_cost_upgrade
+		
+		complete_effect = {
+			custom_effect_tooltip = PAP_add_pigeon_company_cavalry_tt
+			custom_effect_tooltip = PAP_add_company_tt
+			hidden_effect = {
+				army_experience = -15
+				add_command_power = -20
+				add_units_to_division_template = {
+					template_name = "Cavalleggeri Pontifici"
+					support = {
+						signal_company = 0
+					}
+				}
+				add_to_variable = {
+					var = PAP_companies_cavalry
+					value = 1
+				}
+			}
+		}
+	}
+	PAP_add_artillery_1 = {
+		priority = 76
+		
+		icon = GFX_decision_ger_military_buildup
+
+		allowed = {
+			original_tag = PAP
+		}
+
+		visible = {
+			OR = {
+				is_debug = yes
+				has_completed_focus = PAP_upgrading_artillery
+			}
+		}
+
+		available = {
+			has_completed_focus = PAP_upgrading_artillery
+			custom_trigger_tooltip = {
+				tooltip = PAP_add_brigade_tt
+				check_variable = {
+					PAP_brigade_artillery < 5
+				}
+			}
+		}
+		
+		ai_will_do = {
+			base = 10
+		}
+
+		#days_remove = 60
+		fire_only_once = no
+		
+		custom_cost_trigger = {
+			has_army_experience > 14
+			command_power > 19
+		}
+		custom_cost_text = PAP_decision_cost_upgrade
+		
+		complete_effect = {
+			custom_effect_tooltip = PAP_add_artillery_1_tt
+			hidden_effect = {
+				army_experience = -15
+				add_command_power = -20
+				add_units_to_division_template = {
+					template_name = "Batterie Pontificie"
+					regiments = {
+						infantry = 1
+					}
+				}
+				add_to_variable = {
+					var = PAP_brigade_artillery
+					value = 1
+				}
+			}
+		}
+	}
+	PAP_add_artillery_2 = {
+		priority = 74
+		
+		icon = GFX_decision_ger_military_buildup
+
+		allowed = {
+			original_tag = PAP
+		}
+
+		visible = {
+			OR = {
+				is_debug = yes
+				has_completed_focus = PAP_upgrading_artillery
+			}
+		}
+
+		available = {
+			has_completed_focus = PAP_upgrading_artillery
+			custom_trigger_tooltip = {
+				tooltip = PAP_add_brigade_tt
+				check_variable = {
+					PAP_brigade_artillery_2 < 5
+				}
+			}
+		}
+		
+		ai_will_do = {
+			base = 10
+		}
+
+		#days_remove = 60
+		fire_only_once = no
+		
+		custom_cost_trigger = {
+			has_army_experience > 14
+			command_power > 19
+		}
+		custom_cost_text = PAP_decision_cost_upgrade
+		
+		complete_effect = {
+			custom_effect_tooltip = PAP_add_artillery_2_tt
+			hidden_effect = {
+				army_experience = -15
+				add_command_power = -20
+				add_units_to_division_template = {
+					template_name = "Batterie Pontificie"
+					regiments = {
+						cannon_brigade = 1
+					}
+				}
+				add_to_variable = {
+					var = PAP_brigade_artillery_2
+					value = 1
+				}
+			}
+		}
+	}
+	PAP_add_engineer_company_artillery = {
+		priority = 74
+		
+		icon = GFX_decision_ger_military_buildup
+
+		allowed = {
+			original_tag = PAP
+		}
+
+		visible = {
+			OR = {
+				is_debug = yes
+				has_completed_focus = PAP_upgrading_artillery
+			}
+		}
+
+		available = {
+			has_completed_focus = PAP_upgrading_artillery
+			has_completed_focus = PAP_doctrine_of_support
+			has_tech = tech_engineers
+			custom_trigger_tooltip = {
+				tooltip = PAP_company_var_tt	
+				check_variable = {
+					PAP_companies_artillery < 5
+				}
+			}
+		}
+		
+		ai_will_do = {
+			base = 10
+		}
+
+		#days_remove = 60
+		fire_only_once = yes
+		
+		custom_cost_trigger = {
+			has_army_experience > 14
+			command_power > 19
+		}
+		custom_cost_text = PAP_decision_cost_upgrade
+		
+		complete_effect = {
+			custom_effect_tooltip = PAP_add_engineer_company_artillery_tt
+			custom_effect_tooltip = PAP_add_company_tt
+			hidden_effect = {
+				army_experience = -15
+				add_command_power = -20
+				add_units_to_division_template = {
+					template_name = "Batterie Pontificie"
+					support = {
+						engineer = 0
+					}
+				}
+				add_to_variable = {
+					var = PAP_companies_artillery
+					value = 1
+				}
+			}
+		}
+	}
+	PAP_add_recon_company_artillery = {
+		priority = 73
+		
+		icon = GFX_decision_ger_military_buildup
+
+		allowed = {
+			original_tag = PAP
+		}
+
+		visible = {
+			OR = {
+				is_debug = yes
+				has_completed_focus = PAP_upgrading_artillery
+			}
+		}
+
+		available = {
+			has_completed_focus = PAP_upgrading_artillery
+			has_completed_focus = PAP_doctrine_of_support
+			has_tech = tech_recon
+			custom_trigger_tooltip = {
+				tooltip = PAP_company_var_tt		
+				check_variable = {
+					PAP_companies_artillery < 5
+				}
+			}
+		}
+		
+		ai_will_do = {
+			base = 10
+		}
+
+		#days_remove = 60
+		fire_only_once = yes
+		
+		custom_cost_trigger = {
+			has_army_experience > 14
+			command_power > 19
+		}
+		custom_cost_text = PAP_decision_cost_upgrade
+		
+		complete_effect = {
+			custom_effect_tooltip = PAP_add_recon_company_artillery_tt
+			custom_effect_tooltip = PAP_add_company_tt
+			hidden_effect = {
+				army_experience = -15
+				add_command_power = -20
+				add_units_to_division_template = {
+					template_name = "Batterie Pontificie"
+					support = {
+						recon = 0
+					}
+				}
+				add_to_variable = {
+					var = PAP_companies_artillery
+					value = 1
+				}
+			}
+		}
+	}
+	PAP_add_military_police_artillery = {
+		priority = 72
+		
+		icon = GFX_decision_ger_military_buildup
+
+		allowed = {
+			original_tag = PAP
+		}
+
+		visible = {
+			OR = {
+				is_debug = yes
+				has_completed_focus = PAP_upgrading_artillery
+			}
+		}
+
+		available = {
+			has_completed_focus = PAP_upgrading_artillery
+			has_completed_focus = PAP_doctrine_of_support
+			has_tech = tech_military_police
+			custom_trigger_tooltip = {
+				tooltip = PAP_company_var_tt		
+				check_variable = {
+					PAP_companies_artillery < 5
+				}
+			}
+		}
+		
+		ai_will_do = {
+			base = 10
+		}
+
+		#days_remove = 60
+		fire_only_once = yes
+		
+		custom_cost_trigger = {
+			has_army_experience > 14
+			command_power > 19
+		}
+		custom_cost_text = PAP_decision_cost_upgrade
+		
+		complete_effect = {
+			custom_effect_tooltip = PAP_add_military_police_artillery_tt
+			custom_effect_tooltip = PAP_add_company_tt
+			hidden_effect = {
+				army_experience = -15
+				add_command_power = -20
+				add_units_to_division_template = {
+					template_name = "Batterie Pontificie"
+					support = {
+						military_police = 0
+					}
+				}
+				add_to_variable = {
+					var = PAP_companies_artillery
+					value = 1
+				}
+			}
+		}
+	}
+	PAP_add_maintenance_company_artillery = {
+		priority = 71
+		
+		icon = GFX_decision_ger_military_buildup
+
+		allowed = {
+			original_tag = PAP
+		}
+
+		visible = {
+			OR = {
+				is_debug = yes
+				has_completed_focus = PAP_upgrading_artillery
+			}
+		}
+
+		available = {
+			has_completed_focus = PAP_upgrading_artillery
+			has_completed_focus = PAP_doctrine_of_support
+			has_tech = tech_maintenance_company
+			custom_trigger_tooltip = {
+				tooltip = PAP_company_var_tt		
+				check_variable = {
+					PAP_companies_artillery < 5
+				}
+			}
+		}
+		
+		ai_will_do = {
+			base = 10
+		}
+
+		#days_remove = 60
+		fire_only_once = yes
+		
+		custom_cost_trigger = {
+			has_army_experience > 14
+			command_power > 19
+		}
+		custom_cost_text = PAP_decision_cost_upgrade
+		
+		complete_effect = {
+			custom_effect_tooltip = PAP_add_maintenance_company_artillery_tt
+			custom_effect_tooltip = PAP_add_company_tt
+			hidden_effect = {
+				army_experience = -15
+				add_command_power = -20
+				add_units_to_division_template = {
+					template_name = "Batterie Pontificie"
+					support = {
+						maintenance_company = 0
+					}
+				}
+				add_to_variable = {
+					var = PAP_companies_artillery
+					value = 1
+				}
+			}
+		}
+	}
+	PAP_add_field_hospital_artillery = {
+		priority = 70
+		
+		icon = GFX_decision_ger_military_buildup
+
+		allowed = {
+			original_tag = PAP
+		}
+
+		visible = {
+			OR = {
+				is_debug = yes
+				has_completed_focus = PAP_upgrading_artillery
+			}
+		}
+
+		available = {
+			has_completed_focus = PAP_upgrading_artillery
+			has_completed_focus = PAP_doctrine_of_support
+			has_tech = tech_field_hospital
+			custom_trigger_tooltip = {
+				tooltip = PAP_company_var_tt		
+				check_variable = {
+					PAP_companies_artillery < 5
+				}
+			}
+		}
+		
+		ai_will_do = {
+			base = 10
+		}
+
+		#days_remove = 60
+		fire_only_once = yes
+		
+		custom_cost_trigger = {
+			has_army_experience > 14
+			command_power > 19
+		}
+		custom_cost_text = PAP_decision_cost_upgrade
+		
+		complete_effect = {
+			custom_effect_tooltip = PAP_add_field_hospital_artillery_tt
+			custom_effect_tooltip = PAP_add_company_tt
+			hidden_effect = {
+				army_experience = -15
+				add_command_power = -20
+				add_units_to_division_template = {
+					template_name = "Batterie Pontificie"
+					support = {
+						field_hospital = 0
+					}
+				}
+				add_to_variable = {
+					var = PAP_companies_artillery
+					value = 1
+				}
+			}
+		}
+	}
+	PAP_add_logistics_company_artillery = {
+		priority = 69
+		
+		icon = GFX_decision_ger_military_buildup
+
+		allowed = {
+			original_tag = PAP
+		}
+
+		visible = {
+			OR = {
+				is_debug = yes
+				has_completed_focus = PAP_upgrading_artillery
+			}
+		}
+
+		available = {
+			has_completed_focus = PAP_upgrading_artillery
+			has_completed_focus = PAP_doctrine_of_support
+			has_tech = tech_logistics_company
+			custom_trigger_tooltip = {
+				tooltip = PAP_company_var_tt		
+				check_variable = {
+					PAP_companies_artillery < 5
+				}
+			}
+		}
+		
+		ai_will_do = {
+			base = 10
+		}
+
+		#days_remove = 60
+		fire_only_once = yes
+		
+		custom_cost_trigger = {
+			has_army_experience > 14
+			command_power > 19
+		}
+		custom_cost_text = PAP_decision_cost_upgrade
+		
+		complete_effect = {
+			custom_effect_tooltip = PAP_add_logistics_company_artillery_tt
+			custom_effect_tooltip = PAP_add_company_tt
+			hidden_effect = {
+				army_experience = -15
+				add_command_power = -20
+				add_units_to_division_template = {
+					template_name = "Batterie Pontificie"
+					support = {
+						logistics_company = 0
+					}
+				}
+				add_to_variable = {
+					var = PAP_companies_artillery
+					value = 1
+				}
+			}
+		}
+	}
+	PAP_add_pigeon_company_artillery = {
+		priority = 68
+		
+		icon = GFX_decision_ger_military_buildup
+
+		allowed = {
+			original_tag = PAP
+		}
+
+		visible = {
+			OR = {
+				is_debug = yes
+				has_completed_focus = PAP_upgrading_artillery
+			}
+		}
+
+		available = {
+			has_completed_focus = PAP_upgrading_artillery
+			has_completed_focus = PAP_doctrine_of_support
+			has_tech = tech_signal_company
+			custom_trigger_tooltip = {
+				tooltip = PAP_company_var_tt		
+				check_variable = {
+					PAP_companies_artillery < 5
+				}
+			}
+		}
+		
+		ai_will_do = {
+			base = 10
+		}
+
+		#days_remove = 60
+		fire_only_once = yes
+		
+		custom_cost_trigger = {
+			has_army_experience > 14
+			command_power > 19
+		}
+		custom_cost_text = PAP_decision_cost_upgrade
+		
+		complete_effect = {
+			custom_effect_tooltip = PAP_add_pigeon_company_artillery_tt
+			custom_effect_tooltip = PAP_add_company_tt
+			hidden_effect = {
+				army_experience = -15
+				add_command_power = -20
+				add_units_to_division_template = {
+					template_name = "Batterie Pontificie"
+					support = {
+						signal_company = 0
+					}
+				}
+				add_to_variable = {
+					var = PAP_companies_artillery
+					value = 1
+				}
+			}
+		}
+	}
 }
 PAP_the_opposition_category = {
 	PAP_spread_propoganda = {
@@ -1055,18 +2076,10 @@ PAP_the_opposition_category = {
 		
 		ai_will_do = {
 			base = 100
-			modifier = {
-				add = 10
-				has_war = yes
-			}
-			modifier = {
-				add = 100
-				has_manpower < 6000
-			}
 		}
 
 		#days_remove = 365
-		fire_only_once = no
+		fire_only_once = yes
 		
 		cost = 100
 		
@@ -1081,13 +2094,7 @@ PAP_the_opposition_category = {
 PAP_surviving_italy_category = {
 	PAP_revolutionary_activity = {
 		activation = {
-			or = {
-				has_border_war = yes
-				is_debug = yes
-			}
-		}
-		available = {
-			
+			has_border_war = yes
 		}
 		cancel_trigger = {
 			has_border_war = no
@@ -1101,7 +2108,7 @@ PAP_surviving_italy_category = {
 		}
 		timeout_effect = {
 			set_politics = {
-				ruling_party = democratic
+				ruling_party = fascism
 				elections_allowed = yes
 				election_frequency = 72
 			}

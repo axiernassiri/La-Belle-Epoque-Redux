@@ -2145,6 +2145,10 @@
 
 		completion_reward = {
 			unlock_decision_tooltip = PAP_add_infantry_1
+			set_variable = {
+				var = PAP_brigade
+				value = 0
+			}
 		}
 	}
 	focus = {
@@ -2219,14 +2223,18 @@
 					cavalry = { x = 0 y = 0 }
 					cavalry = { x = 0 y = 1 }
 					cavalry = { x = 0 y = 2 }
+					cavalry = { x = 0 y = 3 }
+					cavalry = { x = 0 y = 4 }
 					cavalry = { x = 1 y = 0 }
-					cavalry = { x = 1 y = 1 }
-					cavalry = { x = 1 y = 2 }
 
 				}
 			}
 			custom_effect_tooltip = PAP_pontificial_cavalry_tt
 			unlock_decision_tooltip = PAP_seek_international_volunteers_cavalry
+			set_variable = {
+				var = PAP_brigade_cavalry
+				value = 0
+			}
 		}
 	}
 	focus = {
@@ -2427,8 +2435,8 @@
 					infantry = { x = 0 y = 0 }
 					infantry = { x = 0 y = 1 }
 					infantry = { x = 0 y = 2 }
+					infantry = { x = 0 y = 3 }
 					infantry = { x = 1 y = 0 }
-					infantry = { x = 1 y = 1 }
 					cannon_brigade = { x = 2 y = 0 }
 					cannon_brigade = { x = 2 y = 1 }
 				}
@@ -2437,6 +2445,14 @@
 				}
 			}
 			custom_effect_tooltip = PAP_artillery_unit_tactics_tt
+			set_variable = {
+				var = PAP_brigade_artillery
+				value = 0
+			}
+			set_variable = {
+				var = PAP_brigade_artillery_2
+				value = 0
+			}
 		}
 	}
 	focus = {
