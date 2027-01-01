@@ -630,7 +630,7 @@ country_event = {
 country_event = {
 	id = papal.25
 	title = "Revolutionaries Arise"
-	desc = papal.24.d #need
+	desc = papal.25.d #need
 	picture = GFX_fpw_italy_event
 	
 	is_triggered_only = yes
@@ -645,5 +645,44 @@ country_event = {
 			focus = PAP_catholic_tradition
 			uncomplete_children = yes
 		}
+	}
+}
+country_event = {
+	id = papal.26
+	title = papal.26.t
+	desc = papal.26.d
+	picture = GFX_report_event_generic_read_write
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = "The Republicans complete their reforms."
+		trigger = {
+			fascism > 0.5
+		}
+		ai_chance = {
+			base = 10
+		}
+		complete_national_focus = PAP_revive_the_roman_republic
+	}
+	option = {
+		name = "Foreign powers ensure Conservative favor."
+		trigger = {
+			democratic > 0.5
+		}
+		ai_chance = {
+			base = 7
+		}
+		complete_national_focus = PAP_limit_the_pope
+	}
+	option = {
+		name = "The assembly caves to the workers."
+		trigger = {
+			communism > 0.5
+		}
+		ai_chance = {
+			base = 1
+		}
+		complete_national_focus = PAP_embrace_radicalism
 	}
 }

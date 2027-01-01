@@ -586,7 +586,7 @@
 	}
 	focus = {
 		id = PAP_focus_2
-		icon = GFX_focus_generic_wip
+		icon = GFX_focus_generic_offer_token_connciusen
 		prerequisite = { focus = PAP_memories_of_1849 }
 		available = {
 			
@@ -623,7 +623,11 @@
 		prerequisite = { focus = PAP_focus }
 		prerequisite = { focus = PAP_focus_2 }
 		available = {
-			
+			or = {
+				communism > 0.5
+				fascism > 0.5
+				democratic > 0.5
+			}
 		}
 		x = 0
 		y = 3
@@ -637,7 +641,37 @@
 		available_if_capitulated = yes
 
 		completion_reward = {
-			
+			country_event = papal.26
+		}
+	}
+	focus = {
+		id = PAP_limit_the_pope
+		icon = GFX_focus_generic_constitutional_monarchy
+		prerequisite = { focus = PAP_demand_constitutional_reform }
+		mutually_exclusive = { focus = PAP_embrace_radicalism }
+		mutually_exclusive = { focus = PAP_revive_the_roman_republic }
+		available = {
+			democratic > 0.5
+		}
+		bypass = {
+			has_government = democratic
+		}
+		x = 0
+		y = 1
+		relative_position_id = PAP_demand_constitutional_reform
+		cost = 6
+		ai_will_do = {
+			base = 10
+		}
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		
+		available_if_capitulated = yes
+
+		completion_reward = {
+			set_politics = {
+				ruling_party = democratic
+				elections_allowed = no
+			}
 		}
 	}
 	focus = {
@@ -645,11 +679,12 @@
 		icon = GFX_goal_support_democracy
 		prerequisite = { focus = PAP_demand_constitutional_reform }
 		mutually_exclusive = { focus = PAP_embrace_radicalism }
+		mutually_exclusive = { focus = PAP_limit_the_pope }
 		available = {
-			democratic > 0.5
+			fascism > 0.5
 		}
 		bypass = {
-			has_government = democratic
+			has_government = fascism
 		}
 		x = -2
 		y = 1
@@ -664,7 +699,7 @@
 
 		completion_reward = {
 			set_politics = {
-				ruling_party = democratic
+				ruling_party = fascism
 				elections_allowed = yes
 				election_frequency = 72
 			}
@@ -675,11 +710,12 @@
 		icon = GFX_focus_generic_social_democracy
 		prerequisite = { focus = PAP_demand_constitutional_reform }
 		mutually_exclusive = { focus = PAP_revive_the_roman_republic }
+		mutually_exclusive = { focus = PAP_limit_the_pope }
 		available = {
-			fascism > 0.5
+			communism > 0.5
 		}
 		bypass = {
-			has_government = fascism
+			has_government = communism
 		}
 		x = 2
 		y = 1
@@ -694,7 +730,7 @@
 
 		completion_reward = {
 			set_politics = {
-				ruling_party = fascism
+				ruling_party = communism
 				elections_allowed = yes
 				election_frequency = 72
 			}
@@ -2772,7 +2808,7 @@
 		relative_position_id = PAP_removal_of_french_garrison
 		cost = 5
 
-		search_filters = { FOCUS_FILTER_MANPOWER } 
+		search_filters = { FOCUS_FILTER_MANPOWER FOCUS_FILTER_HISTORICAL } 
 		
 		available_if_capitulated = yes
 
@@ -2803,7 +2839,7 @@
 		relative_position_id = PAP_removal_of_french_garrison
 		cost = 5
 
-		search_filters = { FOCUS_FILTER_RESEARCH } 
+		search_filters = { FOCUS_FILTER_MANPOWER FOCUS_FILTER_WAR_SUPPORT FOCUS_FILTER_HISTORICAL } 
 		
 		available_if_capitulated = yes
 
@@ -2831,7 +2867,7 @@
 		relative_position_id = PAP_emergency_measures
 		cost = 4
 
-		search_filters = { FOCUS_FILTER_RESEARCH } 
+		search_filters = { FOCUS_FILTER_HISTORICAL FOCUS_FILTER_INDUSTRY } 
 		
 		available_if_capitulated = yes
 
@@ -2859,7 +2895,7 @@
 		relative_position_id = PAP_emergency_measures
 		cost = 4
 
-		search_filters = { FOCUS_FILTER_RESEARCH } 
+		search_filters = { FOCUS_FILTER_MANPOWER FOCUS_FILTER_HISTORICAL } 
 		
 		available_if_capitulated = yes
 
@@ -2964,10 +3000,22 @@
 		available_if_capitulated = yes
 
 		completion_reward = {
-			add_equipment_to_stockpile = {
-				type = fpw_infantry_equipment_1
-				amount = 1000
-				producer = FRA
+			if = {
+				limit = {
+					FRA = { has_tech = fpw_improved_infantry_weapons_2 }
+				}
+				add_equipment_to_stockpile = {
+					type = fpw_infantry_equipment_1
+					amount = 1000
+					producer = FRA
+				}
+			}
+			else = {
+				add_equipment_to_stockpile = {
+					type = fpw_infantry_equipment_0
+					amount = 1000
+					producer = FRA
+				}
 			}
 		}
 	}

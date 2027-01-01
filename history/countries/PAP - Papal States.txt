@@ -52,10 +52,10 @@ set_politics = {
 	elections_allowed = no
 }
 set_popularities = {
-	democratic = 34
-	fascism = 15
+	democratic = 21
+	fascism = 30
 	communism = 1
-	neutrality = 50
+	neutrality = 48
 }
 
 set_party_name = {

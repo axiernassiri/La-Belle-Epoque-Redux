@@ -188,16 +188,25 @@
  PAP_memories_of_1849:0 "Memories of 1849"
  
  PAP_focus:0 "Utilize Powerful Figures"
+ PAP_focus_2:0 "Found Political Parties"
  PAP_demand_constitutional_reform:0 "Demand Constitutional Reform"
  PAP_revive_the_roman_republic:0 "Revive the Roman Republic"
  PAP_embrace_radicalism:0 "Embrace Radicalism"
  PAP_bypass_tt:0 "§CThis focus will be autocompleted.§!"
  PAP_the_opposition_category:0 "Rallying the Opposition"
  PAP_spread_propoganda:0 "Spread Propaganda"
+ PAP_limit_the_pope:0 "Foreign Intervention"
  
  PAP_removal_of_french_garrison:0 "Removal of [FRA.GetAdjectiveCap] Garrison"
  PAP_emergency_measures:0 "Emergency Measures"
  PAP_papal_states_under_threat:0 "[PAP.GetNameDefCap] Under Threat!"
+ 
+ PAP_garribaldis_campagin:0 "Garribaldi's Campaign"
+ PAP_recall_french_garrison:0 "Recall [FRA.GetAdjectiveCap] Garrison"
+ PAP_use_french_guns:0 "Use [FRA.GetAdjectiveCap] Guns"
+ PAP_supress_revolutionary_sentiment:0 "Supress Revolutionary Sentiment"
+ PAP_defend_rome:0 "Defend [2.GetCapitalVictoryPointName]!"
+ PAP_battle_of_mentana:0 "The Battle of Mentana"
  
  LBER_anti-italian_unification:0 "Opposed to Italian Unification"
  PAP_papal_zouaves_cannot_train_desc:0 "You can only deploy divisions with foreign volunteers!"
@@ -221,6 +230,8 @@
  
  papal.22.d:0 "Recently, our ally [PAP.GetNameDef] have become under threat again. [FROM.GetNameDefCap] has already begun to advance their forces into Lazio, and made progress toward Rome. This development should concern us, as our nation is largely Catholic, and the removal of the Pope from authority in Rome could cause trouble here in [THIS.GetName]. [THIS.GetLeader] has raised the question if we should return some of our forces to [PAP.GetName]. It would greatly help them out, and if we have nothing else going on, it would not hurt to send some forces there to stall [FROM.GetAdjectiveCap] agression."
  
+ papal.26.t:0 "The [GetYear] Constitution"
+ papal.26.d:0 "The four main political factions of [PAP.GetNameDef] have met in Anzio, outside of Rome as a callback to Pope Pius IX left Rome in 1849. The Pope has agreed to concede some of his power in the government. Even with this agreement, the three democratic parties continue to have major disagreements on how to divide the Pope's power. The Republicans, led by Giuseppe Mazzini, wish to build upon the Republic of 1849's constitution. They seek to abolish all of the Pope's power in the government, instate freedom of religion, and establish elections along with universal suffrage for men. The Conservatives, on the other hand, wish not to dissolve the Pope's power, but instead limit it, with a new government structure consisting of several councils and a Secretary of State, appointed by the Pope. A group of several hundred workers from all across Lazio have also formed crowds outside of the Constitutional Assembly, seeking a Socialist government with more economic equality and protections for the workers of Rome. The debate goes on for multiple days but eventually;"
  news_papal.4.d:0 "In a shocking turn of events, the Papal States have submitted to [ITA.GetNameDef] today. This comes from seemingly out of nowhere, as Pope Pius IX is known to be strongly anti-unification. Some speculate if some other popular figureheads, or if the Italians themselves had something to do with this. [ITA.GetName] has yet to comment on their new territorial gains, and [FRA.GetNameDef] has expressed dissaproval over the matter. Experts are not yet sure how this will shift the balance of power in Europe."
  
- fpw_PAP_roman_resistance:0 "Papal Resistance"
+ fpw_PAP_roman_resistance:0 "[PAP.GetAdjectiveCap] Resistance"
